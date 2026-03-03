@@ -1,0 +1,306 @@
+:root {
+    --bg-color: #f8f9fa;
+    --card-bg: #ffffff;
+    --text-main: #212529;
+    --text-muted: #495057;
+    --text-light: #6c757d;
+    --border-color: #e9ecef;
+    --border-inner: #dee2e6;
+    --primary-color: #008573;
+    
+    --critical-bg: #ff8a8a;
+    --critical-text: #721c24;
+    --high-bg: #ffc4c4;
+    --high-text: #721c24;
+    --medium-bg: #ffd966;
+    --medium-text: #856404;
+    --low-bg: #d4edda;
+    --low-text: #155724;
+    --unknown-bg: #e2e3e5;
+    --unknown-text: #383d41;
+
+    --font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-family);
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+}
+
+.header {
+    margin-bottom: 3rem;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #111827;
+}
+
+.header-divider {
+    width: 60px;
+    height: 4px;
+    background-color: var(--primary-color);
+    margin-bottom: 1.25rem;
+}
+
+.header p {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    max-width: 900px;
+    line-height: 1.6;
+}
+
+.loading {
+    text-align: center;
+    padding: 2rem;
+    color: var(--text-light);
+    font-size: 1.2rem;
+}
+
+/* Repository Card */
+.repo-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    border-radius: 4px; /* match mockup sharp look */
+    overflow: hidden;
+}
+
+.repo-header {
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.2s ease;
+    background-color: #fff;
+}
+
+.repo-header:hover {
+    background-color: #f9fafb;
+}
+
+.repo-title-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.repo-title {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin: 0;
+    color: #374151;
+}
+
+.chevron {
+    transition: transform 0.3s ease;
+    color: var(--text-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.chevron.open {
+    transform: rotate(180deg);
+}
+
+.chevron svg {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Severity Pill */
+.severity-pill {
+    padding: 0.25rem 0.8rem;
+    border-radius: 9999px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    display: inline-block;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.severity-pill.critical { background-color: var(--critical-bg); color: var(--critical-text); }
+.severity-pill.high { background-color: var(--high-bg); color: var(--high-text); }
+.severity-pill.medium { background-color: var(--medium-bg); color: var(--medium-text); }
+.severity-pill.low { background-color: var(--low-bg); color: var(--low-text); }
+.severity-pill.unknown { background-color: var(--unknown-bg); color: var(--unknown-text); }
+
+/* Tables */
+.repo-content {
+    display: none;
+    border-top: 1px solid var(--border-color);
+}
+
+.repo-content.open {
+    display: block;
+}
+
+.dependency-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.dependency-table th,
+.dependency-table td {
+    padding: 1.25rem 2rem;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.dependency-table th {
+    background-color: #e5e7eb; /* grayish header from mockup */
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #4b5563;
+}
+
+.dependency-row {
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    background-color: #fff;
+}
+
+.dependency-row:hover {
+    background-color: #f9fafb;
+}
+
+.dependency-name-cell {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: #4b5563;
+}
+
+.dependency-chevron {
+    transition: transform 0.3s ease;
+    color: var(--text-light);
+    display: flex;
+    align-items: center;
+}
+
+.dependency-chevron.open {
+    transform: rotate(180deg);
+}
+
+.dependency-chevron svg {
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* CVE Details Box */
+.cve-row {
+    display: none;
+    background-color: #fff;
+}
+
+.cve-row.open {
+    display: table-row;
+}
+
+.cve-row-inner-td {
+    padding: 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.cve-content-wrapper {
+    margin: 1rem 2rem 2rem 2.5rem;
+    padding: 1.5rem;
+    border: 1px dashed #a78bfa; /* specific purple dash from mockup */
+    border-radius: 4px;
+    background-color: #fcfcfc;
+}
+
+.cve-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.cve-table th,
+.cve-table td {
+    padding: 1rem 0.5rem;
+    text-align: left;
+    border-bottom: 1px solid var(--border-inner);
+    font-size: 0.95rem;
+}
+
+.cve-table th {
+    background-color: transparent;
+    font-weight: 600;
+    color: #4b5563;
+    border-bottom: 2px solid var(--border-inner); /* slightly thicker */
+}
+
+.cve-table tr:last-child td {
+    border-bottom: none;
+}
+
+.text-center { text-align: center; }
+
+.cve-link {
+    color: #3b82f6; /* bright blue */
+    text-decoration: underline;
+}
+
+.cve-link:hover {
+    color: #2563eb;
+}
+
+.cve-description {
+    max-width: 400px;
+    font-size: 0.9rem;
+    color: #4b5563;
+    line-height: 1.4;
+}
+
+.sort-icon {
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 0.5rem;
+}
+
+.sort-icon svg {
+    width: 14px;
+    height: 14px;
+    stroke: currentColor;
+    stroke-width: 2;
+}
+
+.clickable {
+    cursor: pointer;
+    user-select: none;
+}
+
+.clickable:hover {
+    color: #111827;
+}
+
+/* Utils */
+.flex { display: flex; }
+.align-center { align-items: center; }
+.justify-between { justify-content: space-between; }
