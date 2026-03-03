@@ -5,50 +5,57 @@
  */
 
 const severityRank = {
-    critical: 4,
-    high: 3,
-    medium: 2,
-    low: 1,
+  CRITICAL: 4,
+  HIGH: 3,
+  MEDIUM: 2,
+  LOW: 1,
 };
 
 function normalizeVulnerabilityReport(json, repoName) {
-    const map = {};
-    (json.vulnerabilities || []).forEach((vulnerability) => { 
-        const pkg = vulnerability?.location?.dependency?.package?.name || 'unknown-package';
-        const version = vulnerability?.dependency?.version || '-';
-        const key = `${pkg}@${version}`;
+  const map = {};
 
-        if(!map[key]) {
-            map[key] = {
-                name: pkg,
-                version,
-                cves: []
-            };
-        }
+  (json.vulnerabilities || []).forEach((vuln) => {
+    const pkg = vuln?.location?.dependency?.package?.name || "Unknown Package";
 
-        map[key].cves.push({
-            id: vulnerability.id || '-',
-            severity: vulnerability.severity || '-',
-            description: vulnerability.description || '-',
-            score: vulnerability?.cvssScore ?? '-',
-            cwe: vulnerability?.cwe ?? '-',
-            affectedVersions: vulnerability?.affectedVersions ?? '-',
-            fixedIn: vulnerability?.fixedInVersion ?? '-'
-        });
+    const version = vuln?.location?.dependency?.version || "-";
+
+    const key = `${pkg}@${version}`;
+
+    if (!map[key]) {
+      map[key] = {
+        name: pkg,
+        version,
+        cves: [],
+      };
+    }
+
+    map[key].cves.push({
+      id: vuln.id || "-",
+      severity: (vuln.severity || "").toUpperCase(),
+      description: vuln.description || "-",
+      score: "-", // NOT available in this format
+      cwe: "-", // NOT available
+      affectedVersions: "-", // NOT available
+      fixedIn: "-", // NOT available
     });
+  });
+  console.log(json.dependencies);
 
-    return {
-        name: repoName,
-        dependencies: Object.values(map)
-    };
+  return {
+    name: repoName,
+    dependencies: Object.values(map),
+  };
+}
+function getHighestSeverityRank(cves) {
+  return cves.reduce(
+    (max, cve) =>
+      severityRank[cve.severity] > severityRank[max] ? cve.severity : max,
+    "Low",
+  );
+}
 
-    function getHighestSeverityRank(cves) {
-        return cves.reduce((max, cve) => severityRank[cve.severity] > severityRank[max] ? cve.severity : max, "Low");
-    }
+function getHighestSeverityScore(cves) {
+  const scores = cves.map((c) => c.score).filter((s) => typeof s === "number");
 
-    function getHighestSeverityScore(cves) {
-        const scores = cves.map(c => c.score).filter(s => typeof s === 'number');
-
-        return scores.length ? Math.max(...scores) : '-';
-    }
+  return scores.length ? Math.max(...scores) : "-";
 }

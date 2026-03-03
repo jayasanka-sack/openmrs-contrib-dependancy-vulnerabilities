@@ -3,14 +3,14 @@ function App() {
 
   React.useEffect(() => {
     Promise.all([
-      fetch("data/openmrs-core.json").then(r => r.json()),
-      fetch("data/openmrs-module-billing.json").then(r => r.json()),
-      fetch("data/openmrs-module-idgen.json").then(r => r.json())
+      fetch("data/openmrs-core.json").then((r) => r.json()),
+      fetch("data/openmrs-module-billing.json").then((r) => r.json()),
+      fetch("data/openmrs-module-idgen.json").then((r) => r.json()),
     ]).then(([core, billing, idgen]) => {
       setRepos([
-        normalizeReport(core, "openmrs-core"),
-        normalizeReport(billing, "openmrs-module-billing"),
-        normalizeReport(idgen, "openmrs-module-idgen")
+        normalizeVulnerabilityReport(core, "openmrs-core"),
+        normalizeVulnerabilityReport(billing, "openmrs-module-billing"),
+        normalizeVulnerabilityReport(idgen, "openmrs-module-idgen"),
       ]);
     });
   }, []);
@@ -21,8 +21,8 @@ function App() {
         OpenMRS Dependency Vulnerability Report
       </h1>
 
-      {repos.map(repo => (
-        <RepoSection key={repo.name} repo={repo} />
+      {repos.map((repo, index) => (
+        <RepoSection key={index} repo={repo} />
       ))}
     </div>
   );
