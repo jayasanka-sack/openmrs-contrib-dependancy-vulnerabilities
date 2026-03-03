@@ -1,7 +1,39 @@
 import { Container } from "../components/container"
 import { ModuleCard } from "../components/dropdowncards/firstlayer/modulecard"
+import { useEffect, useState } from "react"
+import { loadModuleReports } from "../lib/vulnerability-data"
+import type { ModuleReport, SeverityLevel } from "../types/vulnerability"
+
+const severityPriority: Record<SeverityLevel, number> = {
+    critical: 4,
+    high: 3,
+    medium: 2,
+    low: 1,
+}
 
 export const Landing = () => {
+    const [modules, setModules] = useState<ModuleReport[]>([])
+    const [loading, setLoading] = useState(true)
+
+    useEffect(() => {
+        const loadReports = async () => {
+            const moduleReports = await loadModuleReports()
+            const sortedModules = [...moduleReports].sort((first, second) => {
+                const severityDiff = severityPriority[second.severity] - severityPriority[first.severity]
+                if (severityDiff !== 0) return severityDiff
+                return first.moduleName.localeCompare(second.moduleName)
+            })
+
+            setModules(sortedModules)
+            setLoading(false)
+        }
+
+        loadReports().catch(() => {
+            setModules([])
+            setLoading(false)
+        })
+    }, [])
+
     return <div className="flex justify-center">
         <Container className="">
 
@@ -14,10 +46,10 @@ export const Landing = () => {
             </div>
 
             <div className="flex flex-col gap-4 pt-10">
-                <ModuleCard />
-                <ModuleCard />
-                <ModuleCard />
-                <ModuleCard />
+                {loading && <div className="text-sm text-neutral-500">Loading vulnerability reports...</div>}
+                {!loading && modules.map((module) => (
+                    <ModuleCard key={module.moduleName} module={module} />
+                ))}
             </div>
 
         </Container>

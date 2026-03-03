@@ -4,67 +4,14 @@ import { Badge } from "../../badge"
 
 import { cn } from "../../../lib/utils"
 import { ThirdDropdown } from "../thirdlayer/thirddropdown"
-
-interface vulnerabilities {
-    dependency: string,
-    Version: string,
-    Severity: React.ReactNode,
-    CVEs: number,
-    Exploit: string,
-    FixVersion: string
-
-}
-
-
-const Vulnerability: vulnerabilities[] = [
-    {
-        dependency: "elasticsearch-restc-client",
-        Version: "8.12.2",
-        Severity: <Badge Severity="critical" />,
-        CVEs: 1,
-        Exploit: "yes",
-        FixVersion: "8.12.3",
-
-    },
-
-    {
-        dependency: "elasticsearch-restc-client",
-        Version: "8.12.2",
-        Severity: <Badge Severity="high" />,
-        CVEs: 1,
-        Exploit: "yes",
-        FixVersion: "8.12.3",
-
-    },
-
-    {
-        dependency: "elasticsearch-restc-client",
-        Version: "8.12.2",
-        Severity: <Badge Severity="medium" />,
-        CVEs: 1,
-        Exploit: "yes",
-        FixVersion: "8.12.3",
-
-    },
-
-    {
-        dependency: "elasticsearch-restc-client",
-        Version: "8.12.2",
-        Severity: <Badge Severity="low" />,
-        CVEs: 1,
-        Exploit: "yes",
-        FixVersion: "8.12.3",
-
-    },
-]
+import type { DependencyRow } from "../../../types/vulnerability"
 
 
 
 
 
-export const Secondlayerdropdown = () => {
+export const Secondlayerdropdown = ({ rows }: { rows: DependencyRow[] }) => {
 
-    const [Rows] = useState(Vulnerability)
     const [openRowIndex, setOpenRowIndex] = useState<number | null>(null)
 
     const toggleRow = (index: number) => {
@@ -78,35 +25,21 @@ export const Secondlayerdropdown = () => {
 
     return <div className="">
 
-        <div className="grid grid-cols-6 py-4 bg-neutral-200 shadow-sm">
+        <div className="grid grid-cols-10 py-4 bg-neutral-200 shadow-sm">
 
-            <div className="font-semibold text-black text-sm px-4 ">Dependency</div>
-            <div className="font-semibold text-black text-sm px-4 ">Version</div>
-
-
-            <div className="font-semibold text-black text-sm px-4 flex justify-between items-center">
-
-                <h1>Severity</h1>
-
-                <button >
-
-                    <IconArrowNarrowUp className={cn("size-4")} />
-
-                </button>
-
-
-
-            </div>
-            <div className="font-semibold text-black text-sm px-4 ">CVEs</div>
-            <div className="font-semibold text-black text-sm px-4 ">Exploit?</div>
-            <div className="font-semibold text-black text-sm px-4 ">Fix Version</div>
+            <div className="font-semibold text-black text-sm px-4 col-span-2">Dependency</div>
+            <div className="font-semibold text-black text-sm px-4 col-span-2 justify-center ">Version</div>
+            <div className="font-semibold text-black text-sm px-4 col-span-2 justify-center ">Severity</div>
+            <div className="font-semibold text-black text-sm px-4 col-span-1">CVEs</div>
+            <div className="font-semibold text-black text-sm px-4 col-span-1">Exploit?</div>
+            <div className="font-semibold text-black text-sm px-4 col-span-2">Fix Version</div>
 
 
         </div>
 
-        {Rows.map((row, index) => <div key={index} className="flex flex-col">
-            <div className="grid grid-cols-6 py-4 border-b border-neutral-200" >
-                <div className="px-4 flex gap-4 items-center">
+        {rows.map((row, index) => <div key={index} className="flex flex-col">
+            <div className="grid grid-cols-10 py-4 border-b border-neutral-200" >
+                <div className="px-2 flex gap-4 items-center col-span-2">
 
                     <button onClick={() => toggleRow(index)}>
                         <IconChevronDown
@@ -118,13 +51,13 @@ export const Secondlayerdropdown = () => {
                     </button>
                     {row.dependency}
                 </div>
-                <div className="px-4">{row.Version}</div>
-                <div className="px-4">{row.Severity}</div>
-                <div className="px-4">{row.CVEs}</div>
-                <div className="px-4">{row.Exploit}</div>
-                <div className="px-4">{row.FixVersion}</div>
+                <div className="px-4 col-span-2">{row.version}</div>
+                <div className="px-4 col-span-2"><Badge Severity={row.severity} /></div>
+                <div className="px-4 col-span-1">{row.cves}</div>
+                <div className="px-4 col-span-1">{row.exploit}</div>
+                <div className="px-4 col-span-2">{row.fixVersion}</div>
             </div>
-            {openRowIndex === index && <ThirdDropdown />}
+            {openRowIndex === index && <ThirdDropdown rows={row.cveRows} />}
 
         </div>
 

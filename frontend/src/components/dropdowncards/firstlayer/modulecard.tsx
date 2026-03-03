@@ -2,8 +2,10 @@ import { IconChevronDown } from "@tabler/icons-react"
 import { useState } from "react"
 import { cn } from "../../../lib/utils"
 import { Secondlayerdropdown } from "../secondlayer/secondlayerdropdown"
+import { Badge } from "../../badge"
+import type { ModuleReport } from "../../../types/vulnerability"
 
-export const ModuleCard = () => {
+export const ModuleCard = ({ module }: { module: ModuleReport }) => {
 
     const [isOpen, setIsOpen] = useState(false)
 
@@ -15,7 +17,10 @@ export const ModuleCard = () => {
             className="py-8 bg-white border border-neutral-200 shadow-sm cursor-pointer">
 
             <div className="px-4 flex justify-between items-center">
-                <h1 className="font-semibold text-lg text-gray-500">openmrs-core</h1>
+                <div className="flex items-center gap-2">
+                    <h1 className="font-semibold text-lg text-gray-500">{module.moduleName}</h1>
+                    <Badge Severity={module.severity} />
+                </div>
                 <button onClick={() => setIsOpen(c => !c)}>
                     <IconChevronDown className={cn("size-4 text-gray-500 transition-transform", isOpen && "rotate-180")} />
                 </button>
@@ -23,7 +28,7 @@ export const ModuleCard = () => {
             </div>
 
             {isOpen && <div className="py-6">
-                <Secondlayerdropdown />
+                <Secondlayerdropdown rows={module.dependencies} />
 
             </div>}
         </div>
