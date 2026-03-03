@@ -14,13 +14,13 @@ const severityRank = {
 function normalizeVulnerabilityReport(json, repoName) {
     const map = {};
     (json.vulnerabilities || []).forEach((vulnerability) => { 
-        const package = vulnerability?.location?.dependency?.package?.name || 'unknown-package';
+        const pkg = vulnerability?.location?.dependency?.package?.name || 'unknown-package';
         const version = vulnerability?.dependency?.version || '-';
-        const key = `${pacakge}@${version}`;
+        const key = `${pkg}@${version}`;
 
         if(!map[key]) {
             map[key] = {
-                name: package,
+                name: pkg,
                 version,
                 cves: []
             };
