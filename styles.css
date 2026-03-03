@@ -1,5 +1,5 @@
 :root {
-    --bg-color: #f8f9fa;
+    --bg-color: #f3f4f6;
     --card-bg: #ffffff;
     --text-main: #212529;
     --text-muted: #495057;
@@ -32,9 +32,9 @@ body {
 }
 
 .container {
-    max-width: 1200px;
+    max-width: 1100px;
     margin: 0 auto;
-    padding: 3rem 2rem;
+    padding: 4rem 2rem;
 }
 
 .header {
@@ -73,9 +73,9 @@ body {
 .repo-card {
     background: var(--card-bg);
     border: 1px solid var(--border-color);
-    margin-bottom: 1.5rem;
-    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
-    border-radius: 4px; /* match mockup sharp look */
+    margin-bottom: 2rem;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+    border-radius: 4px;
     overflow: hidden;
 }
 
@@ -163,15 +163,16 @@ body {
 
 .dependency-table th,
 .dependency-table td {
-    padding: 1.25rem 2rem;
+    padding: 1rem 1.5rem;
     text-align: left;
     border-bottom: 1px solid var(--border-color);
+    font-size: 0.95rem;
 }
 
 .dependency-table th {
-    background-color: #e5e7eb; /* grayish header from mockup */
+    background-color: #e5e5e5;
     font-weight: 600;
-    font-size: 0.95rem;
+    font-size: 0.9rem;
     color: #4b5563;
 }
 
@@ -229,11 +230,12 @@ body {
 }
 
 .cve-content-wrapper {
-    margin: 1rem 2rem 2rem 2.5rem;
-    padding: 1.5rem;
-    border: 1px dashed #a78bfa; /* specific purple dash from mockup */
-    border-radius: 4px;
-    background-color: #fcfcfc;
+    margin: 0 0 0 50px; /* Aligned with dependency name */
+    padding: 1.5rem 2rem 2.5rem 0;
+    border: none;
+    border-left: 2px solid var(--border-color); /* Light gray line instead of dashed box */
+    padding-left: 2rem;
+    background-color: #fff;
 }
 
 .cve-table {
@@ -246,14 +248,15 @@ body {
     padding: 1rem 0.5rem;
     text-align: left;
     border-bottom: 1px solid var(--border-inner);
-    font-size: 0.95rem;
+    font-size: 0.9rem;
+    vertical-align: top;
 }
 
 .cve-table th {
     background-color: transparent;
     font-weight: 600;
     color: #4b5563;
-    border-bottom: 2px solid var(--border-inner); /* slightly thicker */
+    border-bottom: 1px solid var(--border-inner);
 }
 
 .cve-table tr:last-child td {
