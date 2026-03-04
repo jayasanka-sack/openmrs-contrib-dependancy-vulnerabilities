@@ -1,8 +1,8 @@
 import { Container } from "../components/container"
-import { ModuleCard } from "../components/dropdowncards/firstlayer/modulecard"
+import { RepositoryCard } from "../components/dropdowncards/firstlayer/repositorycard"
 import { useEffect, useState } from "react"
-import { loadModuleReports } from "../lib/vulnerability-data"
-import type { ModuleReport, SeverityLevel } from "../types/vulnerability"
+import { loadRepositoryReports } from "../lib/vulnerability-data"
+import type { RepositoryReport, SeverityLevel } from "../types/vulnerability"
 
 const severityPriority: Record<SeverityLevel, number> = {
     critical: 4,
@@ -12,24 +12,26 @@ const severityPriority: Record<SeverityLevel, number> = {
 }
 
 export const Landing = () => {
-    const [modules, setModules] = useState<ModuleReport[]>([])
+    const [repositories, setRepositories] = useState<RepositoryReport[]>([])
     const [loading, setLoading] = useState(true)
 
     useEffect(() => {
         const loadReports = async () => {
-            const moduleReports = await loadModuleReports()
-            const sortedModules = [...moduleReports].sort((first, second) => {
+            const repositoryReports = await loadRepositoryReports()
+            const sortedRepositories = [...repositoryReports].sort((first, second) => {
                 const severityDiff = severityPriority[second.severity] - severityPriority[first.severity]
                 if (severityDiff !== 0) return severityDiff
-                return first.moduleName.localeCompare(second.moduleName)
+                const scoreDiff = second.highestCveScore - first.highestCveScore
+                if (scoreDiff !== 0) return scoreDiff
+                return first.repositoryName.localeCompare(second.repositoryName)
             })
 
-            setModules(sortedModules)
+            setRepositories(sortedRepositories)
             setLoading(false)
         }
 
         loadReports().catch(() => {
-            setModules([])
+            setRepositories([])
             setLoading(false)
         })
     }, [])
@@ -42,13 +44,13 @@ export const Landing = () => {
                     OpenMRS Dependency Vulnerability Report
                 </h1>
 
-                <h2 className="text-md"> A summary of known security vulnerabilities detected across OpenMRS modules by automated dependency scanning. Each module lists its vulnerable dependencies, severity levels, and recommended fix versions to help maintainers prioritize upgrades. </h2>
+                <h2 className="text-md"> A summary of known security vulnerabilities detected across OpenMRS repositories by automated dependency scanning. Each repository lists its vulnerable dependencies, severity levels, and recommended fix versions to help maintainers prioritize upgrades. </h2>
             </div>
 
             <div className="flex flex-col gap-4 pt-10">
                 {loading && <div className="text-sm text-neutral-500">Loading vulnerability reports...</div>}
-                {!loading && modules.map((module) => (
-                    <ModuleCard key={module.moduleName} module={module} />
+                {!loading && repositories.map((repository) => (
+                    <RepositoryCard key={repository.repositoryName} repository={repository} />
                 ))}
             </div>
 

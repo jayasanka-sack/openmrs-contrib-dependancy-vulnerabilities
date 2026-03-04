@@ -3,9 +3,9 @@ import { useState } from "react"
 import { cn } from "../../../lib/utils"
 import { Secondlayerdropdown } from "../secondlayer/secondlayerdropdown"
 import { Badge } from "../../badge"
-import type { ModuleReport } from "../../../types/vulnerability"
+import type { RepositoryReport } from "../../../types/vulnerability"
 
-export const ModuleCard = ({ module }: { module: ModuleReport }) => {
+export const RepositoryCard = ({ repository }: { repository: RepositoryReport }) => {
 
     const [isOpen, setIsOpen] = useState(false)
 
@@ -18,8 +18,8 @@ export const ModuleCard = ({ module }: { module: ModuleReport }) => {
 
             <div className="px-4 flex justify-between items-center">
                 <div className="flex items-center gap-2">
-                    <h1 className="font-semibold text-lg text-gray-500">{module.moduleName}</h1>
-                    <Badge Severity={module.severity} />
+                    <h1 className="font-semibold text-lg text-gray-500">{repository.repositoryName}</h1>
+                    <Badge Severity={repository.severity} />
                 </div>
                 <button onClick={() => setIsOpen(c => !c)}>
                     <IconChevronDown className={cn("size-4 text-gray-500 transition-transform", isOpen && "rotate-180")} />
@@ -28,15 +28,10 @@ export const ModuleCard = ({ module }: { module: ModuleReport }) => {
             </div>
 
             {isOpen && <div className="py-6">
-                <Secondlayerdropdown rows={module.dependencies} />
+                <Secondlayerdropdown rows={repository.dependencies} />
 
             </div>}
         </div>
     </div>
 }
-
-
-
-
-
 
