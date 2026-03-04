@@ -1,8 +1,12 @@
-const JSON_FILES = [
-    'data/openmrs-core.json',
-    'data/openmrs-module-billing.json',
-    'data/openmrs-module-idgen.json'
+const REPOSITORIES = [
+    'openmrs-core',
+    'openmrs-module-billing',
+    'openmrs-module-idgen'
 ];
+
+// Optional: Add a GitHub Personal Access Token here for Phase 2 API limits and artifact downloads. 
+// Do NOT commit real tokens.
+const GITHUB_TOKEN = '';
 
 const SEVERITY_WEIGHT = {
     'Critical': 4,
@@ -19,18 +23,27 @@ document.addEventListener('DOMContentLoaded', () => {
 async function loadData() {
     const reposData = [];
     
-    // Determine Phase 1 or 2 (currently handles local files)
-    // For Phase 2, we would fetch from GitHub API here.
-    
-    for (const fileUrl of JSON_FILES) {
+    // Phase 2: Dynamic GitHub Actions Fetching
+    for (const repoName of REPOSITORIES) {
         try {
-            const repoName = fileUrl.split('/').pop().replace('.json', '');
-            const response = await fetch(fileUrl);
-            if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
-            const data = await response.json();
-            reposData.push(processRepoData(repoName, data));
+            updateLoadingMessage(`Fetching data for ${repoName}...`);
+            const data = await fetchLatestDependencyReport(repoName);
+            if (data) {
+                reposData.push(processRepoData(repoName, data));
+            }
         } catch (error) {
-            console.error(`Error loading ${fileUrl}:`, error);
+            console.error(`Error loading data for ${repoName}:`, error);
+            // Fallback for demo purposes if Actions fetch fails (e.g. rate limit or 401)
+            try {
+                const fallbackResponse = await fetch(`data/${repoName}.json`);
+                if (fallbackResponse.ok) {
+                    const fallbackData = await fallbackResponse.json();
+                    reposData.push(processRepoData(repoName, fallbackData));
+                    console.log(`Fell back to local local data for ${repoName}`);
+                }
+            } catch (fallbackError) {
+                console.error(`Fallback failed for ${repoName}:`, fallbackError);
+            }
         }
     }
     
@@ -46,6 +59,68 @@ async function loadData() {
     });
 
     renderDashboard(reposData);
+}
+
+// Helper to update loading text for better UX
+function updateLoadingMessage(msg) {
+    const loading = document.getElementById('loading');
+    if (loading) loading.textContent = msg;
+}
+
+async function fetchLatestDependencyReport(repoName) {
+    const orgUrl = `https://api.github.com/repos/openmrs/${repoName}`;
+    const headers = { 'Accept': 'application/vnd.github.v3+json' };
+    
+    if (GITHUB_TOKEN) {
+        headers['Authorization'] = `token ${GITHUB_TOKEN}`;
+    }
+    
+    // 1. Get the list of artifacts
+    const artifactsResponse = await fetch(`${orgUrl}/actions/artifacts`, { headers });
+    
+    if (!artifactsResponse.ok) {
+        throw new Error(`Failed to fetch artifacts list: HTTP ${artifactsResponse.status}`);
+    }
+    
+    const artifactsData = await artifactsResponse.json();
+    
+    // 2. Find the most recent 'Dependency Check report'
+    const reportArtifact = (artifactsData.artifacts || []).find(a => a.name === 'Dependency Check report' || a.name === 'dependency-report');
+    
+    if (!reportArtifact) {
+        console.warn(`No dependency report artifact found for ${repoName}`);
+        return null;
+    }
+    
+    // 3. Download the artifact zip blob
+    // Note: unauthenticated downloads of artifacts usually return a 401. 
+    // We will attempt to fetch it, and gracefully fail advising the user to set a token if it 401s.
+    const zipResponse = await fetch(reportArtifact.archive_download_url, { headers });
+    
+    if (!zipResponse.ok) {
+        if (zipResponse.status === 401 && !GITHUB_TOKEN) {
+            throw new Error(`GitHub API requires an authenticated token to download artifacts. Please set GITHUB_TOKEN in script.js.`);
+        }
+        throw new Error(`Failed to download artifact zip: HTTP ${zipResponse.status}`);
+    }
+    
+    // 4. Unzip in browser using JSZip
+    const arrayBuffer = await zipResponse.arrayBuffer();
+    const zip = await JSZip.loadAsync(arrayBuffer);
+    
+    // 5. Look for the JSON file inside the zip
+    // Usually named something like dependency-report.json or openmrs-core.json
+    // We'll search for any .json file in the root of the zip
+    const jsonFile = Object.values(zip.files).find(f => f.name.endsWith('.json'));
+    
+    if (!jsonFile) {
+        console.warn(`No JSON file found inside artifact for ${repoName}`);
+        return null;
+    }
+    
+    // 6. Extract the JSON payload
+    const jsonContent = await jsonFile.async('string');
+    return JSON.parse(jsonContent);
 }
 
 function processRepoData(repoName, data) {
