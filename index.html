@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OpenMRS Dependency Vulnerability Report</title>
+    <link rel="stylesheet" href="public/css/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <div class="brand">
+        <img src="images/logo1.png" alt="OpenMRS" class="brand-logo" />
+        <div class="brand-title">
+          <h1>OpenMRS Dependency Vulnerability Report</h1>
+          <div class="accent"></div>
+        </div>
+      </div>
+      <div class="brand-ribbon"></div>
+      <p class="subtitle">
+        A summary of known security vulnerabilities detected across OpenMRS modules by automated dependency scanning.
+        Each module lists its vulnerable dependencies, severity levels, and recommended fix versions to help maintainers prioritize upgrades.
+      </p>
+      <section class="controls">
+        <label for="repo-sort">Sort repositories</label>
+        <select id="repo-sort" aria-label="Sort repositories">
+          <option value="repoSeverity">Repo severity desc</option>
+          <option value="highestCveScore">Highest CVE score</option>
+          <option value="name">Repo name A–Z</option>
+        </select>
+      </section>
+      <div id="repos"></div>
+      <div id="error" class="error" aria-live="polite"></div>
+    </main>
+    <script src="public/js/app.js" defer></script>
+  </body>
+</html>
