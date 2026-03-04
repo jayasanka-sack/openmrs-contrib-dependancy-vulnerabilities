@@ -42,23 +42,23 @@ body {
 }
 
 .header h1 {
-    font-size: 2.5rem;
-    font-weight: 600;
-    margin-bottom: 0.5rem;
+    font-size: 2.3rem;
+    font-weight: 500;
+    margin-bottom: 0.6rem;
     color: #111827;
 }
 
 .header-divider {
-    width: 60px;
+    width: 65px;
     height: 4px;
-    background-color: var(--primary-color);
-    margin-bottom: 1.25rem;
+    background-color: #0f766e; /* Slightly darker teal */
+    margin-bottom: 1rem;
 }
 
 .header p {
-    color: var(--text-muted);
-    font-size: 1.1rem;
-    max-width: 900px;
+    color: #374151; /* Darker text */
+    font-size: 0.95rem;
+    max-width: 1000px;
     line-height: 1.6;
 }
 
@@ -101,7 +101,7 @@ body {
 }
 
 .repo-title {
-    font-size: 1.4rem;
+    font-size: 1.25rem;
     font-weight: 600;
     margin: 0;
     color: #374151;
@@ -109,7 +109,7 @@ body {
 
 .chevron {
     transition: transform 0.3s ease;
-    color: var(--text-light);
+    color: #9ca3af;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -166,19 +166,18 @@ body {
     padding: 1rem 1.5rem;
     text-align: left;
     border-bottom: 1px solid var(--border-color);
-    font-size: 0.95rem;
+    font-size: 0.85rem;
 }
 
 .dependency-table th {
     background-color: #e5e5e5;
     font-weight: 600;
-    font-size: 0.9rem;
+    font-size: 0.85rem;
     color: #4b5563;
 }
 
 .dependency-row {
     cursor: pointer;
-    transition: background-color 0.2s ease;
     background-color: #fff;
 }
 
@@ -190,12 +189,13 @@ body {
     display: flex;
     align-items: center;
     gap: 0.75rem;
-    color: #4b5563;
+    color: #374151;
+    font-weight: 400;
 }
 
 .dependency-chevron {
     transition: transform 0.3s ease;
-    color: var(--text-light);
+    color: #9ca3af;
     display: flex;
     align-items: center;
 }
@@ -284,12 +284,13 @@ body {
 .sort-icon {
     display: inline-block;
     vertical-align: middle;
-    margin-left: 0.5rem;
+    margin-left: 0.4rem;
+    color: #9ca3af;
 }
 
 .sort-icon svg {
-    width: 14px;
-    height: 14px;
+    width: 12px;
+    height: 12px;
     stroke: currentColor;
     stroke-width: 2;
 }

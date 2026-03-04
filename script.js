@@ -213,7 +213,7 @@ function renderDashboard(reposData) {
                         <tr>
                             <th>Dependency</th>
                             <th>Version</th>
-                            <th>Severity <span class="sort-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14m0-14l-4 4m4-4l4 4"></path></svg></span></th>
+                            <th>Severity <span class="sort-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7l4-4m0 0l4 4m-4-4v18"></path></svg></span></th>
                             <th>CVEs</th>
                             <th>Exploit?</th>
                             <th>Fix Version</th>
