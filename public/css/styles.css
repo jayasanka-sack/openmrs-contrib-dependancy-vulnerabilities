@@ -1,0 +1,198 @@
+:root {
+  --bg: #f3f4f6;
+  --card-bg: #ffffff;
+  --border: #e5e7eb;
+  --text: #111827;
+  --muted: #6b7280;
+  --brand: #16a34a;
+  --brand2: #0ea5e9;
+  --pill-none: #9ca3af;
+  --pill-low: #22c55e;
+  --pill-medium: #f59e0b;
+  --pill-high: #ef4444;
+  --pill-critical: #b91c1c;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui,
+    -apple-system, Segoe UI,
+    Roboto, Ubuntu, Cantarell,
+    'Helvetica Neue', Arial,
+    'Noto Sans', 'Apple Color Emoji',
+    'Segoe UI Emoji',
+    'Segoe UI Symbol';
+}
+
+.container {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+h1 {
+  font-size: 32px;
+  margin: 0 0 8px;
+}
+
+.subtitle {
+  color: var(--muted);
+  margin: 0 0 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 8px, 0;
+}
+
+.brand-logo {
+  width: 10px;
+  height: 10px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.brand-title {
+  display: flex;
+  flex-direction: column;
+}
+
+.accent {
+  width: 220px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--brand), var(--brand2));
+  border-radius: 999px;
+}
+
+.brand-ribbon {
+  height: 8px;
+  background: linear-gradient(90deg, rgba(22, 163, 74, 0.25), rgba(14, 165, 233, 0.25));
+  border-radius: 999px;
+  margin: 8px 0 16px;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.error {
+  color: #b91c1c;
+  margin-top: 12px;
+}
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--brand);
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+  margin-bottom: 16px;
+}
+
+.card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+}
+
+.repo-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.repo-meta {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.toggle {
+  border: none;
+  background: transparent;
+  padding: 4px 6px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.toggle:focus {
+  outline: 2px solid #2563eb;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.pill.None {
+  background: var(--pill-none);
+}
+
+.pill.Low {
+  background: var(--pill-low);
+}
+
+.pill.Medium {
+  background: var(--pill-medium);
+}
+
+.pill.High {
+  background: var(--pill-high);
+}
+
+.pill.Critical {
+  background: var(--pill-critical);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table thead th {
+  text-align: left;
+  color: var(--muted);
+  font-size: 14px;
+  border-bottom: 1px solid var(--border);
+  padding: 8px 12px;
+}
+
+.table tbody td {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+
+.cve-table thead th,
+.cve-table tbody td {
+  padding-left: 24px;
+}
+
+.pill-lite {
+  background: #e5e7eb;
+  color: #374151;
+  border-radius: 999px;
+  padding: 2px 6px;
+  font-size: 12px;
+  display: inline-block;
+  margin-right: 4px;
+  margin-bottom: 4px;
+}
+
+.hidden {
+  display: none;
+}
