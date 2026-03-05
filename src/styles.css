@@ -1,0 +1,477 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #ececec;
+  color: #2e2e2e;
+}
+
+/* Header Section */
+.header {
+  max-width: 1220px;
+  margin: 26px auto 34px;
+  padding: 0 12px;
+  background: transparent;
+}
+
+.header-title {
+  font-size: 54px;
+  line-height: 1.1;
+  font-weight: 500;
+  color: #0f0f0f;
+  margin-bottom: 14px;
+  letter-spacing: -0.6px;
+}
+
+.header p {
+  font-size: 28px;
+  line-height: 1.42;
+  color: #202020;
+  max-width: 1180px;
+  letter-spacing: 0.15px;
+}
+
+.header-accent {
+  width: 124px;
+  height: 10px;
+  background: #008a8b;
+  margin-bottom: 20px;
+}
+
+/* Main Container */
+.container {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 0 12px 46px;
+}
+
+/* Sorting Controls */
+.sorting-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding: 18px 20px;
+  background: #efefef;
+  border: 1px solid #d2d2d2;
+  flex-wrap: wrap;
+}
+
+.sort-label {
+  font-size: 24px;
+  font-weight: 600;
+  color: #4b4b4b;
+  margin-right: 6px;
+}
+
+.sort-button {
+  padding: 10px 20px;
+  background: #ffffff;
+  border: 2px solid #d2d2d2;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 22px;
+  font-weight: 500;
+  color: #4b4b4b;
+  transition: all 0.2s ease;
+}
+
+.sort-button:hover {
+  background: #fafafa;
+  border-color: #b8b8b8;
+}
+
+.sort-button.active {
+  background: #008a8b;
+  color: #ffffff;
+  border-color: #008a8b;
+}
+
+/* Repository Section */
+.repo-section {
+  background: #efefef;
+  margin-bottom: 18px;
+  border: 1px solid #d2d2d2;
+  border-radius: 0;
+  box-shadow: none;
+  overflow: hidden;
+}
+
+.repo-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 32px 20px;
+  background: #efefef;
+  border-bottom: 1px solid #d7d7d7;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.repo-header:hover {
+  background: #ebebeb;
+}
+
+.repo-header-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 1;
+}
+
+.repo-title {
+  font-size: 34px;
+  font-weight: 600;
+  color: #4b4b4b;
+  line-height: 1.2;
+}
+
+.repo-controls {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.expand-icon {
+  font-size: 24px;
+  line-height: 1;
+  transition: transform 0.2s ease;
+  color: #4d4d4d;
+  margin-right: 10px;
+}
+
+.expand-icon.expanded {
+  transform: rotate(180deg);
+}
+
+/* Severity Badge */
+.badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 21px;
+  font-weight: 500;
+  text-transform: none;
+  line-height: 1;
+}
+
+.badge.critical {
+  background-color: #ef7c88;
+  color: #7b121d;
+}
+
+.badge.high {
+  background-color: #f7bec6;
+  color: #b83b4c;
+}
+
+.badge.medium {
+  background-color: #efc95a;
+  color: #7d5a00;
+}
+
+.badge.low {
+  background-color: #d9ead3;
+  color: #3d6a33;
+}
+
+/* Table Styles */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 24px;
+  background: #efefef;
+}
+
+.table thead {
+  background: #cfcfcf;
+  border-bottom: 1px solid #c1c1c1;
+}
+
+.table th {
+  padding: 16px 14px;
+  text-align: left;
+  font-weight: 600;
+  color: #252525;
+  border-right: 1px solid #d7d7d7;
+}
+
+.table th:last-child {
+  border-right: none;
+}
+
+.severity-column-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sort-indicator {
+  font-size: 25px;
+  font-weight: 500;
+}
+
+.table tbody tr {
+  border-bottom: 1px solid #d2d2d2;
+  transition: background 0.15s ease;
+}
+
+.table tbody tr:hover {
+  background: #ebebeb;
+}
+
+.table td {
+  padding: 16px 14px;
+  border-right: 1px solid #d7d7d7;
+  color: #4e4e4e;
+}
+
+.table td:last-child {
+  border-right: none;
+}
+
+/* Dependency Table Wrapper */
+.dependency-table-wrapper {
+  overflow-x: auto;
+}
+
+/* Dependency Sorting Controls */
+.dependency-sorting-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 18px;
+  background: #e8e8e8;
+  border-bottom: 1px solid #d2d2d2;
+  flex-wrap: wrap;
+}
+
+.dep-sort-label {
+  font-size: 18px;
+  font-weight: 600;
+  color: #4b4b4b;
+  margin-right: 4px;
+}
+
+.dep-sort-button {
+  padding: 8px 16px;
+  background: #ffffff;
+  border: 2px solid #d2d2d2;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  color: #4b4b4b;
+  transition: all 0.2s ease;
+}
+
+.dep-sort-button:hover {
+  background: #fafafa;
+  border-color: #b8b8b8;
+}
+
+.dep-sort-button.active {
+  background: #006666;
+  color: #ffffff;
+  border-color: #006666;
+}
+
+/* Expandable Row */
+.expandable-row {
+  cursor: pointer;
+}
+
+.expandable-row:hover {
+  background: #ebebeb;
+}
+
+.expand-toggle {
+  display: inline-block;
+  width: 26px;
+  height: 26px;
+  line-height: 26px;
+  text-align: center;
+  font-size: 20px;
+  color: #4c4c4c;
+  cursor: pointer;
+  user-select: none;
+  margin-right: 6px;
+}
+
+/* CVE Details Table */
+.cve-details {
+  background: #efefef;
+}
+
+.cve-details-table {
+  width: 100%;
+  margin: 8px 0 18px;
+  border-collapse: collapse;
+  font-size: 22px;
+}
+
+.cve-details-table th {
+  background: #dfdfdf;
+  padding: 14px 12px;
+  text-align: left;
+  font-weight: 600;
+  border-bottom: 1px solid #c9c9c9;
+  font-size: 20px;
+  color: #2f2f2f;
+}
+
+.cve-details-table td {
+  padding: 13px 12px;
+  border-bottom: 1px solid #d7d7d7;
+}
+
+.cve-details-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* CVE ID Link */
+.cve-id {
+  color: #1f80d5;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.cve-id:hover {
+  text-decoration: underline;
+}
+
+/* Description Text */
+.description {
+  line-height: 1.35;
+  word-wrap: break-word;
+  max-width: 760px;
+}
+
+/* Empty State */
+.empty-state {
+  padding: 38px;
+  text-align: center;
+  color: #6f6f6f;
+  background: #efefef;
+  border: 1px solid #d2d2d2;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .header {
+    margin: 20px auto 26px;
+    padding: 0 12px;
+  }
+
+  .header-title {
+    font-size: 34px;
+    margin-bottom: 12px;
+  }
+
+  .header-accent {
+    width: 92px;
+    height: 7px;
+    margin-bottom: 14px;
+  }
+
+  .header p {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .sorting-controls {
+    padding: 14px 12px;
+    margin-bottom: 18px;
+    gap: 8px;
+  }
+
+  .sort-label {
+    font-size: 15px;
+    margin-right: 4px;
+  }
+
+  .sort-button {
+    padding: 8px 14px;
+    font-size: 14px;
+  }
+
+  .dependency-sorting-controls {
+    padding: 12px 10px;
+    gap: 6px;
+  }
+
+  .dep-sort-label {
+    font-size: 13px;
+    margin-right: 2px;
+  }
+
+  .dep-sort-button {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+
+  .repo-header {
+    padding: 18px 14px;
+  }
+
+  .repo-title {
+    font-size: 24px;
+  }
+
+  .badge {
+    font-size: 13px;
+    padding: 6px 11px;
+  }
+
+  .expand-icon {
+    font-size: 20px;
+    margin-right: 0;
+  }
+
+  .table {
+    font-size: 13px;
+  }
+
+  .table th,
+  .table td {
+    padding: 10px 8px;
+  }
+
+  .sort-indicator {
+    font-size: 16px;
+  }
+
+  .expand-toggle {
+    width: 20px;
+    height: 20px;
+    line-height: 20px;
+    font-size: 14px;
+    margin-right: 4px;
+  }
+
+  .cve-details-table {
+    font-size: 12px;
+  }
+
+  .cve-details-table th {
+    font-size: 12px;
+    padding: 8px;
+  }
+
+  .cve-details-table td {
+    padding: 8px;
+  }
+
+  .description {
+    max-width: 260px;
+  }
+}
