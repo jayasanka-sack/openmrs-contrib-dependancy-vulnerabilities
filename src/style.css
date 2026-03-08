@@ -1,0 +1,290 @@
+#repositories-container {
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+	margin-top: 1.5rem;
+}
+
+.repository-section {
+	border: 1px solid #ddd;
+	border-radius: 0.8rem;
+	padding: 1.5rem;
+	background-color: #fafbfc;
+}
+
+.repository-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 1.5rem;
+	padding-bottom: 1rem;
+	border-bottom: 2px solid #e6ebf1;
+	transition: background-color 0.2s;
+}
+
+.repository-header:hover {
+	background-color: #f0f4f8;
+	border-radius: 0.4rem;
+}
+
+.repository-toggle {
+	display: inline-block;
+	width: 1.2rem;
+	text-align: center;
+	font-size: 0.9rem;
+	color: #666;
+	transition: transform 0.2s;
+	flex-shrink: 0;
+	margin-right: 0.5rem;
+}
+
+.repository-section.collapsed .repository-toggle {
+	transform: rotate(-90deg);
+}
+
+.repository-section.collapsed .dependencies-list {
+	display: none;
+}
+
+.repository-title {
+	margin: 0;
+	font-size: 1.5rem;
+	color: #1f2937;
+	flex: 1;
+}
+
+.vulnerability-summary {
+	font-size: 0.9rem;
+	color: #6b7280;
+	text-align: right;
+	white-space: nowrap;
+}
+
+
+
+.dependencies-list {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+}
+
+.dependency-item {
+	border: 1px solid #e0e0e0;
+	border-radius: 0.5rem;
+	background-color: #ffffff;
+	overflow: hidden;
+}
+
+.dependency-header {
+	display: flex;
+	align-items: center;
+	gap: 0.8rem;
+	padding: 0.9rem 1rem;
+	cursor: pointer;
+	user-select: none;
+	background-color: #f9fafb;
+	border-bottom: 1px solid #e0e0e0;
+	transition: background-color 0.2s;
+}
+
+.dependency-header:hover {
+	background-color: #f0f4f8;
+}
+
+.dependency-toggle {
+	display: inline-block;
+	width: 1.2rem;
+	text-align: center;
+	font-size: 0.9rem;
+	color: #666;
+	transition: transform 0.2s;
+	flex-shrink: 0;
+}
+
+.dependency-item.collapsed .dependency-toggle {
+	transform: rotate(-90deg);
+}
+
+.dependency-name {
+	font-weight: 600;
+	color: #1f2937;
+	flex: 1;
+}
+
+.cve-count {
+	font-size: 0.85rem;
+	color: #6b7280;
+	background-color: #e5e7eb;
+	padding: 0.25rem 0.6rem;
+	border-radius: 0.3rem;
+}
+
+.cve-table-container {
+	display: none;
+	padding: 1rem;
+	background-color: #ffffff;
+}
+
+.dependency-item.expanded .cve-table-container {
+	display: block;
+}
+
+.cve-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 0.9rem;
+}
+
+.cve-table th,
+.cve-table td {
+	padding: 0.6rem 0.8rem;
+	text-align: left;
+	border-bottom: 1px solid #f0f0f0;
+}
+
+.cve-table thead th {
+	background-color: #f5f7fa;
+	font-weight: 700;
+	font-size: 0.85rem;
+	text-transform: uppercase;
+	color: #4b5563;
+}
+
+.cve-table tbody tr:hover {
+	background-color: #f8fbff;
+}
+
+.cve-table tbody tr:last-child td {
+	border-bottom: none;
+}
+
+.cve-table a {
+	color: #0366d6;
+	text-decoration: none;
+	font-weight: 500;
+	transition: color 0.2s;
+}
+
+.cve-table a:hover {
+	color: #0256c7;
+	text-decoration: underline;
+}
+
+.cve-table a:focus {
+	outline: 2px solid #0366d6;
+	outline-offset: 2px;
+	border-radius: 0.2rem;
+}
+
+
+
+#vulnerability-table {
+	width: 100%;
+	border-collapse: separate;
+	border-spacing: 0;
+	margin-top: 1rem;
+	border: 1px solid #d6dbe1;
+	border-radius: 0.6rem;
+	overflow: hidden;
+	background-color: #ffffff;
+}
+
+#vulnerability-table th,
+#vulnerability-table td {
+	padding: 0.7rem 0.9rem;
+	text-align: left;
+	border-bottom: 1px solid #e6ebf1;
+}
+
+#vulnerability-table thead th {
+	background-color: #f5f7fa;
+	font-weight: 700;
+	border-bottom: 1px solid #d6dbe1;
+}
+
+#vulnerability-table tbody tr:last-child td {
+	border-bottom: none;
+}
+
+#vulnerability-table tbody tr:hover {
+	background-color: #f8fbff;
+}
+
+
+.severity-badge {
+	display: inline-block;
+	padding: 0.2rem 0.55rem;
+	border-radius: 0.5rem;
+	font-size: 0.75rem;
+	font-weight: 600;
+	line-height: 1.2;
+	text-transform: capitalize;
+}
+
+.severity-critical {
+	background-color: #c62828;
+	color: #ffffff;
+}
+
+.critical {
+	display: inline-block;
+	padding: 0.2rem 0.55rem;
+	border-radius: 0.5rem;
+	font-size: 0.75rem;
+	font-weight: 600;
+	line-height: 1.2;
+	text-transform: capitalize;
+	background-color: #c62828;
+	color: #ffffff;
+}
+
+.severity-high {
+	background-color: #ef6c00;
+	color: #ffffff;
+}
+
+.high {
+	display: inline-block;
+	padding: 0.2rem 0.55rem;
+	border-radius: 0.5rem;
+	font-size: 0.75rem;
+	font-weight: 600;
+	line-height: 1.2;
+	text-transform: capitalize;
+	background-color: #ef6c00;
+	color: #ffffff;
+}
+
+.severity-medium {
+	background-color: #fdd835;
+	color: #000000;
+}
+
+.medium {
+	display: inline-block;
+	padding: 0.2rem 0.55rem;
+	border-radius: 0.5rem;
+	font-size: 0.75rem;
+	font-weight: 600;
+	line-height: 1.2;
+	text-transform: capitalize;
+	background-color: #fdd835;
+	color: #000000;
+}
+
+.severity-low {
+	background-color: #2e7d32;
+	color: #ffffff;
+}
+
+.low {
+	display: inline-block;
+	padding: 0.2rem 0.55rem;
+	border-radius: 0.5rem;
+	font-size: 0.75rem;
+	font-weight: 600;
+	line-height: 1.2;
+	text-transform: capitalize;
+	background-color: #2e7d32;
+	color: #ffffff;
+}
