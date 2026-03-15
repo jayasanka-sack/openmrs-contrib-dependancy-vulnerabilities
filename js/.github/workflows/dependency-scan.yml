@@ -1,0 +1,54 @@
+name: Dependency Vulnerability Scan
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run OWASP Dependency Check on billing module
+        uses: dependency-check/Dependency-Check_Action@main
+        with:
+          project: 'openmrs-module-billing'
+          path: '.'
+          format: 'JSON'
+          out: 'reports/billing'
+
+      - name: Run OWASP Dependency Check on idgen module
+        uses: dependency-check/Dependency-Check_Action@main
+        with:
+          project: 'openmrs-module-idgen'
+          path: '.'
+          format: 'JSON'
+          out: 'reports/idgen'
+
+      - name: Run OWASP Dependency Check on core
+        uses: dependency-check/Dependency-Check_Action@main
+        with:
+          project: 'openmrs-core'
+          path: '.'
+          format: 'JSON'
+          out: 'reports/core'
+
+      - name: Copy reports to data folder
+        run: |
+          cp reports/billing/dependency-check-report.json data/billing.json
+          cp reports/idgen/dependency-check-report.json data/idgen.json
+          cp reports/core/dependency-check-report.json data/core.json
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add data/
+          git commit -m "chore: update vulnerability reports [skip ci]"
+          git push
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
