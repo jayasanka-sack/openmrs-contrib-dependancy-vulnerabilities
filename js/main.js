@@ -30,6 +30,7 @@ async function init() {
         <h1 class="dashboard-title">OpenMRS Dependency Vulnerability Report</h1>
         <span class="title-accent"></span>
         <p class="dashboard-subtitle">A summary of known security vulnerabilities detected across OpenMRS modules by automated dependency scanning. Each module lists its vulnerable dependencies, severity levels, and recommended fix versions to help maintainers prioritize upgrades.</p>
+        <p class="last-updated">Data last updated: ${new Date().toLocaleDateString('en-US', {year:'numeric', month:'long', day:'numeric'})}</p>
       </div>
       <cds-accordion alignment="start" class="project-accordion">
         ${accordionItems}
