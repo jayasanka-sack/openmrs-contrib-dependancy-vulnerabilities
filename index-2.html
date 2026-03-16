@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OpenMRS Dependency Vulnerability Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #161b22;
+      --surface-2: #1c2128;
+      --border: #30363d;
+      --border-subtle: #21262d;
+      --text: #e6edf3;
+      --text-muted: #7d8590;
+      --text-dim: #484f58;
+
+      --critical: #ff4545;
+      --critical-bg: rgba(255,69,69,0.12);
+      --high: #f97316;
+      --high-bg: rgba(249,115,22,0.12);
+      --medium: #eab308;
+      --medium-bg: rgba(234,179,8,0.12);
+      --low: #3b82f6;
+      --low-bg: rgba(59,130,246,0.12);
+
+      --openmrs: #e85d2c;
+      --openmrs-dim: rgba(232,93,44,0.15);
+
+      --radius: 6px;
+      --mono: 'IBM Plex Mono', monospace;
+      --sans: 'IBM Plex Sans', sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+
+    /* ── Header ── */
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 0 32px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      height: 56px;
+      position: sticky;
+      top: 0;
+      background: rgba(15,17,23,0.9);
+      backdrop-filter: blur(8px);
+      z-index: 100;
+    }
+    .logo-mark {
+      width: 28px; height: 28px;
+      background: var(--openmrs);
+      border-radius: 6px;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 600; font-size: 13px; color: #fff;
+      flex-shrink: 0;
+    }
+    .header-title {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text);
+    }
+    .header-title span {
+      color: var(--text-muted);
+      font-weight: 400;
+    }
+    .header-sep { color: var(--border); margin: 0 4px; }
+    .header-right {
+      margin-left: auto;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    .refresh-btn {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 5px 12px;
+      border-radius: var(--radius);
+      font-size: 12px;
+      font-family: var(--sans);
+      cursor: pointer;
+      display: flex; align-items: center; gap: 6px;
+      transition: all 0.15s;
+    }
+    .refresh-btn:hover { color: var(--text); border-color: var(--text-muted); }
+    .refresh-btn svg { width: 13px; height: 13px; }
+
+    /* ── Tabs ── */
+    .tabs-bar {
+      border-bottom: 1px solid var(--border);
+      padding: 0 32px;
+      display: flex;
+      gap: 0;
+    }
+    .tab-btn {
+      padding: 12px 16px;
+      font-size: 13px;
+      font-family: var(--sans);
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
+      margin-bottom: -1px;
+      transition: color 0.15s;
+      display: flex; align-items: center; gap: 7px;
+    }
+    .tab-btn:hover { color: var(--text); }
+    .tab-btn.active { color: var(--text); border-bottom-color: var(--openmrs); }
+    .tab-count {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1px 7px;
+      font-size: 11px;
+      font-family: var(--mono);
+    }
+
+    /* ── Main layout ── */
+    main { padding: 28px 32px; max-width: 1400px; }
+
+    /* ── Summary cards ── */
+    .summary-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .summary-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+    }
+    .summary-card .label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+    .summary-card .value {
+      font-size: 28px;
+      font-family: var(--mono);
+      font-weight: 500;
+      line-height: 1;
+    }
+    .summary-card .sub {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 5px;
+    }
+    .val-critical { color: var(--critical); }
+    .val-high { color: var(--high); }
+    .val-medium { color: var(--medium); }
+    .val-low { color: var(--low); }
+
+    /* ── Section (repo) ── */
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      margin-bottom: 12px;
+      overflow: hidden;
+    }
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 18px;
+      cursor: pointer;
+      user-select: none;
+      transition: background 0.1s;
+    }
+    .section-header:hover { background: var(--surface-2); }
+    .chevron {
+      color: var(--text-dim);
+      transition: transform 0.2s;
+      flex-shrink: 0;
+      width: 16px; height: 16px;
+    }
+    .section.open .chevron { transform: rotate(90deg); }
+    .section-name {
+      font-size: 13px;
+      font-weight: 500;
+      font-family: var(--mono);
+      color: var(--text);
+      flex: 1;
+    }
+    .section-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .section-meta .dot { color: var(--border); }
+    .section-body { display: none; }
+    .section.open .section-body { display: block; }
+
+    /* ── Table ── */
+    .vuln-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+    }
+    .vuln-table thead th {
+      padding: 9px 14px;
+      text-align: left;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--text-muted);
+      font-weight: 500;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-2);
+      white-space: nowrap;
+    }
+    .vuln-table tbody tr.dep-row {
+      border-bottom: 1px solid var(--border-subtle);
+      cursor: pointer;
+      transition: background 0.1s;
+    }
+    .vuln-table tbody tr.dep-row:hover { background: var(--surface-2); }
+    .vuln-table tbody tr.dep-row.open { background: var(--surface-2); }
+    .vuln-table td {
+      padding: 10px 14px;
+      vertical-align: middle;
+    }
+    .dep-name {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--text);
+      display: flex; align-items: center; gap: 8px;
+    }
+    .dep-chevron {
+      color: var(--text-dim);
+      transition: transform 0.2s;
+      width: 13px; height: 13px;
+      flex-shrink: 0;
+    }
+    .dep-row.open .dep-chevron { transform: rotate(90deg); }
+
+    .version-tag {
+      font-family: var(--mono);
+      font-size: 11px;
+      padding: 2px 7px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      color: var(--text-muted);
+    }
+    .fix-tag {
+      font-family: var(--mono);
+      font-size: 11px;
+      padding: 2px 7px;
+      background: rgba(34, 197, 94, 0.08);
+      border: 1px solid rgba(34, 197, 94, 0.2);
+      border-radius: 4px;
+      color: #4ade80;
+    }
+
+    /* ── CVE sub-table ── */
+    .cve-row-container { display: none; }
+    .cve-row-container.open { display: table-row; }
+    .cve-sub-cell { padding: 0 !important; }
+    .cve-sub-inner {
+      border-top: 1px solid var(--border-subtle);
+      background: rgba(0,0,0,0.2);
+      padding: 10px 14px 10px 40px;
+    }
+    .cve-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+    .cve-table thead th {
+      padding: 6px 10px;
+      text-align: left;
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--text-dim);
+      font-weight: 500;
+      border-bottom: 1px solid var(--border-subtle);
+      white-space: nowrap;
+    }
+    .cve-table tbody td {
+      padding: 7px 10px;
+      border-bottom: 1px solid var(--border-subtle);
+      vertical-align: top;
+    }
+    .cve-table tbody tr:last-child td { border-bottom: none; }
+    .cve-id {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      color: #58a6ff;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .cve-id:hover { text-decoration: underline; }
+    .cve-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      max-width: 400px;
+      line-height: 1.4;
+    }
+
+    /* ── Severity pill ── */
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 2px 9px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      white-space: nowrap;
+    }
+    .pill-dot { width: 5px; height: 5px; border-radius: 50%; }
+    .pill-critical { background: var(--critical-bg); color: var(--critical); }
+    .pill-critical .pill-dot { background: var(--critical); }
+    .pill-high { background: var(--high-bg); color: var(--high); }
+    .pill-high .pill-dot { background: var(--high); }
+    .pill-medium { background: var(--medium-bg); color: var(--medium); }
+    .pill-medium .pill-dot { background: var(--medium); }
+    .pill-low { background: var(--low-bg); color: var(--low); }
+    .pill-low .pill-dot { background: var(--low); }
+    .pill-unknown { background: var(--surface-2); color: var(--text-muted); }
+
+    /* ── Score badge ── */
+    .score-badge {
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 500;
+    }
+    .score-critical { color: var(--critical); }
+    .score-high { color: var(--high); }
+    .score-medium { color: var(--medium); }
+    .score-low { color: var(--low); }
+
+    /* ── CVE tab ── */
+    .cve-global-table {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .cve-global-table table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+    }
+    .cve-global-table thead th {
+      padding: 10px 16px;
+      text-align: left;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--text-muted);
+      font-weight: 500;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface-2);
+    }
+    .cve-global-table tbody td {
+      padding: 10px 16px;
+      border-bottom: 1px solid var(--border-subtle);
+      vertical-align: top;
+    }
+    .cve-global-table tbody tr:last-child td { border-bottom: none; }
+    .cve-global-table tbody tr:hover { background: var(--surface-2); }
+
+    /* ── Empty / loading ── */
+    .loading-state, .empty-state {
+      padding: 60px 32px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+    .spinner {
+      width: 20px; height: 20px;
+      border: 2px solid var(--border);
+      border-top-color: var(--openmrs);
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+      margin: 0 auto 12px;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* ── Tab panels ── */
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    /* ── Scrollbar ── */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--text-dim); }
+
+    /* ── Responsive table wrapper ── */
+    .table-wrap { overflow-x: auto; }
+
+    .dash { color: var(--text-dim); }
+
+    .cwe-tag {
+      font-family: var(--mono);
+      font-size: 11px;
+      padding: 2px 6px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .repo-tag {
+      font-family: var(--mono);
+      font-size: 11px;
+      padding: 1px 6px;
+      background: var(--openmrs-dim);
+      border: 1px solid rgba(232,93,44,0.2);
+      border-radius: 4px;
+      color: var(--openmrs);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo-mark">O</div>
+  <span class="header-title">OpenMRS <span class="header-sep">/</span> Dependency Vulnerability Report</span>
+  <div class="header-right">
+    <button class="refresh-btn" onclick="loadData()">
+      <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 3a5 5 0 1 0 4.546 2.914.5.5 0 0 1 .908-.417A6 6 0 1 1 8 2z"/><path d="M8 4.466V.534a.25.25 0 0 1 .41-.192l2.36 1.966c.12.1.12.284 0 .384L8.41 4.658A.25.25 0 0 1 8 4.466"/></svg>
+      Refresh
+    </button>
+  </div>
+</header>
+
+<div class="tabs-bar">
+  <button class="tab-btn active" data-tab="repos" onclick="switchTab('repos', this)">
+    Repositories <span class="tab-count" id="tab-repos-count">—</span>
+  </button>
+  <button class="tab-btn" data-tab="cves" onclick="switchTab('cves', this)">
+    CVEs <span class="tab-count" id="tab-cves-count">—</span>
+  </button>
+</div>
+
+<main>
+  <!-- Summary row -->
+  <div class="summary-row">
+    <div class="summary-card">
+      <div class="label">Total CVEs</div>
+      <div class="value" id="stat-total">—</div>
+      <div class="sub">across all repositories</div>
+    </div>
+    <div class="summary-card">
+      <div class="label">Critical</div>
+      <div class="value val-critical" id="stat-critical">—</div>
+      <div class="sub">CVSS 9.0+</div>
+    </div>
+    <div class="summary-card">
+      <div class="label">High</div>
+      <div class="value val-high" id="stat-high">—</div>
+      <div class="sub">CVSS 7.0–8.9</div>
+    </div>
+    <div class="summary-card">
+      <div class="label">Medium / Low</div>
+      <div class="value val-medium" id="stat-medlow">—</div>
+      <div class="sub">CVSS below 7.0</div>
+    </div>
+  </div>
+
+  <!-- Repos tab -->
+  <div class="tab-panel active" id="panel-repos">
+    <div id="repos-container">
+      <div class="loading-state"><div class="spinner"></div>Loading vulnerability data…</div>
+    </div>
+  </div>
+
+  <!-- CVEs tab -->
+  <div class="tab-panel" id="panel-cves">
+    <div id="cves-container">
+      <div class="loading-state"><div class="spinner"></div>Loading CVE data…</div>
+    </div>
+  </div>
+</main>
+
+<script>
+// ── Data sources ──────────────────────────────────────────────────────────────
+const DATA_SOURCES = [
+  {
+    name: 'openmrs-module-billing',
+    url: 'https://cdn.jsdelivr.net/gh/jayasanka-sack/openmrs-contrib-dependancy-vulnerabilities@main/data/openmrs-module-billing.json'
+  },
+  {
+    name: 'openmrs-esm-patient-chart',
+    url: 'https://cdn.jsdelivr.net/gh/jayasanka-sack/openmrs-contrib-dependancy-vulnerabilities@main/data/openmrs-esm-patient-chart.json'
+  },
+  {
+    name: 'openmrs-esm-core',
+    url: 'https://cdn.jsdelivr.net/gh/jayasanka-sack/openmrs-contrib-dependancy-vulnerabilities@main/data/openmrs-esm-core.json'
+  }
+];
+
+// ── Severity helpers ──────────────────────────────────────────────────────────
+const SEV_ORDER = { critical: 4, high: 3, medium: 2, low: 1, unknown: 0 };
+
+function normalizeSeverity(sev) {
+  if (!sev) return 'unknown';
+  const s = sev.toLowerCase();
+  if (s === 'critical') return 'critical';
+  if (s === 'high') return 'high';
+  if (s === 'medium' || s === 'moderate') return 'medium';
+  if (s === 'low') return 'low';
+  return 'unknown';
+}
+
+function severityFromScore(score) {
+  if (score == null || score === '') return 'unknown';
+  const n = parseFloat(score);
+  if (isNaN(n)) return 'unknown';
+  if (n >= 9.0) return 'critical';
+  if (n >= 7.0) return 'high';
+  if (n >= 4.0) return 'medium';
+  return 'low';
+}
+
+function highestSev(sevs) {
+  return sevs.reduce((best, s) => SEV_ORDER[s] > SEV_ORDER[best] ? s : best, 'unknown');
+}
+
+function pill(sev) {
+  const label = sev === 'unknown' ? '—' : sev.charAt(0).toUpperCase() + sev.slice(1);
+  if (sev === 'unknown') return `<span class="pill pill-unknown">${label}</span>`;
+  return `<span class="pill pill-${sev}"><span class="pill-dot"></span>${label}</span>`;
+}
+
+function scoreBadge(score) {
+  if (score == null || score === '' || score === undefined) return `<span class="dash">—</span>`;
+  const n = parseFloat(score);
+  const sev = severityFromScore(n);
+  return `<span class="score-badge score-${sev}">${n.toFixed(1)}</span>`;
+}
+
+function dash(val) {
+  return (val == null || val === '' || val === undefined) ? `<span class="dash">—</span>` : val;
+}
+
+// ── Fix version logic ─────────────────────────────────────────────────────────
+// Highest fixedIn that fixes all CVEs for a dependency
+function computeFixVersion(cves) {
+  const fixedIns = cves.map(c => c.fixedIn || c.fixed_in || c.fixVersion || null).filter(Boolean);
+  if (!fixedIns.length) return null;
+  // Try semver-style sort
+  try {
+    const sorted = [...fixedIns].sort((a, b) => {
+      const pa = a.split('.').map(Number);
+      const pb = b.split('.').map(Number);
+      for (let i = 0; i < Math.max(pa.length, pb.length); i++) {
+        const diff = (pb[i] || 0) - (pa[i] || 0);
+        if (diff !== 0) return diff;
+      }
+      return 0;
+    });
+    return sorted[0];
+  } catch {
+    return fixedIns[fixedIns.length - 1];
+  }
+}
+
+// ── Parse repo JSON into normalized structure ─────────────────────────────────
+function parseRepo(name, raw) {
+  // Support both array-of-deps format and wrapped format
+  let deps = [];
+  if (Array.isArray(raw)) {
+    deps = raw;
+  } else if (raw.dependencies) {
+    deps = raw.dependencies;
+  } else if (raw.vulnerabilities) {
+    deps = raw.vulnerabilities;
+  } else {
+    // Try to find any array value
+    const arr = Object.values(raw).find(v => Array.isArray(v));
+    if (arr) deps = arr;
+  }
+
+  const parsedDeps = deps.map(dep => {
+    // CVE list
+    const cves = (dep.vulnerabilities || dep.cves || dep.issues || []).map(cve => {
+      const rawScore = cve.cvssScore ?? cve.score ?? cve.cvss ?? null;
+      const rawSev = cve.severity ?? cve.cvss_severity ?? null;
+      const sev = rawSev ? normalizeSeverity(rawSev) : severityFromScore(rawScore);
+      return {
+        id: cve.id || cve.cveId || cve.cve || cve.identifier || '—',
+        score: rawScore != null ? parseFloat(rawScore) : null,
+        severity: sev,
+        description: cve.description || cve.title || cve.overview || null,
+        cwe: cve.cwe || cve.cweId || cve.cwe_id || null,
+        affectedVersions: cve.affectedVersions || cve.affected_versions || cve.vulnerableVersions || cve.semver?.vulnerable || null,
+        fixedIn: cve.fixedIn || cve.fixed_in || cve.fixVersion || cve.semver?.unaffected || null,
+        url: cve.url || cve.references?.[0] || null,
+      };
+    });
+
+    // Sort CVEs by score desc
+    cves.sort((a, b) => {
+      const sa = a.score ?? -1, sb = b.score ?? -1;
+      return sb - sa;
+    });
+
+    const depSev = highestSev(cves.map(c => c.severity));
+    const highestScore = cves.length ? (cves[0].score ?? null) : null;
+    const fixVersion = computeFixVersion(cves);
+
+    return {
+      name: dep.name || dep.module || dep.package || dep.packageName || '—',
+      version: dep.version || dep.installedVersion || dep.currentVersion || null,
+      severity: depSev,
+      highestScore,
+      fixVersion,
+      cves,
+    };
+  });
+
+  // Sort deps: severity desc, highest score desc, name asc
+  parsedDeps.sort((a, b) => {
+    const sd = SEV_ORDER[b.severity] - SEV_ORDER[a.severity];
+    if (sd !== 0) return sd;
+    const sc = (b.highestScore ?? -1) - (a.highestScore ?? -1);
+    if (sc !== 0) return sc;
+    return (a.name || '').localeCompare(b.name || '');
+  });
+
+  const repoSev = highestSev(parsedDeps.map(d => d.severity));
+  const repoHighestScore = parsedDeps.length ? (parsedDeps[0].highestScore ?? null) : null;
+
+  return { name, severity: repoSev, highestScore: repoHighestScore, deps: parsedDeps };
+}
+
+// ── Render ────────────────────────────────────────────────────────────────────
+let allRepos = [];
+let depIdCounter = 0;
+
+function renderRepos(repos) {
+  const container = document.getElementById('repos-container');
+  if (!repos.length) {
+    container.innerHTML = '<div class="empty-state">No vulnerability data found.</div>';
+    return;
+  }
+
+  container.innerHTML = repos.map((repo, ri) => {
+    const depRows = repo.deps.map((dep, di) => {
+      const id = `dep-${ri}-${di}`;
+      const cveRows = dep.cves.map(cve => {
+        const cveLink = cve.url
+          ? `<a href="${cve.url}" target="_blank" class="cve-id">${cve.id}</a>`
+          : (cve.id !== '—'
+            ? `<a href="https://nvd.nist.gov/vuln/detail/${cve.id}" target="_blank" class="cve-id">${cve.id}</a>`
+            : `<span class="dash">—</span>`);
+
+        const affVer = cve.affectedVersions
+          ? `<span class="version-tag">${Array.isArray(cve.affectedVersions) ? cve.affectedVersions.join(', ') : cve.affectedVersions}</span>`
+          : `<span class="dash">—</span>`;
+
+        const fixedIn = cve.fixedIn
+          ? `<span class="fix-tag">${Array.isArray(cve.fixedIn) ? cve.fixedIn.join(', ') : cve.fixedIn}</span>`
+          : `<span class="dash">—</span>`;
+
+        const cweVal = cve.cwe
+          ? `<span class="cwe-tag">${Array.isArray(cve.cwe) ? cve.cwe.join(', ') : cve.cwe}</span>`
+          : `<span class="dash">—</span>`;
+
+        return `<tr>
+          <td>${cveLink}</td>
+          <td>${pill(cve.severity)}</td>
+          <td>${scoreBadge(cve.score)}</td>
+          <td>${cweVal}</td>
+          <td>${affVer}</td>
+          <td>${fixedIn}</td>
+          <td><span class="cve-desc">${cve.description ? cve.description.slice(0, 120) + (cve.description.length > 120 ? '…' : '') : '—'}</span></td>
+        </tr>`;
+      }).join('');
+
+      return `
+        <tr class="dep-row" id="${id}" onclick="toggleDep('${id}')">
+          <td>
+            <span class="dep-name">
+              <svg class="dep-chevron" viewBox="0 0 16 16" fill="currentColor"><path d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z"/></svg>
+              ${dep.name}
+            </span>
+          </td>
+          <td>${dep.version ? `<span class="version-tag">${dep.version}</span>` : `<span class="dash">—</span>`}</td>
+          <td>${pill(dep.severity)}</td>
+          <td>${scoreBadge(dep.highestScore)}</td>
+          <td>${dep.fixVersion ? `<span class="fix-tag">${dep.fixVersion}</span>` : `<span class="dash">—</span>`}</td>
+          <td><span style="font-family:var(--mono);font-size:12px;color:var(--text-muted)">${dep.cves.length}</span></td>
+        </tr>
+        <tr class="cve-row-container" id="${id}-cves">
+          <td class="cve-sub-cell" colspan="6">
+            <div class="cve-sub-inner">
+              ${dep.cves.length ? `
+              <div class="table-wrap">
+              <table class="cve-table">
+                <thead>
+                  <tr>
+                    <th>CVE ID</th>
+                    <th>Severity</th>
+                    <th>Score</th>
+                    <th>CWE</th>
+                    <th>Affected Versions</th>
+                    <th>Fixed In</th>
+                    <th>Description</th>
+                  </tr>
+                </thead>
+                <tbody>${cveRows}</tbody>
+              </table>
+              </div>` : '<span style="color:var(--text-muted);font-size:12px">No CVE details available.</span>'}
+            </div>
+          </td>
+        </tr>`;
+    }).join('');
+
+    const totalCves = repo.deps.reduce((s, d) => s + d.cves.length, 0);
+
+    return `
+      <div class="section" id="repo-${ri}">
+        <div class="section-header" onclick="toggleSection('repo-${ri}')">
+          <svg class="chevron" viewBox="0 0 16 16" fill="currentColor"><path d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z"/></svg>
+          <span class="section-name">${repo.name}</span>
+          ${pill(repo.severity)}
+          <span class="section-meta">
+            <span>${repo.deps.length} dep${repo.deps.length !== 1 ? 's' : ''}</span>
+            <span class="dot">·</span>
+            <span>${totalCves} CVE${totalCves !== 1 ? 's' : ''}</span>
+          </span>
+        </div>
+        <div class="section-body">
+          <div class="table-wrap">
+          <table class="vuln-table">
+            <thead>
+              <tr>
+                <th>Dependency</th>
+                <th>Version</th>
+                <th>Severity</th>
+                <th>Score</th>
+                <th>Fix Version</th>
+                <th>CVEs</th>
+              </tr>
+            </thead>
+            <tbody>${depRows || '<tr><td colspan="6" style="color:var(--text-muted);padding:20px 14px;font-size:12px">No vulnerable dependencies found.</td></tr>'}</tbody>
+          </table>
+          </div>
+        </div>
+      </div>`;
+  }).join('');
+}
+
+function renderCVEs(repos) {
+  const container = document.getElementById('cves-container');
+  // Flatten all CVEs with repo + dep context
+  const allCves = [];
+  repos.forEach(repo => {
+    repo.deps.forEach(dep => {
+      dep.cves.forEach(cve => {
+        allCves.push({ ...cve, repoName: repo.name, depName: dep.name });
+      });
+    });
+  });
+
+  // Sort by score desc
+  allCves.sort((a, b) => (b.score ?? -1) - (a.score ?? -1));
+
+  if (!allCves.length) {
+    container.innerHTML = '<div class="empty-state">No CVE data found.</div>';
+    return;
+  }
+
+  const rows = allCves.map(cve => {
+    const cveLink = cve.url
+      ? `<a href="${cve.url}" target="_blank" class="cve-id">${cve.id}</a>`
+      : (cve.id !== '—'
+        ? `<a href="https://nvd.nist.gov/vuln/detail/${cve.id}" target="_blank" class="cve-id">${cve.id}</a>`
+        : `<span class="dash">—</span>`);
+
+    const affVer = cve.affectedVersions
+      ? `<span class="version-tag">${Array.isArray(cve.affectedVersions) ? cve.affectedVersions.join(', ') : cve.affectedVersions}</span>`
+      : `<span class="dash">—</span>`;
+
+    const fixedIn = cve.fixedIn
+      ? `<span class="fix-tag">${Array.isArray(cve.fixedIn) ? cve.fixedIn.join(', ') : cve.fixedIn}</span>`
+      : `<span class="dash">—</span>`;
+
+    const cweVal = cve.cwe
+      ? `<span class="cwe-tag">${Array.isArray(cve.cwe) ? cve.cwe.join(', ') : cve.cwe}</span>`
+      : `<span class="dash">—</span>`;
+
+    return `<tr>
+      <td>${cveLink}</td>
+      <td>${pill(cve.severity)}</td>
+      <td>${scoreBadge(cve.score)}</td>
+      <td>${cweVal}</td>
+      <td><span class="repo-tag">${cve.repoName}</span></td>
+      <td><span style="font-family:var(--mono);font-size:11.5px;color:var(--text-muted)">${cve.depName}</span></td>
+      <td>${affVer}</td>
+      <td>${fixedIn}</td>
+      <td><span class="cve-desc">${cve.description ? cve.description.slice(0, 100) + (cve.description.length > 100 ? '…' : '') : '—'}</span></td>
+    </tr>`;
+  }).join('');
+
+  container.innerHTML = `
+    <div class="cve-global-table">
+      <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>CVE ID</th>
+            <th>Severity</th>
+            <th>Score</th>
+            <th>CWE</th>
+            <th>Repository</th>
+            <th>Dependency</th>
+            <th>Affected Versions</th>
+            <th>Fixed In</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>${rows}</tbody>
+      </table>
+      </div>
+    </div>`;
+}
+
+function updateStats(repos) {
+  const allCves = repos.flatMap(r => r.deps.flatMap(d => d.cves));
+  document.getElementById('stat-total').textContent = allCves.length;
+  document.getElementById('stat-critical').textContent = allCves.filter(c => c.severity === 'critical').length;
+  document.getElementById('stat-high').textContent = allCves.filter(c => c.severity === 'high').length;
+  document.getElementById('stat-medlow').textContent = allCves.filter(c => c.severity === 'medium' || c.severity === 'low').length;
+  document.getElementById('tab-repos-count').textContent = repos.length;
+  document.getElementById('tab-cves-count').textContent = allCves.length;
+}
+
+// ── Toggle interactions ───────────────────────────────────────────────────────
+function toggleSection(id) {
+  document.getElementById(id).classList.toggle('open');
+}
+
+function toggleDep(id) {
+  document.getElementById(id).classList.toggle('open');
+  const cveRow = document.getElementById(id + '-cves');
+  if (cveRow) cveRow.classList.toggle('open');
+}
+
+// ── Tab switching ─────────────────────────────────────────────────────────────
+function switchTab(tab, btn) {
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('panel-' + tab).classList.add('active');
+}
+
+// ── Data loading ──────────────────────────────────────────────────────────────
+async function loadData() {
+  document.getElementById('repos-container').innerHTML = '<div class="loading-state"><div class="spinner"></div>Loading vulnerability data…</div>';
+  document.getElementById('cves-container').innerHTML = '<div class="loading-state"><div class="spinner"></div>Loading CVE data…</div>';
+
+  const results = await Promise.all(
+    DATA_SOURCES.map(async src => {
+      try {
+        const res = await fetch(src.url);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const raw = await res.json();
+        return parseRepo(src.name, raw);
+      } catch (e) {
+        console.warn(`Failed to load ${src.name}:`, e);
+        return { name: src.name, severity: 'unknown', highestScore: null, deps: [], error: e.message };
+      }
+    })
+  );
+
+  // Sort repos: severity desc, highest score desc, name asc
+  results.sort((a, b) => {
+    const sd = SEV_ORDER[b.severity] - SEV_ORDER[a.severity];
+    if (sd !== 0) return sd;
+    const sc = (b.highestScore ?? -1) - (a.highestScore ?? -1);
+    if (sc !== 0) return sc;
+    return a.name.localeCompare(b.name);
+  });
+
+  allRepos = results;
+  updateStats(results);
+  renderRepos(results);
+  renderCVEs(results);
+}
+
+// ── Init ──────────────────────────────────────────────────────────────────────
+loadData();
+</script>
+</body>
+</html>
