@@ -13,6 +13,12 @@ import {
 export function parseReports(reports) {
   return reports.map((report) => {
     const projectName = report.projectInfo?.name;
+
+    const scanDate =
+      report.reportSchema?.reportDate ||
+      report.projectInfo?.reportDate ||
+      null;
+
     const deps = (report.dependencies || [])
       .filter((dep) => dep.vulnerabilities && dep.vulnerabilities.length > 0)
       .map((dep) => parseDependency(dep))
@@ -24,6 +30,12 @@ export function parseReports(reports) {
         return orderA - orderB;
       });
 
+    const summary = { CRITICAL: 0, HIGH: 0, MEDIUM: 0, LOW: 0 };
+    for (const dep of deps) {
+      const s = dep.severity.toUpperCase();
+      if (s in summary) summary[s]++;
+    }  
+
     // Project-level highest severity
     const allSeverities = deps.map((d) => d.severity);
     const projectSeverity = getHighestFromList(allSeverities);
@@ -32,6 +44,8 @@ export function parseReports(reports) {
       projectName,
       highestSeverity: projectSeverity,
       dependencies: deps,
+      scanDate,     
+      summary,
     };
   });
 }
@@ -45,7 +59,7 @@ function parseDependency(dep) {
   const version = extractVersionFromPackageId(packageId);
   const severity = getHighestSeverity(dep.vulnerabilities);
   const cveCount = dep.vulnerabilities.length;
-  const exploit = hasAnyExploit(dep.vulnerabilities);
+  const exploit = hasAnyExploit(dep.vulnerabilities) ? "Yes" : "No";
   const fixVersion = getFirstFixVersion(dep.vulnerabilities);
 
   const cves = dep.vulnerabilities

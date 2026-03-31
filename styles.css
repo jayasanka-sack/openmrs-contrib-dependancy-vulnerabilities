@@ -86,6 +86,16 @@ body {
   font-size: 0.9375rem;
 }
 
+.project-meta {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.project-meta--unknown {
+  color: #9ca3af;
+  font-style: italic;
+}
+
 .dep-table {
   width: 100%;
   table-layout: fixed;
