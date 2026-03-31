@@ -7,6 +7,38 @@
   padding: 0;
 }
 
+@media (max-width: 768px) {
+  #app {
+    padding: 1.5rem 1rem;
+  }
+
+  .dashboard-title {
+    font-size: 1.8rem;
+  }
+
+  .filter-bar {
+    gap: 0.25rem;
+    padding: 0.5rem;
+  }
+
+  .filter-btn {
+    font-size: 0.7rem;
+    padding: 0.25rem 0.6rem;
+  }
+
+  .cve-table {
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .cve-table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+
 body {
   font-family: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
   background: #f4f4f4;
@@ -69,10 +101,10 @@ body {
 .project-accordion-item {
   background: #ffffff;
   border: 1px solid #e0e0e0;
-  border-radius: 0;
+  border-radius: 6px;
   padding: 1rem;
+  transition: box-shadow 0.2s ease, transform 0.1s ease;
 }
-
 /* Remove default padding so the dependency table can take full width */
 .project-accordion-item::part(content) {
   padding: 0;
@@ -113,6 +145,58 @@ body {
   background: #ffffff;
   border-top: 1px solid #e0e0e0;
 }
+
+.dep-table-wrapper {
+  overflow-x: auto;
+}
+
+.cve-table cds-table-header-row {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: #e0e0e0;
+}
+
+.cve-table cds-table-row:hover {
+  background: #f9fafb;
+}
+.filter-btn:focus {
+  outline: 2px solid #0f62fe;
+  outline-offset: 2px;
+}
+
+.loading {
+  text-align: center;
+  padding: 2rem;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.project-accordion-item:hover {
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+.filter-bar {
+  backdrop-filter: blur(6px);
+}
+
+.filter-btn {
+  padding: 0.35rem 1rem;
+  border-radius: 9999px;
+  border: 1.5px solid #d1d5db;
+  background: #f9fafb;
+  color: #374151;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-btn:hover {
+  background: #f3f4f6;
+  border-color: #9ca3af;
+}
+
 
 /* ===== Severity Summary Bar ===== */
 .summary-bar {

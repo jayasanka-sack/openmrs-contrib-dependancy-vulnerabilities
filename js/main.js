@@ -1,6 +1,9 @@
 import { fetchReports } from "./fetchReports.js";
 import { parseReports } from "./parseReports.js";
 import { renderProjectAccordion } from "./components/table.js";
+import { renderTable } from "./table.js";
+
+let activeFilter = "ALL";
 
 /**
  * Main entry point.
@@ -27,14 +30,22 @@ async function init() {
       </div>
     `;
 
+    const filterBar = buildFilterBar();
+    appContainer.appendChild(filterBar);
+
     const accordion = document.createElement("cds-accordion");
     accordion.setAttribute("alignment", "start");
     accordion.className = "project-accordion";
 
+    const allSections = [];
+
     for (const project of projects) {
       try {
-        const section = buildProjectSection(project);
+        const { section, tableWrapper, dependencies } = buildProjectSection(project);
+        
         accordion.appendChild(section);
+        allSections.push({ tableWrapper, dependencies });
+
       } catch (err) {
         console.error("Error rendering project:", project.projectName, err);
         accordion.appendChild(buildErrorSection(project.projectName));
@@ -42,6 +53,43 @@ async function init() {
     }
 
     appContainer.appendChild(accordion);
+
+        filterBar.addEventListener("click", (e) => {
+      const btn = e.target.closest(".filter-btn");
+      if (!btn) return;
+
+      activeFilter = btn.dataset.severity;
+
+      // update active button
+      filterBar.querySelectorAll(".filter-btn").forEach((b) =>
+        b.classList.toggle(
+          "filter-btn--active",
+          b.dataset.severity === activeFilter
+        )
+      );
+
+      // apply filtering
+      for (const { tableWrapper, dependencies } of allSections) {
+        const filtered =
+          activeFilter === "ALL"
+            ? dependencies
+            : dependencies.filter(
+                (d) => d.severity.toUpperCase() === activeFilter
+              );
+
+        tableWrapper.innerHTML = "";
+        tableWrapper.appendChild(renderTable(filtered));
+
+        // empty state
+        if (filtered.length === 0) {
+          const msg = document.createElement("p");
+          msg.className = "no-results";
+          msg.textContent = `No ${activeFilter.toLowerCase()} vulnerabilities found.`;
+          tableWrapper.appendChild(msg);
+        }
+      }
+    });
+
   } catch (error) {
     console.error("Failed to load vulnerability reports:", error);
     appContainer.innerHTML = `
@@ -80,11 +128,22 @@ function buildProjectSection(project) {
 
   const content = accordionItem.querySelector(".cds--accordion__content");
 
+  const tableWrapper = document.createElement("div");
+  tableWrapper.className = "table-wrapper";
+
+  tableWrapper.appendChild(renderTable(dependencies));
+
   if (content) {
-    content.prepend(summaryBar);
+    content.innerHTML = "";
+    content.appendChild(summaryBar);
+    content.appendChild(tableWrapper);
   }
 
-  return accordionItem;
+  return {
+    section: accordionItem,
+    tableWrapper,
+    dependencies,
+  };
 }
 
 function buildSummaryBar(summary, total) {
