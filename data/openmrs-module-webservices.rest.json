@@ -5,27 +5,100 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-06-02T15:38:39Z"
+                "timestamp": "2026-06-11T15:02:18Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-06-02T14:56:21Z"
+                "timestamp": "2026-06-11T14:29:37Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-06-02T15:38:39Z"
+                "timestamp": "2026-06-11T15:02:18Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-06-02T14:56:21Z"
+                "timestamp": "2026-06-11T14:29:37Z"
             }
         ]
 
+            ,"analysisExceptions":[
+{            
+            
+            
+            "exception":{"message":"org.owasp.dependencycheck.analyzer.exception.AnalysisException: Could not connect to Central search. Analysis failed; disabling Central analyzer - this could lead to both false positives and false negatives."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:332)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"java.io.IOException: Finally failed connecting to Central search. Giving up after 3 tries."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:380)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"org.owasp.dependencycheck.utils.ForbiddenException: Forbidden access to MavenCentral https:\/\/search.maven.org\/solrsearch\/select?q=1:035a7f324b22b17eeda588daa1c56565478e6b07&wt=xml - Server status: 403 - Server reason: Forbidden"
+                ,"stackTrace":[
+"org.owasp.dependencycheck.data.central.CentralSearch.searchSha1(CentralSearch.java:186)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:357)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"org.owasp.dependencycheck.utils.ForbiddenException: https:\/\/search.maven.org\/solrsearch\/select?q=1:035a7f324b22b17eeda588daa1c56565478e6b07&wt=xml - Server status: 403 - Server reason: Forbidden"
+                ,"stackTrace":[
+"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:737)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:701)"
+,"org.owasp.dependencycheck.data.central.CentralSearch.searchSha1(CentralSearch.java:163)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:357)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+            }
+
+            }
+
+            }
+
+            }
+}
+            ]
 
     },
     "projectInfo": {
         "name": "openmrs-module-webservices.rest",
-        "reportDate": "2026-06-03T09:52:16.244188423Z",
+        "reportDate": "2026-06-12T08:55:35.660536372Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -3323,23 +3396,9 @@
             "filePath": "\/github\/workspace\/omod\/target\/webservices.rest-4.0.0-SNAPSHOT\/lib\/jspecify-1.0.0.jar"
 ,"md5": "9133aba420d0ca3b001dbb6ae9992cf6",
             "sha1": "7425a601c1c7ec76645a78d22b8c6a627edee507",
-            "sha256": "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab","description": "An artifact of well-named and well-specified annotations to power static analysis checks","license": "The Apache License, Version 2.0: http:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
+            "sha256": "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab","description": "An artifact of well-specified annotations to power static analysis checks and JVM language interop.","license": "https:\/\/www.apache.org\/licenses\/LICENSE-2.0"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "jspecify"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "groupid",
-                            "value": "org.jspecify"
-                        }
-,{
                             "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
@@ -3388,65 +3447,9 @@
                             "name": "multi-release",
                             "value": "true"
                         }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "jspecify"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "kevinb9n@gmail.com"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "kevinb9n"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Kevin Bourrillion"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.jspecify"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "JSpecify annotations"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "http:\/\/jspecify.org\/"
-                        }
                 ],
                 "productEvidence": [
 {
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "jspecify"
-                    }
-,{
                             "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
@@ -3502,65 +3505,9 @@
                             "name": "multi-release",
                             "value": "true"
                     }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "jspecify"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "kevinb9n@gmail.com"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "kevinb9n"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Kevin Bourrillion"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.jspecify"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "JSpecify annotations"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "http:\/\/jspecify.org\/"
-                    }
                 ],
                 "versionEvidence": [
                     {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "central",
-                        "name": "version",
-                        "value": "1.0.0"
-                    }
-,                    {
                         "type": "version",
                         "confidence": "HIGH",
                         "source": "file",
@@ -3571,30 +3518,12 @@
                         "type": "version",
                         "confidence": "HIGH",
                         "source": "Manifest",
-                        "name": "Bundle-Version",
-                        "value": "1.0.0"
-                    }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGH",
-                        "source": "Manifest",
                         "name": "Implementation-Version",
-                        "value": "1.0.0"
-                    }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "pom",
-                        "name": "version",
                         "value": "1.0.0"
                     }
                 ]
             }
-                ,"packages": [
-                    {
-                        "id": "pkg:maven\/org.jspecify\/jspecify@1.0.0"
-,"confidence": "HIGH"                    }
-            ]
+
         },{
             "isVirtual": false,
             "fileName": "listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
@@ -4557,9 +4486,9 @@
             "isVirtual": false,
             "fileName": "webservices.rest-4.0.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/omod\/target\/webservices.rest-4.0.0-SNAPSHOT-tests.jar"
-,"md5": "5757aa5a2602f66b260a127a9b849176",
-            "sha1": "49ef4698295bf6b449e3291b4908651e66bb43e1",
-            "sha256": "764761db21816df4e277b6ceeb4211bc0bbd7683d220faf2e28b2a8f14cb73f7"            ,"evidenceCollected": {
+,"md5": "ec437fce303c3eb0ef962a3e887363af",
+            "sha1": "035a7f324b22b17eeda588daa1c56565478e6b07",
+            "sha256": "4d74319bc7f5780aa34ab6050b2356533edd9c5ccd40d8c0a5080a7644d3efff"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -4670,9 +4599,9 @@
             "isVirtual": false,
             "fileName": "webservices.rest-4.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/webservices.rest-4.0.0-SNAPSHOT.jar"
-,"md5": "c9833b14644b26ba5514d286cafe036c",
-            "sha1": "92731a8dae06c6c6123e480b02f65150f0ac04e9",
-            "sha256": "fd95f4861667f8ab31d76391a3d79b7458cfd90566085070a58da9f9d322d0be"            ,"evidenceCollected": {
+,"md5": "ee4f94313f379dafd4f8192592b72df6",
+            "sha1": "2341bcdce8f66db513798d61fcdde95296cfd946",
+            "sha256": "5fcf022da0331c8fcdb2cd3a02616f02a2db0b80b691d44edd84769c417e67ca"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -4783,16 +4712,16 @@
             "isVirtual": false,
             "fileName": "webservices.rest-omod-common-4.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod-common\/target\/webservices.rest-omod-common-4.0.0-SNAPSHOT.jar"
-,"md5": "4ea4ed4ca47363801704fd06efc2566d",
-            "sha1": "2f1bbdcfe4631a69768b04041bc0a5c6c2209120",
-            "sha256": "04579d8ada1d774cfd45f0b60f0b8b5bcada2a6d484f3de0318ecfc3cd70f117","description": "OpenMRS module project for Rest Web Services"            ,"relatedDependencies": [
+,"md5": "e88a61589e068ca48f3c65abc3ffea6a",
+            "sha1": "37ab3e98d104cf72f141544983106000ac171d74",
+            "sha256": "00abc62c7e579c572264e816ee7c0769dab0e157f275327799ae94534a7ae2a3","description": "OpenMRS module project for Rest Web Services"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "webservices.rest-omod-common-4.0.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/omod-common\/target\/webservices.rest-omod-common-4.0.0-SNAPSHOT-tests.jar"
-,"sha256": "e70d04d9a1fc9a66ec6ce009edc828972f06398cdf8bef6c8197d1f62551691c",
-                    "sha1": "7cafe35c4d0c3b75c8bd6247d13fea2beba12f4f",
-                    "md5": "47cdfe90c7e349a011f41a8592f38aa7",
+,"sha256": "cb1c0f43cdf7372a0294fd86925d54f75f41186edf394cbf17fa413978ef4500",
+                    "sha1": "5190cd12fcb96a8f0c384e7dc456a91346611f6f",
+                    "md5": "d0e5c0d7f978cbd66f38a49830557c5e",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/webservices.rest-omod-common@4.0.0-SNAPSHOT"
@@ -4803,9 +4732,9 @@
                     "isVirtual": false,
                     "fileName": "webservices.rest-omod-common-4.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/webservices.rest-4.0.0-SNAPSHOT\/lib\/webservices.rest-omod-common-4.0.0-SNAPSHOT.jar"
-,"sha256": "04579d8ada1d774cfd45f0b60f0b8b5bcada2a6d484f3de0318ecfc3cd70f117",
-                    "sha1": "2f1bbdcfe4631a69768b04041bc0a5c6c2209120",
-                    "md5": "4ea4ed4ca47363801704fd06efc2566d"
+,"sha256": "00abc62c7e579c572264e816ee7c0769dab0e157f275327799ae94534a7ae2a3",
+                    "sha1": "37ab3e98d104cf72f141544983106000ac171d74",
+                    "md5": "e88a61589e068ca48f3c65abc3ffea6a"
                 }
             ]
             ,"evidenceCollected": {
