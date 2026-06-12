@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-06-04T14:12:36Z"
+                "timestamp": "2026-06-11T15:02:18Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-06-04T14:01:12Z"
+                "timestamp": "2026-06-11T14:29:37Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-06-04T14:12:36Z"
+                "timestamp": "2026-06-11T15:02:18Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-06-04T14:01:12Z"
+                "timestamp": "2026-06-11T14:29:37Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-esm-patient-growth-chart-app",
-        "reportDate": "2026-06-04T16:01:46.259064831Z",
+        "reportDate": "2026-06-12T08:27:14.850430582Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -137,7 +137,7 @@
                 "source": "NPM",
                 "name": "GHSA-jxxr-4gwj-5jf2",
 "unscored": "true", "severity" : "moderate",
-                "description": "URL:https:\/\/github.com\/advisories\/GHSA-jxxr-4gwj-5jf2ID: 1119088",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-jxxr-4gwj-5jf2ID: 1120311",
                 "notes": "",
                 "references": [
                 ],
@@ -756,7 +756,7 @@
                 "source": "NPM",
                 "name": "GHSA-xxjr-mmjv-4gpg",
 "unscored": "true", "severity" : "moderate",
-                "description": "URL:https:\/\/github.com\/advisories\/GHSA-xxjr-mmjv-4gpgID: 1112455",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-xxjr-mmjv-4gpgID: 1120370",
                 "notes": "",
                 "references": [
                 ],
@@ -1272,6 +1272,62 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:*:serialize-javascript:\\>\\=5.0.0\\<7.0.5:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }            ]        },{
+            "isVirtual": true,
+            "fileName": "shell-quote:1.8.3",
+            "filePath": "\/github\/workspace\/yarn.lock?shell-quote"
+            ,"projectReferences": [
+                "yarn.lock: transitive"
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "package.json",
+                            "name": "name",
+                            "value": "shell-quote"
+                        }
+                ],
+                "productEvidence": [
+{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "package.json",
+                            "name": "name",
+                            "value": "shell-quote"
+                    }
+                ],
+                "versionEvidence": [
+                    {
+                        "type": "version",
+                        "confidence": "HIGHEST",
+                        "source": "package.json",
+                        "name": "version",
+                        "value": "1.8.3"
+                    }
+                ]
+            }
+                ,"packages": [
+                    {
+                        "id": "pkg:npm\/shell-quote@1.8.3"
+,"confidence": "HIGHEST"                    }
+            ]
+            ,"vulnerabilities": [
+ {
+                "source": "NPM",
+                "name": "GHSA-w7jw-789q-3m8p",
+"unscored": "true", "severity" : "critical",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-w7jw-789q-3m8pID: 1120422",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:shell-quote:\\>\\=1.1.0\\<\\=1.8.3:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }            ]        },{
