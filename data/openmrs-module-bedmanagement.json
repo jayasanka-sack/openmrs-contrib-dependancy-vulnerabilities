@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-06-12T14:18:15Z"
+                "timestamp": "2026-06-15T16:25:23Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-06-12T14:10:04Z"
+                "timestamp": "2026-06-15T16:16:35Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-06-12T14:18:15Z"
+                "timestamp": "2026-06-15T16:25:23Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-06-12T14:10:04Z"
+                "timestamp": "2026-06-15T16:16:35Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-bedmanagement",
-        "reportDate": "2026-06-12T18:55:07.740302826Z",
+        "reportDate": "2026-06-15T18:09:18.649096965Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -50128,6 +50128,126 @@
                     }                ]
                 }, {
                 "source": "NVD",
+                "name": "CVE-2026-44492",
+                    "severity" : "HIGH",
+                    "cvssv3": {
+                        "baseScore": 8.6
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "CHANGED"
+                        ,"confidentialityImpact": "HIGH"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "NONE"
+                        ,"baseSeverity": "HIGH"
+,"exploitabilityScore": "3.9","impactScore": "4.0","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-918"                    ],
+                "description": "Axios is a promise based HTTP client for the browser and Node.js. Prior to 0.32.0 and 1.16.0, Axios does not normalise IPv4-mapped IPv6 addresses. When NO_PROXY lists an IPv4 address such as 127.0.0.1 or 169.254.169.254, a request URL using the IPv4-mapped IPv6 form (::ffff:7f00:1, ::ffff:a9fe:a9fe) still routes through the configured proxy. Node.js resolves these addresses to the underlying IPv4 host, so the request reaches the internal service via the proxy rather than being blocked. This vulnerability is fixed in 0.32.0 and 1.16.0.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "security-advisories@github.com"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-pjwm-pj3p-43mv","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
+                        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-pjwm-pj3p-43mv","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
+                        "source": "info"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-pjwm-pj3p-43mv","name": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-pjwm-pj3p-43mv"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
+,"versionEndExcluding":"0.32.0"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
+,"versionStartIncluding":"1.0.0","versionEndExcluding":"1.16.0"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-44487",
+                    "severity" : "HIGH",
+                    "cvssv3": {
+                        "baseScore": 7.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "HIGH"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "NONE"
+                        ,"baseSeverity": "HIGH"
+,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
+                    "cvssv4": {
+                        "vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:P\/PR:N\/UI:N\/VC:H\/VI:N\/VA:N\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
+                        ,"source": "security-advisories@github.com"
+                        ,"type": "Secondary"
+                        ,"version": "4.0"
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"attackRequirements": "PRESENT"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"vulnerableSystemConfidentiality": "HIGH"
+                        ,"vulnerableSystemIntegrity": "NONE"
+                        ,"vulnerableSystemAvailability": "NONE"
+                        ,"subsequentSystemConfidentiality": "NONE"
+                        ,"subsequentSystemIntegrity": "NONE"
+                        ,"subsequentSystemAvailability": "NONE"
+                        ,"exploitMaturity": "NOT_DEFINED"
+                        ,"confidentialityRequirements": "NOT_DEFINED"
+                        ,"integrityRequirements": "NOT_DEFINED"
+                        ,"availabilityRequirements": "NOT_DEFINED"
+                        ,"modifiedAttackVector": "NOT_DEFINED"
+                        ,"modifiedAttackComplexity": "NOT_DEFINED"
+                        ,"modifiedAttackRequirements": "NOT_DEFINED"
+                        ,"modifiedPrivilegesRequired": "NOT_DEFINED"
+                        ,"modifiedUserInteraction": "NOT_DEFINED"
+                        ,"modifiedVulnerableSystemConfidentiality": "NOT_DEFINED"
+                        ,"modifiedVulnerableSystemIntegrity": "NOT_DEFINED"
+                        ,"modifiedVulnerableSystemAvailability": "NOT_DEFINED"
+                        ,"modifiedSubsequentSystemConfidentiality": "NOT_DEFINED"
+                        ,"modifiedSubsequentSystemIntegrity": "NOT_DEFINED"
+                        ,"modifiedSubsequentSystemAvailability": "NOT_DEFINED"
+                        ,"safety": "NOT_DEFINED"
+                        ,"automatable": "NOT_DEFINED"
+                        ,"recovery": "NOT_DEFINED"
+                        ,"valueDensity": "NOT_DEFINED"
+                        ,"vulnerabilityResponseEffort": "NOT_DEFINED"
+                        ,"providerUrgency": "NOT_DEFINED"
+                        ,"baseScore": 8.2
+                        ,"baseSeverity": "HIGH"
+                    },
+                    "cwes": [
+                        "CWE-201"                    ],
+                "description": "Axios is a promise based HTTP client for the browser and Node.js. Prior to 0.32.0 and 1.16.0, Axios\u2019s Node.js HTTP adapter may forward a Proxy-Authorization header to a redirected origin during specific proxy-to-direct redirect flows. This affects Node.js usage, where an initial HTTP request is sent through an authenticated HTTP proxy, redirects are followed, and the redirected URL is no longer proxied. Under affected redirect shapes, the final origin can receive the proxy credential that was intended only for the outbound proxy. This vulnerability is fixed in 0.32.0 and 1.16.0.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "security-advisories@github.com"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-p92q-9vqr-4j8v","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
+                        "source": "info"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-p92q-9vqr-4j8v","name": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-p92q-9vqr-4j8v"                    }, {
+                        "source": "info"
+,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0"                    }, {
+                        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-p92q-9vqr-4j8v","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
+                        "source": "info"
+,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
+,"versionEndExcluding":"0.32.0"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
+,"versionStartIncluding":"1.0.0","versionEndExcluding":"1.16.0"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
                 "name": "CVE-2025-27152",
                     "severity" : "HIGH",
                     "cvssv3": {
@@ -50486,6 +50606,94 @@
                     }                ]
                 }, {
                 "source": "NVD",
+                "name": "CVE-2026-44486",
+                    "severity" : "HIGH",
+                    "cvssv3": {
+                        "baseScore": 7.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "HIGH"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "NONE"
+                        ,"baseSeverity": "HIGH"
+,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-200"                    ],
+                "description": "Axios is a promise based HTTP client for the browser and Node.js. Prior to 0.32.0 and 1.16.0, Axios\u2019 Node.js HTTP adapter can leak proxy credentials to a redirect target in affected versions. When a request is sent through an authenticated proxy, Axios may add a Proxy-Authorization header. If Axios then follows a redirect and the redirected request is no longer sent through that proxy, the stale Proxy-Authorization header can remain on the redirected request and be sent to the redirect target. This affects Node.js's use of Axios with automatic redirects enabled and an authenticated proxy configuration. Browser adapters are not affected. This vulnerability is fixed in 0.32.0 and 1.16.0.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-j5f8-grm9-p9fc","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
+                        "source": "info"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-j5f8-grm9-p9fc","name": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-j5f8-grm9-p9fc"                    }, {
+                        "source": "security-advisories@github.com"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-j5f8-grm9-p9fc","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
+                        "source": "info"
+,"url": "https:\/\/github.com\/axios\/axios\/pull\/10794","name": "https:\/\/github.com\/axios\/axios\/pull\/10794"                    }, {
+                        "source": "info"
+,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0"                    }, {
+                        "source": "info"
+,"url": "https:\/\/github.com\/axios\/axios\/commit\/afca61a070728e717203c2bc21e7b589b59b858b","name": "https:\/\/github.com\/axios\/axios\/commit\/afca61a070728e717203c2bc21e7b589b59b858b"                    }, {
+                        "source": "info"
+,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
+,"versionEndExcluding":"0.32.0"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
+,"versionStartIncluding":"1.0.0","versionEndExcluding":"1.16.0"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-44496",
+                    "severity" : "HIGH",
+                    "cvssv3": {
+                        "baseScore": 7.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "HIGH"
+,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-400",                        "CWE-1333"                    ],
+                "description": "Axios is a promise based HTTP client for the browser and Node.js. Axios versions before 0.32.0 on the 0.x line and before 1.16.0 on the 1.x line build a regular expression from the configured XSRF cookie name without escaping regex metacharacters. In standard browser environments, an attacker who can influence the cookie name passed to axios can cause expensive regex backtracking while axios reads document.cookie. The practical impact is client-side availability degradation, such as freezing the affected browser tab while axios prepares a request. The issue does not affect ordinary Node.js HTTP adapter usage, React Native, or web workers, where axios does not read document.cookie. This vulnerability is fixed in 0.32.0 and 1.16.0.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-hfxv-24rg-xrqf","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
+                        "source": "security-advisories@github.com"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-hfxv-24rg-xrqf","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
+                        "source": "info"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-hfxv-24rg-xrqf","name": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-hfxv-24rg-xrqf"                    }, {
+                        "source": "info"
+,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0"                    }, {
+                        "source": "info"
+,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
+,"versionEndExcluding":"0.32.0"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
+,"versionStartIncluding":"1.0.0","versionEndExcluding":"1.16.0"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
                 "name": "CVE-2026-42033",
                     "severity" : "HIGH",
                     "cvssv3": {
@@ -50560,78 +50768,6 @@
                             "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
 ,"versionStartIncluding":"1.0.0","versionEndExcluding":"1.15.1"                        }
                     }                ]
-                }, {
-                "source": "RETIREJS",
-                "name": "CVE-2026-44486",
-"unscored": "true", "severity" : "high",
-                "description": "Axios: Proxy-Authorization header leaks to redirect target when proxy is re-evaluated to direct connection",
-                "notes": "",
-                "references": [
- {
-                        "source": "ghsaId"
-,"name": "GHSA-j5f8-grm9-p9fc"                    }, {
-                        "source": "info"
-,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-j5f8-grm9-p9fc","name": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-j5f8-grm9-p9fc"                    }, {
-                        "source": "info"
-,"url": "https:\/\/github.com\/axios\/axios\/pull\/10794","name": "https:\/\/github.com\/axios\/axios\/pull\/10794"                    }, {
-                        "source": "info"
-,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0"                    }, {
-                        "source": "info"
-,"url": "https:\/\/github.com\/axios\/axios\/commit\/afca61a070728e717203c2bc21e7b589b59b858b","name": "https:\/\/github.com\/axios\/axios\/commit\/afca61a070728e717203c2bc21e7b589b59b858b"                    }, {
-                        "source": "info"
-,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0"                    }                ],
-                "vulnerableSoftware": [
-                ]
-                }, {
-                "source": "RETIREJS",
-                "name": "CVE-2026-44487",
-"unscored": "true", "severity" : "high",
-                "description": "Axios: Proxy-Authorization Credential Leak to Origin Server Across HTTP-to-HTTPS Redirect in Axios Node.js HTTP Adapter",
-                "notes": "",
-                "references": [
- {
-                        "source": "ghsaId"
-,"name": "GHSA-p92q-9vqr-4j8v"                    }, {
-                        "source": "info"
-,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-p92q-9vqr-4j8v","name": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-p92q-9vqr-4j8v"                    }, {
-                        "source": "info"
-,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0"                    }, {
-                        "source": "info"
-,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0"                    }                ],
-                "vulnerableSoftware": [
-                ]
-                }, {
-                "source": "RETIREJS",
-                "name": "CVE-2026-44492",
-"unscored": "true", "severity" : "high",
-                "description": "The shouldBypassProxy function introduced in Axios 1.15.0 does not normalize IPv4-mapped IPv6 addresses, allowing bypass of NO_PROXY exclusions when requests use IPv4-mapped IPv6 notation to target excluded IPv4 addresses.",
-                "notes": "",
-                "references": [
- {
-                        "source": "ghsaId"
-,"name": "GHSA-pjwm-pj3p-43mv"                    }, {
-                        "source": "info"
-,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-pjwm-pj3p-43mv","name": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-pjwm-pj3p-43mv"                    }                ],
-                "vulnerableSoftware": [
-                ]
-                }, {
-                "source": "RETIREJS",
-                "name": "CVE-2026-44496",
-"unscored": "true", "severity" : "high",
-                "description": "Axios: Regular Expression Denial of Service (ReDoS) via Cookie Name Injection",
-                "notes": "",
-                "references": [
- {
-                        "source": "info"
-,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-hfxv-24rg-xrqf","name": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-hfxv-24rg-xrqf"                    }, {
-                        "source": "info"
-,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0"                    }, {
-                        "source": "info"
-,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0"                    }, {
-                        "source": "ghsaId"
-,"name": "GHSA-hfxv-24rg-xrqf"                    }                ],
-                "vulnerableSoftware": [
-                ]
                 }, {
                 "source": "NVD",
                 "name": "CVE-2026-42039",
@@ -51308,6 +51444,126 @@
                     }                ]
                 }, {
                 "source": "NVD",
+                "name": "CVE-2026-44492",
+                    "severity" : "HIGH",
+                    "cvssv3": {
+                        "baseScore": 8.6
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "CHANGED"
+                        ,"confidentialityImpact": "HIGH"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "NONE"
+                        ,"baseSeverity": "HIGH"
+,"exploitabilityScore": "3.9","impactScore": "4.0","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-918"                    ],
+                "description": "Axios is a promise based HTTP client for the browser and Node.js. Prior to 0.32.0 and 1.16.0, Axios does not normalise IPv4-mapped IPv6 addresses. When NO_PROXY lists an IPv4 address such as 127.0.0.1 or 169.254.169.254, a request URL using the IPv4-mapped IPv6 form (::ffff:7f00:1, ::ffff:a9fe:a9fe) still routes through the configured proxy. Node.js resolves these addresses to the underlying IPv4 host, so the request reaches the internal service via the proxy rather than being blocked. This vulnerability is fixed in 0.32.0 and 1.16.0.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "security-advisories@github.com"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-pjwm-pj3p-43mv","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
+                        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-pjwm-pj3p-43mv","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
+                        "source": "info"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-pjwm-pj3p-43mv","name": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-pjwm-pj3p-43mv"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
+,"versionEndExcluding":"0.32.0"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
+,"versionStartIncluding":"1.0.0","versionEndExcluding":"1.16.0"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-44487",
+                    "severity" : "HIGH",
+                    "cvssv3": {
+                        "baseScore": 7.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "HIGH"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "NONE"
+                        ,"baseSeverity": "HIGH"
+,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
+                    "cvssv4": {
+                        "vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:P\/PR:N\/UI:N\/VC:H\/VI:N\/VA:N\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
+                        ,"source": "security-advisories@github.com"
+                        ,"type": "Secondary"
+                        ,"version": "4.0"
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"attackRequirements": "PRESENT"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"vulnerableSystemConfidentiality": "HIGH"
+                        ,"vulnerableSystemIntegrity": "NONE"
+                        ,"vulnerableSystemAvailability": "NONE"
+                        ,"subsequentSystemConfidentiality": "NONE"
+                        ,"subsequentSystemIntegrity": "NONE"
+                        ,"subsequentSystemAvailability": "NONE"
+                        ,"exploitMaturity": "NOT_DEFINED"
+                        ,"confidentialityRequirements": "NOT_DEFINED"
+                        ,"integrityRequirements": "NOT_DEFINED"
+                        ,"availabilityRequirements": "NOT_DEFINED"
+                        ,"modifiedAttackVector": "NOT_DEFINED"
+                        ,"modifiedAttackComplexity": "NOT_DEFINED"
+                        ,"modifiedAttackRequirements": "NOT_DEFINED"
+                        ,"modifiedPrivilegesRequired": "NOT_DEFINED"
+                        ,"modifiedUserInteraction": "NOT_DEFINED"
+                        ,"modifiedVulnerableSystemConfidentiality": "NOT_DEFINED"
+                        ,"modifiedVulnerableSystemIntegrity": "NOT_DEFINED"
+                        ,"modifiedVulnerableSystemAvailability": "NOT_DEFINED"
+                        ,"modifiedSubsequentSystemConfidentiality": "NOT_DEFINED"
+                        ,"modifiedSubsequentSystemIntegrity": "NOT_DEFINED"
+                        ,"modifiedSubsequentSystemAvailability": "NOT_DEFINED"
+                        ,"safety": "NOT_DEFINED"
+                        ,"automatable": "NOT_DEFINED"
+                        ,"recovery": "NOT_DEFINED"
+                        ,"valueDensity": "NOT_DEFINED"
+                        ,"vulnerabilityResponseEffort": "NOT_DEFINED"
+                        ,"providerUrgency": "NOT_DEFINED"
+                        ,"baseScore": 8.2
+                        ,"baseSeverity": "HIGH"
+                    },
+                    "cwes": [
+                        "CWE-201"                    ],
+                "description": "Axios is a promise based HTTP client for the browser and Node.js. Prior to 0.32.0 and 1.16.0, Axios\u2019s Node.js HTTP adapter may forward a Proxy-Authorization header to a redirected origin during specific proxy-to-direct redirect flows. This affects Node.js usage, where an initial HTTP request is sent through an authenticated HTTP proxy, redirects are followed, and the redirected URL is no longer proxied. Under affected redirect shapes, the final origin can receive the proxy credential that was intended only for the outbound proxy. This vulnerability is fixed in 0.32.0 and 1.16.0.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "security-advisories@github.com"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-p92q-9vqr-4j8v","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
+                        "source": "info"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-p92q-9vqr-4j8v","name": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-p92q-9vqr-4j8v"                    }, {
+                        "source": "info"
+,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0"                    }, {
+                        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-p92q-9vqr-4j8v","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
+                        "source": "info"
+,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
+,"versionEndExcluding":"0.32.0"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
+,"versionStartIncluding":"1.0.0","versionEndExcluding":"1.16.0"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
                 "name": "CVE-2025-27152",
                     "severity" : "HIGH",
                     "cvssv3": {
@@ -51666,6 +51922,94 @@
                     }                ]
                 }, {
                 "source": "NVD",
+                "name": "CVE-2026-44486",
+                    "severity" : "HIGH",
+                    "cvssv3": {
+                        "baseScore": 7.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "HIGH"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "NONE"
+                        ,"baseSeverity": "HIGH"
+,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-200"                    ],
+                "description": "Axios is a promise based HTTP client for the browser and Node.js. Prior to 0.32.0 and 1.16.0, Axios\u2019 Node.js HTTP adapter can leak proxy credentials to a redirect target in affected versions. When a request is sent through an authenticated proxy, Axios may add a Proxy-Authorization header. If Axios then follows a redirect and the redirected request is no longer sent through that proxy, the stale Proxy-Authorization header can remain on the redirected request and be sent to the redirect target. This affects Node.js's use of Axios with automatic redirects enabled and an authenticated proxy configuration. Browser adapters are not affected. This vulnerability is fixed in 0.32.0 and 1.16.0.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-j5f8-grm9-p9fc","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
+                        "source": "info"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-j5f8-grm9-p9fc","name": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-j5f8-grm9-p9fc"                    }, {
+                        "source": "security-advisories@github.com"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-j5f8-grm9-p9fc","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
+                        "source": "info"
+,"url": "https:\/\/github.com\/axios\/axios\/pull\/10794","name": "https:\/\/github.com\/axios\/axios\/pull\/10794"                    }, {
+                        "source": "info"
+,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0"                    }, {
+                        "source": "info"
+,"url": "https:\/\/github.com\/axios\/axios\/commit\/afca61a070728e717203c2bc21e7b589b59b858b","name": "https:\/\/github.com\/axios\/axios\/commit\/afca61a070728e717203c2bc21e7b589b59b858b"                    }, {
+                        "source": "info"
+,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
+,"versionEndExcluding":"0.32.0"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
+,"versionStartIncluding":"1.0.0","versionEndExcluding":"1.16.0"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-44496",
+                    "severity" : "HIGH",
+                    "cvssv3": {
+                        "baseScore": 7.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "HIGH"
+,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-400",                        "CWE-1333"                    ],
+                "description": "Axios is a promise based HTTP client for the browser and Node.js. Axios versions before 0.32.0 on the 0.x line and before 1.16.0 on the 1.x line build a regular expression from the configured XSRF cookie name without escaping regex metacharacters. In standard browser environments, an attacker who can influence the cookie name passed to axios can cause expensive regex backtracking while axios reads document.cookie. The practical impact is client-side availability degradation, such as freezing the affected browser tab while axios prepares a request. The issue does not affect ordinary Node.js HTTP adapter usage, React Native, or web workers, where axios does not read document.cookie. This vulnerability is fixed in 0.32.0 and 1.16.0.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-hfxv-24rg-xrqf","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
+                        "source": "security-advisories@github.com"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-hfxv-24rg-xrqf","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
+                        "source": "info"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-hfxv-24rg-xrqf","name": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-hfxv-24rg-xrqf"                    }, {
+                        "source": "info"
+,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0"                    }, {
+                        "source": "info"
+,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
+,"versionEndExcluding":"0.32.0"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
+,"versionStartIncluding":"1.0.0","versionEndExcluding":"1.16.0"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
                 "name": "CVE-2026-42033",
                     "severity" : "HIGH",
                     "cvssv3": {
@@ -51740,78 +52084,6 @@
                             "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
 ,"versionStartIncluding":"1.0.0","versionEndExcluding":"1.15.1"                        }
                     }                ]
-                }, {
-                "source": "RETIREJS",
-                "name": "CVE-2026-44486",
-"unscored": "true", "severity" : "high",
-                "description": "Axios: Proxy-Authorization header leaks to redirect target when proxy is re-evaluated to direct connection",
-                "notes": "",
-                "references": [
- {
-                        "source": "ghsaId"
-,"name": "GHSA-j5f8-grm9-p9fc"                    }, {
-                        "source": "info"
-,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-j5f8-grm9-p9fc","name": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-j5f8-grm9-p9fc"                    }, {
-                        "source": "info"
-,"url": "https:\/\/github.com\/axios\/axios\/pull\/10794","name": "https:\/\/github.com\/axios\/axios\/pull\/10794"                    }, {
-                        "source": "info"
-,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0"                    }, {
-                        "source": "info"
-,"url": "https:\/\/github.com\/axios\/axios\/commit\/afca61a070728e717203c2bc21e7b589b59b858b","name": "https:\/\/github.com\/axios\/axios\/commit\/afca61a070728e717203c2bc21e7b589b59b858b"                    }, {
-                        "source": "info"
-,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0"                    }                ],
-                "vulnerableSoftware": [
-                ]
-                }, {
-                "source": "RETIREJS",
-                "name": "CVE-2026-44487",
-"unscored": "true", "severity" : "high",
-                "description": "Axios: Proxy-Authorization Credential Leak to Origin Server Across HTTP-to-HTTPS Redirect in Axios Node.js HTTP Adapter",
-                "notes": "",
-                "references": [
- {
-                        "source": "ghsaId"
-,"name": "GHSA-p92q-9vqr-4j8v"                    }, {
-                        "source": "info"
-,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-p92q-9vqr-4j8v","name": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-p92q-9vqr-4j8v"                    }, {
-                        "source": "info"
-,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0"                    }, {
-                        "source": "info"
-,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0"                    }                ],
-                "vulnerableSoftware": [
-                ]
-                }, {
-                "source": "RETIREJS",
-                "name": "CVE-2026-44492",
-"unscored": "true", "severity" : "high",
-                "description": "The shouldBypassProxy function introduced in Axios 1.15.0 does not normalize IPv4-mapped IPv6 addresses, allowing bypass of NO_PROXY exclusions when requests use IPv4-mapped IPv6 notation to target excluded IPv4 addresses.",
-                "notes": "",
-                "references": [
- {
-                        "source": "ghsaId"
-,"name": "GHSA-pjwm-pj3p-43mv"                    }, {
-                        "source": "info"
-,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-pjwm-pj3p-43mv","name": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-pjwm-pj3p-43mv"                    }                ],
-                "vulnerableSoftware": [
-                ]
-                }, {
-                "source": "RETIREJS",
-                "name": "CVE-2026-44496",
-"unscored": "true", "severity" : "high",
-                "description": "Axios: Regular Expression Denial of Service (ReDoS) via Cookie Name Injection",
-                "notes": "",
-                "references": [
- {
-                        "source": "info"
-,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-hfxv-24rg-xrqf","name": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-hfxv-24rg-xrqf"                    }, {
-                        "source": "info"
-,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0"                    }, {
-                        "source": "info"
-,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0"                    }, {
-                        "source": "ghsaId"
-,"name": "GHSA-hfxv-24rg-xrqf"                    }                ],
-                "vulnerableSoftware": [
-                ]
                 }, {
                 "source": "NVD",
                 "name": "CVE-2026-42039",
@@ -52581,6 +52853,118 @@
                     }                ]
                 }, {
                 "source": "NVD",
+                "name": "CVE-2026-44492",
+                    "severity" : "HIGH",
+                    "cvssv3": {
+                        "baseScore": 8.6
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "CHANGED"
+                        ,"confidentialityImpact": "HIGH"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "NONE"
+                        ,"baseSeverity": "HIGH"
+,"exploitabilityScore": "3.9","impactScore": "4.0","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-918"                    ],
+                "description": "Axios is a promise based HTTP client for the browser and Node.js. Prior to 0.32.0 and 1.16.0, Axios does not normalise IPv4-mapped IPv6 addresses. When NO_PROXY lists an IPv4 address such as 127.0.0.1 or 169.254.169.254, a request URL using the IPv4-mapped IPv6 form (::ffff:7f00:1, ::ffff:a9fe:a9fe) still routes through the configured proxy. Node.js resolves these addresses to the underlying IPv4 host, so the request reaches the internal service via the proxy rather than being blocked. This vulnerability is fixed in 0.32.0 and 1.16.0.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "security-advisories@github.com"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-pjwm-pj3p-43mv","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
+                        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-pjwm-pj3p-43mv","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
+,"vulnerabilityIdMatched":"true","versionEndExcluding":"0.32.0"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
+,"versionStartIncluding":"1.0.0","versionEndExcluding":"1.16.0"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-44487",
+                    "severity" : "HIGH",
+                    "cvssv3": {
+                        "baseScore": 7.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "HIGH"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "NONE"
+                        ,"baseSeverity": "HIGH"
+,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
+                    "cvssv4": {
+                        "vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:P\/PR:N\/UI:N\/VC:H\/VI:N\/VA:N\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
+                        ,"source": "security-advisories@github.com"
+                        ,"type": "Secondary"
+                        ,"version": "4.0"
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"attackRequirements": "PRESENT"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"vulnerableSystemConfidentiality": "HIGH"
+                        ,"vulnerableSystemIntegrity": "NONE"
+                        ,"vulnerableSystemAvailability": "NONE"
+                        ,"subsequentSystemConfidentiality": "NONE"
+                        ,"subsequentSystemIntegrity": "NONE"
+                        ,"subsequentSystemAvailability": "NONE"
+                        ,"exploitMaturity": "NOT_DEFINED"
+                        ,"confidentialityRequirements": "NOT_DEFINED"
+                        ,"integrityRequirements": "NOT_DEFINED"
+                        ,"availabilityRequirements": "NOT_DEFINED"
+                        ,"modifiedAttackVector": "NOT_DEFINED"
+                        ,"modifiedAttackComplexity": "NOT_DEFINED"
+                        ,"modifiedAttackRequirements": "NOT_DEFINED"
+                        ,"modifiedPrivilegesRequired": "NOT_DEFINED"
+                        ,"modifiedUserInteraction": "NOT_DEFINED"
+                        ,"modifiedVulnerableSystemConfidentiality": "NOT_DEFINED"
+                        ,"modifiedVulnerableSystemIntegrity": "NOT_DEFINED"
+                        ,"modifiedVulnerableSystemAvailability": "NOT_DEFINED"
+                        ,"modifiedSubsequentSystemConfidentiality": "NOT_DEFINED"
+                        ,"modifiedSubsequentSystemIntegrity": "NOT_DEFINED"
+                        ,"modifiedSubsequentSystemAvailability": "NOT_DEFINED"
+                        ,"safety": "NOT_DEFINED"
+                        ,"automatable": "NOT_DEFINED"
+                        ,"recovery": "NOT_DEFINED"
+                        ,"valueDensity": "NOT_DEFINED"
+                        ,"vulnerabilityResponseEffort": "NOT_DEFINED"
+                        ,"providerUrgency": "NOT_DEFINED"
+                        ,"baseScore": 8.2
+                        ,"baseSeverity": "HIGH"
+                    },
+                    "cwes": [
+                        "CWE-201"                    ],
+                "description": "Axios is a promise based HTTP client for the browser and Node.js. Prior to 0.32.0 and 1.16.0, Axios\u2019s Node.js HTTP adapter may forward a Proxy-Authorization header to a redirected origin during specific proxy-to-direct redirect flows. This affects Node.js usage, where an initial HTTP request is sent through an authenticated HTTP proxy, redirects are followed, and the redirected URL is no longer proxied. Under affected redirect shapes, the final origin can receive the proxy credential that was intended only for the outbound proxy. This vulnerability is fixed in 0.32.0 and 1.16.0.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "security-advisories@github.com"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-p92q-9vqr-4j8v","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
+                        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-p92q-9vqr-4j8v","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
+,"vulnerabilityIdMatched":"true","versionEndExcluding":"0.32.0"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
+,"versionStartIncluding":"1.0.0","versionEndExcluding":"1.16.0"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
                 "name": "CVE-2025-27152",
                     "severity" : "HIGH",
                     "cvssv3": {
@@ -52950,6 +53334,78 @@
 ,"versionStartIncluding":"1.0.0","versionEndExcluding":"1.15.1"                        }
                     }                ]
                 }, {
+                "source": "NVD",
+                "name": "CVE-2026-44486",
+                    "severity" : "HIGH",
+                    "cvssv3": {
+                        "baseScore": 7.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "HIGH"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "NONE"
+                        ,"baseSeverity": "HIGH"
+,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-200"                    ],
+                "description": "Axios is a promise based HTTP client for the browser and Node.js. Prior to 0.32.0 and 1.16.0, Axios\u2019 Node.js HTTP adapter can leak proxy credentials to a redirect target in affected versions. When a request is sent through an authenticated proxy, Axios may add a Proxy-Authorization header. If Axios then follows a redirect and the redirected request is no longer sent through that proxy, the stale Proxy-Authorization header can remain on the redirected request and be sent to the redirect target. This affects Node.js's use of Axios with automatic redirects enabled and an authenticated proxy configuration. Browser adapters are not affected. This vulnerability is fixed in 0.32.0 and 1.16.0.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-j5f8-grm9-p9fc","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
+                        "source": "security-advisories@github.com"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-j5f8-grm9-p9fc","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
+,"vulnerabilityIdMatched":"true","versionEndExcluding":"0.32.0"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
+,"versionStartIncluding":"1.0.0","versionEndExcluding":"1.16.0"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-44496",
+                    "severity" : "HIGH",
+                    "cvssv3": {
+                        "baseScore": 7.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "HIGH"
+,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-400",                        "CWE-1333"                    ],
+                "description": "Axios is a promise based HTTP client for the browser and Node.js. Axios versions before 0.32.0 on the 0.x line and before 1.16.0 on the 1.x line build a regular expression from the configured XSRF cookie name without escaping regex metacharacters. In standard browser environments, an attacker who can influence the cookie name passed to axios can cause expensive regex backtracking while axios reads document.cookie. The practical impact is client-side availability degradation, such as freezing the affected browser tab while axios prepares a request. The issue does not affect ordinary Node.js HTTP adapter usage, React Native, or web workers, where axios does not read document.cookie. This vulnerability is fixed in 0.32.0 and 1.16.0.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-hfxv-24rg-xrqf","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
+                        "source": "security-advisories@github.com"
+,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-hfxv-24rg-xrqf","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
+,"vulnerabilityIdMatched":"true","versionEndExcluding":"0.32.0"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:axios:axios:*:*:*:*:*:node.js:*:*"
+,"versionStartIncluding":"1.0.0","versionEndExcluding":"1.16.0"                        }
+                    }                ]
+                }, {
                 "source": "NPM",
                 "name": "GHSA-42xw-2xvc-qx8m",
 "unscored": "true", "severity" : "high",
@@ -53204,6 +53660,8 @@
                         "source": "NPM Advisory reference: "
 ,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-j5f8-grm9-p9fc","name": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-j5f8-grm9-p9fc"                    }, {
                         "source": "NPM Advisory reference: "
+,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-44486","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-44486"                    }, {
+                        "source": "NPM Advisory reference: "
 ,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0"                    }, {
                         "source": "NPM Advisory reference: "
 ,"url": "https:\/\/github.com\/axios\/axios\/pull\/10794","name": "https:\/\/github.com\/axios\/axios\/pull\/10794"                    }, {
@@ -53435,6 +53893,8 @@
 ,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v0.32.0"                    }, {
                         "source": "NPM Advisory reference: "
 ,"url": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0","name": "https:\/\/github.com\/axios\/axios\/releases\/tag\/v1.16.0"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-44487","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-44487"                    }, {
                         "source": "NPM Advisory reference: "
 ,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-p92q-9vqr-4j8v","name": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-p92q-9vqr-4j8v"                    }, {
                         "source": "NPM Advisory reference: "
@@ -54069,6 +54529,8 @@
  {
                         "source": "NPM Advisory reference: "
 ,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2018-16487","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2018-16487"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-44490","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-44490"                    }, {
                         "source": "NPM Advisory reference: "
 ,"url": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-898c-q2cr-xwhg","name": "https:\/\/github.com\/axios\/axios\/security\/advisories\/GHSA-898c-q2cr-xwhg"                    }, {
                         "source": "NPM Advisory reference: "
@@ -56450,9 +56912,9 @@
             "isVirtual": false,
             "fileName": "bedmanagement-7.3.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/omod\/target\/bedmanagement-7.3.0-SNAPSHOT-javadoc.jar"
-,"md5": "005a42638eab304993de46a82823ed08",
-            "sha1": "a228c8cb9774761a5a0b312d58d4724cfbab516d",
-            "sha256": "87df65e430f0219524735ef39822e72f3eb671df0b60127317f8b5d80ebde4a3"            ,"evidenceCollected": {
+,"md5": "0dd1ddb47e52e029a0675407cc2e10ba",
+            "sha1": "ceb7683aaba164e2cdd9f27cf4f08585c108ae47",
+            "sha256": "4d2f07e918eb6f8642d5b4b155819cd2626a928fb368bb9f9743d4941596021c"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -56579,9 +57041,9 @@
             "isVirtual": false,
             "fileName": "bedmanagement-7.3.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/bedmanagement-7.3.0-SNAPSHOT.jar"
-,"md5": "93fcebec27a27bfdc77244dcb9d68493",
-            "sha1": "c19e1f2f3726d609de25aa9d65b665efe3a43c72",
-            "sha256": "65bbb4c3865a40656b7b48e8997f08143f78dd827b6ddaeadc5cbf7c985f4a03"            ,"evidenceCollected": {
+,"md5": "3230f1b38cd13e566d265835626283d0",
+            "sha1": "dc5b7ae3603f6f4fb60e7f494d2c8eb400607de8",
+            "sha256": "fa8e5b8ae5d01bd47a20dc3110d9fb69c838a8b013492eaaff4bf85808c6c371"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -56692,9 +57154,9 @@
             "isVirtual": false,
             "fileName": "bedmanagement-api-7.3.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/api\/target\/bedmanagement-api-7.3.0-SNAPSHOT-javadoc.jar"
-,"md5": "a669d396d62a821a9b9f186dc03dfd23",
-            "sha1": "4e0aa61b54c924682a91d96b88920463699309a5",
-            "sha256": "e92a9fbf698209bfcaf7580ffc5fd7ee7a806dd300fd2205a2973de6fca5d101"            ,"evidenceCollected": {
+,"md5": "df2af104bf4b31948faef099ccf608cb",
+            "sha1": "16f4d882b58767ddc3049ef424f8cfac2b2bf921",
+            "sha256": "71690977377079260fd9793a2610b8b237bafa696dc0e3a515ed3cb656d2c3f7"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -56792,24 +57254,24 @@
             "isVirtual": false,
             "fileName": "bedmanagement-api-7.3.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/bedmanagement-api-7.3.0-SNAPSHOT.jar"
-,"md5": "90d2c437f7da340bbc3a0f6103a182be",
-            "sha1": "8cb06897f477426e31be18da1fd6d83673027fce",
-            "sha256": "1cdb421055bd9566512db0abf50a0f354df7f952cf21e23e4e1431b2416cce2f","description": "API project for bed-management"            ,"relatedDependencies": [
+,"md5": "b6416b63f785bf662edfae135d47efff",
+            "sha1": "fb8adde01bb47aec44ac60d3574568053e1667d7",
+            "sha256": "d848c81eb4dc999edd9b09b8becd557a29813e5a17ffc1fa0a02d76f18977bc6","description": "API project for bed-management"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "bedmanagement-api-7.3.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/bedmanagement-7.3.0-SNAPSHOT\/lib\/bedmanagement-api-7.3.0-SNAPSHOT.jar"
-,"sha256": "1cdb421055bd9566512db0abf50a0f354df7f952cf21e23e4e1431b2416cce2f",
-                    "sha1": "8cb06897f477426e31be18da1fd6d83673027fce",
-                    "md5": "90d2c437f7da340bbc3a0f6103a182be"
+,"sha256": "d848c81eb4dc999edd9b09b8becd557a29813e5a17ffc1fa0a02d76f18977bc6",
+                    "sha1": "fb8adde01bb47aec44ac60d3574568053e1667d7",
+                    "md5": "b6416b63f785bf662edfae135d47efff"
                 }
  , {
                     "isVirtual": false,
                     "fileName": "bedmanagement-atom-feed-7.3.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/atom-feed\/target\/bedmanagement-atom-feed-7.3.0-SNAPSHOT.jar"
-,"sha256": "b717af33ae7e3bbec4fecb85e2147f85592aaaf50b2dda901ae409a369f3edce",
-                    "sha1": "226bbda4f218f55f3bae5c983e73422615d3a957",
-                    "md5": "a3ec443a876bec52b782b37f07c917ea",
+,"sha256": "8522051a273358969490a4b623ec255ae5ee2ec3e115a605e08df4277da5a14e",
+                    "sha1": "57ff069f6f5c7a52e53e50e14efe8310b87a55c2",
+                    "md5": "44c6fce42bcc3ab55157bccc2064d6f4",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/bedmanagement-atom-feed@7.3.0-SNAPSHOT"
@@ -56820,9 +57282,9 @@
                     "isVirtual": false,
                     "fileName": "bedmanagement-atom-feed-7.3.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/bedmanagement-7.3.0-SNAPSHOT\/lib\/bedmanagement-atom-feed-7.3.0-SNAPSHOT.jar"
-,"sha256": "b717af33ae7e3bbec4fecb85e2147f85592aaaf50b2dda901ae409a369f3edce",
-                    "sha1": "226bbda4f218f55f3bae5c983e73422615d3a957",
-                    "md5": "a3ec443a876bec52b782b37f07c917ea"
+,"sha256": "8522051a273358969490a4b623ec255ae5ee2ec3e115a605e08df4277da5a14e",
+                    "sha1": "57ff069f6f5c7a52e53e50e14efe8310b87a55c2",
+                    "md5": "44c6fce42bcc3ab55157bccc2064d6f4"
                 }
             ]
             ,"evidenceCollected": {
@@ -56979,9 +57441,9 @@
             "isVirtual": false,
             "fileName": "bedmanagement-atom-feed-7.3.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/atom-feed\/target\/bedmanagement-atom-feed-7.3.0-SNAPSHOT-javadoc.jar"
-,"md5": "7d9d7db274d03ffd0fde9c50126d6993",
-            "sha1": "4358e68ad8acefc07390aff902f84572b369f276",
-            "sha256": "5bdc1bb22848a9ec9056b81372014b916966c119a707062a0f3e34fcaa24dbd8"            ,"evidenceCollected": {
+,"md5": "179810fa3f43e7ac793c1375be566e17",
+            "sha1": "8dd19147647b79ab94a336364798aed2e7b87d0b",
+            "sha256": "dab206ca029251f3c8a97862c65bcbcaa363f3656fd566014ea8ae807bb51ad5"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -97337,6 +97799,50 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:*:form-data:\\<2.5.4:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-hmw2-7cc7-3qxx",
+"unscored": "true", "severity" : "high",
+                    "cvssv3": {
+                        "baseScore": 7.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "HIGH"
+                        ,"availabilityImpact": "NONE"
+                        ,"baseSeverity": "HIGH"
+,"version": "3.1"                    },
+                    "cwes": [
+                        "CWE-93"                    ],
+                "description": "## Summary\n\n`form-data` builds `multipart\/form-data` request bodies. Through v4.0.5, the `field` name passed to `FormData#append` and the `filename` option are concatenated directly into the `Content-Disposition` header with no escaping of CR (`\\r`), LF (`\\n`), or `\"`. An application that uses **untrusted input as a field name or filename** therefore lets an attacker terminate the header line and either inject additional headers or smuggle whole additional multipart parts into the request the application forwards to a backend.\n\nThis is CWE-93 (CRLF injection). It is a divergence from how browsers and the WHATWG HTML spec serialize form-data (they escape these characters), so the fix is to match that behavior. Severity is **conditional**: it depends on the consuming application passing attacker-controlled data as a field name or filename. Applications that only use fixed\/trusted field names are not affected.\n\n## Details\n\nIn `lib\/form_data.js`, `_multiPartHeader` builds the part header as:\n\n```javascript\n'Content-Disposition': ['form-data', 'name=\"' + field + '\"'].concat(contentDisposition || [])\n```\n\nand `_getContentDisposition` builds `filename=\"' + filename + '\"'`. Neither escapes control characters, so a `\\r\\n` in `field`\/`filename` ends the header line. The same applies to `\"`, which can break out of the quoted parameter.\n\n### Proof of concept\n\n```javascript\nconst FormData = require('form-data');\nconst form = new FormData();\nform.append('email\"\\r\\nX-Injected: true\\r\\nfake=\"', 'user@example.com');\nconsole.log(form.getBuffer().toString());\n```\n\nBefore the fix this emits an injected `X-Injected: true` header line. A field name that also includes `--<boundary>` sequences can introduce additional parts (e.g. an extra `name=\"is_admin\"` field), which a downstream parser accepts as legitimate.\n\n## Impact\n\nFor an application that uses untrusted field names\/filenames:\n\n- **Field injection \/ override (integrity).** Inject or override fields the backend trusts (e.g. `is_admin`, `role`) \u2014 the primary demonstrated impact.\n- **Header injection** into the generated multipart part.\n\nClaims of guaranteed privilege escalation, authentication bypass, high confidentiality impact, and availability impact are application-dependent downstream consequences, not properties of `form-data` itself, and are not demonstrated by the PoC.\n\n### Severity\n\nThe demonstrated, library-attributable impact is integrity (field\/header injection); there is no demonstrated confidentiality disclosure or availability impact in `form-data` itself, and exploitation requires the consuming app to feed untrusted data into field names\/filenames. A Moderate (\u22485.3, `I:L`) rating is also defensible given that precondition.\n\n## Patch\n\nFixed in **4.0.6**, **3.0.5**, and **2.5.6**. Users on older 0.x\/1.x\/2.x releases should upgrade to 2.5.6 or later.\n\nThe fix escapes `\\r`, `\\n`, and `\"` as `%0D`, `%0A`, and `%22` in field names and filenames, matching the WHATWG HTML `multipart\/form-data` encoding algorithm that browsers implement. This neutralizes the injection while leaving ordinary field names (including `name[0]`, dotted, and unicode names) unchanged.\n\n## Workaround\n\nUntil upgrading, validate or reject field names\/filenames that contain control characters before calling `append`:\n\n```javascript\nif (\/[\\r\\n]\/.test(field)) { throw new Error('invalid field name'); }\n```\n\n## Credit\n\nReported by [yueyueL](https:\/\/github.com\/yueyueL).",
+                "notes": "",
+                "references": [
+ {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/form-data\/form-data\/commit\/c7133499c2ee1b80c678e411244f4442bf902045","name": "https:\/\/github.com\/form-data\/form-data\/commit\/c7133499c2ee1b80c678e411244f4442bf902045"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/advisories\/GHSA-hmw2-7cc7-3qxx","name": "https:\/\/github.com\/advisories\/GHSA-hmw2-7cc7-3qxx"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/form-data\/form-data\/security\/advisories\/GHSA-hmw2-7cc7-3qxx","name": "https:\/\/github.com\/form-data\/form-data\/security\/advisories\/GHSA-hmw2-7cc7-3qxx"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/html.spec.whatwg.org\/multipage\/form-control-infrastructure.html#multipart-form-data","name": "https:\/\/html.spec.whatwg.org\/multipage\/form-control-infrastructure.html#multipart-form-data"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/form-data\/form-data\/commit\/64190db548c0179e37206858e39f27cf513e9435","name": "https:\/\/github.com\/form-data\/form-data\/commit\/64190db548c0179e37206858e39f27cf513e9435"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/www.npmjs.com\/package\/form-data","name": "https:\/\/www.npmjs.com\/package\/form-data"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-12143","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-12143"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/form-data\/form-data\/commit\/be3f3cf553978bac15a5182f1f3c3d2d38ccf229","name": "https:\/\/github.com\/form-data\/form-data\/commit\/be3f3cf553978bac15a5182f1f3c3d2d38ccf229"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:form-data:\\<2.5.6:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }            ]        },{
@@ -139051,6 +139557,38 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:*:js-yaml:\\<3.13.0:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-h67p-54hq-rp68",
+"unscored": "true", "severity" : "moderate",
+                    "cvssv3": {
+                        "baseScore": 5.300000190734863
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "LOW"
+                        ,"baseSeverity": "MEDIUM"
+,"version": "3.1"                    },
+                    "cwes": [
+                        "CWE-407"                    ],
+                "description": "### Summary\nA crafted YAML document can trigger algorithmic CPU exhaustion in `js-yaml` merge-key processing (`<<`) by repeating the same alias many times in a merge sequence.  \nThis causes quadratic parse-time behavior relative to input size and can block a Node.js worker\/event loop for seconds with a relatively small payload (tens of KB), resulting in denial of service.\n\n### Details\nThe issue is in merge handling inside `lib\/loader.js`:\n\n- `storeMappingPair(...)` iterates every element of a merge sequence when key tag is `tag:yaml.org,2002:merge`.\n- For each element, it calls `mergeMappings(...)`.\n- `mergeMappings(...)` computes `Object.keys(source)` and performs `_hasOwnProperty.call(destination, key)` checks for each key.\n\nWhen input is of the form:\n\na: &a {k0:0, k1:0, ..., kK:0}\nb: {<<: [*a, *a, *a, ... repeated M times ...]}\nall *a entries refer to the same anchored object. After the first merge, subsequent merges are semantically no-ops, but the parser still reprocesses all keys each time.\nResulting work is O(K * M), while input size is O(K + M), giving quadratic scaling as payload grows.\nRelevant code path:\nlib\/loader.js in storeMappingPair(...) merge branch (keyTag === 'tag:yaml.org,2002:merge')\nlib\/loader.js mergeMappings(...)\n\n\n### Root cause\nFile:       lib\/loader.js\nFunction:   storeMappingPair(state, _result, overridableKeys, keyTag, keyNode,\n                             valueNode, startLine, startLineStart, startPos)\nLines:      ~359-366\n\n    if (keyTag === 'tag:yaml.org,2002:merge') {\n      if (Array.isArray(valueNode)) {\n        for (index = 0, quantity = valueNode.length; index < quantity; index += 1) {\n          mergeMappings(state, _result, valueNode[index], overridableKeys);\n        }\n      } else {\n        mergeMappings(state, _result, valueNode, overridableKeys);\n      }\n    }\n\nWhen the merge value is a sequence (YAML 1.1 <<: [ *a, *a, ... ]), each element\nis handed to mergeMappings() without deduplication. mergeMappings() then does\n\n    sourceKeys = Object.keys(source);\n    for (index = 0; index < sourceKeys.length; index += 1) {\n      key = sourceKeys[index];\n      if (!_hasOwnProperty.call(destination, key)) {\n        setProperty(destination, key, source[key]);\n        overridableKeys[key] = true;\n      }\n    }\n\nEvery alias reference in the sequence resolves (by design) to the SAME object\nvia state.anchorMap. After the first merge, every subsequent merge of that same\nreference is a pure no-op semantically, but still performs:\n\n  * one Object.keys(source) call (O(K))\n  * K _hasOwnProperty.call checks on the destination\n\nTotal: M * K hasOwnProperty checks + M Object.keys allocations, while the final\nobject and all observable side effects are identical to a single merge.\n\nYAML semantics for `<<:` are idempotent and commutative over duplicate sources,\nso collapsing duplicates preserves behavior exactly; this isn't a spec trade-off.\n\n\n### PoC\nEnvironment:\njs-yaml version: 4.1.1\nNode.js: v24.5.0\nPlatform: arm64 macOS (reproduced consistently)\nReproduction script:\nCreate many keys in one anchored map (&a).\nMerge that same alias repeatedly via <<: [*a, *a, ...].\nMeasure parse time and compare with control payload using single merge (<<: *a).\nObserved repeated runs (same machine):\nK=M=1000, input 9,909 bytes: ~33\u201336 ms\nK=M=2000, input 20,909 bytes: ~121\u2013123 ms\nK=M=4000, input 42,909 bytes: ~524\u2013537 ms\nK=M=6000, input 64,909 bytes: ~1,608\u20131,829 ms\nK=M=8000, input 86,909 bytes: ~3,395\u20133,565 ms\nControl (single merge, similar key counts):\nK=2000: ~1\u20132 ms\nK=4000: ~3 ms\nK=8000: ~5 ms\nAlso verified: repeated-merge output equals single-merge output (same key count and same JSON), confirming excess time is redundant computation.\n\n\n### Impact\nThis is a denial-of-service vulnerability (CPU exhaustion \/ algorithmic complexity).\nAny service parsing untrusted YAML with js-yaml can be impacted, including API backends, CI tools, config processors, and automation services. An attacker can submit crafted YAML to significantly increase CPU time and reduce availability.\n\n### Suggested fix:\nDedupe the merge source list by reference before invoking mergeMappings. Any of\nthe following are minimal and preserve YAML 1.1 merge semantics:\n\ndedupe in storeMappingPair:\n\n    if (keyTag === 'tag:yaml.org,2002:merge') {\n      if (Array.isArray(valueNode)) {\n        var seen = new Set();\n        for (index = 0, quantity = valueNode.length; index < quantity; index += 1) {\n          var src = valueNode[index];\n          if (seen.has(src)) continue;   \/\/ idempotent; skip redundant alias\n          seen.add(src);\n          mergeMappings(state, _result, src, overridableKeys);\n        }\n      } else {\n        mergeMappings(state, _result, valueNode, overridableKeys);\n      }\n    }",
+                "notes": "",
+                "references": [
+ {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/nodeca\/js-yaml\/security\/advisories\/GHSA-h67p-54hq-rp68","name": "https:\/\/github.com\/nodeca\/js-yaml\/security\/advisories\/GHSA-h67p-54hq-rp68"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/advisories\/GHSA-h67p-54hq-rp68","name": "https:\/\/github.com\/advisories\/GHSA-h67p-54hq-rp68"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:js-yaml:\\<\\=4.1.1:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }, {
@@ -194340,6 +194878,8 @@
 ,"url": "https:\/\/github.com\/raszi\/node-tmp\/security\/advisories\/GHSA-ph9p-34f9-6g65","name": "https:\/\/github.com\/raszi\/node-tmp\/security\/advisories\/GHSA-ph9p-34f9-6g65"                    }, {
                         "source": "NPM Advisory reference: "
 ,"url": "https:\/\/github.com\/raszi\/node-tmp\/commit\/efa4a06f24374797ae32ab2b6ae39b7a611ae429","name": "https:\/\/github.com\/raszi\/node-tmp\/commit\/efa4a06f24374797ae32ab2b6ae39b7a611ae429"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-44705","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-44705"                    }, {
                         "source": "NPM Advisory reference: "
 ,"url": "https:\/\/github.com\/advisories\/GHSA-ph9p-34f9-6g65","name": "https:\/\/github.com\/advisories\/GHSA-ph9p-34f9-6g65"                    }                ],
                 "vulnerableSoftware": [
