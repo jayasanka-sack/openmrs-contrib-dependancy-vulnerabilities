@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-chartsearchai",
-        "reportDate": "2026-06-15T00:45:03.793817168Z",
+        "reportDate": "2026-06-15T09:56:32.895226995Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -624,9 +624,9 @@
             "isVirtual": false,
             "fileName": "chartsearchai-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/chartsearchai-1.0.0-SNAPSHOT.jar"
-,"md5": "fe9ce2dd00c806c7954eab06f790fe10",
-            "sha1": "3a6f122d2911746691dbb000832b648d0b6e39b0",
-            "sha256": "73e54e2324558ec004ec412677b15e3c804197821a4067dc19a111014147eb46"            ,"evidenceCollected": {
+,"md5": "67524bc2c49eb4d5d8b532704dcd3ff8",
+            "sha1": "669dbfb8a65530013119e9a9a2f1e877ca39d972",
+            "sha256": "d72b46894c03a4a3ae9c0fe4f6f1f3803c862f34eaaa8f0d576ac83340b9b7c7"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -737,16 +737,16 @@
             "isVirtual": false,
             "fileName": "chartsearchai-api-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/chartsearchai-api-1.0.0-SNAPSHOT.jar"
-,"md5": "1ed53bf7279798b996d0e99e70cf58e3",
-            "sha1": "5c0396ffd6a6367be460003271ecc54688acdd27",
-            "sha256": "e29007ab5cc45f6c301239702426c31f03c5ec49d7545473703ed0a72dea38f1","description": "API project for the Chart Search AI Module"            ,"relatedDependencies": [
+,"md5": "1aa9bc4bcec99cf3736f87216a0d6fd8",
+            "sha1": "8724c68ffd113db9e6a3906cce72268bb8259222",
+            "sha256": "bf9107d97c4d4143a0c6785b4299f1ab1b2b6b563c4b34d1af71cebac20043bd","description": "API project for the Chart Search AI Module"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "chartsearchai-api-1.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/chartsearchai-1.0.0-SNAPSHOT\/lib\/chartsearchai-api-1.0.0-SNAPSHOT.jar"
-,"sha256": "e29007ab5cc45f6c301239702426c31f03c5ec49d7545473703ed0a72dea38f1",
-                    "sha1": "5c0396ffd6a6367be460003271ecc54688acdd27",
-                    "md5": "1ed53bf7279798b996d0e99e70cf58e3"
+,"sha256": "bf9107d97c4d4143a0c6785b4299f1ab1b2b6b563c4b34d1af71cebac20043bd",
+                    "sha1": "8724c68ffd113db9e6a3906cce72268bb8259222",
+                    "md5": "1aa9bc4bcec99cf3736f87216a0d6fd8"
                 }
             ]
             ,"evidenceCollected": {
@@ -1416,9 +1416,9 @@
             "isVirtual": false,
             "fileName": "llama-server-natives-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/chartsearchai-1.0.0-SNAPSHOT\/lib\/llama-server-natives-1.0.0-SNAPSHOT.jar"
-,"md5": "e22b380ce64bf0aad1175210c1a464a6",
-            "sha1": "e1bac8eaf98af94c91d9b169c47e425dbc28a97f",
-            "sha256": "414374027ef7ceb37f1dfe64204ebfb1b03e80f2bb25a8213ff09488a90caca0","description": "\n\t\tPre-built llama-server binaries from llama.cpp for each supported platform.\n\t\tThe binaries are extracted at runtime by LocalLlmEngine and managed as a\n\t\tsubprocess for LLM inference. To add a new platform, build llama-server\n\t\tfrom https:\/\/github.com\/ggml-org\/llama.cpp and place the binary under\n\t\tsrc\/main\/resources\/llama-server\/{OS}\/{arch}\/.\n\t"            ,"evidenceCollected": {
+,"md5": "da4ab75286195dde82b0d923ca58516a",
+            "sha1": "d94a269667564ff5f2a1b9ed1e1a4cf826637e6b",
+            "sha256": "6669c87a3efcb7944fd5c5ac73013e615da234e67bb1c093adc9b702026d8e9b","description": "\n\t\tPre-built llama-server binaries from llama.cpp for each supported platform.\n\t\tThe binaries are extracted at runtime by LocalLlmEngine and managed as a\n\t\tsubprocess for LLM inference. To add a new platform, build llama-server\n\t\tfrom https:\/\/github.com\/ggml-org\/llama.cpp and place the binary under\n\t\tsrc\/main\/resources\/llama-server\/{OS}\/{arch}\/.\n\t"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -2029,9 +2029,9 @@
             "isVirtual": false,
             "fileName": "llama-server-natives-1.0.0-SNAPSHOT.jar: llama-server.exe",
             "filePath": "\/github\/workspace\/omod\/target\/chartsearchai-1.0.0-SNAPSHOT\/lib\/llama-server-natives-1.0.0-SNAPSHOT.jar\/llama-server\/Windows\/aarch64\/llama-server.exe"
-,"md5": "3a3f0a513e80908a72b41151872cb8cf",
-            "sha1": "2e219289701167afd6ab4a12d211612881a47200",
-            "sha256": "02faf08928476f05557d23333601c8559722ad05309621ce3eeb2c8c6261ff18"            ,"evidenceCollected": {
+,"md5": "d5045ceac5d8e7125f3ebeb6b2b7d542",
+            "sha1": "208363e99e7846ca0899baaf34d6b0259c945a3b",
+            "sha256": "8222329819bb9331b23a4f463222765be56d736583fada666cfc876c7210f291"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -2058,9 +2058,9 @@
             "isVirtual": false,
             "fileName": "llama-server-natives-1.0.0-SNAPSHOT.jar: llama-server.exe",
             "filePath": "\/github\/workspace\/omod\/target\/chartsearchai-1.0.0-SNAPSHOT\/lib\/llama-server-natives-1.0.0-SNAPSHOT.jar\/llama-server\/Windows\/x86_64\/llama-server.exe"
-,"md5": "bac36b0c55e1af83227adda1bd24ac3b",
-            "sha1": "1c14414db9e806093b78c95c0187007ca5455060",
-            "sha256": "3f10a55d10f7c3cd1b209c2099362eee1271ec20e6c9ecfd1ef35479c4887bd0"            ,"evidenceCollected": {
+,"md5": "bf20c4c44539ab2d78bb269b575d795d",
+            "sha1": "49be20d85379ea1223bba6d304da30d65dfab7b5",
+            "sha256": "a74d238c6c513449311da2d334f37b112c39cfbcf6bdce552edc16bbaee6741a"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
