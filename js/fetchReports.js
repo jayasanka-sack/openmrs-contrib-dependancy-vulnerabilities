@@ -30,11 +30,20 @@ export async function fetchReports() {
     "openmrs-module-serialization.xstream.json",
     "openmrs-module-stockmanagement.json",
     "openmrs-module-webservices.rest.json",
+    "openmrs-esm-fast-data-entry-app.json",
     "openmrs-esm-patient-chart.json",
+    "openmrs-esm-patient-growth-chart-app.json",
     "openmrs-esm-patient-management.json",
+    "openmrs-module-auditlogweb.json",
+    "openmrs-module-authenticationui.json",
+    "openmrs-module-coreapps.json",
+    "openmrs-module-htmlformentry.json",
+    "openmrs-module-htmlformentryui.json",
+    "openmrs-module-querystore.json",
     "openmrs-module-reporting.json",
     "openmrs-module-chartsearchai.json",
-    
+    "openmrs-module-tasks.json",
+    "openmrs-module-xforms.json",
   ];
 
   const responses = await Promise.all(
