@@ -1,23 +1,23 @@
 {
     "reportSchema": "1.1",
     "scanInfo": {
-        "engineVersion": "12.2.1",
+        "engineVersion": "12.2.2",
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-04-18T11:56:24Z"
+                "timestamp": "2026-06-23T13:57:47Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-04-18T10:16:12Z"
+                "timestamp": "2026-06-16T20:58:59Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-04-18T11:56:24Z"
+                "timestamp": "2026-06-23T13:57:47Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-04-18T10:16:12Z"
+                "timestamp": "2026-06-16T20:58:59Z"
             }
         ]
 
@@ -25,13 +25,13 @@
     },
     "projectInfo": {
         "name": "openmrs-module-addresshierarchy",
-        "reportDate": "2026-04-18T13:32:54.165817570Z",
+        "reportDate": "2026-06-24T10:24:23.668319905Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
             "NPM": "This report may contain data retrieved from the Github Advisory Database (via NPM Audit API): https://github.com/advisories/",
             "RETIREJS": "This report may contain data retrieved from the RetireJS community: https://retirejs.github.io/retire.js/",
-            "OSSINDEX": "This report may contain data retrieved from the Sonatype OSS Index: https://ossindex.sonatype.org"
+            "OSSINDEX": "This report may contain data retrieved from the Sonatype Guide OSS Index API: https://www.sonatype.com/products/sonatype-guide/oss-index-users"
         }
     },
     "dependencies": [
@@ -166,9 +166,9 @@
             "isVirtual": false,
             "fileName": "addresshierarchy-3.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/addresshierarchy-3.0.0-SNAPSHOT.jar"
-,"md5": "9a022d2f02755db0292b461c075e7ee8",
-            "sha1": "67de8c7292f108fda76a684f0afb686eab164726",
-            "sha256": "e9c8ed88f8af23e341fad972270b9c135ea1402e15a5bd4efa11457ada5b3a4e"            ,"evidenceCollected": {
+,"md5": "f7e7a2b7c2d91fbaa8a1eb45ac41b805",
+            "sha1": "0adfc97b25964fb81e272baceb3429e9ce994505",
+            "sha256": "08e6dc99d470c561253e8ce601a0f3c773bd392339717a1d301244a45a14c34b"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -279,16 +279,16 @@
             "isVirtual": false,
             "fileName": "addresshierarchy-api-3.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/addresshierarchy-api-3.0.0-SNAPSHOT.jar"
-,"md5": "915f068cc5da86d83c90a7612d550e55",
-            "sha1": "83be3672c092e2d04c162c368f8652c764aa1ee7",
-            "sha256": "3b115dad37bfd6b14e88c3e62fd173a8699e9d5eaf7ca386708a450273374f80","description": "API project for Address Hierarchy"            ,"relatedDependencies": [
+,"md5": "e79eecb8f602fc8d22a57b4dfe518686",
+            "sha1": "457e6fd7a25195915c71db158fb667c01ed591ce",
+            "sha256": "0b49ae82c8bb8c2e781cf6395a3ecbf22a7ea2f2bacfd4d446ef1132f2be04c0","description": "API project for Address Hierarchy"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "addresshierarchy-api-3.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/addresshierarchy-3.0.0-SNAPSHOT\/lib\/addresshierarchy-api-3.0.0-SNAPSHOT.jar"
-,"sha256": "3b115dad37bfd6b14e88c3e62fd173a8699e9d5eaf7ca386708a450273374f80",
-                    "sha1": "83be3672c092e2d04c162c368f8652c764aa1ee7",
-                    "md5": "915f068cc5da86d83c90a7612d550e55"
+,"sha256": "0b49ae82c8bb8c2e781cf6395a3ecbf22a7ea2f2bacfd4d446ef1132f2be04c0",
+                    "sha1": "457e6fd7a25195915c71db158fb667c01ed591ce",
+                    "md5": "e79eecb8f602fc8d22a57b4dfe518686"
                 }
             ]
             ,"evidenceCollected": {
