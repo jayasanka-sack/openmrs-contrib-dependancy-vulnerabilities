@@ -5,7 +5,7 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-06-23T13:57:47Z"
+                "timestamp": "2026-06-24T13:34:50Z"
             }
 ,{
                 "name": "NVD API Last Modified",
@@ -13,7 +13,7 @@
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-06-23T13:57:47Z"
+                "timestamp": "2026-06-24T13:34:50Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-addresshierarchy",
-        "reportDate": "2026-06-24T13:07:00.831693053Z",
+        "reportDate": "2026-06-24T19:27:19.643888936Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -166,9 +166,9 @@
             "isVirtual": false,
             "fileName": "addresshierarchy-3.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/addresshierarchy-3.0.0-SNAPSHOT.jar"
-,"md5": "7fd6cb7bb4d1d7b324cca318ae6a0404",
-            "sha1": "3b97673f83619daef558dffbb7b9d02fde365546",
-            "sha256": "2c6c7ad5e49eeab6e93ecf15a8d6e52c2eee21502af8b016e4d224f64c04dd39"            ,"evidenceCollected": {
+,"md5": "9f106708e234d7775e310efb9d8ac1be",
+            "sha1": "967636b893d5fca7504b0d7a2ce0bf41350e5570",
+            "sha256": "45d3568ec3edeeb9ae4ce7520538554a785efa30d062720798a75c6dab38c904"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -279,16 +279,16 @@
             "isVirtual": false,
             "fileName": "addresshierarchy-api-3.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/addresshierarchy-api-3.0.0-SNAPSHOT.jar"
-,"md5": "30b47d98f101d8ab7b0cb3558a61be9c",
-            "sha1": "43a23730fa2e3d607d614023c0227613634624d8",
-            "sha256": "8dac32c77db7cdde8499b486bf5d3f0aeb48ad65bd3a847b1abf78573d61c862","description": "API project for Address Hierarchy"            ,"relatedDependencies": [
+,"md5": "d9d83c5a1a5c75dfc329bdaa0f107de6",
+            "sha1": "86dcd876685c3e7973d8c956ed23213a8c914424",
+            "sha256": "1f2bb3bbc88319fc4f9924b1324b383959ed8d3ca219c16c9a9200d12c84ecaa","description": "API project for Address Hierarchy"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "addresshierarchy-api-3.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/addresshierarchy-3.0.0-SNAPSHOT\/lib\/addresshierarchy-api-3.0.0-SNAPSHOT.jar"
-,"sha256": "8dac32c77db7cdde8499b486bf5d3f0aeb48ad65bd3a847b1abf78573d61c862",
-                    "sha1": "43a23730fa2e3d607d614023c0227613634624d8",
-                    "md5": "30b47d98f101d8ab7b0cb3558a61be9c"
+,"sha256": "1f2bb3bbc88319fc4f9924b1324b383959ed8d3ca219c16c9a9200d12c84ecaa",
+                    "sha1": "86dcd876685c3e7973d8c956ed23213a8c914424",
+                    "md5": "d9d83c5a1a5c75dfc329bdaa0f107de6"
                 }
             ]
             ,"evidenceCollected": {
