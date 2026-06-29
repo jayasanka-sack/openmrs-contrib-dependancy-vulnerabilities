@@ -21,11 +21,101 @@
             }
         ]
 
+            ,"analysisExceptions":[
+{            
+            
+            
+            "exception":{"message":"org.owasp.dependencycheck.analyzer.exception.AnalysisException: Could not connect to Central search. Analysis failed; disabling Central analyzer - this could lead to both false positives and false negatives."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:332)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"java.io.IOException: Finally failed connecting to Central search. Giving up after 3 tries."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:380)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"java.net.SocketTimeoutException: Read timed out"
+                ,"stackTrace":[
+"java.base\/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:277)"
+,"java.base\/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:302)"
+,"java.base\/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:354)"
+,"java.base\/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:798)"
+,"java.base\/java.net.Socket$SocketInputStream.implRead(Socket.java:985)"
+,"java.base\/java.net.Socket$SocketInputStream.read(Socket.java:975)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.bytesInCompletePacket(SSLSocketInputRecord.java:70)"
+,"java.base\/sun.security.ssl.SSLSocketImpl.readApplicationRecord(SSLSocketImpl.java:1461)"
+,"java.base\/sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:1068)"
+,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.fillBuffer(SessionInputBufferImpl.java:149)"
+,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.readLine(SessionInputBufferImpl.java:280)"
+,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:250)"
+,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:56)"
+,"org.apache.hc.core5.http.impl.io.DefaultBHttpClientConnection.receiveResponseHeader(DefaultBHttpClientConnection.java:331)"
+,"org.apache.hc.core5.http.impl.io.HttpRequestExecutor.execute(HttpRequestExecutor.java:197)"
+,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.lambda$execute$0(InternalExecRuntime.java:236)"
+,"org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager$InternalConnectionEndpoint.execute(PoolingHttpClientConnectionManager.java:851)"
+,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.execute(InternalExecRuntime.java:233)"
+,"org.apache.hc.client5.http.impl.classic.MainClientExec.execute(MainClientExec.java:120)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:192)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:138)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:185)"
+,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:245)"
+,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:188)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:732)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:701)"
+,"org.owasp.dependencycheck.data.central.CentralSearch.searchSha1(CentralSearch.java:163)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:357)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+            }
+
+            }
+
+            }
+}
+            ]
 
     },
     "projectInfo": {
         "name": "openmrs-module-auditlogweb",
-        "reportDate": "2026-06-29T07:23:01.346784479Z",
+        "reportDate": "2026-06-29T11:21:03.463672567Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -88,9 +178,9 @@
             "isVirtual": false,
             "fileName": "auditlogweb-1.1.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/omod\/target\/auditlogweb-1.1.0-SNAPSHOT-javadoc.jar"
-,"md5": "7841e89d7af4c0ab9665318a7d230c4a",
-            "sha1": "b16b249a309dfa07c16dc8b1eb1f80384442bf12",
-            "sha256": "657e91d33b8d317f790fac6daebe07796e877f1f2c9f8b006eaad9176d690455"            ,"evidenceCollected": {
+,"md5": "e97f696a57f7665951f04ce878c092b0",
+            "sha1": "d44c186da8ec87ae9958988c09bef4045891548d",
+            "sha256": "14234fe5ecaabe9a62ca9712867ba582aa19d81e9b0e0cbf99b4431a61aff4d3"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -131,9 +221,9 @@
             "isVirtual": false,
             "fileName": "auditlogweb-1.1.0-SNAPSHOT-sources.jar",
             "filePath": "\/github\/workspace\/omod\/target\/auditlogweb-1.1.0-SNAPSHOT-sources.jar"
-,"md5": "b6bdcd37d8693292bfb68dcdff614322",
-            "sha1": "7d4e8746ca81605691f4acffea7ced870e5977e5",
-            "sha256": "472e95308994e96c09d15d3025d400c94fbc3b940fa4ad32b9fa414faac1f641"            ,"evidenceCollected": {
+,"md5": "d1760228696cf36d4d0d219b6870ca17",
+            "sha1": "1210bb493982bc1fd5c11652f69ea0b61db2f140",
+            "sha256": "59d7f29953f28acfdd94b7e0302a0dc4e01c726dafec5b94b387937d1b080a6c"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -774,9 +864,9 @@
             "isVirtual": false,
             "fileName": "auditlogweb-1.1.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/omod\/target\/auditlogweb-1.1.0-SNAPSHOT-tests.jar"
-,"md5": "52a15a40990e22f2daf2fdfa3ad552f0",
-            "sha1": "16b0a007203bd647c458e52f7e4ca38807281d81",
-            "sha256": "9a85c280552325c448f5d4a76eb1fcac1ce22a99e000c1ad8c8a4d9d8e3ffa85"            ,"evidenceCollected": {
+,"md5": "cce897e30d98592cea6dcbafcaf59958",
+            "sha1": "b296cdef5c95d447443419f2c9ab36f2506cdd60",
+            "sha256": "4abfffc704a982bd512e743dbb0eb0973de48b77ca8efae79718ce748c5a0d2d"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -839,13 +929,6 @@
 ,{
                             "type": "product",
                             "confidence": "LOW",
-                            "source": "jar",
-                            "name": "package name",
-                            "value": "rest"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
                             "value": "1.8"
@@ -887,9 +970,9 @@
             "isVirtual": false,
             "fileName": "auditlogweb-1.1.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/auditlogweb-1.1.0-SNAPSHOT.jar"
-,"md5": "56691473daee3d2ab3099dba709f3417",
-            "sha1": "fa13ffd5e9b4d7fb63cb29659150e36efcd4b25e",
-            "sha256": "f567171ea004269cc6f4951ff47f370808d69bdcec02fd9ebaaffe34d5f16588"            ,"evidenceCollected": {
+,"md5": "dbbfee1f187e8e79e72961641f915028",
+            "sha1": "8a024d3796491fe47cfb43d5b5ac91c9589cc9f5",
+            "sha256": "ae26641afaed2ff63176b3e03ae3b65b8a18c264ed26e34c4e82c37caf926297"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1000,9 +1083,9 @@
             "isVirtual": false,
             "fileName": "auditlogweb-api-1.1.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/api\/target\/auditlogweb-api-1.1.0-SNAPSHOT-javadoc.jar"
-,"md5": "f7a5a8a566bebdbd8cf2cc78871b308e",
-            "sha1": "6f5400e2b1f9bf485d3346464f86575fc64b9327",
-            "sha256": "cff4b572582a6ec18872c11d260492049a1872e7ff6cbe4c5d1dc261744bb569"            ,"evidenceCollected": {
+,"md5": "620f9ad5a98d8926a9f43b3771049890",
+            "sha1": "a7988e8f5a0e7321480032a50e59ca21e4637e3f",
+            "sha256": "8b90040aeff7f29e1848943eb5a5cb64a6e05402288f607de085782a7484fa6d"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1084,9 +1167,9 @@
             "isVirtual": false,
             "fileName": "auditlogweb-api-1.1.0-SNAPSHOT-sources.jar",
             "filePath": "\/github\/workspace\/api\/target\/auditlogweb-api-1.1.0-SNAPSHOT-sources.jar"
-,"md5": "286ccb8a30a6d204006e01ea74085e5e",
-            "sha1": "58d9986442b31abb561ea0dd8359872869d5f328",
-            "sha256": "d9d3266fb0b842cc2df8b97c47f541e6b80f8584fc6ddaad5537279bd272cd90"            ,"evidenceCollected": {
+,"md5": "003796e477aeecacf9e7c49390cd1c6d",
+            "sha1": "70786a89e58205d88a881ad67db657cb04a0e445",
+            "sha256": "769b6d63dc937f6e5b2220589b3b1a28f434dff7fda94df24191c7652389a291"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1127,16 +1210,16 @@
             "isVirtual": false,
             "fileName": "auditlogweb-api-1.1.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/auditlogweb-api-1.1.0-SNAPSHOT.jar"
-,"md5": "b4cee39cf30c7dd7dabf5bf54acff675",
-            "sha1": "e7ffc49bf6d63140cb02db17ca43d5d32472531f",
-            "sha256": "1b0a1a5fb16cff6d641b3e6bce7466a70fdd067fbef81ad8aea859a3f8977324","description": "API project for Auditlogweb"            ,"relatedDependencies": [
+,"md5": "a20ed7134fa3b17e3ce54a3ddacbf4bf",
+            "sha1": "7e47383abdd1675f508db0af31d765b20609e768",
+            "sha256": "893f26e8cd7ad17480ee7496fa271db49581dbe306d6892c865551d505af8842","description": "API project for Auditlogweb"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "auditlogweb-api-1.1.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/auditlogweb-api-1.1.0-SNAPSHOT-tests.jar"
-,"sha256": "708471e9d2207fa636ae2bf54a1b92f75b2e59fb5c26be6df8526bde9d4fc3eb",
-                    "sha1": "caa2a8f9d823dd13df9f36b75e8da41ebc24c536",
-                    "md5": "b1c20ca81f08a6aebdb0a03fd00f8da4",
+,"sha256": "7086c3d45a13f48d1a832974cba85000d71e18cc57396aa2800ee4f9510f7560",
+                    "sha1": "6c7844a2bcf4c008d5616a93216f41dbe8f964eb",
+                    "md5": "4f6db733c0c0465881e24b36c3cac332",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/auditlogweb-api@1.1.0-SNAPSHOT"
@@ -1147,9 +1230,9 @@
                     "isVirtual": false,
                     "fileName": "auditlogweb-api-1.1.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/auditlogweb-1.1.0-SNAPSHOT\/lib\/auditlogweb-api-1.1.0-SNAPSHOT.jar"
-,"sha256": "1b0a1a5fb16cff6d641b3e6bce7466a70fdd067fbef81ad8aea859a3f8977324",
-                    "sha1": "e7ffc49bf6d63140cb02db17ca43d5d32472531f",
-                    "md5": "b4cee39cf30c7dd7dabf5bf54acff675"
+,"sha256": "893f26e8cd7ad17480ee7496fa271db49581dbe306d6892c865551d505af8842",
+                    "sha1": "7e47383abdd1675f508db0af31d765b20609e768",
+                    "md5": "a20ed7134fa3b17e3ce54a3ddacbf4bf"
                 }
             ]
             ,"evidenceCollected": {
@@ -2377,23 +2460,9 @@
             "filePath": "\/github\/workspace\/omod\/target\/auditlogweb-1.1.0-SNAPSHOT\/lib\/lombok-1.18.38.jar"
 ,"md5": "789cacd8d3969e9d23e6e6baec747f70",
             "sha1": "57f8f5e02e92a30fd21b80cbd426a4172b5f8e29",
-            "sha256": "1e1e427c36ff63c44fd30ef292d9e773ea3154460ab6265d3fed7e6f5bc50fb9","description": "Spice up your java: Automatic Resource Management, automatic generation of getters, setters, equals, hashCode and toString, and more!","license": "The MIT License: https:\/\/projectlombok.org\/LICENSE"            ,"evidenceCollected": {
+            "sha256": "1e1e427c36ff63c44fd30ef292d9e773ea3154460ab6265d3fed7e6f5bc50fb9"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "lombok"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "groupid",
-                            "value": "org.projectlombok"
-                        }
-,{
                             "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
@@ -2427,88 +2496,11 @@
                             "source": "Manifest",
                             "name": "can-redefine-classes",
                             "value": "true"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "lombok"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "reinier@projectlombok.org"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "roel@projectlombok.org"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "rspilker"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "rzwitserloot"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Reinier Zwitserloot"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Roel Spilker"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.projectlombok"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "Project Lombok"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "https:\/\/projectlombok.org"
                         }
                 ],
                 "productEvidence": [
 {
                             "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "lombok"
-                    }
-,{
-                            "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
                             "name": "name",
@@ -2535,84 +2527,14 @@
                             "name": "can-redefine-classes",
                             "value": "true"
                     }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "lombok"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "reinier@projectlombok.org"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "roel@projectlombok.org"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "rspilker"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "rzwitserloot"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Reinier Zwitserloot"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Roel Spilker"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.projectlombok"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "Project Lombok"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "https:\/\/projectlombok.org"
-                    }
                 ],
                 "versionEvidence": [
                     {
                         "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "central",
-                        "name": "version",
-                        "value": "1.18.38"
+                        "confidence": "MEDIUM",
+                        "source": "file",
+                        "name": "name",
+                        "value": "lombok"
                     }
 ,                    {
                         "type": "version",
@@ -2628,20 +2550,9 @@
                         "name": "lombok-version",
                         "value": "1.18.38"
                     }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "pom",
-                        "name": "version",
-                        "value": "1.18.38"
-                    }
                 ]
             }
-                ,"packages": [
-                    {
-                        "id": "pkg:maven\/org.projectlombok\/lombok@1.18.38"
-,"confidence": "HIGH"                    }
-            ]
+
         },{
             "isVirtual": false,
             "fileName": "lombok-1.18.38.jar: mavenEcjBootstrapAgent.jar",
