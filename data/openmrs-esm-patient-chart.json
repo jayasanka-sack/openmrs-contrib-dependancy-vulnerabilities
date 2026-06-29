@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-esm-patient-chart",
-        "reportDate": "2026-06-29T15:23:54.314215963Z",
+        "reportDate": "2026-06-29T15:59:19.612986577Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -1749,14 +1749,14 @@
                 "source": "NPM",
                 "name": "GHSA-h67p-54hq-rp68",
 "unscored": "true", "severity" : "moderate",
-                "description": "URL:https:\/\/github.com\/advisories\/GHSA-h67p-54hq-rp68ID: 1120792",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-h67p-54hq-rp68ID: 1121860",
                 "notes": "",
                 "references": [
                 ],
                 "vulnerableSoftware": [
  {
                         "software": { 
-                            "id":"cpe:2.3:a:*:js-yaml:\\<\\=4.1.1:*:*:*:*:*:*:*"
+                            "id":"cpe:2.3:a:*:js-yaml:\\>\\=4.0.0\\<\\=4.1.1:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }, {
