@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-esm-patient-chart",
-        "reportDate": "2026-06-30T02:08:03.560418701Z",
+        "reportDate": "2026-06-30T02:34:35.216584608Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -2001,9 +2001,9 @@
             "isVirtual": false,
             "fileName": "package.json",
             "filePath": "\/github\/workspace\/package.json"
-,"md5": "cd0c2412e76cc9256c0473da269935ec",
-            "sha1": "65a58c717cc591cbef2fb9dac09b987cf657bbb3",
-            "sha256": "d39babb3156b3770414d993d96c615dd6886797be2dc4e58b7c183b5f3a74254"            ,"evidenceCollected": {
+,"md5": "5a16312642990dd0fe7b86cb2ce28a22",
+            "sha1": "2654d29476c1a4cc27c0709d14b2c8ec54cf1b96",
+            "sha256": "2f2c30940a4dd5bdbe8ff4d4f0361aeac45d7bda685a36c56b07f9aa52e06cef"            ,"evidenceCollected": {
                 "vendorEvidence": [
                 ],
                 "productEvidence": [
@@ -2393,62 +2393,6 @@
             }
 
         },{
-            "isVirtual": true,
-            "fileName": "shell-quote:1.8.1",
-            "filePath": "\/github\/workspace\/yarn.lock?shell-quote"
-            ,"projectReferences": [
-                "yarn.lock: transitive"
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "package.json",
-                            "name": "name",
-                            "value": "shell-quote"
-                        }
-                ],
-                "productEvidence": [
-{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "package.json",
-                            "name": "name",
-                            "value": "shell-quote"
-                    }
-                ],
-                "versionEvidence": [
-                    {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "package.json",
-                        "name": "version",
-                        "value": "1.8.1"
-                    }
-                ]
-            }
-                ,"packages": [
-                    {
-                        "id": "pkg:npm\/shell-quote@1.8.1"
-,"confidence": "HIGHEST"                    }
-            ]
-            ,"vulnerabilities": [
- {
-                "source": "NPM",
-                "name": "GHSA-w7jw-789q-3m8p",
-"unscored": "true", "severity" : "critical",
-                "description": "URL:https:\/\/github.com\/advisories\/GHSA-w7jw-789q-3m8pID: 1120422",
-                "notes": "",
-                "references": [
-                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:*:shell-quote:\\>\\=1.1.0\\<\\=1.8.3:*:*:*:*:*:*:*"
-                        }
-                    }                ]
-                }            ]        },{
             "isVirtual": true,
             "fileName": "tar:6.2.1",
             "filePath": "\/github\/workspace\/yarn.lock?tar"
