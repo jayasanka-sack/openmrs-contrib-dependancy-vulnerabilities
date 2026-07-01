@@ -21,11 +21,101 @@
             }
         ]
 
+            ,"analysisExceptions":[
+{            
+            
+            
+            "exception":{"message":"org.owasp.dependencycheck.analyzer.exception.AnalysisException: Could not connect to Central search. Analysis failed; disabling Central analyzer - this could lead to both false positives and false negatives."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:332)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"java.io.IOException: Finally failed connecting to Central search. Giving up after 3 tries."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:380)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"java.net.SocketTimeoutException: Read timed out"
+                ,"stackTrace":[
+"java.base\/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:277)"
+,"java.base\/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:302)"
+,"java.base\/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:354)"
+,"java.base\/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:798)"
+,"java.base\/java.net.Socket$SocketInputStream.implRead(Socket.java:985)"
+,"java.base\/java.net.Socket$SocketInputStream.read(Socket.java:975)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.bytesInCompletePacket(SSLSocketInputRecord.java:70)"
+,"java.base\/sun.security.ssl.SSLSocketImpl.readApplicationRecord(SSLSocketImpl.java:1461)"
+,"java.base\/sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:1068)"
+,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.fillBuffer(SessionInputBufferImpl.java:149)"
+,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.readLine(SessionInputBufferImpl.java:280)"
+,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:250)"
+,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:56)"
+,"org.apache.hc.core5.http.impl.io.DefaultBHttpClientConnection.receiveResponseHeader(DefaultBHttpClientConnection.java:331)"
+,"org.apache.hc.core5.http.impl.io.HttpRequestExecutor.execute(HttpRequestExecutor.java:197)"
+,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.lambda$execute$0(InternalExecRuntime.java:236)"
+,"org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager$InternalConnectionEndpoint.execute(PoolingHttpClientConnectionManager.java:851)"
+,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.execute(InternalExecRuntime.java:233)"
+,"org.apache.hc.client5.http.impl.classic.MainClientExec.execute(MainClientExec.java:120)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:192)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:138)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:185)"
+,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:245)"
+,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:188)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:732)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:701)"
+,"org.owasp.dependencycheck.data.central.CentralSearch.searchSha1(CentralSearch.java:163)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:357)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+            }
+
+            }
+
+            }
+}
+            ]
 
     },
     "projectInfo": {
         "name": "openmrs-module-metadataexport",
-        "reportDate": "2026-07-01T04:40:22.929115231Z",
+        "reportDate": "2026-07-01T11:46:31.158057109Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -41,23 +131,9 @@
             "filePath": "\/github\/workspace\/omod\/target\/metadataexport-1.0.0-SNAPSHOT\/lib\/lombok-1.18.38.jar"
 ,"md5": "789cacd8d3969e9d23e6e6baec747f70",
             "sha1": "57f8f5e02e92a30fd21b80cbd426a4172b5f8e29",
-            "sha256": "1e1e427c36ff63c44fd30ef292d9e773ea3154460ab6265d3fed7e6f5bc50fb9","description": "Spice up your java: Automatic Resource Management, automatic generation of getters, setters, equals, hashCode and toString, and more!","license": "The MIT License: https:\/\/projectlombok.org\/LICENSE"            ,"evidenceCollected": {
+            "sha256": "1e1e427c36ff63c44fd30ef292d9e773ea3154460ab6265d3fed7e6f5bc50fb9"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "lombok"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "groupid",
-                            "value": "org.projectlombok"
-                        }
-,{
                             "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
@@ -91,88 +167,11 @@
                             "source": "Manifest",
                             "name": "can-redefine-classes",
                             "value": "true"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "lombok"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "reinier@projectlombok.org"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "roel@projectlombok.org"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "rspilker"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "rzwitserloot"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Reinier Zwitserloot"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Roel Spilker"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.projectlombok"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "Project Lombok"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "https:\/\/projectlombok.org"
                         }
                 ],
                 "productEvidence": [
 {
                             "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "lombok"
-                    }
-,{
-                            "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
                             "name": "name",
@@ -199,84 +198,14 @@
                             "name": "can-redefine-classes",
                             "value": "true"
                     }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "lombok"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "reinier@projectlombok.org"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "roel@projectlombok.org"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "rspilker"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "rzwitserloot"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Reinier Zwitserloot"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Roel Spilker"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.projectlombok"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "Project Lombok"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "https:\/\/projectlombok.org"
-                    }
                 ],
                 "versionEvidence": [
                     {
                         "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "central",
-                        "name": "version",
-                        "value": "1.18.38"
+                        "confidence": "MEDIUM",
+                        "source": "file",
+                        "name": "name",
+                        "value": "lombok"
                     }
 ,                    {
                         "type": "version",
@@ -292,20 +221,9 @@
                         "name": "lombok-version",
                         "value": "1.18.38"
                     }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "pom",
-                        "name": "version",
-                        "value": "1.18.38"
-                    }
                 ]
             }
-                ,"packages": [
-                    {
-                        "id": "pkg:maven\/org.projectlombok\/lombok@1.18.38"
-,"confidence": "HIGH"                    }
-            ]
+
         },{
             "isVirtual": false,
             "fileName": "lombok-1.18.38.jar: mavenEcjBootstrapAgent.jar",
@@ -374,9 +292,9 @@
             "isVirtual": false,
             "fileName": "metadataexport-1.0.0-SNAPSHOT-sources.jar",
             "filePath": "\/github\/workspace\/omod\/target\/metadataexport-1.0.0-SNAPSHOT-sources.jar"
-,"md5": "1e0c0e97f5c799e04343aafb0008d64a",
-            "sha1": "95eae79145e7d1d1c3a5553f3675b2831931de30",
-            "sha256": "5cbcf81b678542729c395cdad68c47bfaa0d175923b197aacc9938fde7730f66"            ,"evidenceCollected": {
+,"md5": "1c4bc5b88596b2e15eaaaefba5130ec0",
+            "sha1": "a6ba7b3f10b3a4e3b51a8706915502a305624041",
+            "sha256": "10143718271de8f4be17e56ca3b911a5aed52963a95759113f1fd3d96fecdd21"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1017,9 +935,9 @@
             "isVirtual": false,
             "fileName": "metadataexport-1.0.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/omod\/target\/metadataexport-1.0.0-SNAPSHOT-tests.jar"
-,"md5": "af8874c603392a35129cc03ff3b84901",
-            "sha1": "60184ca5a0183a67f9b53a8e8252ba17a8f3ecda",
-            "sha256": "a1400d8b971c71bdc2584ecdcf467a32434161901a50e81ec45ee7cccaffb2e5"            ,"evidenceCollected": {
+,"md5": "c30b8148d452dbfbb8644146119304a2",
+            "sha1": "1c6661afad9d1804314245b3310d8646bafb5d66",
+            "sha256": "fe1fbe0685d61e86c0a4f0c505a31b01938fd51073719f8535f2c5d405e78139"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1081,9 +999,9 @@
             "isVirtual": false,
             "fileName": "metadataexport-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/metadataexport-1.0.0-SNAPSHOT.jar"
-,"md5": "d1856ab59d880125695c81f72cd0fa0f",
-            "sha1": "8406f1832474cccbc373182f5c88ff0984dae3a7",
-            "sha256": "e35a18a584ae2926c04d93db9b6530bfa00db6d6a93ee55cfba946fb60cede40"            ,"evidenceCollected": {
+,"md5": "4b06744cd53656cae4b61d781f5347c1",
+            "sha1": "7df28cbae4f7bb484e0858882967641d65511afd",
+            "sha256": "e2dd56e082c77cc4ca5d03ca82de09386ace4e75dd6ef67a12f873d84381a682"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1145,9 +1063,9 @@
             "isVirtual": false,
             "fileName": "metadataexport-api-1.0.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/api\/target\/metadataexport-api-1.0.0-SNAPSHOT-javadoc.jar"
-,"md5": "e5f7273856f78c07c29f7f0153cb263e",
-            "sha1": "95022014f2d86390f3419f5e94231fc59d038b6e",
-            "sha256": "37b086b06d9116f8a1d6793fca44f5719387e3de8d95ee4ce4dac5f7484f8e35"            ,"evidenceCollected": {
+,"md5": "1be02c2730444ff4bccdcf10e1d47d11",
+            "sha1": "64a45573d8397d1cef9c65e85f56d247e06e2262",
+            "sha256": "0401751248a052b703ebafc45569ecffe02d89bec6ea9000cc87b76a4795d62b"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1213,9 +1131,9 @@
             "isVirtual": false,
             "fileName": "metadataexport-api-1.0.0-SNAPSHOT-sources.jar",
             "filePath": "\/github\/workspace\/api\/target\/metadataexport-api-1.0.0-SNAPSHOT-sources.jar"
-,"md5": "0d5ca02c8b43ba55a346ee8a2cb26231",
-            "sha1": "22966860f26f9d0302ec233a27dc54a681601491",
-            "sha256": "3223dbb6ab39cb1e766716d7247b5577caffbcd99b2de891196e10e0b641b21d"            ,"evidenceCollected": {
+,"md5": "2fdef013ddfcc7bce26caca99c111696",
+            "sha1": "63bf593575825a59d8f56d2cf1620c66d5d31e2f",
+            "sha256": "cc9617825c1c3868767c0fcd5ba820d3efc7966340f50aeaf7140407d34ba21c"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1256,16 +1174,16 @@
             "isVirtual": false,
             "fileName": "metadataexport-api-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/metadataexport-api-1.0.0-SNAPSHOT.jar"
-,"md5": "36d18a53fe445d77fd51658110bb19f7",
-            "sha1": "061747020a07219e1edd0aaa2f969c4ee5396f6c",
-            "sha256": "b5870325fbb322d48fb883053132a3ae06b773d7478fbeaff4055f15da334feb","description": "API project for Metadata Export"            ,"relatedDependencies": [
+,"md5": "cab89dc3375f2caa769e49c0a7b3a16e",
+            "sha1": "c3672c9ce739a5f4523b2a2dd7ff72e235d5f1cf",
+            "sha256": "095309230268cfe305a1a3e1f9dc01eabe53964ea40516afd86d99430a93e04d","description": "API project for Metadata Export"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "metadataexport-api-1.0.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/metadataexport-api-1.0.0-SNAPSHOT-tests.jar"
-,"sha256": "ad5313f1d83f689c4c794053bec4c13e5f1f21a5e4564ede999ba5e3a27c5397",
-                    "sha1": "2835090ec3938ea2f2c76055848b2e12bd32fae7",
-                    "md5": "34e3f564fb3c7842b707912a271fdd75",
+,"sha256": "0572ea9c8b93d77b7c881670d43dd98fd83b988a0c7ac34ed9cc655d1a0083c5",
+                    "sha1": "4889ef4334b91077758a9e35118ddffcb15a1f56",
+                    "md5": "798dd18ac611b9132d8cf68b507ea220",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/metadataexport-api@1.0.0-SNAPSHOT"
@@ -1276,9 +1194,9 @@
                     "isVirtual": false,
                     "fileName": "metadataexport-api-1.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/metadataexport-1.0.0-SNAPSHOT\/lib\/metadataexport-api-1.0.0-SNAPSHOT.jar"
-,"sha256": "b5870325fbb322d48fb883053132a3ae06b773d7478fbeaff4055f15da334feb",
-                    "sha1": "061747020a07219e1edd0aaa2f969c4ee5396f6c",
-                    "md5": "36d18a53fe445d77fd51658110bb19f7"
+,"sha256": "095309230268cfe305a1a3e1f9dc01eabe53964ea40516afd86d99430a93e04d",
+                    "sha1": "c3672c9ce739a5f4523b2a2dd7ff72e235d5f1cf",
+                    "md5": "cab89dc3375f2caa769e49c0a7b3a16e"
                 }
             ]
             ,"evidenceCollected": {
