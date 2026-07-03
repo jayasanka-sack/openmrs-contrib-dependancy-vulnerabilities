@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-07-02T13:15:34Z"
+                "timestamp": "2026-07-03T13:18:55Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-07-02T12:17:46Z"
+                "timestamp": "2026-07-03T11:16:27Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-07-02T13:15:34Z"
+                "timestamp": "2026-07-03T13:18:55Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-07-02T12:17:46Z"
+                "timestamp": "2026-07-03T11:16:27Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-esm-patient-chart",
-        "reportDate": "2026-07-03T12:49:24.443211654Z",
+        "reportDate": "2026-07-03T14:23:23.292936941Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -341,62 +341,6 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:*:\\@babel\\\/core:\\<\\=7.29.0:*:*:*:*:*:*:*"
-                        }
-                    }                ]
-                }            ]        },{
-            "isVirtual": true,
-            "fileName": "@remix-run\/router:1.9.0",
-            "filePath": "\/github\/workspace\/yarn.lock?@remix-run\/router"
-            ,"projectReferences": [
-                "yarn.lock: transitive"
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "package.json",
-                            "name": "name",
-                            "value": "@remix-run\/router"
-                        }
-                ],
-                "productEvidence": [
-{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "package.json",
-                            "name": "name",
-                            "value": "@remix-run\/router"
-                    }
-                ],
-                "versionEvidence": [
-                    {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "package.json",
-                        "name": "version",
-                        "value": "1.9.0"
-                    }
-                ]
-            }
-                ,"packages": [
-                    {
-                        "id": "pkg:npm\/%40remix-run%2Frouter@1.9.0"
-,"confidence": "HIGHEST"                    }
-            ]
-            ,"vulnerabilities": [
- {
-                "source": "NPM",
-                "name": "GHSA-2w69-qvjg-hvjx",
-"unscored": "true", "severity" : "high",
-                "description": "URL:https:\/\/github.com\/advisories\/GHSA-2w69-qvjg-hvjxID: 1112052",
-                "notes": "",
-                "references": [
-                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:*:\\@remix-run\\\/router:\\<\\=1.23.1:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }            ]        },{
@@ -2673,76 +2617,6 @@
             }
 
         },{
-            "isVirtual": true,
-            "fileName": "react-router:6.16.0",
-            "filePath": "\/github\/workspace\/yarn.lock?react-router"
-            ,"projectReferences": [
-                "yarn.lock: transitive"
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "package.json",
-                            "name": "name",
-                            "value": "react-router"
-                        }
-                ],
-                "productEvidence": [
-{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "package.json",
-                            "name": "name",
-                            "value": "react-router"
-                    }
-                ],
-                "versionEvidence": [
-                    {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "package.json",
-                        "name": "version",
-                        "value": "6.16.0"
-                    }
-                ]
-            }
-                ,"packages": [
-                    {
-                        "id": "pkg:npm\/react-router@6.16.0"
-,"confidence": "HIGHEST"                    }
-            ]
-            ,"vulnerabilities": [
- {
-                "source": "NPM",
-                "name": "GHSA-2j2x-hqr9-3h42",
-"unscored": "true", "severity" : "moderate",
-                "description": "URL:https:\/\/github.com\/advisories\/GHSA-2j2x-hqr9-3h42ID: 1120064",
-                "notes": "",
-                "references": [
-                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:*:react-router:\\>\\=6.7.0\\<6.30.4:*:*:*:*:*:*:*"
-                        }
-                    }                ]
-                }, {
-                "source": "NPM",
-                "name": "GHSA-9jcx-v3wj-wh4m",
-"unscored": "true", "severity" : "moderate",
-                "description": "URL:https:\/\/github.com\/advisories\/GHSA-9jcx-v3wj-wh4mID: 1112057",
-                "notes": "",
-                "references": [
-                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:*:react-router:\\>\\=6.0.0\\<6.30.2:*:*:*:*:*:*:*"
-                        }
-                    }                ]
-                }            ]        },{
             "isVirtual": true,
             "fileName": "serialize-javascript:6.0.2",
             "filePath": "\/github\/workspace\/yarn.lock?serialize-javascript"
