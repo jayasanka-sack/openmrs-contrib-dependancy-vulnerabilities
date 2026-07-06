@@ -5,27 +5,117 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-06-17T14:35:23Z"
+                "timestamp": "2026-07-06T14:41:38Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-06-16T20:58:59Z"
+                "timestamp": "2026-07-06T14:28:47Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-06-17T14:35:23Z"
+                "timestamp": "2026-07-06T14:41:38Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-06-16T20:58:59Z"
+                "timestamp": "2026-07-06T14:28:47Z"
             }
         ]
 
+            ,"analysisExceptions":[
+{            
+            
+            
+            "exception":{"message":"org.owasp.dependencycheck.analyzer.exception.AnalysisException: Could not connect to Central search. Analysis failed; disabling Central analyzer - this could lead to both false positives and false negatives."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:332)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"java.io.IOException: Finally failed connecting to Central search. Giving up after 3 tries."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:380)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"java.net.SocketTimeoutException: Read timed out"
+                ,"stackTrace":[
+"java.base\/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:277)"
+,"java.base\/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:302)"
+,"java.base\/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:354)"
+,"java.base\/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:798)"
+,"java.base\/java.net.Socket$SocketInputStream.implRead(Socket.java:985)"
+,"java.base\/java.net.Socket$SocketInputStream.read(Socket.java:975)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.bytesInCompletePacket(SSLSocketInputRecord.java:70)"
+,"java.base\/sun.security.ssl.SSLSocketImpl.readApplicationRecord(SSLSocketImpl.java:1461)"
+,"java.base\/sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:1068)"
+,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.fillBuffer(SessionInputBufferImpl.java:149)"
+,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.readLine(SessionInputBufferImpl.java:280)"
+,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:250)"
+,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:56)"
+,"org.apache.hc.core5.http.impl.io.DefaultBHttpClientConnection.receiveResponseHeader(DefaultBHttpClientConnection.java:331)"
+,"org.apache.hc.core5.http.impl.io.HttpRequestExecutor.execute(HttpRequestExecutor.java:197)"
+,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.lambda$execute$0(InternalExecRuntime.java:236)"
+,"org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager$InternalConnectionEndpoint.execute(PoolingHttpClientConnectionManager.java:851)"
+,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.execute(InternalExecRuntime.java:233)"
+,"org.apache.hc.client5.http.impl.classic.MainClientExec.execute(MainClientExec.java:120)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:192)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:138)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:185)"
+,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:245)"
+,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:188)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:732)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:701)"
+,"org.owasp.dependencycheck.data.central.CentralSearch.searchSha1(CentralSearch.java:163)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:357)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+            }
+
+            }
+
+            }
+}
+            ]
 
     },
     "projectInfo": {
         "name": "openmrs-module-htmlformentry",
-        "reportDate": "2026-06-17T19:34:12.023879932Z",
+        "reportDate": "2026-07-06T21:55:17.879623067Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -513,23 +603,9 @@
             "filePath": "\/github\/workspace\/omod\/target\/htmlformentry-7.3.0-SNAPSHOT\/lib\/hamcrest-core-2.2.jar"
 ,"md5": "be43e37f4c7b4f6fadba382933006b15",
             "sha1": "3f2bd07716a31c395e2837254f37f21f0f0ab24b",
-            "sha256": "094f5d92b4b7d9c8a2bf53cc69d356243ae89c3499457bcb4b92f7ed3bf95879","description": "Core Hamcrest API - deprecated, please use \"hamcrest\" instead","license": "BSD License 3: http:\/\/opensource.org\/licenses\/BSD-3-Clause"            ,"evidenceCollected": {
+            "sha256": "094f5d92b4b7d9c8a2bf53cc69d356243ae89c3499457bcb4b92f7ed3bf95879"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "hamcrest-core"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "groupid",
-                            "value": "org.hamcrest"
-                        }
-,{
                             "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
@@ -592,86 +668,9 @@
                             "name": "Implementation-Vendor",
                             "value": "hamcrest.org"
                         }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "hamcrest-core"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "joewalnes"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "npryce"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "sf105"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Joe Walnes"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Nat Pryce"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Steve Freeman"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.hamcrest"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "Hamcrest Core"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "http:\/\/hamcrest.org\/JavaHamcrest\/"
-                        }
                 ],
                 "productEvidence": [
 {
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "hamcrest-core"
-                    }
-,{
                             "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
@@ -734,86 +733,9 @@
                             "name": "Implementation-Title",
                             "value": "hamcrest-core"
                     }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "hamcrest-core"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "joewalnes"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "npryce"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "sf105"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Joe Walnes"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Nat Pryce"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Steve Freeman"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.hamcrest"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "Hamcrest Core"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "http:\/\/hamcrest.org\/JavaHamcrest\/"
-                    }
                 ],
                 "versionEvidence": [
                     {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "central",
-                        "name": "version",
-                        "value": "2.2"
-                    }
-,                    {
                         "type": "version",
                         "confidence": "HIGH",
                         "source": "file",
@@ -827,43 +749,18 @@
                         "name": "Implementation-Version",
                         "value": "2.2"
                     }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "pom",
-                        "name": "version",
-                        "value": "2.2"
-                    }
                 ]
             }
-                ,"packages": [
-                    {
-                        "id": "pkg:maven\/org.hamcrest\/hamcrest-core@2.2"
-,"confidence": "HIGH"                    }
-            ]
+
         },{
             "isVirtual": false,
             "fileName": "hamcrest-library-2.2.jar",
             "filePath": "\/github\/workspace\/omod\/target\/htmlformentry-7.3.0-SNAPSHOT\/lib\/hamcrest-library-2.2.jar"
 ,"md5": "e55927fb7e4a3c7a4ecd325677ea8cb3",
             "sha1": "cf530c8a0bc993487c64e940ae639bb4a6104dc6",
-            "sha256": "3851523a201a0d4825c25a61a6edc50712825a39bd3d03391b98c48ca3cb396c","description": "A library of Hamcrest matchers - deprecated, please use \"hamcrest\" instead","license": "BSD License 3: http:\/\/opensource.org\/licenses\/BSD-3-Clause"            ,"evidenceCollected": {
+            "sha256": "3851523a201a0d4825c25a61a6edc50712825a39bd3d03391b98c48ca3cb396c"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "hamcrest-library"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "groupid",
-                            "value": "org.hamcrest"
-                        }
-,{
                             "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
@@ -926,86 +823,9 @@
                             "name": "Implementation-Vendor",
                             "value": "hamcrest.org"
                         }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "hamcrest-library"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "joewalnes"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "npryce"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "sf105"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Joe Walnes"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Nat Pryce"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Steve Freeman"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.hamcrest"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "Hamcrest Library"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "http:\/\/hamcrest.org\/JavaHamcrest\/"
-                        }
                 ],
                 "productEvidence": [
 {
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "hamcrest-library"
-                    }
-,{
                             "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
@@ -1068,86 +888,9 @@
                             "name": "Implementation-Title",
                             "value": "hamcrest-library"
                     }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "hamcrest-library"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "joewalnes"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "npryce"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "sf105"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Joe Walnes"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Nat Pryce"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Steve Freeman"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.hamcrest"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "Hamcrest Library"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "http:\/\/hamcrest.org\/JavaHamcrest\/"
-                    }
                 ],
                 "versionEvidence": [
                     {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "central",
-                        "name": "version",
-                        "value": "2.2"
-                    }
-,                    {
                         "type": "version",
                         "confidence": "HIGH",
                         "source": "file",
@@ -1161,20 +904,9 @@
                         "name": "Implementation-Version",
                         "value": "2.2"
                     }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "pom",
-                        "name": "version",
-                        "value": "2.2"
-                    }
                 ]
             }
-                ,"packages": [
-                    {
-                        "id": "pkg:maven\/org.hamcrest\/hamcrest-library@2.2"
-,"confidence": "HIGH"                    }
-            ]
+
         },{
             "isVirtual": false,
             "fileName": "handlebars.min.js",
@@ -1994,16 +1726,16 @@
             "isVirtual": false,
             "fileName": "htmlformentry-7.3.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/htmlformentry-7.3.0-SNAPSHOT.jar"
-,"md5": "51032b8a8c064246b99deb58ee2928d4",
-            "sha1": "848565754b00052846c70b5c9cad465070831b55",
-            "sha256": "c5b93cf38ee7751ae47397f29e7f5bde120d5049eb80fceb8233022c055331f4"            ,"relatedDependencies": [
+,"md5": "4ad13a52c9b406be990f8d549874e858",
+            "sha1": "a1d8656270db67eeef4f4fab487e0745510700c1",
+            "sha256": "27dcf6d5e93b48d00f05436b5425bd6f9beb9c34345c42707c23ece60d801b31"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "htmlformentry-7.3.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/htmlformentry-7.3.0-SNAPSHOT-tests.jar"
-,"sha256": "fb328386c88785d676843f8c9847545e4ed343567dbfb89eec7c7af470b137ea",
-                    "sha1": "d9533658deeca16270bff0ea4eb912acaf2e0ac1",
-                    "md5": "17c72aef9b235997b97a2c127e9e50ce"
+,"sha256": "b02e7c578bf8474d010f28cec6af945709b9c09e2b1eb2dbb8dc26232ecdc797",
+                    "sha1": "2351998da87a8eda0d44b07b6720d85df05c22d4",
+                    "md5": "f7b65bce4935cfaff3ed91de4df1047a"
                 }
             ]
             ,"evidenceCollected": {
@@ -2121,16 +1853,16 @@
             "isVirtual": false,
             "fileName": "htmlformentry-api-7.3.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/htmlformentry-api-7.3.0-SNAPSHOT.jar"
-,"md5": "1c38e97b32b304b2f79733eedceb36d7",
-            "sha1": "6c0487069fb76161e7babb0b48af531363a3ac7b",
-            "sha256": "0d1a256e08a5459449a57c7c33f4c68c73a45e2e235e2b0b1e725a38f59c5e33","description": "API project for HTML Form Entry"            ,"relatedDependencies": [
+,"md5": "180237c8cdc64fb4cdc788f3a70ea0bc",
+            "sha1": "e7f05e1abf618d29f94c0bc5b3c0c695277e01ad",
+            "sha256": "95862e2fd89ce4e835be92a53908cb271f45f5d0eea868e39610f3bf74e86956","description": "API project for HTML Form Entry"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "htmlformentry-api-7.3.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/htmlformentry-api-7.3.0-SNAPSHOT-tests.jar"
-,"sha256": "911f4105e533c5e9d98c6757fc46000ef85db02aa821336d3ef29ed3006c7848",
-                    "sha1": "9419e3fc5292dd6eb9ac3702db94cf9c9b87a3d0",
-                    "md5": "f6d8d52da4c2c4601fad0d70e0cb257f",
+,"sha256": "360f561496697d7a89959ff9a3caa9455d21b9c19a932ce56cf6616278770b2c",
+                    "sha1": "6575f0006c7f23025512cf60296e3e5598f4a6d3",
+                    "md5": "6628060d111d78d05acabe7ee19c72f9",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/htmlformentry-api@7.3.0-SNAPSHOT"
@@ -2141,9 +1873,9 @@
                     "isVirtual": false,
                     "fileName": "htmlformentry-api-7.3.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/htmlformentry-7.3.0-SNAPSHOT\/lib\/htmlformentry-api-7.3.0-SNAPSHOT.jar"
-,"sha256": "0d1a256e08a5459449a57c7c33f4c68c73a45e2e235e2b0b1e725a38f59c5e33",
-                    "sha1": "6c0487069fb76161e7babb0b48af531363a3ac7b",
-                    "md5": "1c38e97b32b304b2f79733eedceb36d7"
+,"sha256": "95862e2fd89ce4e835be92a53908cb271f45f5d0eea868e39610f3bf74e86956",
+                    "sha1": "e7f05e1abf618d29f94c0bc5b3c0c695277e01ad",
+                    "md5": "180237c8cdc64fb4cdc788f3a70ea0bc"
                 }
             ]
             ,"evidenceCollected": {
@@ -2339,16 +2071,16 @@
             "isVirtual": false,
             "fileName": "htmlformentry-api-tests-7.3.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api-tests\/target\/htmlformentry-api-tests-7.3.0-SNAPSHOT.jar"
-,"md5": "b1a8c625c706e4eceed4b58ab744b5cc",
-            "sha1": "615c2edf993bf61637165bcd7fa4d63446aeb3de",
-            "sha256": "95174f5869f49e5fad171253e12aeeb3f74b9dff99e5820fd76de860b8643d8c","description": "API tests for HTML Form Entry"            ,"relatedDependencies": [
+,"md5": "93833c1d8420ba4fa44756f2ad4d1087",
+            "sha1": "31808dae3cb8dc0cb7c3143181bffdb20119a6c4",
+            "sha256": "68ce79336cd53c2681a395276413b904d27db01c3b5a46598eb1697af3d0d7d0","description": "API tests for HTML Form Entry"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "htmlformentry-api-tests-7.3.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api-tests\/target\/htmlformentry-api-tests-7.3.0-SNAPSHOT-tests.jar"
-,"sha256": "c45fea4990ebf90e372db8930c3445628a09f290bb071186c549ec12b39946ed",
-                    "sha1": "f4ad4dca3148afc4e5e82f522b29e0bdeae4c525",
-                    "md5": "318091ecd630c67e9434b99e0cd6298b",
+,"sha256": "4cd55c8be073eeb6531914252c2127cb6a1b66b82579a9fdf97d38dd141a3cb7",
+                    "sha1": "b9183a1d061bb67abc8f5c937f682fd64607219c",
+                    "md5": "5eed97157e7d0edb64c2e1b1896b956f",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/htmlformentry-api-tests@7.3.0-SNAPSHOT"
