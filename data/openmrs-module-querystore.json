@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-07-02T13:15:34Z"
+                "timestamp": "2026-07-09T14:03:44Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-07-02T12:17:46Z"
+                "timestamp": "2026-07-09T13:48:02Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-07-02T13:15:34Z"
+                "timestamp": "2026-07-09T14:03:44Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-07-02T12:17:46Z"
+                "timestamp": "2026-07-09T13:48:02Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-querystore",
-        "reportDate": "2026-07-03T12:42:17.293670319Z",
+        "reportDate": "2026-07-10T09:31:03.237798815Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -2214,6 +2214,76 @@
                     }                ]
                 }, {
                 "source": "NVD",
+                "name": "CVE-2026-49090",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-400"                    ],
+                "description": "Uncontrolled Resource Consumption (CWE-400) in Elasticsearch can lead to a denial of service via Excessive Allocation (CAPEC-130). An authenticated user can submit a specially crafted bulk request that causes sustained high CPU consumption, which can render the affected node unable to process requests.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-7-17-24-8-15-0-security-update-esa-2026-52","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"7.0.0","versionEndExcluding":"7.17.24"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.15.0"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-56148",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-674"                    ],
+                "description": "Uncontrolled Recursion (CWE-674) in Elasticsearch can lead to a denial of service via Excessive Allocation (CAPEC-130). An authenticated user can submit a specially crafted query that causes excessive resource consumption while the request is processed, which may render the affected node unavailable.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-17-9-3-6-9-4-3-security-update-esa-2026-42","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.17"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.3.6"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.4.0","versionEndExcluding":"9.4.3"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
                 "name": "CVE-2025-37727",
                     "cvssv3": {
                         "baseScore": 5.7
@@ -2330,6 +2400,43 @@
                         "software": { 
                             "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
 ,"versionStartIncluding":"9.2.0","versionEndExcluding":"9.2.2"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-56149",
+                    "cvssv3": {
+                        "baseScore": 4.9
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "HIGH"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "1.2","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-770"                    ],
+                "description": "Allocation of Resources Without Limits or Throttling (CWE-770) in Elasticsearch can lead to a denial of service via Excessive Allocation (CAPEC-130). A user with elevated privileges can submit a specially crafted machine learning request that causes excessive memory consumption, which may render the affected node unavailable.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-17-9-3-6-9-4-3-security-update-esa-2026-43","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.17"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.3.6"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.4.0","versionEndExcluding":"9.4.3"                        }
                     }                ]
                 }            ]        },{
             "isVirtual": false,
@@ -2862,6 +2969,76 @@
                     }                ]
                 }, {
                 "source": "NVD",
+                "name": "CVE-2026-49090",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-400"                    ],
+                "description": "Uncontrolled Resource Consumption (CWE-400) in Elasticsearch can lead to a denial of service via Excessive Allocation (CAPEC-130). An authenticated user can submit a specially crafted bulk request that causes sustained high CPU consumption, which can render the affected node unable to process requests.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-7-17-24-8-15-0-security-update-esa-2026-52","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"7.0.0","versionEndExcluding":"7.17.24"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.15.0"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-56148",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-674"                    ],
+                "description": "Uncontrolled Recursion (CWE-674) in Elasticsearch can lead to a denial of service via Excessive Allocation (CAPEC-130). An authenticated user can submit a specially crafted query that causes excessive resource consumption while the request is processed, which may render the affected node unavailable.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-17-9-3-6-9-4-3-security-update-esa-2026-42","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.17"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.3.6"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.4.0","versionEndExcluding":"9.4.3"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
                 "name": "CVE-2025-37727",
                     "cvssv3": {
                         "baseScore": 5.7
@@ -2978,6 +3155,43 @@
                         "software": { 
                             "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
 ,"versionStartIncluding":"9.2.0","versionEndExcluding":"9.2.2"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-56149",
+                    "cvssv3": {
+                        "baseScore": 4.9
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "HIGH"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "1.2","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-770"                    ],
+                "description": "Allocation of Resources Without Limits or Throttling (CWE-770) in Elasticsearch can lead to a denial of service via Excessive Allocation (CAPEC-130). A user with elevated privileges can submit a specially crafted machine learning request that causes excessive memory consumption, which may render the affected node unavailable.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-17-9-3-6-9-4-3-security-update-esa-2026-43","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.17"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.3.6"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.4.0","versionEndExcluding":"9.4.3"                        }
                     }                ]
                 }            ]        },{
             "isVirtual": false,
@@ -3437,7 +3651,22 @@
             "filePath": "\/github\/workspace\/omod\/target\/querystore-1.0.0-SNAPSHOT\/lib\/httpcore-4.4.13.jar"
 ,"md5": "e07a248f61c52776a2366c075dcd4963",
             "sha1": "853b96d3afbb7bf8cc303fe27ee96836a10c1834",
-            "sha256": "e06e89d40943245fcfa39ec537cdbfce3762aecde8f9c597780d2b00c2b43424","description": "\n   Apache HttpComponents Core (blocking I\/O)\n  "            ,"evidenceCollected": {
+            "sha256": "e06e89d40943245fcfa39ec537cdbfce3762aecde8f9c597780d2b00c2b43424","description": "\n   Apache HttpComponents Core (blocking I\/O)\n  "            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "httpcore-nio-4.4.13.jar",
+                    "filePath": "\/github\/workspace\/omod\/target\/querystore-1.0.0-SNAPSHOT\/lib\/httpcore-nio-4.4.13.jar"
+,"sha256": "71fcfbe869002c48563cc5979fc734571c8d0d167ccce42970c932f337981f19",
+                    "sha1": "3f897ace4d7f10f0ea6a58f524a3b105dd483653",
+                    "md5": "acf9cdf59217b169c3f68582ed0be0a8",
+                    "packageIds": [
+                            {
+                                "id": "pkg:maven/org.apache.httpcomponents/httpcore-nio@4.4.13"
+                            }
+                    ]
+                }
+            ]
+            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -3666,230 +3895,93 @@
                     {
                         "id": "pkg:maven\/org.apache.httpcomponents\/httpcore@4.4.13"
 ,"confidence": "HIGH"                    }
+            ]                ,"vulnerabilityIds": [
+                {
+                    "id": "cpe:2.3:a:apache:httpcomponents_core:4.4.13:*:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aapache%3Ahttpcomponents_core%3A4.4.13%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
-        },{
-            "isVirtual": false,
-            "fileName": "httpcore-nio-4.4.13.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/querystore-1.0.0-SNAPSHOT\/lib\/httpcore-nio-4.4.13.jar"
-,"md5": "acf9cdf59217b169c3f68582ed0be0a8",
-            "sha1": "3f897ace4d7f10f0ea6a58f524a3b105dd483653",
-            "sha256": "71fcfbe869002c48563cc5979fc734571c8d0d167ccce42970c932f337981f19","description": "\n   Apache HttpComponents Core (non-blocking I\/O)\n  "            ,"evidenceCollected": {
-                "vendorEvidence": [
-{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "file",
-                            "name": "name",
-                            "value": "httpcore-nio"
+            ,"vulnerabilities": [
+ {
+                "source": "NVD",
+                "name": "CVE-2026-54399",
+                    "severity" : "HIGH",
+                    "cvssv3": {
+                        "baseScore": 7.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "HIGH"
+,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-400",                        "NVD-CWE-noinfo"                    ],
+                "description": "Uncontrolled Resource Consumption vulnerability in the HTTP\/1.1 message parser\u00A0in Apache HttpComponents Core (5.4.2 and earlier, 5.5-beta1 and earlier) allows\u00A0an remote attacker to cause a denial of service through memory exhaustion by sending messages with excessive number of headers \/ excessive header length",
+                "notes": "",
+                "references": [
+ {
+                        "source": "af854a3a-2127-422b-91ae-364da2661108"
+,"url": "http:\/\/www.openwall.com\/lists\/oss-security\/2026\/07\/01\/4","name": "MAILING_LIST,THIRD_PARTY_ADVISORY"                    }, {
+                        "source": "security@apache.org"
+,"url": "https:\/\/lists.apache.org\/thread\/zmxh1pl2zohov5ntdh4lt85gfrlchgpy","name": "MAILING_LIST,VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:apache:httpcomponents_core:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionEndIncluding":"5.4.2"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:apache:httpcomponents_core:5.5:alpha1:*:*:*:*:*:*"
                         }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "jar",
-                            "name": "package name",
-                            "value": "apache"
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:apache:httpcomponents_core:5.5:beta1:*:*:*:*:*:*"
                         }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "jar",
-                            "name": "package name",
-                            "value": "nio"
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-54428",
+                    "severity" : "HIGH",
+                    "cvssv3": {
+                        "baseScore": 7.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "HIGH"
+,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-400",                        "CWE-770"                    ],
+                "description": "Allocation of resources without limits or throttling in the HTTP\/2 HPACK decoder in Apache HttpComponents Core (5.4.2 and earlier, 5.5-beta1 and earlier) allows an remote attacker to cause a denial of service through memory exhaustion by sending oversized compressed header blocks before the HTTP\/2 SETTINGS acknowledgement causes the configured header list size limit to be applied.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "af854a3a-2127-422b-91ae-364da2661108"
+,"url": "http:\/\/www.openwall.com\/lists\/oss-security\/2026\/07\/01\/3","name": "MITIGATION,THIRD_PARTY_ADVISORY"                    }, {
+                        "source": "security@apache.org"
+,"url": "https:\/\/lists.apache.org\/thread\/5zjp8vczvxq19pw2rvhs21q446bhl0sd","name": "MITIGATION,VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:apache:httpcomponents_core:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionEndIncluding":"5.4.2"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:apache:httpcomponents_core:5.5:alpha1:*:*:*:*:*:*"
                         }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "Manifest",
-                            "name": "automatic-module-name",
-                            "value": "org.apache.httpcomponents.httpcore.nio"
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:apache:httpcomponents_core:5.5:beta1:*:*:*:*:*:*"
                         }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "Manifest",
-                            "name": "implementation-url",
-                            "value": "http:\/\/hc.apache.org\/httpcomponents-core-ga"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "Manifest",
-                            "name": "Implementation-Vendor",
-                            "value": "The Apache Software Foundation"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "Manifest",
-                            "name": "Implementation-Vendor-Id",
-                            "value": "org.apache.httpcomponents"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "Manifest",
-                            "name": "specification-vendor",
-                            "value": "The Apache Software Foundation"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "httpcore-nio"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.apache.httpcomponents"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "Apache HttpCore NIO"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "parent-artifactid",
-                            "value": "httpcomponents-core"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "http:\/\/hc.apache.org\/httpcomponents-core-ga"
-                        }
-                ],
-                "productEvidence": [
-{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "file",
-                            "name": "name",
-                            "value": "httpcore-nio"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "jar",
-                            "name": "package name",
-                            "value": "apache"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "jar",
-                            "name": "package name",
-                            "value": "http"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "jar",
-                            "name": "package name",
-                            "value": "nio"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "MEDIUM",
-                            "source": "Manifest",
-                            "name": "automatic-module-name",
-                            "value": "org.apache.httpcomponents.httpcore.nio"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "Manifest",
-                            "name": "Implementation-Title",
-                            "value": "Apache HttpCore NIO"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "Manifest",
-                            "name": "implementation-url",
-                            "value": "http:\/\/hc.apache.org\/httpcomponents-core-ga"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "MEDIUM",
-                            "source": "Manifest",
-                            "name": "specification-title",
-                            "value": "Apache HttpCore NIO"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "httpcore-nio"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.apache.httpcomponents"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "Apache HttpCore NIO"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "parent-artifactid",
-                            "value": "httpcomponents-core"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "http:\/\/hc.apache.org\/httpcomponents-core-ga"
-                    }
-                ],
-                "versionEvidence": [
-                    {
-                        "type": "version",
-                        "confidence": "HIGH",
-                        "source": "file",
-                        "name": "version",
-                        "value": "4.4.13"
-                    }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGH",
-                        "source": "Manifest",
-                        "name": "Implementation-Version",
-                        "value": "4.4.13"
-                    }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "pom",
-                        "name": "version",
-                        "value": "4.4.13"
-                    }
-                ]
-            }
-                ,"packages": [
-                    {
-                        "id": "pkg:maven\/org.apache.httpcomponents\/httpcore-nio@4.4.13"
-,"confidence": "HIGH"                    }
-            ]
-        },{
+                    }                ]
+                }            ]        },{
             "isVirtual": false,
             "fileName": "jakarta.json-api-2.0.1.jar",
             "filePath": "\/github\/workspace\/omod\/target\/querystore-1.0.0-SNAPSHOT\/lib\/jakarta.json-api-2.0.1.jar"
@@ -6010,9 +6102,9 @@
             "isVirtual": false,
             "fileName": "querystore-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/querystore-1.0.0-SNAPSHOT.jar"
-,"md5": "4a331e758bc3d023555ba9a1400f388e",
-            "sha1": "d3c5e0363c6b1c04892aab91cb543ed0c40a6d47",
-            "sha256": "33437116f24676001ef75eff3a1cfe17ad1cedb5277eb5fdc75ccce6b6d5075f"            ,"evidenceCollected": {
+,"md5": "708e8e99dd43befa2f2094fb54a1141b",
+            "sha1": "839a3d2d579ae86aa58122ef21b0f86c937eda3c",
+            "sha256": "f18f9fe73efbc0205fb63590774734b74c890d891ff2135626d52454fce62b4e"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -6116,16 +6208,16 @@
             "isVirtual": false,
             "fileName": "querystore-api-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/querystore-api-1.0.0-SNAPSHOT.jar"
-,"md5": "3258e55fa67af78f9e27ea61aa2f4ec1",
-            "sha1": "12554f17008a901c60fe593d9993a5e634fec07a",
-            "sha256": "71b164d729fb07088517b7597dc329da96e80c0fdef3e3c5168c40a03d61cccb","description": "API code for the OpenMRS Query Store Module."            ,"relatedDependencies": [
+,"md5": "ab276bd36d650ec2ea6585c76c7673be",
+            "sha1": "60497b229888b2576cdf760d2f42fe0701888c18",
+            "sha256": "839a7b0848d7b3371c7aedf57bb8cb83574f00cf8695f8950e22227fce5af4c3","description": "API code for the OpenMRS Query Store Module."            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "querystore-api-1.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/querystore-1.0.0-SNAPSHOT\/lib\/querystore-api-1.0.0-SNAPSHOT.jar"
-,"sha256": "71b164d729fb07088517b7597dc329da96e80c0fdef3e3c5168c40a03d61cccb",
-                    "sha1": "12554f17008a901c60fe593d9993a5e634fec07a",
-                    "md5": "3258e55fa67af78f9e27ea61aa2f4ec1"
+,"sha256": "839a7b0848d7b3371c7aedf57bb8cb83574f00cf8695f8950e22227fce5af4c3",
+                    "sha1": "60497b229888b2576cdf760d2f42fe0701888c18",
+                    "md5": "ab276bd36d650ec2ea6585c76c7673be"
                 }
             ]
             ,"evidenceCollected": {
