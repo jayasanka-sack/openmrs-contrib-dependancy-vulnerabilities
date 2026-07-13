@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-07-07T13:32:43Z"
+                "timestamp": "2026-07-12T12:12:23Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-07-07T13:19:36Z"
+                "timestamp": "2026-07-12T11:16:46Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-07-07T13:32:43Z"
+                "timestamp": "2026-07-12T12:12:23Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-07-07T13:19:36Z"
+                "timestamp": "2026-07-12T11:16:46Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-patientdocuments",
-        "reportDate": "2026-07-07T14:34:30.120918203Z",
+        "reportDate": "2026-07-13T09:45:24.212712949Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -4936,9 +4936,9 @@
             "isVirtual": false,
             "fileName": "patientdocuments-1.2.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/omod\/target\/patientdocuments-1.2.0-SNAPSHOT-tests.jar"
-,"md5": "36ddd10428ab81a54d47fdc9c636fa1a",
-            "sha1": "a11fbf752d55540daf3b405fb7c02deb9b116ab8",
-            "sha256": "5afd85f08c4d800567a63a5b4a978f35c058a41cd6a84fb8e85b6723f7b25aa2"            ,"evidenceCollected": {
+,"md5": "d8e3d8d71965f998c1b899d71144d5c2",
+            "sha1": "72eff25bb9f5bcb5c30393e841746ce5eab35480",
+            "sha256": "997e45685282823e7d37d52b8f3695c2e179d80692955c9070be4588aa54a045"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -5049,9 +5049,9 @@
             "isVirtual": false,
             "fileName": "patientdocuments-1.2.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/patientdocuments-1.2.0-SNAPSHOT.jar"
-,"md5": "572dfac06ff56695eb9815c9da142dd1",
-            "sha1": "905aaeb46e617e1fb2ab168d668b0c9daa5fc29a",
-            "sha256": "4cdd1f75aef3182843c6621cc0f47c5b06f37b83c3af0a3c4e6af9a3ccce7033"            ,"evidenceCollected": {
+,"md5": "2484fff4de8535e7e323116dcf80289e",
+            "sha1": "1a178d608f236a9e9ab36a7ffb424b595d2ae83f",
+            "sha256": "36f7de5bfa0a438c18bbf174978727e427855b39c287a085d6f9d7a9ef31a8e5"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -5162,16 +5162,16 @@
             "isVirtual": false,
             "fileName": "patientdocuments-api-1.2.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/patientdocuments-api-1.2.0-SNAPSHOT.jar"
-,"md5": "bc4d604a45ab635d9080bab79f4f2d9d",
-            "sha1": "4ff290cab1a4e22da929a343a231079993f384b7",
-            "sha256": "8ace672e757d323f4d56aa2268714435694e0283c46a0deb7ec9ea1cf8023ef0","description": "API project for Patient Documents"            ,"relatedDependencies": [
+,"md5": "cb63fb8c5fa6d2d0feabc208c1dfacd2",
+            "sha1": "616539e2f961090a7ba090476f4668d8c76d1dad",
+            "sha256": "6c666f4e8d8d527290c804287b3bfba8f7d63cb9a63ec75b5e6737c9eb3a3438","description": "API project for Patient Documents"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "patientdocuments-api-1.2.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/patientdocuments-api-1.2.0-SNAPSHOT-tests.jar"
-,"sha256": "728322a096a8629818b0455ab2e8093d5c48af9fe731f901385a0c7e2da80670",
-                    "sha1": "13e903c92cfa183bf1514454632992e4c5e99e16",
-                    "md5": "fcd8fb3515b937f78711710986c025fc",
+,"sha256": "a639d6bc5dc43daf5d8cd09d71e0183951aee12a42c85c02643acb2b554484d2",
+                    "sha1": "f2ca2582fd2ecb419d8221f6f934f7d521ae0bfe",
+                    "md5": "63c7361d8629134598e6a9cb4d39471d",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/patientdocuments-api@1.2.0-SNAPSHOT"
@@ -5182,9 +5182,9 @@
                     "isVirtual": false,
                     "fileName": "patientdocuments-api-1.2.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/patientdocuments-1.2.0-SNAPSHOT\/lib\/patientdocuments-api-1.2.0-SNAPSHOT.jar"
-,"sha256": "8ace672e757d323f4d56aa2268714435694e0283c46a0deb7ec9ea1cf8023ef0",
-                    "sha1": "4ff290cab1a4e22da929a343a231079993f384b7",
-                    "md5": "bc4d604a45ab635d9080bab79f4f2d9d"
+,"sha256": "6c666f4e8d8d527290c804287b3bfba8f7d63cb9a63ec75b5e6737c9eb3a3438",
+                    "sha1": "616539e2f961090a7ba090476f4668d8c76d1dad",
+                    "md5": "cb63fb8c5fa6d2d0feabc208c1dfacd2"
                 }
             ]
             ,"evidenceCollected": {
