@@ -1,23 +1,23 @@
 {
     "reportSchema": "1.1",
     "scanInfo": {
-        "engineVersion": "12.2.1",
+        "engineVersion": "12.2.2",
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-04-18T11:56:24Z"
+                "timestamp": "2026-07-15T12:50:48Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-04-18T10:16:12Z"
+                "timestamp": "2026-07-15T12:21:45Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-04-18T11:56:24Z"
+                "timestamp": "2026-07-15T12:50:48Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-04-18T10:16:12Z"
+                "timestamp": "2026-07-15T12:21:45Z"
             }
         ]
 
@@ -25,13 +25,13 @@
     },
     "projectInfo": {
         "name": "openmrs-module-o3forms",
-        "reportDate": "2026-04-18T13:36:42.407402855Z",
+        "reportDate": "2026-07-15T21:43:04.271468795Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
             "NPM": "This report may contain data retrieved from the Github Advisory Database (via NPM Audit API): https://github.com/advisories/",
             "RETIREJS": "This report may contain data retrieved from the RetireJS community: https://retirejs.github.io/retire.js/",
-            "OSSINDEX": "This report may contain data retrieved from the Sonatype OSS Index: https://ossindex.sonatype.org"
+            "OSSINDEX": "This report may contain data retrieved from the Sonatype Guide OSS Index API: https://www.sonatype.com/products/sonatype-guide/oss-index-users"
         }
     },
     "dependencies": [
@@ -140,9 +140,9 @@
             "isVirtual": false,
             "fileName": "o3forms-3.0.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/omod\/target\/o3forms-3.0.0-SNAPSHOT-tests.jar"
-,"md5": "80133b88a0e286518eb2299fa62adbfe",
-            "sha1": "499b46dc3f0f38a3233a5c3ffad7e3d78c705428",
-            "sha256": "8352150a9f7ece86814c35be7ded335e01061472d884f0133be21d465f1bd9ee"            ,"evidenceCollected": {
+,"md5": "8bfe366ddd6903f1b77d4b87cbb2e8b6",
+            "sha1": "c16808599903219e1ee6f6e905c1994eeb04a78b",
+            "sha256": "7832c39925ca10923341bc6eb28dc90c6f6240fee102d7a594e249cf4957f741"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -246,9 +246,9 @@
             "isVirtual": false,
             "fileName": "o3forms-3.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/o3forms-3.0.0-SNAPSHOT.jar"
-,"md5": "81af574654a58c2894cadaf70e50505a",
-            "sha1": "4f806311c9799f1b4d07b9193960c346d2836bbe",
-            "sha256": "2a58c7c88cd75a7a4fa9eb61a7c187e67b9b9c7c7bce2671febaf9ba9208b9eb"            ,"evidenceCollected": {
+,"md5": "5ee33660f0cba61140d8cb44d35ed7e7",
+            "sha1": "a836fff54a908ca972421a6b4d1c926b41f22b16",
+            "sha256": "04c9a8766aed5b54db0155008bd3af46a48968a7fdb6ce4d9d7a80f5d25288e9"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -352,16 +352,16 @@
             "isVirtual": false,
             "fileName": "o3forms-api-3.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/o3forms-api-3.0.0-SNAPSHOT.jar"
-,"md5": "fc65dabcad502e66902846deec47a3f4",
-            "sha1": "7ec5c4d1ad3ad1b18823c8bea49a09584c83e04c",
-            "sha256": "9238728cd89f9745f4b2d25a0eec5fdff46030bcccd50aa0991376b66a6af8f9","description": "Backend for the O3 Forms module"            ,"relatedDependencies": [
+,"md5": "8a172039cff9b6d4267f1c5202ea7bc3",
+            "sha1": "dccbcc5de739f0aae7bb9d91ff10aea292fa05f5",
+            "sha256": "739a1a020efd271d4c9c3cf8e21b9ec3537d1fb83b5f1cb571471a896e8f5f05","description": "Backend for the O3 Forms module"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "o3forms-api-3.0.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/o3forms-api-3.0.0-SNAPSHOT-tests.jar"
-,"sha256": "00a46cddba6904530673397b14925df625206e714478670b4bb3c4b5a3baad0b",
-                    "sha1": "878393d707599e0123b1e955136140a94b483a7a",
-                    "md5": "15eaf8b21ae0d3d679e1e77d8697b0b5",
+,"sha256": "8ddf1936a42ac34de0c914f4910f0abca4c60a653f99e3c7c1fafaa69ac11101",
+                    "sha1": "961dae11a2a56fdc976baedc691b0567ac96dd7d",
+                    "md5": "838ed26f6fad3f2deaa6dbe01a6803dd",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/o3forms-api@3.0.0-SNAPSHOT"
@@ -372,9 +372,9 @@
                     "isVirtual": false,
                     "fileName": "o3forms-api-3.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/o3forms-3.0.0-SNAPSHOT\/lib\/o3forms-api-3.0.0-SNAPSHOT.jar"
-,"sha256": "9238728cd89f9745f4b2d25a0eec5fdff46030bcccd50aa0991376b66a6af8f9",
-                    "sha1": "7ec5c4d1ad3ad1b18823c8bea49a09584c83e04c",
-                    "md5": "fc65dabcad502e66902846deec47a3f4"
+,"sha256": "739a1a020efd271d4c9c3cf8e21b9ec3537d1fb83b5f1cb571471a896e8f5f05",
+                    "sha1": "dccbcc5de739f0aae7bb9d91ff10aea292fa05f5",
+                    "md5": "8a172039cff9b6d4267f1c5202ea7bc3"
                 }
             ]
             ,"evidenceCollected": {
