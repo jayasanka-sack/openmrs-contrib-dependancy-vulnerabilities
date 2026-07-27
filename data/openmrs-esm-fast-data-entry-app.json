@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-07-15T12:50:48Z"
+                "timestamp": "2026-07-27T13:52:33Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-07-15T12:21:45Z"
+                "timestamp": "2026-07-27T13:38:34Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-07-15T12:50:48Z"
+                "timestamp": "2026-07-27T13:52:33Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-07-15T12:21:45Z"
+                "timestamp": "2026-07-27T13:38:34Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-esm-fast-data-entry-app",
-        "reportDate": "2026-07-15T20:30:35.901236201Z",
+        "reportDate": "2026-07-27T20:39:58.787343313Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -81,7 +81,7 @@
                 "source": "NPM",
                 "name": "GHSA-4x5r-pxfx-6jf8",
 "unscored": "true", "severity" : "low",
-                "description": "URL:https:\/\/github.com\/advisories\/GHSA-4x5r-pxfx-6jf8ID: 1120793",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-4x5r-pxfx-6jf8ID: 1123528",
                 "notes": "",
                 "references": [
                 ],
@@ -653,6 +653,62 @@
                     }                ]
                 }            ]        },{
             "isVirtual": true,
+            "fileName": "body-parser:1.20.4",
+            "filePath": "\/github\/workspace\/yarn.lock?body-parser"
+            ,"projectReferences": [
+                "yarn.lock: transitive"
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "package.json",
+                            "name": "name",
+                            "value": "body-parser"
+                        }
+                ],
+                "productEvidence": [
+{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "package.json",
+                            "name": "name",
+                            "value": "body-parser"
+                    }
+                ],
+                "versionEvidence": [
+                    {
+                        "type": "version",
+                        "confidence": "HIGHEST",
+                        "source": "package.json",
+                        "name": "version",
+                        "value": "1.20.4"
+                    }
+                ]
+            }
+                ,"packages": [
+                    {
+                        "id": "pkg:npm\/body-parser@1.20.4"
+,"confidence": "HIGHEST"                    }
+            ]
+            ,"vulnerabilities": [
+ {
+                "source": "NPM",
+                "name": "GHSA-v422-hmwv-36x6",
+"unscored": "true", "severity" : "low",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-v422-hmwv-36x6ID: 1123977",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:body-parser:\\<1.20.6:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }            ]        },{
+            "isVirtual": true,
             "fileName": "brace-expansion:1.1.11",
             "filePath": "\/github\/workspace\/yarn.lock?brace-expansion"
             ,"projectReferences": [
@@ -694,6 +750,20 @@
             ]
             ,"vulnerabilities": [
  {
+                "source": "NPM",
+                "name": "GHSA-3jxr-9vmj-r5cp",
+"unscored": "true", "severity" : "high",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-3jxr-9vmj-r5cpID: 1123897",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:brace-expansion:\\<1.1.16:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
                 "source": "NPM",
                 "name": "GHSA-f886-m6hf-6m8v",
 "unscored": "true", "severity" : "moderate",
@@ -765,6 +835,20 @@
             ,"vulnerabilities": [
  {
                 "source": "NPM",
+                "name": "GHSA-3jxr-9vmj-r5cp",
+"unscored": "true", "severity" : "high",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-3jxr-9vmj-r5cpID: 1123896",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:brace-expansion:\\>\\=2.0.0\\<2.1.2:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
                 "name": "GHSA-f886-m6hf-6m8v",
 "unscored": "true", "severity" : "moderate",
                 "description": "URL:https:\/\/github.com\/advisories\/GHSA-f886-m6hf-6m8vID: 1115541",
@@ -835,6 +919,34 @@
             ,"vulnerabilities": [
  {
                 "source": "NPM",
+                "name": "GHSA-3jxr-9vmj-r5cp",
+"unscored": "true", "severity" : "high",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-3jxr-9vmj-r5cpID: 1123898",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:brace-expansion:\\>\\=3.0.0\\<5.0.7:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-mh99-v99m-4gvg",
+"unscored": "true", "severity" : "high",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-mh99-v99m-4gvgID: 1124334",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:brace-expansion:\\<\\=5.0.7:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
                 "name": "GHSA-jxxr-4gwj-5jf2",
 "unscored": "true", "severity" : "moderate",
                 "description": "URL:https:\/\/github.com\/advisories\/GHSA-jxxr-4gwj-5jf2ID: 1120311",
@@ -893,7 +1005,7 @@
                 "source": "NPM",
                 "name": "GHSA-39q2-94rc-95cp",
 "unscored": "true", "severity" : "moderate",
-                "description": "URL:https:\/\/github.com\/advisories\/GHSA-39q2-94rc-95cpID: 1116663",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-39q2-94rc-95cpID: 1124238",
                 "notes": "",
                 "references": [
                 ],
@@ -907,7 +1019,7 @@
                 "source": "NPM",
                 "name": "GHSA-76mc-f452-cxcm",
 "unscored": "true", "severity" : "moderate",
-                "description": "URL:https:\/\/github.com\/advisories\/GHSA-76mc-f452-cxcmID: 1120801",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-76mc-f452-cxcmID: 1124237",
                 "notes": "",
                 "references": [
                 ],
@@ -921,7 +1033,7 @@
                 "source": "NPM",
                 "name": "GHSA-cj63-jhhr-wcxv",
 "unscored": "true", "severity" : "moderate",
-                "description": "URL:https:\/\/github.com\/advisories\/GHSA-cj63-jhhr-wcxvID: 1115922",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-cj63-jhhr-wcxvID: 1124240",
                 "notes": "",
                 "references": [
                 ],
@@ -935,7 +1047,7 @@
                 "source": "NPM",
                 "name": "GHSA-cjmm-f4jc-qw8r",
 "unscored": "true", "severity" : "moderate",
-                "description": "URL:https:\/\/github.com\/advisories\/GHSA-cjmm-f4jc-qw8rID: 1115921",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-cjmm-f4jc-qw8rID: 1124239",
                 "notes": "",
                 "references": [
                 ],
@@ -949,7 +1061,7 @@
                 "source": "NPM",
                 "name": "GHSA-cmwh-pvxp-8882",
 "unscored": "true", "severity" : "moderate",
-                "description": "URL:https:\/\/github.com\/advisories\/GHSA-cmwh-pvxp-8882ID: 1121192",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-cmwh-pvxp-8882ID: 1124233",
                 "notes": "",
                 "references": [
                 ],
@@ -991,7 +1103,7 @@
                 "source": "NPM",
                 "name": "GHSA-h8r8-wccr-v5f2",
 "unscored": "true", "severity" : "moderate",
-                "description": "URL:https:\/\/github.com\/advisories\/GHSA-h8r8-wccr-v5f2ID: 1117795",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-h8r8-wccr-v5f2ID: 1124241",
                 "notes": "",
                 "references": [
                 ],
@@ -1087,9 +1199,23 @@
                     }                ]
                 }, {
                 "source": "NPM",
+                "name": "GHSA-c2j3-45gr-mqc4",
+"unscored": "true", "severity" : "low",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-c2j3-45gr-mqc4ID: 1124022",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:dompurify:\\<\\=3.4.11:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
                 "name": "GHSA-gvmj-g25r-r7wr",
 "unscored": "true", "severity" : "low",
-                "description": "URL:https:\/\/github.com\/advisories\/GHSA-gvmj-g25r-r7wrID: 1120812",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-gvmj-g25r-r7wrID: 1124235",
                 "notes": "",
                 "references": [
                 ],
@@ -1103,7 +1229,7 @@
                 "source": "NPM",
                 "name": "GHSA-vxr8-fq34-vvx9",
 "unscored": "true", "severity" : "low",
-                "description": "URL:https:\/\/github.com\/advisories\/GHSA-vxr8-fq34-vvx9ID: 1120805",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-vxr8-fq34-vvx9ID: 1124234",
                 "notes": "",
                 "references": [
                 ],
@@ -1117,7 +1243,7 @@
                 "source": "NPM",
                 "name": "GHSA-x4vx-rjvf-j5p4",
 "unscored": "true", "severity" : "low",
-                "description": "URL:https:\/\/github.com\/advisories\/GHSA-x4vx-rjvf-j5p4ID: 1120800",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-x4vx-rjvf-j5p4ID: 1124236",
                 "notes": "",
                 "references": [
                 ],
@@ -1227,6 +1353,20 @@
             ,"vulnerabilities": [
  {
                 "source": "NPM",
+                "name": "GHSA-4c8g-83qw-93j6",
+"unscored": "true", "severity" : "high",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-4c8g-83qw-93j6ID: 1124231",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:fast-uri:\\>\\=3.0.0\\<3.1.3:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
                 "name": "GHSA-q3j6-qgpj-74h6",
 "unscored": "true", "severity" : "high",
                 "description": "URL:https:\/\/github.com\/advisories\/GHSA-q3j6-qgpj-74h6ID: 1117870",
@@ -1237,6 +1377,20 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:*:fast-uri:\\<\\=3.1.0:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-v2hh-gcrm-f6hx",
+"unscored": "true", "severity" : "high",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-v2hh-gcrm-f6hxID: 1124064",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:fast-uri:\\>\\=3.0.0\\<\\=3.1.3:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }, {
@@ -1494,6 +1648,20 @@
             ,"vulnerabilities": [
  {
                 "source": "NPM",
+                "name": "GHSA-v56q-mh7h-f735",
+"unscored": "true", "severity" : "high",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-v56q-mh7h-f735ID: 1124007",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:immutable:\\>\\=5.0.0-beta.1\\<5.1.8:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
                 "name": "GHSA-wf6x-7x77-mvgw",
 "unscored": "true", "severity" : "high",
                 "description": "URL:https:\/\/github.com\/advisories\/GHSA-wf6x-7x77-mvgwID: 1117068",
@@ -1504,6 +1672,20 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:*:immutable:\\>\\=5.0.0\\<5.1.5:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-xvcm-6775-5m9r",
+"unscored": "true", "severity" : "high",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-xvcm-6775-5m9rID: 1124017",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:immutable:\\>\\=5.0.0-beta.1\\<5.1.8:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }            ]        },{
@@ -1661,6 +1843,20 @@
             ]
             ,"vulnerabilities": [
  {
+                "source": "NPM",
+                "name": "GHSA-52cp-r559-cp3m",
+"unscored": "true", "severity" : "high",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-52cp-r559-cp3mID: 1123911",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:js-yaml:\\>\\=4.0.0\\<4.3.0:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
                 "source": "NPM",
                 "name": "GHSA-h67p-54hq-rp68",
 "unscored": "true", "severity" : "moderate",
@@ -2824,6 +3020,62 @@
                         }
                     }                ]
                 }            ]        },{
+            "isVirtual": true,
+            "fileName": "postcss:8.5.14",
+            "filePath": "\/github\/workspace\/yarn.lock?postcss"
+            ,"projectReferences": [
+                "yarn.lock: transitive"
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "package.json",
+                            "name": "name",
+                            "value": "postcss"
+                        }
+                ],
+                "productEvidence": [
+{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "package.json",
+                            "name": "name",
+                            "value": "postcss"
+                    }
+                ],
+                "versionEvidence": [
+                    {
+                        "type": "version",
+                        "confidence": "HIGHEST",
+                        "source": "package.json",
+                        "name": "version",
+                        "value": "8.5.14"
+                    }
+                ]
+            }
+                ,"packages": [
+                    {
+                        "id": "pkg:npm\/postcss@8.5.14"
+,"confidence": "HIGHEST"                    }
+            ]
+            ,"vulnerabilities": [
+ {
+                "source": "NPM",
+                "name": "GHSA-r28c-9q8g-f849",
+"unscored": "true", "severity" : "high",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-r28c-9q8g-f849ID: 1124288",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:postcss:\\<\\=8.5.17:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }            ]        },{
             "isVirtual": false,
             "fileName": "prettier.config.js",
             "filePath": "\/github\/workspace\/prettier.config.js"
@@ -2967,6 +3219,20 @@
                     }                ]
                 }, {
                 "source": "NPM",
+                "name": "GHSA-337j-9hxr-rhxg",
+"unscored": "true", "severity" : "moderate",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-337j-9hxr-rhxgID: 1124272",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:react-router:\\>\\=6.4.0\\<7.18.0:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
                 "name": "GHSA-9jcx-v3wj-wh4m",
 "unscored": "true", "severity" : "moderate",
                 "description": "URL:https:\/\/github.com\/advisories\/GHSA-9jcx-v3wj-wh4mID: 1112057",
@@ -2977,6 +3243,20 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:*:react-router:\\>\\=6.0.0\\<6.30.2:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-wrjc-x8rr-h8h6",
+"unscored": "true", "severity" : "moderate",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-wrjc-x8rr-h8h6ID: 1124268",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:react-router:\\>\\=6.0.0\\<7.18.0:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }            ]        },{
@@ -3174,6 +3454,20 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:*:shell-quote:\\>\\=1.1.0\\<\\=1.8.3:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-395f-4hp3-45gv",
+"unscored": "true", "severity" : "high",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-395f-4hp3-45gvID: 1123944",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:shell-quote:\\<\\=1.8.4:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }            ]        },{
@@ -3416,6 +3710,62 @@
             ,"vulnerabilities": [
  {
                 "source": "NPM",
+                "name": "GHSA-23hp-3jrh-7fpw",
+"unscored": "true", "severity" : "critical",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-23hp-3jrh-7fpwID: 1123940",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:tar:\\<\\=7.5.18:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-8x88-c5mf-7j5w",
+"unscored": "true", "severity" : "high",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-8x88-c5mf-7j5wID: 1123941",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:tar:\\<\\=7.5.17:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-gvwx-54wh-qm9j",
+"unscored": "true", "severity" : "moderate",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-gvwx-54wh-qm9jID: 1123942",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:tar:\\<\\=7.5.16:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-r292-9mhp-454m",
+"unscored": "true", "severity" : "moderate",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-r292-9mhp-454mID: 1124287",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:tar:\\<\\=7.5.20:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
                 "name": "GHSA-vmf3-w455-68vh",
 "unscored": "true", "severity" : "moderate",
                 "description": "URL:https:\/\/github.com\/advisories\/GHSA-vmf3-w455-68vhID: 1120782",
@@ -3426,6 +3776,20 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:*:tar:\\<\\=7.5.15:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-w8wr-v893-vjvp",
+"unscored": "true", "severity" : "moderate",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-w8wr-v893-vjvpID: 1123939",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:tar:\\<\\=7.5.17:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }            ]        },{
@@ -3740,7 +4104,7 @@
                 "source": "NPM",
                 "name": "GHSA-fx2h-pf6j-xcff",
 "unscored": "true", "severity" : "high",
-                "description": "URL:https:\/\/github.com\/advisories\/GHSA-fx2h-pf6j-xcffID: 1120791",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-fx2h-pf6j-xcffID: 1123527",
                 "notes": "",
                 "references": [
                 ],
@@ -3878,6 +4242,34 @@
                     }                ]
                 }, {
                 "source": "NPM",
+                "name": "GHSA-f5vj-f2hx-8m93",
+"unscored": "true", "severity" : "moderate",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-f5vj-f2hx-8m93ID: 1123965",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:webpack-dev-server:\\<\\=5.2.5:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-m28w-2pqf-7qgj",
+"unscored": "true", "severity" : "moderate",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-m28w-2pqf-7qgjID: 1123966",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:webpack-dev-server:\\<\\=5.2.5:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
                 "name": "GHSA-mx8g-39q3-5c79",
 "unscored": "true", "severity" : "moderate",
                 "description": "URL:https:\/\/github.com\/advisories\/GHSA-mx8g-39q3-5c79ID: 1121087",
@@ -3888,6 +4280,76 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:*:webpack-dev-server:\\<5.2.5:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }            ]        },{
+            "isVirtual": true,
+            "fileName": "websocket-driver:0.7.4",
+            "filePath": "\/github\/workspace\/yarn.lock?websocket-driver"
+            ,"projectReferences": [
+                "yarn.lock: transitive"
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "package.json",
+                            "name": "name",
+                            "value": "websocket-driver"
+                        }
+                ],
+                "productEvidence": [
+{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "package.json",
+                            "name": "name",
+                            "value": "websocket-driver"
+                    }
+                ],
+                "versionEvidence": [
+                    {
+                        "type": "version",
+                        "confidence": "HIGHEST",
+                        "source": "package.json",
+                        "name": "version",
+                        "value": "0.7.4"
+                    }
+                ]
+            }
+                ,"packages": [
+                    {
+                        "id": "pkg:npm\/websocket-driver@0.7.4"
+,"confidence": "HIGHEST"                    }
+            ]
+            ,"vulnerabilities": [
+ {
+                "source": "NPM",
+                "name": "GHSA-xv26-6w52-cph6",
+"unscored": "true", "severity" : "critical",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-xv26-6w52-cph6ID: 1123483",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:websocket-driver:\\<0.7.5:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-mp7j-qc5w-4988",
+"unscored": "true", "severity" : "moderate",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-mp7j-qc5w-4988ID: 1123482",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:websocket-driver:\\<0.7.5:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }            ]        },{
