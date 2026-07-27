@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-07-08T13:01:59Z"
+                "timestamp": "2026-07-26T12:36:26Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-07-08T12:20:27Z"
+                "timestamp": "2026-07-26T11:16:58Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-07-08T13:01:59Z"
+                "timestamp": "2026-07-26T12:36:26Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-07-08T12:20:27Z"
+                "timestamp": "2026-07-26T11:16:58Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-auditlogweb",
-        "reportDate": "2026-07-08T15:27:02.747987199Z",
+        "reportDate": "2026-07-27T07:33:45.995095614Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -88,9 +88,9 @@
             "isVirtual": false,
             "fileName": "auditlogweb-1.1.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/omod\/target\/auditlogweb-1.1.0-SNAPSHOT-javadoc.jar"
-,"md5": "cbd5449c4cf0522f91d3619f21993808",
-            "sha1": "403a1dd29d9fb18b959f8ca253415efd388641af",
-            "sha256": "10fd06f0a14bc0077d597b360a4b98f6f11117df849af45a7bf3097edb29d402"            ,"evidenceCollected": {
+,"md5": "3ba09a3306b4b00215091b24044769d1",
+            "sha1": "9b0f8b59c37206549e839860bf138dfbd9866b4b",
+            "sha256": "964107b31bfbfdb9d9aa2d6c54c46bb52c4705e546b24cde6317268527a0dffb"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -131,9 +131,9 @@
             "isVirtual": false,
             "fileName": "auditlogweb-1.1.0-SNAPSHOT-sources.jar",
             "filePath": "\/github\/workspace\/omod\/target\/auditlogweb-1.1.0-SNAPSHOT-sources.jar"
-,"md5": "b9e1344be4f896df0616a3de8c0bcad9",
-            "sha1": "35f44f91d4c32e676c6d3eb1b5954c0936e870f3",
-            "sha256": "383f2030da10459663e72a601618b2476654d9f629530c744e0b257dde81bcf7"            ,"evidenceCollected": {
+,"md5": "7a9821ea5e0a549e0dbe61d2fd902016",
+            "sha1": "c19d61033351379de2f951350ce876abbcd85079",
+            "sha256": "bfac19499358d8ff5ed5311ec50d9dd2b6ae0a3bd0ba99060aa0d8aa31aa5756"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -774,9 +774,9 @@
             "isVirtual": false,
             "fileName": "auditlogweb-1.1.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/omod\/target\/auditlogweb-1.1.0-SNAPSHOT-tests.jar"
-,"md5": "94b1009be5d516aad98b6dc7775dc50f",
-            "sha1": "229413a770c3420b795ebb80221555f4dbdaca22",
-            "sha256": "6b3259392ed2b83804a050bf31f0e1e2d3ffdc6de6dc4694401af02dc0d6e8af"            ,"evidenceCollected": {
+,"md5": "642694540f61e47a2211ad8e6ce5eb44",
+            "sha1": "3da6c92b8c6b095c7c64efd36e9a749e27f7fe4f",
+            "sha256": "886daba110b73c14d3817c8f7801f8e0fa85360c9e0e6fa3195e65f166242431"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -839,6 +839,13 @@
 ,{
                             "type": "product",
                             "confidence": "LOW",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "web"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
                             "value": "1.8"
@@ -880,9 +887,9 @@
             "isVirtual": false,
             "fileName": "auditlogweb-1.1.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/auditlogweb-1.1.0-SNAPSHOT.jar"
-,"md5": "8fab59d57ac31076413e231863bed235",
-            "sha1": "65a36198b84ffbc88012c5c2a922b0d08245fe0b",
-            "sha256": "574ed9276f31a2d13dd1c33a981bb88948132e371efdccca4916ba25576c6d10"            ,"evidenceCollected": {
+,"md5": "d9e6cfe89c26b2f7d30efb86e7dd7a34",
+            "sha1": "187dd55d04967544f61ae64187b8fb82a2447909",
+            "sha256": "34a20258b22880191122e2809d3afff4f53028aeba559d554e367d4c8ee051ae"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -993,9 +1000,9 @@
             "isVirtual": false,
             "fileName": "auditlogweb-api-1.1.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/api\/target\/auditlogweb-api-1.1.0-SNAPSHOT-javadoc.jar"
-,"md5": "7d5c189f5f3c40175b23c3f488d8c67f",
-            "sha1": "cc27f7204139a0f2b37f4092195a642c3f18f740",
-            "sha256": "e06932bdcfe081361df2a9e225a09c892a2b73a52785ebd225cd57b331164205"            ,"evidenceCollected": {
+,"md5": "d9846ba3785e8817593fd8a023cee0e3",
+            "sha1": "fc9e6b3d1a91063eb7517c5332c96fd70e49638d",
+            "sha256": "2a6b037171ec96b3bf5dea520ffb464c021fe5544fbfaa8c3a4950effe3fc1c6"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1077,9 +1084,9 @@
             "isVirtual": false,
             "fileName": "auditlogweb-api-1.1.0-SNAPSHOT-sources.jar",
             "filePath": "\/github\/workspace\/api\/target\/auditlogweb-api-1.1.0-SNAPSHOT-sources.jar"
-,"md5": "b8ec87e718235d994865971fd8bed926",
-            "sha1": "01229adc7eebe7c255a65a49a0a6fb6383d4f2ba",
-            "sha256": "ae0104bb178c38c212d6776220ec16f021daa1a415051c6e41c274e8e45cb9d8"            ,"evidenceCollected": {
+,"md5": "3eed1a4a8f0b6864d2d7e6a5933e772b",
+            "sha1": "cb268772946c1d55d9955cca03bcd6302edd0e61",
+            "sha256": "12ac901e80290cab9b4fa81c0c4995eee1928b81eeb3eeb025be1efbdb33019d"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1120,16 +1127,16 @@
             "isVirtual": false,
             "fileName": "auditlogweb-api-1.1.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/auditlogweb-api-1.1.0-SNAPSHOT.jar"
-,"md5": "b685041cb0286e283f6657012a1df9eb",
-            "sha1": "49e70424dec58996ceb42b91d7a52bebffeb77bb",
-            "sha256": "53c34a999c0cd7ef104b3a33f0fe16fd2340fe805e4b315293b98390a00e2f7f","description": "API project for Auditlogweb"            ,"relatedDependencies": [
+,"md5": "7da97114538b7e427b516b640bb20bc7",
+            "sha1": "587865b289be08b88bf8e1067899d6887609f11e",
+            "sha256": "5895e754c3d49d204ef99982847d888bf011b8578536c0e41702597e8c30013f","description": "API project for Auditlogweb"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "auditlogweb-api-1.1.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/auditlogweb-api-1.1.0-SNAPSHOT-tests.jar"
-,"sha256": "4eed8e3aeab20214ceed5d9cc03ebfc95cae9c7badc0f20a0b889ae849ab6182",
-                    "sha1": "35f94bb55befe8e4e82b8ef5fcc1a5805f48c4f8",
-                    "md5": "2aba0be37926f9ac3e3219bb3de19580",
+,"sha256": "83da7c101a4ba7e01409e9db869c5f2b0b657c63c34b9cc651c47d037e589b98",
+                    "sha1": "4a45b1a211075075d19949b824e9c937a4237a2a",
+                    "md5": "02a1d51cf9da132dc2afb8e21bdd719c",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/auditlogweb-api@1.1.0-SNAPSHOT"
@@ -1140,9 +1147,9 @@
                     "isVirtual": false,
                     "fileName": "auditlogweb-api-1.1.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/auditlogweb-1.1.0-SNAPSHOT\/lib\/auditlogweb-api-1.1.0-SNAPSHOT.jar"
-,"sha256": "53c34a999c0cd7ef104b3a33f0fe16fd2340fe805e4b315293b98390a00e2f7f",
-                    "sha1": "49e70424dec58996ceb42b91d7a52bebffeb77bb",
-                    "md5": "b685041cb0286e283f6657012a1df9eb"
+,"sha256": "5895e754c3d49d204ef99982847d888bf011b8578536c0e41702597e8c30013f",
+                    "sha1": "587865b289be08b88bf8e1067899d6887609f11e",
+                    "md5": "7da97114538b7e427b516b640bb20bc7"
                 }
             ]
             ,"evidenceCollected": {
