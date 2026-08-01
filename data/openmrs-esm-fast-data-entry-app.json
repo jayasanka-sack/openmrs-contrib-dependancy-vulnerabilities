@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-07-30T13:05:12Z"
+                "timestamp": "2026-07-31T13:12:54Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-07-30T12:19:05Z"
+                "timestamp": "2026-07-31T12:50:58Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-07-30T13:05:12Z"
+                "timestamp": "2026-07-31T13:12:54Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-07-30T12:19:05Z"
+                "timestamp": "2026-07-31T12:50:58Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-esm-fast-data-entry-app",
-        "reportDate": "2026-07-31T00:43:33.434471353Z",
+        "reportDate": "2026-08-01T00:43:15.905571631Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -765,6 +765,20 @@
                     }                ]
                 }, {
                 "source": "NPM",
+                "name": "GHSA-mh99-v99m-4gvg",
+"unscored": "true", "severity" : "high",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-mh99-v99m-4gvgID: 1130588",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:brace-expansion:\\<1.1.17:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
                 "name": "GHSA-f886-m6hf-6m8v",
 "unscored": "true", "severity" : "moderate",
                 "description": "URL:https:\/\/github.com\/advisories\/GHSA-f886-m6hf-6m8vID: 1115540",
@@ -845,6 +859,20 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:*:brace-expansion:\\>\\=2.0.0\\<2.1.2:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-mh99-v99m-4gvg",
+"unscored": "true", "severity" : "high",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-mh99-v99m-4gvgID: 1130589",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:brace-expansion:\\>\\=2.0.0\\<2.1.3:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }, {
@@ -935,14 +963,14 @@
                 "source": "NPM",
                 "name": "GHSA-mh99-v99m-4gvg",
 "unscored": "true", "severity" : "high",
-                "description": "URL:https:\/\/github.com\/advisories\/GHSA-mh99-v99m-4gvgID: 1124334",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-mh99-v99m-4gvgID: 1130591",
                 "notes": "",
                 "references": [
                 ],
                 "vulnerableSoftware": [
  {
                         "software": { 
-                            "id":"cpe:2.3:a:*:brace-expansion:\\<\\=5.0.7:*:*:*:*:*:*:*"
+                            "id":"cpe:2.3:a:*:brace-expansion:\\>\\=4.0.0\\<5.0.8:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }, {
