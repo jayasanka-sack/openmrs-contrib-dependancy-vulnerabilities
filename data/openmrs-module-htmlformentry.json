@@ -1,23 +1,23 @@
 {
     "reportSchema": "1.1",
     "scanInfo": {
-        "engineVersion": "12.2.2",
+        "engineVersion": "13.0.0",
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-07-23T12:57:36Z"
+                "timestamp": "2026-08-03T13:56:57Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-07-23T12:18:53Z"
+                "timestamp": "2026-08-03T13:42:46Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-07-23T12:57:36Z"
+                "timestamp": "2026-08-03T13:56:57Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-07-23T12:18:53Z"
+                "timestamp": "2026-08-03T13:42:46Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-htmlformentry",
-        "reportDate": "2026-07-23T14:55:58.071938308Z",
+        "reportDate": "2026-08-04T13:19:17.042077821Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -1994,16 +1994,16 @@
             "isVirtual": false,
             "fileName": "htmlformentry-7.3.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/htmlformentry-7.3.0-SNAPSHOT.jar"
-,"md5": "c5f5e3b56049ed1d450d2ebb5a6f2629",
-            "sha1": "0bf3200d376c1b03c987b6ac0871f76cdf584aa5",
-            "sha256": "d051b344fd3041c2573f56b1f1a0f48ae2f7f4d22444c34b19816e92724e149a"            ,"relatedDependencies": [
+,"md5": "8fb9c5728a75bd8157ebbfbca2832aa0",
+            "sha1": "b114f02562394d0403f13be5742a880ce12532b8",
+            "sha256": "a04f41dfb0a200df036a08df0286335c44c15d87c728aff6337ebbc119cd82ef"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "htmlformentry-7.3.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/htmlformentry-7.3.0-SNAPSHOT-tests.jar"
-,"sha256": "825054d16d5d5b3683cfad4ca7985e83a481844efda83b16a13eba74d51f7180",
-                    "sha1": "f8c12117fb99738b2f5579d85d4058e080f8f3cf",
-                    "md5": "809fbba75ef4a6a867fcbf5801fba145"
+,"sha256": "f2309c0bdb95f5ca00da8d70e6a2fe612569c85fa30e0ab58010c19fa32a8383",
+                    "sha1": "9d07738287ca0473d51d8f7f779f84715787a1ec",
+                    "md5": "e57ad14fbff4fd2fa752c437fee5a67c"
                 }
             ]
             ,"evidenceCollected": {
@@ -2121,16 +2121,16 @@
             "isVirtual": false,
             "fileName": "htmlformentry-api-7.3.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/htmlformentry-api-7.3.0-SNAPSHOT.jar"
-,"md5": "d826c65a4478f93b3c1d3aec803bda4d",
-            "sha1": "e7a9fef8aac36e91bf78b51ae15119b7aca1409b",
-            "sha256": "6991a02db91aa94bb57c3d97ab7c60cffe5d22904f3526598fea8010650dcafb","description": "API project for HTML Form Entry"            ,"relatedDependencies": [
+,"md5": "930053c22e1aec2b4ab0ae48dd08ef13",
+            "sha1": "307411fb1f12948d5c6892bf6b9388d525e71d71",
+            "sha256": "e4af9424ace2e93575c08bc742a6e79cd5c3cb84915a3b0b71b3fe0cf1065a34","description": "API project for HTML Form Entry"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "htmlformentry-api-7.3.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/htmlformentry-api-7.3.0-SNAPSHOT-tests.jar"
-,"sha256": "9eed115a16fac83795b31b3763b46c57f9b96d78b68294bb9c5157c9b8b5c512",
-                    "sha1": "bfe31a1f50a4b81e1233621f5ebeac636c514119",
-                    "md5": "4753870e000c09b1ba87045ee593ec67",
+,"sha256": "96fe840626c93332d0aa4555e64dd34fa0424283e463ba0df078f4d3914129ed",
+                    "sha1": "825fb1f1909e6ac63df4f136b33ed9ef207f1c71",
+                    "md5": "8412769b08a42a3908ad232f18abf01f",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/htmlformentry-api@7.3.0-SNAPSHOT"
@@ -2141,9 +2141,9 @@
                     "isVirtual": false,
                     "fileName": "htmlformentry-api-7.3.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/htmlformentry-7.3.0-SNAPSHOT\/lib\/htmlformentry-api-7.3.0-SNAPSHOT.jar"
-,"sha256": "6991a02db91aa94bb57c3d97ab7c60cffe5d22904f3526598fea8010650dcafb",
-                    "sha1": "e7a9fef8aac36e91bf78b51ae15119b7aca1409b",
-                    "md5": "d826c65a4478f93b3c1d3aec803bda4d"
+,"sha256": "e4af9424ace2e93575c08bc742a6e79cd5c3cb84915a3b0b71b3fe0cf1065a34",
+                    "sha1": "307411fb1f12948d5c6892bf6b9388d525e71d71",
+                    "md5": "930053c22e1aec2b4ab0ae48dd08ef13"
                 }
             ]
             ,"evidenceCollected": {
@@ -2339,16 +2339,16 @@
             "isVirtual": false,
             "fileName": "htmlformentry-api-tests-7.3.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api-tests\/target\/htmlformentry-api-tests-7.3.0-SNAPSHOT.jar"
-,"md5": "ee437e5d1316481da6b0eae847925cfa",
-            "sha1": "671a87179f2888db407c4838cd731d501eade308",
-            "sha256": "596ca0e9745a17f9ff4495f87dd67e869cab89fd7ef23190edb0124e4447ede7","description": "API tests for HTML Form Entry"            ,"relatedDependencies": [
+,"md5": "49566c4aaa3e5c2eef795fbd85f49803",
+            "sha1": "42eafa20745f274f2c2bf860e709a4de4ecf4d8a",
+            "sha256": "a6260cf2821db4a392723a95464ac3c25dc0c4674abefb0ae7ccb7228919506a","description": "API tests for HTML Form Entry"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "htmlformentry-api-tests-7.3.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api-tests\/target\/htmlformentry-api-tests-7.3.0-SNAPSHOT-tests.jar"
-,"sha256": "5b2428da2c5a7de88ae03cceda5d0b44e83d48a522a02865970623ca3f036751",
-                    "sha1": "aeb83e3bf4e5ffb7a1f562f1b58479f33d84b900",
-                    "md5": "cfdb0619488ee961f351c9eb5b4e18b6",
+,"sha256": "59692556a2f242da131e55f806ffb93dde8ee3d1e0793bd9e4ad12deedd32642",
+                    "sha1": "cae6f2edf2768f31081955fcf297c1e567e50f6a",
+                    "md5": "e03a55edf1a07cd53c8375b45568e809",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/htmlformentry-api-tests@7.3.0-SNAPSHOT"
