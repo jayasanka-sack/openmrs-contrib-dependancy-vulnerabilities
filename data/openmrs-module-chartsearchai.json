@@ -21,84 +21,11 @@
             }
         ]
 
-            ,"analysisExceptions":[
-{            
-            
-            
-            "exception":{"message":"org.owasp.dependencycheck.analyzer.exception.AnalysisException: Could not connect to Central search. Analysis failed; disabling Central analyzer - this could lead to both false positives and false negatives."
-                ,"stackTrace":[
-"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:332)"
-,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
-,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
-,"java.base\/java.lang.Thread.run(Thread.java:1474)"
-                ]
-                ,            
-            
-            
-            "cause":{"message":"java.io.IOException: Finally failed connecting to Central search. Giving up after 3 tries."
-                ,"stackTrace":[
-"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:380)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
-,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
-,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
-,"java.base\/java.lang.Thread.run(Thread.java:1474)"
-                ]
-                ,            
-            
-            
-            "cause":{"message":"org.owasp.dependencycheck.utils.ForbiddenException: Forbidden access to MavenCentral https:\/\/search.maven.org\/solrsearch\/select?q=1:9aa73653513e112f80694a2d2306e8d58ab13e16&wt=xml - Server status: 403 - Server reason: Forbidden"
-                ,"stackTrace":[
-"org.owasp.dependencycheck.data.central.CentralSearch.searchSha1(CentralSearch.java:186)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:357)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
-,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
-,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
-,"java.base\/java.lang.Thread.run(Thread.java:1474)"
-                ]
-                ,            
-            
-            
-            "cause":{"message":"org.owasp.dependencycheck.utils.ForbiddenException: https:\/\/search.maven.org\/solrsearch\/select?q=1:9aa73653513e112f80694a2d2306e8d58ab13e16&wt=xml - Server status: 403 - Server reason: Forbidden"
-                ,"stackTrace":[
-"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:719)"
-,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:684)"
-,"org.owasp.dependencycheck.data.central.CentralSearch.searchSha1(CentralSearch.java:163)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:357)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
-,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
-,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
-,"java.base\/java.lang.Thread.run(Thread.java:1474)"
-                ]
-            }
-
-            }
-
-            }
-
-            }
-}
-            ]
 
     },
     "projectInfo": {
         "name": "openmrs-module-chartsearchai",
-        "reportDate": "2026-08-04T19:10:49.911897332Z",
+        "reportDate": "2026-08-04T20:21:44.198036960Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -697,9 +624,9 @@
             "isVirtual": false,
             "fileName": "chartsearchai-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/chartsearchai-1.0.0-SNAPSHOT.jar"
-,"md5": "d044abdea7dedc1418d2056c59506e97",
-            "sha1": "9aa73653513e112f80694a2d2306e8d58ab13e16",
-            "sha256": "ec0083414b36ad90e266b9901b379dde267056a60fb77d6150fbb6a7998aaa64"            ,"evidenceCollected": {
+,"md5": "d45581f33359a6125cbabaaab49bac42",
+            "sha1": "bb659c17659b1216e8212d55ccdeb6b932873434",
+            "sha256": "7409ffc8d9cba34d090c57bcf20777770da9ba800e5dc8401066f566d3e79fa5"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -810,16 +737,16 @@
             "isVirtual": false,
             "fileName": "chartsearchai-api-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/chartsearchai-api-1.0.0-SNAPSHOT.jar"
-,"md5": "c009b0a1fc1a76140f81704f5a9a82ee",
-            "sha1": "ede754f2427fcef50d0b484c1d1193a3a1ea7631",
-            "sha256": "6829a898b3f1e4ffd23a202337fba87e0d5902d1f97af5dd6d47b27e1e0e1655","description": "API project for the Chart Search AI Module"            ,"relatedDependencies": [
+,"md5": "7bb45b9a6d2663638ebb8c62a3910597",
+            "sha1": "2ad590baaac83b88df1d0b1a39482a03e6ed0d1f",
+            "sha256": "c8102d33ef2111be0daa049b98cc9ca98858ffc86df56f8704e3e55692f4473e","description": "API project for the Chart Search AI Module"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "chartsearchai-api-1.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/chartsearchai-1.0.0-SNAPSHOT\/lib\/chartsearchai-api-1.0.0-SNAPSHOT.jar"
-,"sha256": "6829a898b3f1e4ffd23a202337fba87e0d5902d1f97af5dd6d47b27e1e0e1655",
-                    "sha1": "ede754f2427fcef50d0b484c1d1193a3a1ea7631",
-                    "md5": "c009b0a1fc1a76140f81704f5a9a82ee"
+,"sha256": "c8102d33ef2111be0daa049b98cc9ca98858ffc86df56f8704e3e55692f4473e",
+                    "sha1": "2ad590baaac83b88df1d0b1a39482a03e6ed0d1f",
+                    "md5": "7bb45b9a6d2663638ebb8c62a3910597"
                 }
             ]
             ,"evidenceCollected": {
