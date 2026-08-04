@@ -1,23 +1,23 @@
 {
     "reportSchema": "1.1",
     "scanInfo": {
-        "engineVersion": "12.2.2",
+        "engineVersion": "13.0.0",
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-07-15T12:50:48Z"
+                "timestamp": "2026-08-04T13:14:51Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-07-15T12:21:45Z"
+                "timestamp": "2026-08-04T13:06:59Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-07-15T12:50:48Z"
+                "timestamp": "2026-08-04T13:14:51Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-07-15T12:21:45Z"
+                "timestamp": "2026-08-04T13:06:59Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-fhir2",
-        "reportDate": "2026-07-15T21:44:09.304539572Z",
+        "reportDate": "2026-08-04T15:51:32.039709209Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -4923,9 +4923,9 @@
             "isVirtual": false,
             "fileName": "fhir2-4.3.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/omod\/target\/fhir2-4.3.0-SNAPSHOT-tests.jar"
-,"md5": "527d9c3d17425e7fd44e0681ff51aeb7",
-            "sha1": "3783178f699addeff772771076e21cf3f5f55257",
-            "sha256": "04d93afccdd5334c4d2864c952ba32996ec07fd351a3397f6574e96f34ee41f8"            ,"evidenceCollected": {
+,"md5": "ff829d20eaad8636087729f85dd2513a",
+            "sha1": "0e819002b68d2cdcd8d721c73575706eac1caddf",
+            "sha256": "31e96b89e78220eb8a40636ae6b5ecf755a4afb72806fc63641820b94f033554"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -5029,9 +5029,9 @@
             "isVirtual": false,
             "fileName": "fhir2-4.3.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/fhir2-4.3.0-SNAPSHOT.jar"
-,"md5": "5cdbc13d01a10a1028e3706ce2857feb",
-            "sha1": "7abf7149a9262f4723fcf16907addab69d9be293",
-            "sha256": "8a82379b92a45288d9ca55ca1961a8a927f360d26d438debe733a6ebb8380402"            ,"evidenceCollected": {
+,"md5": "35d8fc6dd185a8624e5afa01a1e26034",
+            "sha1": "59f7af997f6b93e2e52c4ee4354b8c84a23f8c71",
+            "sha256": "34dd466b9a5c3906070f9ded830ece14c0278e0e036d8aa47864b364d8008ac4"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -5135,16 +5135,16 @@
             "isVirtual": false,
             "fileName": "fhir2-api-4.3.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/fhir2-api-4.3.0-SNAPSHOT.jar"
-,"md5": "8df807a7924157773141422421b4c1b7",
-            "sha1": "edd3e60bba54f91b7222dc72a7cd76d5f8f5d35c",
-            "sha256": "e37cc8676f8bd9d645f2e6a90ab57d23656653f742e9297379265c4c5424cd8e","description": "API for FHIR2"            ,"relatedDependencies": [
+,"md5": "d18953045f5da120fe4042834c918ada",
+            "sha1": "61306a8e1e6927c8d0cf06d332f9ff9c75ccb17d",
+            "sha256": "28aba7510cfc206717fc771b15e8710ac069a4f7f26ece2b02133e01b1e50566","description": "API for FHIR2"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "fhir2-api-4.3.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/fhir2-api-4.3.0-SNAPSHOT-tests.jar"
-,"sha256": "40800e3cf4a0f7690f8d1c36121a0265be9bc6f0b138eebd5cc0b5dc6bccdaf5",
-                    "sha1": "07e1d60abbbfb5d5d69ac6b886c56c95881864fa",
-                    "md5": "57693cd91d57c010c3be722d5654dffb",
+,"sha256": "321b92e456664accfbbc7bf06f1f1a9f76586949cb02737880b58da10c86eb56",
+                    "sha1": "b22633f70c76e8f4a66b71ad8591546f708a695a",
+                    "md5": "3180ddf1e476eef889863c86a8443eae",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/fhir2-api@4.3.0-SNAPSHOT"
@@ -5155,9 +5155,9 @@
                     "isVirtual": false,
                     "fileName": "fhir2-api-4.3.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/fhir2-4.3.0-SNAPSHOT\/lib\/fhir2-api-4.3.0-SNAPSHOT.jar"
-,"sha256": "e37cc8676f8bd9d645f2e6a90ab57d23656653f742e9297379265c4c5424cd8e",
-                    "sha1": "edd3e60bba54f91b7222dc72a7cd76d5f8f5d35c",
-                    "md5": "8df807a7924157773141422421b4c1b7"
+,"sha256": "28aba7510cfc206717fc771b15e8710ac069a4f7f26ece2b02133e01b1e50566",
+                    "sha1": "61306a8e1e6927c8d0cf06d332f9ff9c75ccb17d",
+                    "md5": "d18953045f5da120fe4042834c918ada"
                 }
             ]
             ,"evidenceCollected": {
@@ -5328,9 +5328,9 @@
             "isVirtual": false,
             "fileName": "fhir2-integration-tests-4.3.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/integration-tests\/target\/fhir2-integration-tests-4.3.0-SNAPSHOT-tests.jar"
-,"md5": "e485fd4f3eeaed5fbb878024a819a2ec",
-            "sha1": "4cf0ea326e687ab4ed7c49695d43d05de7e26ea2",
-            "sha256": "a5b940e0cfd02306490e75b95f56d3ab6bc5bb3bb6727a81878096e8db3772d1","description": "Integration Tests for the FHIR2 Module"            ,"evidenceCollected": {
+,"md5": "3c613ae5c6785cb7bd50562b6538b708",
+            "sha1": "54f81238408973508f6fbebded5ae1f72abc72f3",
+            "sha256": "48ee8171987ae1f17f4f2461ebd8ca081ad60e125aa858a47b54beacfa2e2ce3","description": "Integration Tests for the FHIR2 Module"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -5484,16 +5484,16 @@
             "isVirtual": false,
             "fileName": "fhir2-test-data-4.3.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/test-data\/target\/fhir2-test-data-4.3.0-SNAPSHOT.jar"
-,"md5": "1406a9d33d3c15ab078d24f0b2e9c69e",
-            "sha1": "bb8ca7de512a9de4f6b826413a382326cc3ce84c",
-            "sha256": "2a16a109b87e80b6b1d062f186588da307a05197e7b425bced6e9f44cf50b2c3","description": "This submodule holds the various data file for FHIR2 unit and integration tests"            ,"relatedDependencies": [
+,"md5": "63051a6ecee30df09d8653bf91c9c8e3",
+            "sha1": "d7ca7164b0db0ff12e425d1b55fa48ef298305a1",
+            "sha256": "c5affc39cf4abc14edd553e66b5605262c6cf4f9105436fd040579150ef9f8d6","description": "This submodule holds the various data file for FHIR2 unit and integration tests"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "fhir2-test-data-4.3.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/test-data\/target\/fhir2-test-data-4.3.0-SNAPSHOT-tests.jar"
-,"sha256": "d4d7e7f6933221c63d3459b3f70fa89b7ba98c2bed4fb128e870b54dd16b4777",
-                    "sha1": "64106d7560d4089591c8803887e8cfaec6d3daa6",
-                    "md5": "c866204dd949a667c467d4f0f20ab9e5",
+,"sha256": "edc54c8191504ee41f79ce6db96dcccf439018966eed5f20c27922c5e919b6b9",
+                    "sha1": "0e12bc22df68c72a15d239b59ea16c5654761b65",
+                    "md5": "c2d3cb8ce99fa93afa94e3b40724d3fd",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/fhir2-test-data@4.3.0-SNAPSHOT"
@@ -6553,88 +6553,7 @@
                     "id": "cpe:2.3:a:apache:httpcomponents_core:4.4.13:*:*:*:*:*:*:*"
 ,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aapache%3Ahttpcomponents_core%3A4.4.13%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
-            ,"vulnerabilities": [
- {
-                "source": "NVD",
-                "name": "CVE-2026-54399",
-                    "severity" : "HIGH",
-                    "cvssv3": {
-                        "baseScore": 7.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "HIGH"
-,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-400",                        "NVD-CWE-noinfo"                    ],
-                "description": "Uncontrolled Resource Consumption vulnerability in the HTTP\/1.1 message parser\u00A0in Apache HttpComponents Core (5.4.2 and earlier, 5.5-beta1 and earlier) allows\u00A0an remote attacker to cause a denial of service through memory exhaustion by sending messages with excessive number of headers \/ excessive header length",
-                "notes": "",
-                "references": [
- {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "http:\/\/www.openwall.com\/lists\/oss-security\/2026\/07\/01\/4","name": "MAILING_LIST,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "security@apache.org"
-,"url": "https:\/\/lists.apache.org\/thread\/zmxh1pl2zohov5ntdh4lt85gfrlchgpy","name": "MAILING_LIST,VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:apache:httpcomponents_core:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"5.4.2"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:apache:httpcomponents_core:5.5:alpha1:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:apache:httpcomponents_core:5.5:beta1:*:*:*:*:*:*"
-                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-54428",
-                    "severity" : "HIGH",
-                    "cvssv3": {
-                        "baseScore": 7.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "HIGH"
-,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-400",                        "CWE-770"                    ],
-                "description": "Allocation of resources without limits or throttling in the HTTP\/2 HPACK decoder in Apache HttpComponents Core (5.4.2 and earlier, 5.5-beta1 and earlier) allows an remote attacker to cause a denial of service through memory exhaustion by sending oversized compressed header blocks before the HTTP\/2 SETTINGS acknowledgement causes the configured header list size limit to be applied.",
-                "notes": "",
-                "references": [
- {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "http:\/\/www.openwall.com\/lists\/oss-security\/2026\/07\/01\/3","name": "MITIGATION,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "security@apache.org"
-,"url": "https:\/\/lists.apache.org\/thread\/5zjp8vczvxq19pw2rvhs21q446bhl0sd","name": "MITIGATION,VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:apache:httpcomponents_core:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"5.4.2"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:apache:httpcomponents_core:5.5:alpha1:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:apache:httpcomponents_core:5.5:beta1:*:*:*:*:*:*"
-                        }
-                    }                ]
-                }            ]        },{
+        },{
             "isVirtual": false,
             "fileName": "j2objc-annotations-3.0.0.jar",
             "filePath": "\/github\/workspace\/omod\/target\/fhir2-4.3.0-SNAPSHOT\/lib\/j2objc-annotations-3.0.0.jar"
