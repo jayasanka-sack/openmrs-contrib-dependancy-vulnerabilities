@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-08-05T13:09:50Z"
+                "timestamp": "2026-08-07T12:07:30Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-08-05T12:45:13Z"
+                "timestamp": "2026-08-07T11:17:05Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-08-05T13:09:50Z"
+                "timestamp": "2026-08-07T12:07:30Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-08-05T12:45:13Z"
+                "timestamp": "2026-08-07T11:17:05Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-esm-fast-data-entry-app",
-        "reportDate": "2026-08-06T00:37:07.971923453Z",
+        "reportDate": "2026-08-07T20:21:17.579715866Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -1101,6 +1101,20 @@
                     }                ]
                 }, {
                 "source": "NPM",
+                "name": "GHSA-55q2-fjhq-7xh7",
+"unscored": "true", "severity" : "moderate",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-55q2-fjhq-7xh7ID: 1138538",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:dompurify:\\<\\=3.4.12:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
                 "name": "GHSA-76mc-f452-cxcm",
 "unscored": "true", "severity" : "moderate",
                 "description": "URL:https:\/\/github.com\/advisories\/GHSA-76mc-f452-cxcmID: 1124237",
@@ -1439,7 +1453,7 @@
                 "source": "NPM",
                 "name": "GHSA-4c8g-83qw-93j6",
 "unscored": "true", "severity" : "high",
-                "description": "URL:https:\/\/github.com\/advisories\/GHSA-4c8g-83qw-93j6ID: 1136581",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-4c8g-83qw-93j6ID: 1138395",
                 "notes": "",
                 "references": [
                 ],
@@ -1966,6 +1980,20 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:*:js-yaml:\\>\\=4.0.0\\<4.3.0:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-5p4m-2wfm-xmqj",
+"unscored": "true", "severity" : "high",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-5p4m-2wfm-xmqjID: 1138115",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:js-yaml:\\>\\=4.0.0\\<4.3.1:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }, {
