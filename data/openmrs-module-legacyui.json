@@ -1,23 +1,23 @@
 {
     "reportSchema": "1.1",
     "scanInfo": {
-        "engineVersion": "12.2.2",
+        "engineVersion": "13.0.0",
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-07-20T13:24:55Z"
+                "timestamp": "2026-08-13T12:08:18Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-07-20T13:04:01Z"
+                "timestamp": "2026-08-13T11:50:56Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-07-20T13:24:55Z"
+                "timestamp": "2026-08-13T12:08:18Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-07-20T13:04:01Z"
+                "timestamp": "2026-08-13T11:50:56Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-legacyui",
-        "reportDate": "2026-07-21T12:52:36.400375958Z",
+        "reportDate": "2026-08-13T13:56:09.213487970Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -8633,9 +8633,9 @@
             "isVirtual": false,
             "fileName": "legacyui-3.0.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/omod\/target\/legacyui-3.0.0-SNAPSHOT-tests.jar"
-,"md5": "b39e21c2e2153322a02f5a26e56b10fa",
-            "sha1": "f22c27e824ea43141600d4f52a8fcd83790bc94a",
-            "sha256": "08add376661fcade900ac6e367fa041983032d7c2c0ef90a30a1e0b9c49df4ba"            ,"evidenceCollected": {
+,"md5": "4accab69593af9df37043098f2e400aa",
+            "sha1": "83f71e0bcd4260dcf388ace8dd70edab9c95eaeb",
+            "sha256": "87a32fa8bcb6969b729f4d7bd2ba20151e66a7cf814e6392f7cd586ca0b4ea6f"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -8725,9 +8725,9 @@
             "isVirtual": false,
             "fileName": "legacyui-3.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/legacyui-3.0.0-SNAPSHOT.jar"
-,"md5": "7c16810837dcb463f6ca2746ed21391c",
-            "sha1": "42abfb726d4b97f34dc2199bc9392764b02346cf",
-            "sha256": "1a4b502d66c8614e59d798d99ce330243bdf33c9ece8740e19e2f4d98698de0b"            ,"evidenceCollected": {
+,"md5": "e3cb3ceb02f78f8ac7503ce350aa116e",
+            "sha1": "7a41f5babc19c5f541513b7ea2f332268c600606",
+            "sha256": "bec2f3fb355c78edbc76c56082929398a4f744dc19ddcbf0598c9c067c2d610b"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -8817,16 +8817,16 @@
             "isVirtual": false,
             "fileName": "legacyui-api-3.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/legacyui-api-3.0.0-SNAPSHOT.jar"
-,"md5": "47a68ebdfd0fcd2a33a9fa0f1b6c7d9c",
-            "sha1": "ea5417c9f1f13f51710a410d96ec41eb14eb163b",
-            "sha256": "0a423ab01ff5ed6a4712ac257c033e0198a835e05dba244cc44b4955f8a66ec9","description": "API project for LegacyUI"            ,"relatedDependencies": [
+,"md5": "62320f1202665b5f0ea3aa5682195888",
+            "sha1": "5ac8a3eed79a60b45c10ff4bf7ffbc6f0c5e0491",
+            "sha256": "8be9bc816284f491cabb57c3eea1993c266a25f02d4816bdcbb9f71a24649b56","description": "API project for LegacyUI"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "legacyui-api-3.0.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/legacyui-api-3.0.0-SNAPSHOT-tests.jar"
-,"sha256": "f30073980bdffe99a050b5c980ab4ac5698101a34328800fca5e89911cf671c3",
-                    "sha1": "f01e27fedbbed37409d65f0fac0d65a50b3d6cbc",
-                    "md5": "bba9b4cdd17f50ea11b608f7866ea88a",
+,"sha256": "e70b37e4f4ab3532ca7959feffc421ceac8ade20b9cfcadbc3724f251dad956d",
+                    "sha1": "a7bec1ac0570a4ab42be2294687ef687c516d074",
+                    "md5": "a3fc1d152694ec37e892de68c7f61a01",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/legacyui-api@3.0.0-SNAPSHOT"
@@ -8837,9 +8837,9 @@
                     "isVirtual": false,
                     "fileName": "legacyui-api-3.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/legacyui-3.0.0-SNAPSHOT\/lib\/legacyui-api-3.0.0-SNAPSHOT.jar"
-,"sha256": "0a423ab01ff5ed6a4712ac257c033e0198a835e05dba244cc44b4955f8a66ec9",
-                    "sha1": "ea5417c9f1f13f51710a410d96ec41eb14eb163b",
-                    "md5": "47a68ebdfd0fcd2a33a9fa0f1b6c7d9c"
+,"sha256": "8be9bc816284f491cabb57c3eea1993c266a25f02d4816bdcbb9f71a24649b56",
+                    "sha1": "5ac8a3eed79a60b45c10ff4bf7ffbc6f0c5e0491",
+                    "md5": "62320f1202665b5f0ea3aa5682195888"
                 }
             ]
             ,"evidenceCollected": {
