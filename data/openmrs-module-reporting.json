@@ -1,23 +1,23 @@
 {
     "reportSchema": "1.1",
     "scanInfo": {
-        "engineVersion": "12.2.2",
+        "engineVersion": "13.0.0",
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-05-26T14:12:13Z"
+                "timestamp": "2026-08-20T11:52:26Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-05-26T13:50:13Z"
+                "timestamp": "2026-08-20T11:16:22Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-05-26T14:12:13Z"
+                "timestamp": "2026-08-20T11:52:26Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-05-26T13:50:13Z"
+                "timestamp": "2026-08-20T11:16:22Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-reporting",
-        "reportDate": "2026-05-27T13:11:32.930266413Z",
+        "reportDate": "2026-08-20T21:20:05.047811884Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -4319,7 +4319,7 @@
                 "source": "RETIREJS",
                 "name": "GHSA-q2c6-c6pm-g3gh",
 "unscored": "true", "severity" : "high",
-                "description": "Versions of `handlebars` prior to 3.0.8 or 4.5.3 are vulnerable to Arbitrary Code Execution. The package's lookup helper fails to properly validate templates, allowing attackers to submit templates that execute arbitrary JavaScript in the system. It is due to an incomplete fix for a [previous issue](https:\/\/www.npmjs.com\/advisories\/1316). This vulnerability can be used to run arbitrary code in a server processing Handlebars templates or on a victim's browser (effectively serving as Cross-Site Scripting)",
+                "description": "Handlebars prior to 3.0.8 or 4.5.3 is vulnerable to Arbitrary Code Execution; the lookup helper fails to properly validate templates, allowing attackers to run arbitrary JavaScript in the server or victim's browser.",
                 "notes": "",
                 "references": [
  {
@@ -16424,7 +16424,7 @@
                         ,"integrityImpact": "NONE"
                         ,"availabilityImpact": "HIGH"
                         ,"baseSeverity": "HIGH"
-,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.0"                    },
+,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
                     "cwes": [
                         "CWE-835"                    ],
                 "description": "Apache POI in versions prior to release 3.17 are vulnerable to Denial of Service Attacks: 1) Infinite Loops while parsing crafted WMF, EMF, MSG and macros (POI bugs 61338 and 61294), and 2) Out of Memory Exceptions while parsing crafted DOC, PPT and XLS (POI bugs 52372 and 61295).",
@@ -18067,9 +18067,9 @@
             "isVirtual": false,
             "fileName": "reporting-2.2.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/omod\/target\/reporting-2.2.0-SNAPSHOT-javadoc.jar"
-,"md5": "8f4bc16424f8477a7bfd10a1631d839f",
-            "sha1": "b3568877d383103ed583d5b9ba82e5338412be49",
-            "sha256": "2db76d1ace3270e95a639c4f4a9420a811c80f83ddb54a6928419b8fe4b58aac"            ,"evidenceCollected": {
+,"md5": "7ac801f51e5d9b192314295990916331",
+            "sha1": "83bed9aa14ca0cfe27beadb35f0de3d4efb53d9d",
+            "sha256": "51e10b4be80d56be1af58716d494ebf273d5a72364a0471f3608012c7eac77e9"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -18784,9 +18784,9 @@
             "isVirtual": false,
             "fileName": "reporting-2.2.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/omod\/target\/reporting-2.2.0-SNAPSHOT-tests.jar"
-,"md5": "1606fe15cd1fc09b97663f6dd723ff6f",
-            "sha1": "d1028141c7913885824436d65553abca165184ff",
-            "sha256": "fad9bcbed7c3396a96caf735face5e728a5960a0f4cfc4f98fa5b3527ad34c8d"            ,"evidenceCollected": {
+,"md5": "047860418ee946bb8bbda574e0415421",
+            "sha1": "84601fda476a85009b1c96135d02128544622efa",
+            "sha256": "5b370e50edfe49e8e8a770f579a3de5339a051119f2ea3e097b7acbcf31c66cb"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -18855,9 +18855,9 @@
             "isVirtual": false,
             "fileName": "reporting-2.2.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/reporting-2.2.0-SNAPSHOT.jar"
-,"md5": "695ce36854faf203604df5af80e3389f",
-            "sha1": "fa8623e7e17a273336a1f97df1840ce988754762",
-            "sha256": "0564a167ecf996bceaea1dd507e77ff30850939df3a5ee0c321445d04c2c81f3"            ,"evidenceCollected": {
+,"md5": "149ce116bb2725c282260e4d6e776a07",
+            "sha1": "a260abe39906ab07053802996d6c61e518d632cb",
+            "sha256": "141acb69b4214a7872737927b744ad3dad59864bef1cc14997c85a8eeef8ec42"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -18968,9 +18968,9 @@
             "isVirtual": false,
             "fileName": "reporting-api-2.2.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/api\/target\/reporting-api-2.2.0-SNAPSHOT-javadoc.jar"
-,"md5": "e826ef4d9fa6ce22eecebd64ddaa2ca4",
-            "sha1": "5ae93269a183e39a93a376a111e05e1b2aba13ff",
-            "sha256": "f90957e8f79bcee12e5cb27807c3c216747606681c9f49e472b9d2d07dc5fbcf"            ,"evidenceCollected": {
+,"md5": "c03153cac2527029524f5e472e3da9f2",
+            "sha1": "cf349f4e1bebdae3b81b899ccef44ef7c0dbfe0f",
+            "sha256": "4bd5235d24e18a3be2844320a85d804bf5508d513925325a01b661a2de3a4b90"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -19052,16 +19052,16 @@
             "isVirtual": false,
             "fileName": "reporting-api-2.2.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/reporting-api-2.2.0-SNAPSHOT.jar"
-,"md5": "33d78838e07d4a8f929aea6de980f2ff",
-            "sha1": "e596235b0cab9351ad9965c2d91000a846a698d2",
-            "sha256": "d0d89963af286d52a320d1b54a51021054e935b1979f2b74e2c2c0b2b6ea25ab","description": "API project for Reporting"            ,"relatedDependencies": [
+,"md5": "ab47cdc11b64f25edf674b8ac2e4d659",
+            "sha1": "4262187336e5b0a379ae23d35314af366f7dc059",
+            "sha256": "e06abcad40a9176968ce8ff1cfd1ad01e936f7de9099608e976e41870d2f3e7d","description": "API project for Reporting"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "reporting-api-2.2.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/reporting-api-2.2.0-SNAPSHOT-tests.jar"
-,"sha256": "5fb203ddd4155075d948c691aa3364e3ffec564e00a7e9c37e353a62411d6c4d",
-                    "sha1": "ca45214dd6c0341599551813d5c700d7c9378aa9",
-                    "md5": "b362a327f1b2fdbeed7923349e52d932",
+,"sha256": "6a1f8fd8fbb75c256e9a32e8cc5d7569a1cddf58566a7e74d473d30808cb5483",
+                    "sha1": "08bf8a3f6f2a201a83784789561ef8948cda402e",
+                    "md5": "7bedfd93cc836ac87605411f39c16145",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/reporting-api@2.2.0-SNAPSHOT"
@@ -19072,9 +19072,9 @@
                     "isVirtual": false,
                     "fileName": "reporting-api-2.2.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/reporting-2.2.0-SNAPSHOT\/lib\/reporting-api-2.2.0-SNAPSHOT.jar"
-,"sha256": "d0d89963af286d52a320d1b54a51021054e935b1979f2b74e2c2c0b2b6ea25ab",
-                    "sha1": "e596235b0cab9351ad9965c2d91000a846a698d2",
-                    "md5": "33d78838e07d4a8f929aea6de980f2ff"
+,"sha256": "e06abcad40a9176968ce8ff1cfd1ad01e936f7de9099608e976e41870d2f3e7d",
+                    "sha1": "4262187336e5b0a379ae23d35314af366f7dc059",
+                    "md5": "ab47cdc11b64f25edf674b8ac2e4d659"
                 }
             ]
             ,"evidenceCollected": {
@@ -19804,16 +19804,16 @@
             "isVirtual": false,
             "fileName": "reporting-api-tests-2.2.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api-tests\/target\/reporting-api-tests-2.2.0-SNAPSHOT.jar"
-,"md5": "6c614548a776857b3d28916290259cce",
-            "sha1": "33a1757ea37b53f0ad16d71868cc39434921a13a",
-            "sha256": "4d9dab3f6b9882783b7eedd1b97ec8bcd853e725e3dcd2d157aafa1c22c0299a","description": "API tests for reporting"            ,"relatedDependencies": [
+,"md5": "8ee728093eedb8ab61ab163b27becd19",
+            "sha1": "2524800e63e3e728c0d54330d4b7a361f805c39d",
+            "sha256": "2f3af1e10c8b16a65b34433b12e8fedacc05889cf2380ca29cede568ba6b0a32","description": "API tests for reporting"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "reporting-api-tests-2.2.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api-tests\/target\/reporting-api-tests-2.2.0-SNAPSHOT-tests.jar"
-,"sha256": "41b8a1ead4307af74349bbf6d5fe3e44dced4aa8f551946abeed12bee83505de",
-                    "sha1": "eb1f5f9f97fa72d1e2cd433ca193a502de7a6d00",
-                    "md5": "cced02fcec004f4d12eb186accde1472",
+,"sha256": "74fe8fb8c657698458545727d72182bb705133e64489bd2cdab9b8c3c63b551f",
+                    "sha1": "a06cd391027e256a0954457f568ed988f42aa564",
+                    "md5": "93dac61fedcf103269075d5302d5538f",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/reporting-api-tests@2.2.0-SNAPSHOT"
