@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-08-20T11:52:26Z"
+                "timestamp": "2026-08-22T11:44:43Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-08-20T11:16:22Z"
+                "timestamp": "2026-08-22T11:16:54Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-08-20T11:52:26Z"
+                "timestamp": "2026-08-22T11:44:43Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-08-20T11:16:22Z"
+                "timestamp": "2026-08-22T11:16:54Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-querystore",
-        "reportDate": "2026-08-21T06:02:06.483939283Z",
+        "reportDate": "2026-08-22T18:24:54.758976817Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -6391,9 +6391,9 @@
             "isVirtual": false,
             "fileName": "querystore-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/querystore-1.0.0-SNAPSHOT.jar"
-,"md5": "600b39013f610876e47071b11d1e3e96",
-            "sha1": "6e655348c893f1f8b3eb57786c7e7a1997e3b026",
-            "sha256": "6a7772427b2257a4872ce5e820593ece2c2f8d6b1b158e0396712bb126e2debd"            ,"evidenceCollected": {
+,"md5": "a60b6a6774dac5532df2713651efbb05",
+            "sha1": "4471fae2325e963723274d983f9e433f3fc58985",
+            "sha256": "2b323137986d050637b7f81107a9f018ffffb4f58d5687d941fc948dc3d16dce"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -6497,16 +6497,16 @@
             "isVirtual": false,
             "fileName": "querystore-api-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/querystore-api-1.0.0-SNAPSHOT.jar"
-,"md5": "5b7d79f07ddd173956e2489ea58e4220",
-            "sha1": "0187af4eb064a897029decbb1d32f39b0d93c6d4",
-            "sha256": "77096c096a61d107e341239f63ab398f6904577e83e3adb5844a71a7cbb6f1ad","description": "API code for the OpenMRS Query Store Module."            ,"relatedDependencies": [
+,"md5": "da52a36ec4fe6996902dbe66edb9ea0f",
+            "sha1": "ff6bcc518484c3c91273ced3006a41b1206daf5d",
+            "sha256": "290d9f981e7f206146d498a79ed1f265bc8e6005705cbab956e3c27fc2ef9b18","description": "API code for the OpenMRS Query Store Module."            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "querystore-api-1.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/querystore-1.0.0-SNAPSHOT\/lib\/querystore-api-1.0.0-SNAPSHOT.jar"
-,"sha256": "77096c096a61d107e341239f63ab398f6904577e83e3adb5844a71a7cbb6f1ad",
-                    "sha1": "0187af4eb064a897029decbb1d32f39b0d93c6d4",
-                    "md5": "5b7d79f07ddd173956e2489ea58e4220"
+,"sha256": "290d9f981e7f206146d498a79ed1f265bc8e6005705cbab956e3c27fc2ef9b18",
+                    "sha1": "ff6bcc518484c3c91273ced3006a41b1206daf5d",
+                    "md5": "da52a36ec4fe6996902dbe66edb9ea0f"
                 }
             ]
             ,"evidenceCollected": {
