@@ -1,23 +1,23 @@
 {
     "reportSchema": "1.1",
     "scanInfo": {
-        "engineVersion": "12.2.2",
+        "engineVersion": "13.0.0",
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-07-20T13:24:55Z"
+                "timestamp": "2026-08-25T11:54:00Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-07-20T13:04:01Z"
+                "timestamp": "2026-08-25T11:16:54Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-07-20T13:24:55Z"
+                "timestamp": "2026-08-25T11:54:00Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-07-20T13:04:01Z"
+                "timestamp": "2026-08-25T11:16:54Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-authentication",
-        "reportDate": "2026-07-21T12:51:19.088724845Z",
+        "reportDate": "2026-08-26T10:31:57.064154828Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -39,9 +39,9 @@
             "isVirtual": false,
             "fileName": "authentication-2.4.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/omod\/target\/authentication-2.4.0-SNAPSHOT-javadoc.jar"
-,"md5": "5682497c5ea156c2f8150aad7263c458",
-            "sha1": "b4243a375155ee7db5a81c34e144c29bcdf4adc8",
-            "sha256": "e241b85c893091729ce03fdc6c2afe01e5304bf2807add5088afea94b823c9e0"            ,"evidenceCollected": {
+,"md5": "9a7763e92ab8834c946def90495b2de5",
+            "sha1": "6e42995b27575d5a232e02c04389e6e51b3adde5",
+            "sha256": "927a3a15265d2483ee61913eecbf06bf25f52063a1fc8299fc94777dbaa8ce50"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -753,9 +753,9 @@
             "isVirtual": false,
             "fileName": "authentication-2.4.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/omod\/target\/authentication-2.4.0-SNAPSHOT-tests.jar"
-,"md5": "53778a87c8e381682a4ffaf0a208552f",
-            "sha1": "c28e897f43da772906a16d9e3a2ff07e96f901d5",
-            "sha256": "d0d89aea85c5f14f14af5bda5a53d05fe5c9904e36431c00ebeb62e297603d15"            ,"evidenceCollected": {
+,"md5": "86e6c1d1327bf339a47805e0a13b56fa",
+            "sha1": "3940399d4c71bec18a2fd0c93427ebbb09b7e10a",
+            "sha256": "f16a24f2814523838ccd2aa6f86a92242bf541fa23efefe49513134eb8ab15c4"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -866,9 +866,9 @@
             "isVirtual": false,
             "fileName": "authentication-2.4.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/authentication-2.4.0-SNAPSHOT.jar"
-,"md5": "032a43da582976da4093a4f165b3e51c",
-            "sha1": "9c568c189a5471fb8a724d25c8c137584a2eb36a",
-            "sha256": "d9cfa7cb94d9a1f2a631006bf6f4c1b4573ea3e423456eb15c23076460bb2256"            ,"evidenceCollected": {
+,"md5": "09d16c66590bbade215878eb9e549369",
+            "sha1": "f118ba2cf4c721c51be91d4b34c88c6253cfdc68",
+            "sha256": "620e6770a5d6f96504634d64d8face420e0eed86adbaac1d5e1b9bc8f27cc579"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -979,9 +979,9 @@
             "isVirtual": false,
             "fileName": "authentication-api-2.4.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/api\/target\/authentication-api-2.4.0-SNAPSHOT-javadoc.jar"
-,"md5": "5275540f302ad56a1077f7fb5614c358",
-            "sha1": "8ada4f1221c02187058a646a6fe051fc55e71241",
-            "sha256": "606d9c1f975c5cb71e08599eff102b056aee7993c1c581bb598b4619bd54d0b6"            ,"evidenceCollected": {
+,"md5": "f27715fe91a15feea3465254d47df388",
+            "sha1": "6794b9db06e5fae8f7728aac3911ef093342e1f1",
+            "sha256": "b1bd128a09c0d825d477f85af653cbccf69dea36ef9f501d5c54610129999765"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1063,16 +1063,16 @@
             "isVirtual": false,
             "fileName": "authentication-api-2.4.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/authentication-api-2.4.0-SNAPSHOT.jar"
-,"md5": "48183abc767b21914cd8732418783bda",
-            "sha1": "9f62f363829205fa4b60f83e7d2db2f7337e8e6b",
-            "sha256": "3a54816e9de859c57a62960de6bf0437eff4e15131c5622b25c48894cefc6741","description": "API for authentication module"            ,"relatedDependencies": [
+,"md5": "65640f27fc1db489d4f71845908efa5b",
+            "sha1": "b8e2cc8057cc0fb0ff5f327db3e331a8d805145e",
+            "sha256": "49e84db91cd6dc8747988c24e71c834af7c94051d0c317b466dcd0870650437a","description": "API for authentication module"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "authentication-api-2.4.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/authentication-api-2.4.0-SNAPSHOT-tests.jar"
-,"sha256": "e6861e1b80007461711f50d6ab5fb9d27ed33f54638deded15a24bc38d9cfe4b",
-                    "sha1": "5f98fd0770aabfda7bc0abe14f65bcedc6360da1",
-                    "md5": "961d2723340f4dfc6aa4e133b5d19bac",
+,"sha256": "a7f65f055ac1f0ef6a18f5e8fb0c7001e4127ac845f3f3b7a6dc786be827180a",
+                    "sha1": "ed549ca7172cb8531e1aae6835768f7962d653ef",
+                    "md5": "3f7aa4407804613e8270cec8cb207606",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/authentication-api@2.4.0-SNAPSHOT"
@@ -1083,9 +1083,9 @@
                     "isVirtual": false,
                     "fileName": "authentication-api-2.4.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/authentication-2.4.0-SNAPSHOT\/lib\/authentication-api-2.4.0-SNAPSHOT.jar"
-,"sha256": "3a54816e9de859c57a62960de6bf0437eff4e15131c5622b25c48894cefc6741",
-                    "sha1": "9f62f363829205fa4b60f83e7d2db2f7337e8e6b",
-                    "md5": "48183abc767b21914cd8732418783bda"
+,"sha256": "49e84db91cd6dc8747988c24e71c834af7c94051d0c317b466dcd0870650437a",
+                    "sha1": "b8e2cc8057cc0fb0ff5f327db3e331a8d805145e",
+                    "md5": "65640f27fc1db489d4f71845908efa5b"
                 }
             ]
             ,"evidenceCollected": {
