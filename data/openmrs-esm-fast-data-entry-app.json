@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-08-26T11:55:06Z"
+                "timestamp": "2026-08-27T21:04:51Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-08-25T23:17:59Z"
+                "timestamp": "2026-08-27T20:35:51Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-08-26T11:55:06Z"
+                "timestamp": "2026-08-27T21:04:51Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-08-25T23:17:59Z"
+                "timestamp": "2026-08-27T20:35:51Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-esm-fast-data-entry-app",
-        "reportDate": "2026-08-27T15:50:44.816534929Z",
+        "reportDate": "2026-08-28T16:17:37.770140577Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -1173,7 +1173,7 @@
                 "source": "NPM",
                 "name": "GHSA-v39h-62p7-jpjc",
 "unscored": "true", "severity" : "high",
-                "description": "URL:https:\/\/github.com\/advisories\/GHSA-v39h-62p7-jpjcID: 1145561",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-v39h-62p7-jpjcID: 1146558",
                 "notes": "",
                 "references": [
                 ],
@@ -2376,6 +2376,62 @@
             }
 
         },{
+            "isVirtual": true,
+            "fileName": "pacote:21.5.0",
+            "filePath": "\/github\/workspace\/yarn.lock?pacote"
+            ,"projectReferences": [
+                "yarn.lock: transitive"
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "package.json",
+                            "name": "name",
+                            "value": "pacote"
+                        }
+                ],
+                "productEvidence": [
+{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "package.json",
+                            "name": "name",
+                            "value": "pacote"
+                    }
+                ],
+                "versionEvidence": [
+                    {
+                        "type": "version",
+                        "confidence": "HIGHEST",
+                        "source": "package.json",
+                        "name": "version",
+                        "value": "21.5.0"
+                    }
+                ]
+            }
+                ,"packages": [
+                    {
+                        "id": "pkg:npm\/pacote@21.5.0"
+,"confidence": "HIGHEST"                    }
+            ]
+            ,"vulnerabilities": [
+ {
+                "source": "NPM",
+                "name": "GHSA-w4pp-8pjf-rmxw",
+"unscored": "true", "severity" : "high",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-w4pp-8pjf-rmxwID: 1146559",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:pacote:\\>\\=11.2.7\\<21.5.1:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }            ]        },{
             "isVirtual": true,
             "fileName": "path-to-regexp:0.1.12",
             "filePath": "\/github\/workspace\/yarn.lock?path-to-regexp"
