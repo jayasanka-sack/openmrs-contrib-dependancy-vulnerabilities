@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-querystore",
-        "reportDate": "2026-08-31T18:09:57.016247750Z",
+        "reportDate": "2026-09-01T12:30:13.269650248Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -5348,126 +5348,6 @@
             ,"vulnerabilities": [
  {
                 "source": "NVD",
-                "name": "CVE-2026-39883",
-                    "severity" : "HIGH",
-                    "cvssv3": {
-                        "baseScore": 7.0
-                        ,"attackVector": "LOCAL"
-                        ,"attackComplexity": "HIGH"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "HIGH"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "HIGH"
-,"exploitabilityScore": "1.0","impactScore": "5.9","version": "3.1"                    },
-                    "cvssv4": {
-                        "vectorString": "CVSS:4.0\/AV:L\/AC:H\/AT:N\/PR:L\/UI:N\/VC:H\/VI:H\/VA:H\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
-                        ,"source": "security-advisories@github.com"
-                        ,"type": "Secondary"
-                        ,"version": "4.0"
-                        ,"attackVector": "LOCAL"
-                        ,"attackComplexity": "HIGH"
-                        ,"attackRequirements": "NONE"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"vulnerableSystemConfidentiality": "HIGH"
-                        ,"vulnerableSystemIntegrity": "HIGH"
-                        ,"vulnerableSystemAvailability": "HIGH"
-                        ,"subsequentSystemConfidentiality": "NONE"
-                        ,"subsequentSystemIntegrity": "NONE"
-                        ,"subsequentSystemAvailability": "NONE"
-                        ,"exploitMaturity": "NOT_DEFINED"
-                        ,"confidentialityRequirements": "NOT_DEFINED"
-                        ,"integrityRequirements": "NOT_DEFINED"
-                        ,"availabilityRequirements": "NOT_DEFINED"
-                        ,"modifiedAttackVector": "NOT_DEFINED"
-                        ,"modifiedAttackComplexity": "NOT_DEFINED"
-                        ,"modifiedAttackRequirements": "NOT_DEFINED"
-                        ,"modifiedPrivilegesRequired": "NOT_DEFINED"
-                        ,"modifiedUserInteraction": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemConfidentiality": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemIntegrity": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemAvailability": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemConfidentiality": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemIntegrity": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemAvailability": "NOT_DEFINED"
-                        ,"safety": "NOT_DEFINED"
-                        ,"automatable": "NOT_DEFINED"
-                        ,"recovery": "NOT_DEFINED"
-                        ,"valueDensity": "NOT_DEFINED"
-                        ,"vulnerabilityResponseEffort": "NOT_DEFINED"
-                        ,"providerUrgency": "NOT_DEFINED"
-                        ,"baseScore": 7.3
-                        ,"baseSeverity": "HIGH"
-                    },
-                    "cwes": [
-                        "CWE-426"                    ],
-                "description": "OpenTelemetry-Go is the Go implementation of OpenTelemetry. From 1.15.0 to 1.42.0, the fix for CVE-2026-24051 changed the Darwin ioreg command to use an absolute path but left the BSD kenv command using a bare name, allowing the same PATH hijacking attack on BSD and Solaris platforms. This vulnerability is fixed in 1.43.0.",
-                "notes": "",
-                "references": [
- {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/open-telemetry\/opentelemetry-go\/security\/advisories\/GHSA-hfvc-g4fc-pqhx","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:37387"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:26254"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/security\/cve\/CVE-2026-39883"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/security.access.redhat.com\/data\/csaf\/v2\/vex\/2026\/cve-2026-39883.json"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:54286"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:54274"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/bugzilla.redhat.com\/show_bug.cgi?id=2456718"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "http:\/\/github.com\/open-telemetry\/opentelemetry-go\/releases\/tag\/v1.43.0","name": "RELEASE_NOTES"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:26257"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:opentelemetry:opentelemetry:*:*:*:*:*:go:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"1.15.0","versionEndExcluding":"1.43.0"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-24051",
-                    "severity" : "HIGH",
-                    "cvssv3": {
-                        "baseScore": 7.0
-                        ,"attackVector": "LOCAL"
-                        ,"attackComplexity": "HIGH"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "HIGH"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "HIGH"
-,"exploitabilityScore": "1.0","impactScore": "5.9","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-426"                    ],
-                "description": "OpenTelemetry-Go is the Go implementation of OpenTelemetry. The OpenTelemetry Go SDK in version v1.20.0-1.39.0 is vulnerable to Path Hijacking (Untrusted Search Paths) on macOS\/Darwin systems. The resource detection code in sdk\/resource\/host_id.go executes the ioreg system command using a search path. An attacker with the ability to locally modify the PATH environment variable can achieve Arbitrary Code Execution (ACE) within the context of the application. A fix was released with v1.40.0.",
-                "notes": "",
-                "references": [
- {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/open-telemetry\/opentelemetry-go\/commit\/d45961bcda453fcbdb6469c22d6e88a1f9970a53","name": "PATCH"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/open-telemetry\/opentelemetry-go\/security\/advisories\/GHSA-9h8m-3fm2-qjrq","name": "PATCH,VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:opentelemetry:opentelemetry:*:*:*:*:*:go:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"1.21.0","versionEndExcluding":"1.40.0"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
                 "name": "CVE-2026-39882",
                     "severity" : "MEDIUM",
                     "cvssv3": {
@@ -5565,6 +5445,125 @@
                         "software": { 
                             "id":"cpe:2.3:a:opentelemetry:opentelemetry:*:*:*:*:*:node.js:*:*"
 ,"vulnerabilityIdMatched":"true","versionEndExcluding":"2.8.0"                        }
+                    }                ]
+                }            ]            ,"suppressedVulnerabilities": [
+ {
+                "source": "NVD",
+                "name": "CVE-2026-39883",
+                    "cvssv3": {
+                        "baseScore": 7.0
+                        ,"attackVector": "LOCAL"
+                        ,"attackComplexity": "HIGH"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "HIGH"
+                        ,"integrityImpact": "HIGH"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "HIGH"
+,"exploitabilityScore": "1.0","impactScore": "5.9","version": "3.1"                    },
+                    "cvssv4": {
+                        "vectorString": "CVSS:4.0\/AV:L\/AC:H\/AT:N\/PR:L\/UI:N\/VC:H\/VI:H\/VA:H\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
+                        ,"source": "security-advisories@github.com"
+                        ,"type": "Secondary"
+                        ,"version": "4.0"
+                        ,"attackVector": "LOCAL"
+                        ,"attackComplexity": "HIGH"
+                        ,"attackRequirements": "NONE"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"vulnerableSystemConfidentiality": "HIGH"
+                        ,"vulnerableSystemIntegrity": "HIGH"
+                        ,"vulnerableSystemAvailability": "HIGH"
+                        ,"subsequentSystemConfidentiality": "NONE"
+                        ,"subsequentSystemIntegrity": "NONE"
+                        ,"subsequentSystemAvailability": "NONE"
+                        ,"exploitMaturity": "NOT_DEFINED"
+                        ,"confidentialityRequirements": "NOT_DEFINED"
+                        ,"integrityRequirements": "NOT_DEFINED"
+                        ,"availabilityRequirements": "NOT_DEFINED"
+                        ,"modifiedAttackVector": "NOT_DEFINED"
+                        ,"modifiedAttackComplexity": "NOT_DEFINED"
+                        ,"modifiedAttackRequirements": "NOT_DEFINED"
+                        ,"modifiedPrivilegesRequired": "NOT_DEFINED"
+                        ,"modifiedUserInteraction": "NOT_DEFINED"
+                        ,"modifiedVulnerableSystemConfidentiality": "NOT_DEFINED"
+                        ,"modifiedVulnerableSystemIntegrity": "NOT_DEFINED"
+                        ,"modifiedVulnerableSystemAvailability": "NOT_DEFINED"
+                        ,"modifiedSubsequentSystemConfidentiality": "NOT_DEFINED"
+                        ,"modifiedSubsequentSystemIntegrity": "NOT_DEFINED"
+                        ,"modifiedSubsequentSystemAvailability": "NOT_DEFINED"
+                        ,"safety": "NOT_DEFINED"
+                        ,"automatable": "NOT_DEFINED"
+                        ,"recovery": "NOT_DEFINED"
+                        ,"valueDensity": "NOT_DEFINED"
+                        ,"vulnerabilityResponseEffort": "NOT_DEFINED"
+                        ,"providerUrgency": "NOT_DEFINED"
+                        ,"baseScore": 7.3
+                        ,"baseSeverity": "HIGH"
+                    },
+                    "cwes": [
+                        "CWE-426"                    ],
+                "description": "OpenTelemetry-Go is the Go implementation of OpenTelemetry. From 1.15.0 to 1.42.0, the fix for CVE-2026-24051 changed the Darwin ioreg command to use an absolute path but left the BSD kenv command using a bare name, allowing the same PATH hijacking attack on BSD and Solaris platforms. This vulnerability is fixed in 1.43.0.",
+                "notes": "CVE-2026-24051 and CVE-2026-39883 are PATH-hijacking flaws in OpenTelemetry-Go, whose\n        resource detector (sdk\/resource\/host_id.go) execs the `ioreg` (Darwin) and `kenv`\n        (BSD\/Solaris) commands by bare name, so a locally modified PATH gives arbitrary code\n        execution. NVD scopes both to cpe:2.3:a:opentelemetry:opentelemetry:*:*:*:*:*:go:*:* --\n        the `go` target_sw -- fixed in the Go SDK v1.40.0 and v1.43.0 respectively.\n\n        The jars flagged here are the Java implementation (io.opentelemetry:opentelemetry-api and\n        the opentelemetry-context it pulls in), which arrives transitively from\n        co.elastic.clients:elasticsearch-java. It contains no Go code and no resource detector that\n        execs an external command, so neither CVE applies to it. Dependency-Check's CPE matcher\n        drops the target_sw field when it matches a jar to cpe:\/a:opentelemetry:opentelemetry, so\n        the Java jar's version falls inside the Go SDK's affected range and the finding fires.\n\n        Suppressed by CVE ID scoped to the OpenTelemetry Java groups rather than by CPE, because\n        that same CPE legitimately covers the Java implementation (target_sw=java); suppressing the\n        CPE outright would hide a future advisory that really does affect these jars. The packageUrl\n        covers io.opentelemetry and its sibling groups (io.opentelemetry.instrumentation,\n        io.opentelemetry.semconv, ...) because they are all Java artifacts of the same project and\n        carry the same CPE, so a version bump or a new transitive otel jar does not reopen this.",
+                "references": [
+ {
+                    "source": "security-advisories@github.com"
+,"url": "https:\/\/github.com\/open-telemetry\/opentelemetry-go\/security\/advisories\/GHSA-hfvc-g4fc-pqhx","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }, {
+                    "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:37387"                    }, {
+                    "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:26254"                    }, {
+                    "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+,"url": "https:\/\/access.redhat.com\/security\/cve\/CVE-2026-39883"                    }, {
+                    "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+,"url": "https:\/\/security.access.redhat.com\/data\/csaf\/v2\/vex\/2026\/cve-2026-39883.json"                    }, {
+                    "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:54286"                    }, {
+                    "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:54274"                    }, {
+                    "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+,"url": "https:\/\/bugzilla.redhat.com\/show_bug.cgi?id=2456718"                    }, {
+                    "source": "security-advisories@github.com"
+,"url": "http:\/\/github.com\/open-telemetry\/opentelemetry-go\/releases\/tag\/v1.43.0","name": "RELEASE_NOTES"                    }, {
+                    "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:26257"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:opentelemetry:opentelemetry:*:*:*:*:*:go:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"1.15.0","versionEndExcluding":"1.43.0"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-24051",
+                    "cvssv3": {
+                        "baseScore": 7.0
+                        ,"attackVector": "LOCAL"
+                        ,"attackComplexity": "HIGH"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "HIGH"
+                        ,"integrityImpact": "HIGH"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "HIGH"
+,"exploitabilityScore": "1.0","impactScore": "5.9","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-426"                    ],
+                "description": "OpenTelemetry-Go is the Go implementation of OpenTelemetry. The OpenTelemetry Go SDK in version v1.20.0-1.39.0 is vulnerable to Path Hijacking (Untrusted Search Paths) on macOS\/Darwin systems. The resource detection code in sdk\/resource\/host_id.go executes the ioreg system command using a search path. An attacker with the ability to locally modify the PATH environment variable can achieve Arbitrary Code Execution (ACE) within the context of the application. A fix was released with v1.40.0.",
+                "notes": "CVE-2026-24051 and CVE-2026-39883 are PATH-hijacking flaws in OpenTelemetry-Go, whose\n        resource detector (sdk\/resource\/host_id.go) execs the `ioreg` (Darwin) and `kenv`\n        (BSD\/Solaris) commands by bare name, so a locally modified PATH gives arbitrary code\n        execution. NVD scopes both to cpe:2.3:a:opentelemetry:opentelemetry:*:*:*:*:*:go:*:* --\n        the `go` target_sw -- fixed in the Go SDK v1.40.0 and v1.43.0 respectively.\n\n        The jars flagged here are the Java implementation (io.opentelemetry:opentelemetry-api and\n        the opentelemetry-context it pulls in), which arrives transitively from\n        co.elastic.clients:elasticsearch-java. It contains no Go code and no resource detector that\n        execs an external command, so neither CVE applies to it. Dependency-Check's CPE matcher\n        drops the target_sw field when it matches a jar to cpe:\/a:opentelemetry:opentelemetry, so\n        the Java jar's version falls inside the Go SDK's affected range and the finding fires.\n\n        Suppressed by CVE ID scoped to the OpenTelemetry Java groups rather than by CPE, because\n        that same CPE legitimately covers the Java implementation (target_sw=java); suppressing the\n        CPE outright would hide a future advisory that really does affect these jars. The packageUrl\n        covers io.opentelemetry and its sibling groups (io.opentelemetry.instrumentation,\n        io.opentelemetry.semconv, ...) because they are all Java artifacts of the same project and\n        carry the same CPE, so a version bump or a new transitive otel jar does not reopen this.",
+                "references": [
+ {
+                    "source": "security-advisories@github.com"
+,"url": "https:\/\/github.com\/open-telemetry\/opentelemetry-go\/commit\/d45961bcda453fcbdb6469c22d6e88a1f9970a53","name": "PATCH"                    }, {
+                    "source": "security-advisories@github.com"
+,"url": "https:\/\/github.com\/open-telemetry\/opentelemetry-go\/security\/advisories\/GHSA-9h8m-3fm2-qjrq","name": "PATCH,VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:opentelemetry:opentelemetry:*:*:*:*:*:go:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"1.21.0","versionEndExcluding":"1.40.0"                        }
                     }                ]
                 }            ]        },{
             "isVirtual": false,
@@ -6367,9 +6366,9 @@
             "isVirtual": false,
             "fileName": "querystore-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/querystore-1.0.0-SNAPSHOT.jar"
-,"md5": "e1ce74d9e3948831c66f35dfe8fdde80",
-            "sha1": "7494bd51d35bb6b0e22f8ce90fdf21d471b8a48c",
-            "sha256": "bafd00d42402badd54ec5a1d00cf87f8399f6823afd133ed43cf5420bdfbeb97"            ,"evidenceCollected": {
+,"md5": "d8c2ba6ad5337a6d3d12e2a493b1192b",
+            "sha1": "5de4e8f438ece882dfa5ceb1f291b2781e2e0be2",
+            "sha256": "544794a61cff77751764d3439075ca3d6e378a081cd336ce59c5fbadba1f9212"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -6473,16 +6472,16 @@
             "isVirtual": false,
             "fileName": "querystore-api-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/querystore-api-1.0.0-SNAPSHOT.jar"
-,"md5": "cc424190c11ba7de17eacde2ba9dfde5",
-            "sha1": "aa43822d12631bc2c2fcb94ae9c993881029f1b9",
-            "sha256": "b7f04af2901615e3b6bf44e83288c627844f114c4310cece6d40683c4f334b58","description": "API code for the OpenMRS Query Store Module."            ,"relatedDependencies": [
+,"md5": "4a4720757c61dc5835583fdcb72b27c3",
+            "sha1": "a1bdc2f3a3b36c24902c68de6894f1c771f44570",
+            "sha256": "2849b3401dc46920966f411054e7bc3626538d3387b52ed645f54ba708ee838a","description": "API code for the OpenMRS Query Store Module."            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "querystore-api-1.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/querystore-1.0.0-SNAPSHOT\/lib\/querystore-api-1.0.0-SNAPSHOT.jar"
-,"sha256": "b7f04af2901615e3b6bf44e83288c627844f114c4310cece6d40683c4f334b58",
-                    "sha1": "aa43822d12631bc2c2fcb94ae9c993881029f1b9",
-                    "md5": "cc424190c11ba7de17eacde2ba9dfde5"
+,"sha256": "2849b3401dc46920966f411054e7bc3626538d3387b52ed645f54ba708ee838a",
+                    "sha1": "a1bdc2f3a3b36c24902c68de6894f1c771f44570",
+                    "md5": "4a4720757c61dc5835583fdcb72b27c3"
                 }
             ]
             ,"evidenceCollected": {
