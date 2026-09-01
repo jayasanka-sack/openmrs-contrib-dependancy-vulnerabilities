@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-08-31T18:04:04Z"
+                "timestamp": "2026-09-01T15:30:24Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-08-31T17:54:28Z"
+                "timestamp": "2026-09-01T15:25:14Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-08-31T18:04:04Z"
+                "timestamp": "2026-09-01T15:30:24Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-08-31T17:54:28Z"
+                "timestamp": "2026-09-01T15:25:14Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-querystore",
-        "reportDate": "2026-09-01T12:30:13.269650248Z",
+        "reportDate": "2026-09-01T20:06:39.662676133Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -2469,6 +2469,216 @@
                     }                ]
                 }, {
                 "source": "NVD",
+                "name": "CVE-2026-72636",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-674"                    ],
+                "description": "Uncontrolled Recursion (CWE-674) in the Elasticsearch wildcard matching helper can lead to a denial of service via Excessive Allocation (CAPEC-130). The matcher used to resolve wildcard patterns against names is implemented recursively and had no bound on recursion depth or on the total number of match operations performed. A search request containing a wildcard pattern with a large number of wildcard groups, evaluated against a sufficiently long name, exhausts the thread stack. Elasticsearch treats a stack overflow as an unrecoverable condition and shuts the node down, so the request terminates the affected node rather than failing gracefully.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-security-update-esa-2026-133\/389499","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.20"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.5"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-72638",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-674"                    ],
+                "description": "Uncontrolled Recursion (CWE-674) in Elasticsearch can lead to denial of service via Input Data Manipulation (CAPEC-153). An authenticated user holding only low-privileged index creation permissions can submit a single request containing a specially crafted, malformed custom analysis definition that is resolved recursively without a cycle or depth check, exhausting the thread stack and terminating the affected node.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-security-update-esa-2026-119\/389498","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.20"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.5"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-72683",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-674"                    ],
+                "description": "A flaw in Elasticsearch allows an authenticated user with the privileges required to invoke the simulate pipeline API endpoint (https:\/\/www.elastic.co\/docs\/api\/doc\/elasticsearch\/operation\/operation-ingest-simulate) to submit a request that causes a self-referential data structure to be created. When a specific internal component later processes that structure, the operation recurses without bound and raises a fatal error that is not handled by the surrounding execution path, terminating the affected node process and resulting in a denial of service.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-19-9-3-8-9-4-4-security-update-esa-2026-75\/389496","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"5.0.0","versionEndExcluding":"8.19.19"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.3.0","versionEndExcluding":"9.3.8"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.4.0","versionEndExcluding":"9.4.4"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-72684",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-770"                    ],
+                "description": "A flaw in Elasticsearch allows an authenticated user holding only read privileges to submit a small search request containing a crafted user-supplied input. Processing that input causes a specific internal component to allocate memory without any upper bound, and the allocation occurs outside the scope of the existing memory accounting controls that were intended to constrain it. The resulting out-of-memory condition is fatal and terminates the affected node process, causing a denial of service.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-security-update-esa-2026-76\/389508","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.20"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.5"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-72686",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-674"                    ],
+                "description": "A flaw in Elasticsearch allows a low-privileged authenticated user to submit a single request containing a crafted user-supplied input. A specific internal component validates the input using a recursive routine and applies no bound to the length of the value being validated, so the validation causes the thread to exhaust its stack. The resulting fatal error is not handled by the surrounding execution paths and terminates the affected node process, producing a denial of service.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-9-5-1-security-update-esa-2026-78\/389505","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.20"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.5"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.5.0","versionEndExcluding":"9.5.1"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-72687",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-789"                    ],
+                "description": "A flaw in Elasticsearch allows a low-privileged authenticated user to submit a single small request containing a forged opaque identifier. Elasticsearch decodes and deserializes the identifier before confirming that it was legitimately issued by the cluster, and a size value carried inside the identifier drives an allocation that is neither capped nor accounted for by the available memory-usage controls. The resulting out-of-memory condition is fatal and terminates the affected node process, resulting in a denial of service.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-9-5-1-security-update-esa-2026-79\/389506","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.20"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.5"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.5.0","versionEndExcluding":"9.5.1"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
                 "name": "CVE-2025-37727",
                     "cvssv3": {
                         "baseScore": 5.7
@@ -2622,6 +2832,39 @@
                         "software": { 
                             "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
 ,"versionStartIncluding":"9.4.0","versionEndExcluding":"9.4.3"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-72685",
+                    "cvssv3": {
+                        "baseScore": 4.3
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "LOW"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "1.4","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-407"                    ],
+                "description": "A flaw in Elasticsearch allows a low-privileged authenticated user who can index documents to submit a single small document containing a crafted user-supplied input. Processing one such document occupies a worker thread from a bounded pool for a disproportionate amount of time, degrading the availability of indexing operations on the affected node.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-security-update-esa-2026-77\/389500","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.20"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.5"                        }
                     }                ]
                 }            ]        },{
             "isVirtual": false,
@@ -3409,6 +3652,216 @@
                     }                ]
                 }, {
                 "source": "NVD",
+                "name": "CVE-2026-72636",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-674"                    ],
+                "description": "Uncontrolled Recursion (CWE-674) in the Elasticsearch wildcard matching helper can lead to a denial of service via Excessive Allocation (CAPEC-130). The matcher used to resolve wildcard patterns against names is implemented recursively and had no bound on recursion depth or on the total number of match operations performed. A search request containing a wildcard pattern with a large number of wildcard groups, evaluated against a sufficiently long name, exhausts the thread stack. Elasticsearch treats a stack overflow as an unrecoverable condition and shuts the node down, so the request terminates the affected node rather than failing gracefully.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-security-update-esa-2026-133\/389499","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.20"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.5"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-72638",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-674"                    ],
+                "description": "Uncontrolled Recursion (CWE-674) in Elasticsearch can lead to denial of service via Input Data Manipulation (CAPEC-153). An authenticated user holding only low-privileged index creation permissions can submit a single request containing a specially crafted, malformed custom analysis definition that is resolved recursively without a cycle or depth check, exhausting the thread stack and terminating the affected node.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-security-update-esa-2026-119\/389498","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.20"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.5"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-72683",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-674"                    ],
+                "description": "A flaw in Elasticsearch allows an authenticated user with the privileges required to invoke the simulate pipeline API endpoint (https:\/\/www.elastic.co\/docs\/api\/doc\/elasticsearch\/operation\/operation-ingest-simulate) to submit a request that causes a self-referential data structure to be created. When a specific internal component later processes that structure, the operation recurses without bound and raises a fatal error that is not handled by the surrounding execution path, terminating the affected node process and resulting in a denial of service.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-19-9-3-8-9-4-4-security-update-esa-2026-75\/389496","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"5.0.0","versionEndExcluding":"8.19.19"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.3.0","versionEndExcluding":"9.3.8"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.4.0","versionEndExcluding":"9.4.4"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-72684",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-770"                    ],
+                "description": "A flaw in Elasticsearch allows an authenticated user holding only read privileges to submit a small search request containing a crafted user-supplied input. Processing that input causes a specific internal component to allocate memory without any upper bound, and the allocation occurs outside the scope of the existing memory accounting controls that were intended to constrain it. The resulting out-of-memory condition is fatal and terminates the affected node process, causing a denial of service.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-security-update-esa-2026-76\/389508","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.20"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.5"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-72686",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-674"                    ],
+                "description": "A flaw in Elasticsearch allows a low-privileged authenticated user to submit a single request containing a crafted user-supplied input. A specific internal component validates the input using a recursive routine and applies no bound to the length of the value being validated, so the validation causes the thread to exhaust its stack. The resulting fatal error is not handled by the surrounding execution paths and terminates the affected node process, producing a denial of service.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-9-5-1-security-update-esa-2026-78\/389505","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.20"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.5"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.5.0","versionEndExcluding":"9.5.1"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-72687",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-789"                    ],
+                "description": "A flaw in Elasticsearch allows a low-privileged authenticated user to submit a single small request containing a forged opaque identifier. Elasticsearch decodes and deserializes the identifier before confirming that it was legitimately issued by the cluster, and a size value carried inside the identifier drives an allocation that is neither capped nor accounted for by the available memory-usage controls. The resulting out-of-memory condition is fatal and terminates the affected node process, resulting in a denial of service.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-9-5-1-security-update-esa-2026-79\/389506","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.20"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.5"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.5.0","versionEndExcluding":"9.5.1"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
                 "name": "CVE-2025-37727",
                     "cvssv3": {
                         "baseScore": 5.7
@@ -3562,6 +4015,39 @@
                         "software": { 
                             "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
 ,"versionStartIncluding":"9.4.0","versionEndExcluding":"9.4.3"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-72685",
+                    "cvssv3": {
+                        "baseScore": 4.3
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "LOW"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "1.4","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-407"                    ],
+                "description": "A flaw in Elasticsearch allows a low-privileged authenticated user who can index documents to submit a single small document containing a crafted user-supplied input. Processing one such document occupies a worker thread from a bounded pool for a disproportionate amount of time, degrading the availability of indexing operations on the affected node.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-security-update-esa-2026-77\/389500","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.20"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.5"                        }
                     }                ]
                 }            ]        },{
             "isVirtual": false,
@@ -6366,9 +6852,9 @@
             "isVirtual": false,
             "fileName": "querystore-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/querystore-1.0.0-SNAPSHOT.jar"
-,"md5": "d8c2ba6ad5337a6d3d12e2a493b1192b",
-            "sha1": "5de4e8f438ece882dfa5ceb1f291b2781e2e0be2",
-            "sha256": "544794a61cff77751764d3439075ca3d6e378a081cd336ce59c5fbadba1f9212"            ,"evidenceCollected": {
+,"md5": "9aedc5327d6ecbd13e4fdc28aacc7b26",
+            "sha1": "21c1a9371d64f2791945c7fcba9e8c3104bbde3e",
+            "sha256": "9b012183fa44fb0e058333c3621f29b042295508dd378f534bf2c497fcc8a426"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -6472,16 +6958,16 @@
             "isVirtual": false,
             "fileName": "querystore-api-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/querystore-api-1.0.0-SNAPSHOT.jar"
-,"md5": "4a4720757c61dc5835583fdcb72b27c3",
-            "sha1": "a1bdc2f3a3b36c24902c68de6894f1c771f44570",
-            "sha256": "2849b3401dc46920966f411054e7bc3626538d3387b52ed645f54ba708ee838a","description": "API code for the OpenMRS Query Store Module."            ,"relatedDependencies": [
+,"md5": "148d7ed7e6ba610fb504f5c61e45661d",
+            "sha1": "9efa89cbbd604e1e63b7189eba18657d3363043f",
+            "sha256": "304ff8540795d2baf6015790bb39884afbb89ea2b1be2582785c45d89898347e","description": "API code for the OpenMRS Query Store Module."            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "querystore-api-1.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/querystore-1.0.0-SNAPSHOT\/lib\/querystore-api-1.0.0-SNAPSHOT.jar"
-,"sha256": "2849b3401dc46920966f411054e7bc3626538d3387b52ed645f54ba708ee838a",
-                    "sha1": "a1bdc2f3a3b36c24902c68de6894f1c771f44570",
-                    "md5": "4a4720757c61dc5835583fdcb72b27c3"
+,"sha256": "304ff8540795d2baf6015790bb39884afbb89ea2b1be2582785c45d89898347e",
+                    "sha1": "9efa89cbbd604e1e63b7189eba18657d3363043f",
+                    "md5": "148d7ed7e6ba610fb504f5c61e45661d"
                 }
             ]
             ,"evidenceCollected": {
