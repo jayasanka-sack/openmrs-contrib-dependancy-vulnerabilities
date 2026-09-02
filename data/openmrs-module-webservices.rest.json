@@ -1,104 +1,31 @@
 {
     "reportSchema": "1.1",
     "scanInfo": {
-        "engineVersion": "12.2.2",
+        "engineVersion": "13.0.0",
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-06-11T15:02:18Z"
+                "timestamp": "2026-09-01T15:30:24Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-06-11T14:29:37Z"
+                "timestamp": "2026-09-01T15:25:14Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-06-11T15:02:18Z"
+                "timestamp": "2026-09-01T15:30:24Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-06-11T14:29:37Z"
+                "timestamp": "2026-09-01T15:25:14Z"
             }
         ]
 
-            ,"analysisExceptions":[
-{            
-            
-            
-            "exception":{"message":"org.owasp.dependencycheck.analyzer.exception.AnalysisException: Could not connect to Central search. Analysis failed; disabling Central analyzer - this could lead to both false positives and false negatives."
-                ,"stackTrace":[
-"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:332)"
-,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
-,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
-,"java.base\/java.lang.Thread.run(Thread.java:1474)"
-                ]
-                ,            
-            
-            
-            "cause":{"message":"java.io.IOException: Finally failed connecting to Central search. Giving up after 3 tries."
-                ,"stackTrace":[
-"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:380)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
-,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
-,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
-,"java.base\/java.lang.Thread.run(Thread.java:1474)"
-                ]
-                ,            
-            
-            
-            "cause":{"message":"org.owasp.dependencycheck.utils.ForbiddenException: Forbidden access to MavenCentral https:\/\/search.maven.org\/solrsearch\/select?q=1:035a7f324b22b17eeda588daa1c56565478e6b07&wt=xml - Server status: 403 - Server reason: Forbidden"
-                ,"stackTrace":[
-"org.owasp.dependencycheck.data.central.CentralSearch.searchSha1(CentralSearch.java:186)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:357)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
-,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
-,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
-,"java.base\/java.lang.Thread.run(Thread.java:1474)"
-                ]
-                ,            
-            
-            
-            "cause":{"message":"org.owasp.dependencycheck.utils.ForbiddenException: https:\/\/search.maven.org\/solrsearch\/select?q=1:035a7f324b22b17eeda588daa1c56565478e6b07&wt=xml - Server status: 403 - Server reason: Forbidden"
-                ,"stackTrace":[
-"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:737)"
-,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:701)"
-,"org.owasp.dependencycheck.data.central.CentralSearch.searchSha1(CentralSearch.java:163)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:357)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
-,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
-,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
-,"java.base\/java.lang.Thread.run(Thread.java:1474)"
-                ]
-            }
-
-            }
-
-            }
-
-            }
-}
-            ]
 
     },
     "projectInfo": {
         "name": "openmrs-module-webservices.rest",
-        "reportDate": "2026-06-12T08:55:35.660536372Z",
+        "reportDate": "2026-09-02T02:24:52.462269428Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -1909,11 +1836,11 @@
             ]
         },{
             "isVirtual": false,
-            "fileName": "error_prone_annotations-2.47.0.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/webservices.rest-4.0.0-SNAPSHOT\/lib\/error_prone_annotations-2.47.0.jar"
-,"md5": "e1998cc98f6edc175da7f53961d1579e",
-            "sha1": "e64e70c8e2b5a30ce7f1b6c9e3eb7016881e0411",
-            "sha256": "5364bc6f22e72e98195e406a58d3ba1c09ffa11dea0729592cb870dc2de4056d","description": "Error Prone is a static analysis tool for Java that catches common programming mistakes at compile-time.","license": "Apache 2.0: http:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
+            "fileName": "error_prone_annotations-2.50.0.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/webservices.rest-4.0.0-SNAPSHOT\/lib\/error_prone_annotations-2.50.0.jar"
+,"md5": "1ded1848cfd4f5167e00824faf9c4d3b",
+            "sha1": "74ba43e49ab1184d41634af2ef0047e82c4064b0",
+            "sha256": "4667724877f1d37a689202da191e23efa7657c62eef93ccdac406eccfe5cdd0a","description": "Error Prone is a static analysis tool for Java that catches common programming mistakes at compile-time.","license": "Apache 2.0: http:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -2099,27 +2026,27 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "2.47.0"
+                        "value": "2.50.0"
                     }
 ,                    {
                         "type": "version",
                         "confidence": "HIGH",
                         "source": "Manifest",
                         "name": "Bundle-Version",
-                        "value": "2.47.0"
+                        "value": "2.50.0"
                     }
 ,                    {
                         "type": "version",
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "2.47.0"
+                        "value": "2.50.0"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/com.google.errorprone\/error_prone_annotations@2.47.0"
+                        "id": "pkg:maven\/com.google.errorprone\/error_prone_annotations@2.50.0"
 ,"confidence": "HIGH"                    }
             ]
         },{
@@ -2617,11 +2544,11 @@
             ]
         },{
             "isVirtual": false,
-            "fileName": "guava-33.6.0-jre.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/webservices.rest-4.0.0-SNAPSHOT\/lib\/guava-33.6.0-jre.jar"
-,"md5": "34a4f258ed23d2e876a6e4666bb3b1c5",
-            "sha1": "c376b13067cc99a5774403530953f7b05a91e218",
-            "sha256": "dc573e1fca4fd5454f4a5fd3d7da2df03002876a4175bafc14a95980dd7713b3","description": "\n    Guava is a suite of core and expanded libraries that include\n    utility classes, Google's collections, I\/O classes, and\n    much more.\n  ","license": "http:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
+            "fileName": "guava-33.7.1-jre.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/webservices.rest-4.0.0-SNAPSHOT\/lib\/guava-33.7.1-jre.jar"
+,"md5": "1a86f411821e4ba79f2747f301b7e2ba",
+            "sha1": "77e37866fb969b4ff6710faaefd3a86067730ada",
+            "sha256": "796d8e28ac64e83a47c4c5935a8fecc4682650a04bbdead738ef0f5a3a0e6c46","description": "\n    Guava is a suite of core and expanded libraries that include\n    utility classes, Google's collections, I\/O classes, and\n    much more.\n  ","license": "http:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -2657,13 +2584,6 @@
                             "source": "Manifest",
                             "name": "bundle-symbolicname",
                             "value": "com.google.guava"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "Manifest",
-                            "name": "multi-release",
-                            "value": "true"
                         }
 ,{
                             "type": "vendor",
@@ -2746,13 +2666,6 @@
                     }
 ,{
                             "type": "product",
-                            "confidence": "LOW",
-                            "source": "Manifest",
-                            "name": "multi-release",
-                            "value": "true"
-                    }
-,{
-                            "type": "product",
                             "confidence": "HIGHEST",
                             "source": "pom",
                             "name": "artifactid",
@@ -2793,18 +2706,18 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "33.6.0-jre"
+                        "value": "33.7.1-jre"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/com.google.guava\/guava@33.6.0-jre"
+                        "id": "pkg:maven\/com.google.guava\/guava@33.7.1-jre"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:google:guava:33.6.0:*:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Agoogle%3Aguava%3A33.6.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:google:guava:33.7.1:*:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Agoogle%3Aguava%3A33.7.1%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
@@ -3396,9 +3309,23 @@
             "filePath": "\/github\/workspace\/omod\/target\/webservices.rest-4.0.0-SNAPSHOT\/lib\/jspecify-1.0.0.jar"
 ,"md5": "9133aba420d0ca3b001dbb6ae9992cf6",
             "sha1": "7425a601c1c7ec76645a78d22b8c6a627edee507",
-            "sha256": "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab","description": "An artifact of well-specified annotations to power static analysis checks and JVM language interop.","license": "https:\/\/www.apache.org\/licenses\/LICENSE-2.0"            ,"evidenceCollected": {
+            "sha256": "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab","description": "An artifact of well-named and well-specified annotations to power static analysis checks","license": "The Apache License, Version 2.0: http:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "central",
+                            "name": "artifactid",
+                            "value": "jspecify"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "central",
+                            "name": "groupid",
+                            "value": "org.jspecify"
+                        }
+,{
                             "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
@@ -3447,9 +3374,65 @@
                             "name": "multi-release",
                             "value": "true"
                         }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "artifactid",
+                            "value": "jspecify"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "kevinb9n@gmail.com"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "kevinb9n"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Kevin Bourrillion"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "groupid",
+                            "value": "org.jspecify"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "pom",
+                            "name": "name",
+                            "value": "JSpecify annotations"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "url",
+                            "value": "http:\/\/jspecify.org\/"
+                        }
                 ],
                 "productEvidence": [
 {
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "central",
+                            "name": "artifactid",
+                            "value": "jspecify"
+                    }
+,{
                             "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
@@ -3505,9 +3488,65 @@
                             "name": "multi-release",
                             "value": "true"
                     }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "artifactid",
+                            "value": "jspecify"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "kevinb9n@gmail.com"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "kevinb9n"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Kevin Bourrillion"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "groupid",
+                            "value": "org.jspecify"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "pom",
+                            "name": "name",
+                            "value": "JSpecify annotations"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "url",
+                            "value": "http:\/\/jspecify.org\/"
+                    }
                 ],
                 "versionEvidence": [
                     {
+                        "type": "version",
+                        "confidence": "HIGHEST",
+                        "source": "central",
+                        "name": "version",
+                        "value": "1.0.0"
+                    }
+,                    {
                         "type": "version",
                         "confidence": "HIGH",
                         "source": "file",
@@ -3518,12 +3557,30 @@
                         "type": "version",
                         "confidence": "HIGH",
                         "source": "Manifest",
+                        "name": "Bundle-Version",
+                        "value": "1.0.0"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGH",
+                        "source": "Manifest",
                         "name": "Implementation-Version",
+                        "value": "1.0.0"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGHEST",
+                        "source": "pom",
+                        "name": "version",
                         "value": "1.0.0"
                     }
                 ]
             }
-
+                ,"packages": [
+                    {
+                        "id": "pkg:maven\/org.jspecify\/jspecify@1.0.0"
+,"confidence": "HIGH"                    }
+            ]
         },{
             "isVirtual": false,
             "fileName": "listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
@@ -4486,9 +4543,9 @@
             "isVirtual": false,
             "fileName": "webservices.rest-4.0.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/omod\/target\/webservices.rest-4.0.0-SNAPSHOT-tests.jar"
-,"md5": "ec437fce303c3eb0ef962a3e887363af",
-            "sha1": "035a7f324b22b17eeda588daa1c56565478e6b07",
-            "sha256": "4d74319bc7f5780aa34ab6050b2356533edd9c5ccd40d8c0a5080a7644d3efff"            ,"evidenceCollected": {
+,"md5": "1231da458e299ac799ca35b93d08ce70",
+            "sha1": "4fc0d32d01f2384527160bbe8768217731cf4e97",
+            "sha256": "7bf05802c00dcb3ee3573450ebe4b04b63146b56802289eadd1f9d713528bd46"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -4599,9 +4656,9 @@
             "isVirtual": false,
             "fileName": "webservices.rest-4.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/webservices.rest-4.0.0-SNAPSHOT.jar"
-,"md5": "ee4f94313f379dafd4f8192592b72df6",
-            "sha1": "2341bcdce8f66db513798d61fcdde95296cfd946",
-            "sha256": "5fcf022da0331c8fcdb2cd3a02616f02a2db0b80b691d44edd84769c417e67ca"            ,"evidenceCollected": {
+,"md5": "2f852a3ee52b966c1d496fff024c66d3",
+            "sha1": "86d1235666e7f7c8212197519131b15b15fdd3e7",
+            "sha256": "4428240c7a119dfb23050dbf81cd5fa0a03d022abb5757d5a371bafc1703f867"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -4712,16 +4769,16 @@
             "isVirtual": false,
             "fileName": "webservices.rest-omod-common-4.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod-common\/target\/webservices.rest-omod-common-4.0.0-SNAPSHOT.jar"
-,"md5": "e88a61589e068ca48f3c65abc3ffea6a",
-            "sha1": "37ab3e98d104cf72f141544983106000ac171d74",
-            "sha256": "00abc62c7e579c572264e816ee7c0769dab0e157f275327799ae94534a7ae2a3","description": "OpenMRS module project for Rest Web Services"            ,"relatedDependencies": [
+,"md5": "f4c4cccf4916ba9c406a7bfbdffab6f1",
+            "sha1": "04105bfe03deb4664de8d04c28d8f18420280b7e",
+            "sha256": "c8ece285dc4a74a07ad2338ce54d516e745dcc1830d9544639d8bb0646e51afd","description": "OpenMRS module project for Rest Web Services"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "webservices.rest-omod-common-4.0.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/omod-common\/target\/webservices.rest-omod-common-4.0.0-SNAPSHOT-tests.jar"
-,"sha256": "cb1c0f43cdf7372a0294fd86925d54f75f41186edf394cbf17fa413978ef4500",
-                    "sha1": "5190cd12fcb96a8f0c384e7dc456a91346611f6f",
-                    "md5": "d0e5c0d7f978cbd66f38a49830557c5e",
+,"sha256": "cf7bf7020adf7bc2c2f7c105870ce599cb852015935ea43406d0ad8dd4cea9fc",
+                    "sha1": "afa8e476b8e67a37e889aafebfb67d6c6f13ac45",
+                    "md5": "954a7d433911c429ed68d89be05eeb07",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/webservices.rest-omod-common@4.0.0-SNAPSHOT"
@@ -4732,9 +4789,9 @@
                     "isVirtual": false,
                     "fileName": "webservices.rest-omod-common-4.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/webservices.rest-4.0.0-SNAPSHOT\/lib\/webservices.rest-omod-common-4.0.0-SNAPSHOT.jar"
-,"sha256": "00abc62c7e579c572264e816ee7c0769dab0e157f275327799ae94534a7ae2a3",
-                    "sha1": "37ab3e98d104cf72f141544983106000ac171d74",
-                    "md5": "e88a61589e068ca48f3c65abc3ffea6a"
+,"sha256": "c8ece285dc4a74a07ad2338ce54d516e745dcc1830d9544639d8bb0646e51afd",
+                    "sha1": "04105bfe03deb4664de8d04c28d8f18420280b7e",
+                    "md5": "f4c4cccf4916ba9c406a7bfbdffab6f1"
                 }
             ]
             ,"evidenceCollected": {
