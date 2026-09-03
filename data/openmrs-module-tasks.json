@@ -1,23 +1,23 @@
 {
     "reportSchema": "1.1",
     "scanInfo": {
-        "engineVersion": "12.2.2",
+        "engineVersion": "13.0.0",
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-06-03T15:58:37Z"
+                "timestamp": "2026-09-03T15:05:29Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-06-03T15:42:35Z"
+                "timestamp": "2026-09-03T14:54:13Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-06-03T15:58:37Z"
+                "timestamp": "2026-09-03T15:05:29Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-06-03T15:42:35Z"
+                "timestamp": "2026-09-03T14:54:13Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-tasks",
-        "reportDate": "2026-06-04T08:52:10.109541589Z",
+        "reportDate": "2026-09-03T15:38:06.851579962Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -710,32 +710,32 @@
             "isVirtual": false,
             "fileName": "tasks-2.2.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/tasks-2.2.0-SNAPSHOT.jar"
-,"md5": "125018361f6dea9de3b8aa5e6170a0c0",
-            "sha1": "b69df9ad072d88873668bfa14960f908eafddba0",
-            "sha256": "e02b20d17129a533927577dcad5842024d1394765ab90e438bad6d78347a58e7"            ,"relatedDependencies": [
+,"md5": "aa8f6b8fbb99847c29237fd9e63a8b76",
+            "sha1": "9fe864f47d77f8890f65f0dce1c3a2a296f05057",
+            "sha256": "b82f22a156f80706cff27be9e1ef643b6c7aa2a3a860d5b54263049cbb379f89"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "tasks-2.2.0-SNAPSHOT-javadoc.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/tasks-2.2.0-SNAPSHOT-javadoc.jar"
-,"sha256": "2d56111c8708453e97007ff2d7cc3f6cf0ba079b8101e86ef2e3dcffd946a698",
-                    "sha1": "e3753b6966197be72c8c113930ae9081eebc5c3c",
-                    "md5": "bd9d34a9f8e7a683aa45d00d8d6e0732"
+,"sha256": "a65371ac877d54a4095ebbe0d11cc70b1dd0de744a9378c1f57f6843523a3295",
+                    "sha1": "721f752150b45359f8b89020d8065ac293ac563e",
+                    "md5": "00e8c561cbb14434044fd60b96204b87"
                 }
  , {
                     "isVirtual": false,
                     "fileName": "tasks-2.2.0-SNAPSHOT-sources.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/tasks-2.2.0-SNAPSHOT-sources.jar"
-,"sha256": "ea9f7ef323a36f550dc8b95e2ab7ffadfde557ef2e413158a709f71a215379fe",
-                    "sha1": "5041358e5d97b1cf011ca3ee286400e4b6006e8d",
-                    "md5": "9e41da66050f5f775c59bd7a7b377449"
+,"sha256": "8cfceac47545ec2bef9204ad4a984178c8ea51d5153d38c740240f5408c1fe5a",
+                    "sha1": "2db7d9dcc2ee53ed1c02860d62e47de8741b2c62",
+                    "md5": "7c4bf096cbb1cbe409d2e0ca51c36a97"
                 }
  , {
                     "isVirtual": false,
                     "fileName": "tasks-2.2.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/tasks-2.2.0-SNAPSHOT-tests.jar"
-,"sha256": "d2fe1a4d6ebb6bfa2473b39312a19d10fdc11c4c11974e5bcce87cea307b49d4",
-                    "sha1": "039e3004c1b679e488442858ef245e3c83b99d29",
-                    "md5": "a9cce5f8a0b676473f24a5cd21d01f25"
+,"sha256": "61d6b17f9c7d66e91636942f9a5cb525741286a99e535b4bbde1d7bdad6fff93",
+                    "sha1": "9e8b468c4ba30ff6faf25ceb60776c14cdd70f33",
+                    "md5": "ea5c28b504c5dcfa1dc6dac7eb2c9df7"
                 }
             ]
             ,"evidenceCollected": {
@@ -933,16 +933,16 @@
             "isVirtual": false,
             "fileName": "tasks-api-2.2.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/api\/target\/tasks-api-2.2.0-SNAPSHOT-javadoc.jar"
-,"md5": "9ec1b2e037ba78c64fdd9d0b3991910d",
-            "sha1": "53715476b4a9e14ce9a1c638d0e74f2be5aaa07f",
-            "sha256": "bb6badf6cb8d82bfc317ee854b67cd7cd7e2b3b829dd73b7a21dea138cab0885"            ,"relatedDependencies": [
+,"md5": "556f3c644b6a867b8bbe776c99c1a5d8",
+            "sha1": "6b63b2b1afd11b16a12b35347d4ab9dbccb823d6",
+            "sha256": "eab6fb2247ef28c311e4df678da7c4462c5d681f4dc8122447090b4ca4e97a82"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "tasks-api-2.2.0-SNAPSHOT-sources.jar",
                     "filePath": "\/github\/workspace\/api\/target\/tasks-api-2.2.0-SNAPSHOT-sources.jar"
-,"sha256": "8da4ac09dbf97e20f82c46e92d46fefa67a1b0b50f872b9fa698b9b58447f3f9",
-                    "sha1": "7dbeed4729e7ecc37c9415eecc86693f45413c6a",
-                    "md5": "703f0efa80bc79c833c27ad3946de592"
+,"sha256": "5c716f8f89c23fac68ebded5c478eaec0b0f6041ea1b1ee36022c6a4877d6f4c",
+                    "sha1": "e3d4c9ba1215ce1929dd9225dee969016316c057",
+                    "md5": "64eb5e58bb2443c1326d79f60c8fa5fe"
                 }
             ]
             ,"evidenceCollected": {
@@ -1118,16 +1118,16 @@
             "isVirtual": false,
             "fileName": "tasks-api-2.2.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/tasks-api-2.2.0-SNAPSHOT.jar"
-,"md5": "c881457858be366e55276185d3e6148b",
-            "sha1": "7b862be3ec1390eea5c954f4a71457a9b3b69fde",
-            "sha256": "3173da540116e1ff5ab295ae391f3f57c5a8885a106c82249f961fb9dbd99cb3","description": "API project for Tasks"            ,"relatedDependencies": [
+,"md5": "186d28f39cd6a8ba07d2fcf509551b6b",
+            "sha1": "df97cd417d23092b808c32bdce332ba7736d03af",
+            "sha256": "9c2f7e36a6280e7e60ec2fc1dd0e30be19f242e9d336c78e164d05cbaa715833","description": "API project for Tasks"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "tasks-api-2.2.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/tasks-api-2.2.0-SNAPSHOT-tests.jar"
-,"sha256": "03b1680a39384f6d849c6f178c29095720b368139c128e4b812d191e8c696eb5",
-                    "sha1": "fd8c307a64cced66f35f8e8b0d3b3eeb25887f87",
-                    "md5": "51999a0d5cfcb273a61d51db5cca93ab",
+,"sha256": "71adede409b00a93ed880a2a78bf6d990128d6e82bf46e0b0c097b476a097810",
+                    "sha1": "9e40b03aa941ab4159cd6cf2564ea875f4a5219d",
+                    "md5": "079fc65388fadb6193495795ac226446",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/tasks-api@2.2.0-SNAPSHOT"
@@ -1138,9 +1138,9 @@
                     "isVirtual": false,
                     "fileName": "tasks-api-2.2.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/tasks-2.2.0-SNAPSHOT\/lib\/tasks-api-2.2.0-SNAPSHOT.jar"
-,"sha256": "3173da540116e1ff5ab295ae391f3f57c5a8885a106c82249f961fb9dbd99cb3",
-                    "sha1": "7b862be3ec1390eea5c954f4a71457a9b3b69fde",
-                    "md5": "c881457858be366e55276185d3e6148b"
+,"sha256": "9c2f7e36a6280e7e60ec2fc1dd0e30be19f242e9d336c78e164d05cbaa715833",
+                    "sha1": "df97cd417d23092b808c32bdce332ba7736d03af",
+                    "md5": "186d28f39cd6a8ba07d2fcf509551b6b"
                 }
             ]
             ,"evidenceCollected": {
