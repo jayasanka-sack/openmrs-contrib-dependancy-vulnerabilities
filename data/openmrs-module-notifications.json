@@ -1,23 +1,23 @@
 {
     "reportSchema": "1.1",
     "scanInfo": {
-        "engineVersion": "12.2.2",
+        "engineVersion": "13.0.0",
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-06-24T13:34:50Z"
+                "timestamp": "2026-09-03T15:05:29Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-06-16T20:58:59Z"
+                "timestamp": "2026-09-03T14:54:13Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-06-24T13:34:50Z"
+                "timestamp": "2026-09-03T15:05:29Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-06-16T20:58:59Z"
+                "timestamp": "2026-09-03T14:54:13Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-notifications",
-        "reportDate": "2026-06-24T13:40:45.643990646Z",
+        "reportDate": "2026-09-03T15:34:11.282545305Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -639,9 +639,9 @@
             "isVirtual": false,
             "fileName": "notifications-1.0.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/omod\/target\/notifications-1.0.0-SNAPSHOT-tests.jar"
-,"md5": "c7d5e4e91859724fe0f90dd8bc3b20d1",
-            "sha1": "b5bd1e9efcf126d0c3d3dac613466d68df7da919",
-            "sha256": "0a6941053a15c000222e84566c59008205cf9b75ab870bb9155172915fe50e42"            ,"evidenceCollected": {
+,"md5": "151b4e3827362d59dad706af58adf325",
+            "sha1": "1114698969770d76a2ae8eae9ee4e0bb46af278b",
+            "sha256": "2e9227ae343768bd5cc4760929b50b90147b25cc48753f842788e0e07badeae1"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -682,9 +682,9 @@
             "isVirtual": false,
             "fileName": "notifications-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/notifications-1.0.0-SNAPSHOT.jar"
-,"md5": "14214d7d6539c7cbeb08676d84806fb3",
-            "sha1": "eec9f3bf16d423d0d6d4e80060029a1f8fc1e8a3",
-            "sha256": "a8aac185628a8dd55a5bd1d522903c8585c20c3e784f003f46b61e9322bbd494"            ,"evidenceCollected": {
+,"md5": "1a80f414971bc3bbe4e37e8eee6b2045",
+            "sha1": "7e18b0123afeef580bab53a4636a996c11b61b70",
+            "sha256": "0a3dd0d251f9f4bf8b1479ee6c758fa2658f77f80af138bd60c707a7db26686c"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -767,16 +767,16 @@
             "isVirtual": false,
             "fileName": "notifications-api-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/notifications-api-1.0.0-SNAPSHOT.jar"
-,"md5": "c85379fd9b795a607c58b8e0363f2bb1",
-            "sha1": "bd64400cf715a35e507da6e20c3ba1cc7d48917d",
-            "sha256": "247064cdc61ca7cef85a21acab3c31da863396d5b7492e37abe17fbe21e39d27","description": "API project for Notifications"            ,"relatedDependencies": [
+,"md5": "86ab212bd52d79ab7cc43075182a930b",
+            "sha1": "5be5b228456bfe67fcbadff6e3bab6b4926b16b5",
+            "sha256": "625fa0b6f5868ab84986e3bc6959d677ffcf9b9216f51a56dfef8b14b03fa9fa","description": "API project for Notifications"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "notifications-api-1.0.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/notifications-api-1.0.0-SNAPSHOT-tests.jar"
-,"sha256": "7d22b5db4fe0269cbc2717c30a3498274ac31cf11953301473a6b9749dbcbd31",
-                    "sha1": "151058a5a7267827da3c45d548b17841089da004",
-                    "md5": "3992a3f8f199d7b81e4670fee5f09f45",
+,"sha256": "a91e204d4a095c7e83546ef16d996e15ea3f5d2d45c70afba5917bfa9c54e23c",
+                    "sha1": "004d77023bb01871b7937f43c44ef5c641d48df3",
+                    "md5": "0a387439444662a104b9a30c6f97dd8f",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/notifications-api@1.0.0-SNAPSHOT"
@@ -787,9 +787,9 @@
                     "isVirtual": false,
                     "fileName": "notifications-api-1.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/notifications-1.0.0-SNAPSHOT\/lib\/notifications-api-1.0.0-SNAPSHOT.jar"
-,"sha256": "247064cdc61ca7cef85a21acab3c31da863396d5b7492e37abe17fbe21e39d27",
-                    "sha1": "bd64400cf715a35e507da6e20c3ba1cc7d48917d",
-                    "md5": "c85379fd9b795a607c58b8e0363f2bb1"
+,"sha256": "625fa0b6f5868ab84986e3bc6959d677ffcf9b9216f51a56dfef8b14b03fa9fa",
+                    "sha1": "5be5b228456bfe67fcbadff6e3bab6b4926b16b5",
+                    "md5": "86ab212bd52d79ab7cc43075182a930b"
                 }
             ]
             ,"evidenceCollected": {
