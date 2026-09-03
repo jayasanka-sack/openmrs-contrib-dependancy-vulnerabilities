@@ -1,23 +1,23 @@
 {
     "reportSchema": "1.1",
     "scanInfo": {
-        "engineVersion": "12.2.1",
+        "engineVersion": "13.0.0",
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-04-18T11:56:24Z"
+                "timestamp": "2026-09-03T15:05:29Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-04-18T10:16:12Z"
+                "timestamp": "2026-09-03T14:54:13Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-04-18T11:56:24Z"
+                "timestamp": "2026-09-03T15:05:29Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-04-18T10:16:12Z"
+                "timestamp": "2026-09-03T14:54:13Z"
             }
         ]
 
@@ -25,13 +25,13 @@
     },
     "projectInfo": {
         "name": "openmrs-module-cohort",
-        "reportDate": "2026-04-18T13:37:07.529542197Z",
+        "reportDate": "2026-09-03T15:31:00.245277854Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
             "NPM": "This report may contain data retrieved from the Github Advisory Database (via NPM Audit API): https://github.com/advisories/",
             "RETIREJS": "This report may contain data retrieved from the RetireJS community: https://retirejs.github.io/retire.js/",
-            "OSSINDEX": "This report may contain data retrieved from the Sonatype OSS Index: https://ossindex.sonatype.org"
+            "OSSINDEX": "This report may contain data retrieved from the Sonatype Guide OSS Index API: https://www.sonatype.com/products/sonatype-guide/oss-index-users"
         }
     },
     "dependencies": [
@@ -125,9 +125,9 @@
             "isVirtual": false,
             "fileName": "cohort-4.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/cohort-4.0.0-SNAPSHOT.jar"
-,"md5": "8dea3958c51ef8d78b9a2e011c0a9b4a",
-            "sha1": "4a2cc1c31fcdc296fee5b1e9bbd85bc1a2df2726",
-            "sha256": "7147f56f2dc94593a8dfe10ab161e3842b4b2b3ab49d1ade2f749a4dfec85ede"            ,"evidenceCollected": {
+,"md5": "9212502b66484128791222ad9f42e722",
+            "sha1": "4df68e00747f6460ec5d8fa0bead934ccdd9d990",
+            "sha256": "108e5eddc80574e2d9314b5cc8d603b2d17932e3bd945523d6b5c21201fcb611"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -238,16 +238,16 @@
             "isVirtual": false,
             "fileName": "cohort-api-4.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/cohort-api-4.0.0-SNAPSHOT.jar"
-,"md5": "4c886e311f041cfd5c0022dd68c8365b",
-            "sha1": "465a6ee8588115d0e7dd9213847d1ab708198f01",
-            "sha256": "b4c33a362944074f7a2dfd2d7650a444c757718f00195a2c91944c80638718a5","description": "API project to support Cohort-level encounters and observations and to create these encounters via a\n        REST interface\n    "            ,"relatedDependencies": [
+,"md5": "7aae53b34c3c58580b2c0d247cf6a478",
+            "sha1": "cab7303045ae7229857a73285f8cbb3603473ca1",
+            "sha256": "19ccdf5b1b2688ab1262faaeb9efaf5d3d447957d8b44dd38c60c19cbbbdf436","description": "API project to support Cohort-level encounters and observations and to create these encounters via a\n        REST interface\n    "            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "cohort-api-4.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/cohort-4.0.0-SNAPSHOT\/lib\/cohort-api-4.0.0-SNAPSHOT.jar"
-,"sha256": "b4c33a362944074f7a2dfd2d7650a444c757718f00195a2c91944c80638718a5",
-                    "sha1": "465a6ee8588115d0e7dd9213847d1ab708198f01",
-                    "md5": "4c886e311f041cfd5c0022dd68c8365b"
+,"sha256": "19ccdf5b1b2688ab1262faaeb9efaf5d3d447957d8b44dd38c60c19cbbbdf436",
+                    "sha1": "cab7303045ae7229857a73285f8cbb3603473ca1",
+                    "md5": "7aae53b34c3c58580b2c0d247cf6a478"
                 }
             ]
             ,"evidenceCollected": {
