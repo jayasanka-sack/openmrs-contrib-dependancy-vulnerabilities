@@ -1,23 +1,23 @@
 {
     "reportSchema": "1.1",
     "scanInfo": {
-        "engineVersion": "12.2.1",
+        "engineVersion": "13.0.0",
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-04-18T11:56:24Z"
+                "timestamp": "2026-09-03T15:05:29Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-04-18T10:16:12Z"
+                "timestamp": "2026-09-03T14:54:13Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-04-18T11:56:24Z"
+                "timestamp": "2026-09-03T15:05:29Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-04-18T10:16:12Z"
+                "timestamp": "2026-09-03T14:54:13Z"
             }
         ]
 
@@ -25,13 +25,13 @@
     },
     "projectInfo": {
         "name": "openmrs-module-attachments",
-        "reportDate": "2026-04-18T13:33:59.417306556Z",
+        "reportDate": "2026-09-03T15:29:56.700559392Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
             "NPM": "This report may contain data retrieved from the Github Advisory Database (via NPM Audit API): https://github.com/advisories/",
             "RETIREJS": "This report may contain data retrieved from the RetireJS community: https://retirejs.github.io/retire.js/",
-            "OSSINDEX": "This report may contain data retrieved from the Sonatype OSS Index: https://ossindex.sonatype.org"
+            "OSSINDEX": "This report may contain data retrieved from the Sonatype Guide OSS Index API: https://www.sonatype.com/products/sonatype-guide/oss-index-users"
         }
     },
     "dependencies": [
@@ -39,9 +39,9 @@
             "isVirtual": false,
             "fileName": "attachments-4.1.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/omod\/target\/attachments-4.1.0-SNAPSHOT-javadoc.jar"
-,"md5": "d186d5380453fbe67de0282193854f47",
-            "sha1": "8a07d5c31eefcf0d80ff147588c56926aea03d34",
-            "sha256": "a5f8f9585a31de548eb0b549dd3f75170337816131343ff1930f69d9b82e57a7"            ,"evidenceCollected": {
+,"md5": "775707830ed7cc23ddcc4e1913e894bf",
+            "sha1": "c524ed11470f22deff95b5a35157445d553b1892",
+            "sha256": "e19ed024a2377fd99713dc9e49ef011de79e3799f5c4a179017d27f195f30c2c"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -168,9 +168,9 @@
             "isVirtual": false,
             "fileName": "attachments-4.1.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/attachments-4.1.0-SNAPSHOT.jar"
-,"md5": "406565576b85156ad767a6ff9f87256a",
-            "sha1": "a6be4db870a1256ac78bec7f6584a0f3e4448e12",
-            "sha256": "bcd9d8aa5cdc55b1798d52c1ab803ba9351418ec64d2329b1edc004da48bf847"            ,"evidenceCollected": {
+,"md5": "f120784e21ab865652774bee8a7cd6b8",
+            "sha1": "5f8e1e8bbcbe8801fc7d932b77d50e1d82cfddeb",
+            "sha256": "47fda2ac24af41ced1d69d86be8f7a8aad11c0905a32daefa78f9a7f78208731"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -281,9 +281,9 @@
             "isVirtual": false,
             "fileName": "attachments-api-4.1.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/api\/target\/attachments-api-4.1.0-SNAPSHOT-javadoc.jar"
-,"md5": "56e20303fcb01a0ec18f077a70886b32",
-            "sha1": "0fa5a228d47fc2da7551b136bc2b6cd41b70651d",
-            "sha256": "b8f68eddbfce8b594d1680a6f6b887c3c80c96d3e98fdc8672ab746015258817"            ,"evidenceCollected": {
+,"md5": "0f2f1e25612a555a374b1205df88faf5",
+            "sha1": "acaf19c8471cd1667c346bf84cb76633e19385c1",
+            "sha256": "fe4e2f1903bee131c2a41069439298be0d13404b0f0c891002533eb6976d4cba"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -365,16 +365,16 @@
             "isVirtual": false,
             "fileName": "attachments-api-4.1.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/attachments-api-4.1.0-SNAPSHOT.jar"
-,"md5": "1ff1e86a883461f14017995df8e9afc4",
-            "sha1": "82b1e934f693811172fd7f718b6639e02c01e129",
-            "sha256": "08a5b5eb303874c3d32cdba308cbdea9fb70fc76de6c9ddd421e39d83a154697","description": "API project for Attachments"            ,"relatedDependencies": [
+,"md5": "2bf0130b4499c557b9aec3fd8fef34a1",
+            "sha1": "e917fb8d1d71733626980a7df6f43fecd340ee3d",
+            "sha256": "0f7b29c80dbee8aaa5d4c3556152c616d8895228374c3a306a054e604be71899","description": "API project for Attachments"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "attachments-api-4.1.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/attachments-api-4.1.0-SNAPSHOT-tests.jar"
-,"sha256": "7be7e6bf0e67969c9764e9d94e776bcaef064fe3e9b9699908b828c223fb9806",
-                    "sha1": "5c5bf0898cbfbcd7c7c698f77446a5d20b36940d",
-                    "md5": "96b9d060718bd8519a61f33306f13c57",
+,"sha256": "45ce2f2740e68c35a63f73e2413f291b04db79169cc6e1a69d8ac59b1363260f",
+                    "sha1": "7117fe2995378f5819c6cb77656c6fcb275687b8",
+                    "md5": "030ad4b14e1864ea80f7b9c33a9d6bf2",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/attachments-api@4.1.0-SNAPSHOT"
@@ -385,9 +385,9 @@
                     "isVirtual": false,
                     "fileName": "attachments-api-4.1.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/attachments-4.1.0-SNAPSHOT\/lib\/attachments-api-4.1.0-SNAPSHOT.jar"
-,"sha256": "08a5b5eb303874c3d32cdba308cbdea9fb70fc76de6c9ddd421e39d83a154697",
-                    "sha1": "82b1e934f693811172fd7f718b6639e02c01e129",
-                    "md5": "1ff1e86a883461f14017995df8e9afc4"
+,"sha256": "0f7b29c80dbee8aaa5d4c3556152c616d8895228374c3a306a054e604be71899",
+                    "sha1": "e917fb8d1d71733626980a7df6f43fecd340ee3d",
+                    "md5": "2bf0130b4499c557b9aec3fd8fef34a1"
                 }
             ]
             ,"evidenceCollected": {
@@ -1140,6 +1140,86 @@
                         "software": { 
                             "id":"cpe:2.3:a:apache:tika:*:*:*:*:*:*:*:*"
 ,"vulnerabilityIdMatched":"true","versionStartIncluding":"1.13","versionEndExcluding":"3.2.2"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-66755",
+                    "severity" : "MEDIUM",
+                    "cvssv3": {
+                        "baseScore": 7.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "HIGH"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "NONE"
+                        ,"baseSeverity": "HIGH"
+,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
+                    "cvssv4": {
+                        "vectorString": "CVSS:4.0\/AV:L\/AC:L\/AT:P\/PR:N\/UI:N\/VC:H\/VI:N\/VA:N\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:N\/R:X\/V:X\/RE:X\/U:X"
+                        ,"source": "security@apache.org"
+                        ,"type": "Secondary"
+                        ,"version": "4.0"
+                        ,"attackVector": "LOCAL"
+                        ,"attackComplexity": "LOW"
+                        ,"attackRequirements": "PRESENT"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"vulnerableSystemConfidentiality": "HIGH"
+                        ,"vulnerableSystemIntegrity": "NONE"
+                        ,"vulnerableSystemAvailability": "NONE"
+                        ,"subsequentSystemConfidentiality": "NONE"
+                        ,"subsequentSystemIntegrity": "NONE"
+                        ,"subsequentSystemAvailability": "NONE"
+                        ,"exploitMaturity": "NOT_DEFINED"
+                        ,"confidentialityRequirements": "NOT_DEFINED"
+                        ,"integrityRequirements": "NOT_DEFINED"
+                        ,"availabilityRequirements": "NOT_DEFINED"
+                        ,"modifiedAttackVector": "NOT_DEFINED"
+                        ,"modifiedAttackComplexity": "NOT_DEFINED"
+                        ,"modifiedAttackRequirements": "NOT_DEFINED"
+                        ,"modifiedPrivilegesRequired": "NOT_DEFINED"
+                        ,"modifiedUserInteraction": "NOT_DEFINED"
+                        ,"modifiedVulnerableSystemConfidentiality": "NOT_DEFINED"
+                        ,"modifiedVulnerableSystemIntegrity": "NOT_DEFINED"
+                        ,"modifiedVulnerableSystemAvailability": "NOT_DEFINED"
+                        ,"modifiedSubsequentSystemConfidentiality": "NOT_DEFINED"
+                        ,"modifiedSubsequentSystemIntegrity": "NOT_DEFINED"
+                        ,"modifiedSubsequentSystemAvailability": "NOT_DEFINED"
+                        ,"safety": "NOT_DEFINED"
+                        ,"automatable": "NO"
+                        ,"recovery": "NOT_DEFINED"
+                        ,"valueDensity": "NOT_DEFINED"
+                        ,"vulnerabilityResponseEffort": "NOT_DEFINED"
+                        ,"providerUrgency": "NOT_DEFINED"
+                        ,"baseScore": 5.9
+                        ,"baseSeverity": "MEDIUM"
+                    },
+                    "cwes": [
+                        "CWE-22"                    ],
+                "description": "Relative Path Traversal in the ISA-Tab parser in Apache Software Foundation Apache Tika from 1.8 through 3.3.1, and 4.0.0-alpha-1, allows an attacker who can place files in a directory that the application subsequently parses to read arbitrary files accessible to the Tika process and have their contents emitted into the extracted text output, via a \"Study Assay File Name\" value in the ISA-Tab investigation file that traverses outside the dataset directory. Users are recommended to upgrade to version 3.3.2 or 4.0.0-beta-1, which fixes this issue.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "security@apache.org"
+,"url": "https:\/\/lists.apache.org\/thread\/0hcctcp9s5lxgq2ookp4o6chltk99f8r","name": "MAILING_LIST,VENDOR_ADVISORY"                    }, {
+                        "source": "af854a3a-2127-422b-91ae-364da2661108"
+,"url": "http:\/\/www.openwall.com\/lists\/oss-security\/2026\/07\/30\/23","name": "MAILING_LIST,THIRD_PARTY_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:apache:tika:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"1.8","versionEndExcluding":"3.3.2"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:apache:tika:4.0.0:alpha1:*:*:*:*:*:*"
+                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:apache:tika:4.0.0:beta1-rc1:*:*:*:*:*:*"
+                        }
                     }                ]
                 }            ]        }    ]
 }
