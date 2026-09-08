@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-09-03T15:05:29Z"
+                "timestamp": "2026-09-08T15:13:29Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-09-03T14:54:13Z"
+                "timestamp": "2026-09-08T14:55:04Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-09-03T15:05:29Z"
+                "timestamp": "2026-09-08T15:13:29Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-09-03T14:54:13Z"
+                "timestamp": "2026-09-08T14:55:04Z"
             }
         ]
 
@@ -203,7 +203,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-openconceptlab",
-        "reportDate": "2026-09-03T15:38:58.518541374Z",
+        "reportDate": "2026-09-08T20:10:01.742479128Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -115851,7 +115851,7 @@
 "unscored": "true", "severity" : "high",
                     "cwes": [
                         "CWE-400",                        "CWE-407"                    ],
-                "description": "## Summary\n\n`Immutable.Map` and `Immutable.Set` keep keys that share the same 32-bit hash in a collision bucket that is scanned linearly. The string hash is public and deterministic, so an attacker who controls the **keys** inserted into a Map can craft many keys that all collide, degrading insertion and lookup from amortized O(1) to O(n) per operation \u2014 and O(n\u00B2) to build or read the whole set. A small, attacker-shaped payload can therefore consume disproportionate CPU and, on a single-threaded runtime such as Node.js, stall the event loop and deny service.\n\n## Details\n\nThe string hash uses the JVM-style polynomial `hashed = (31 * hashed + charCode) | 0`. Strings such as `\"Aa\"` and `\"BB\"` hash to the same value (`65*31+97 == 66*31+66 == 2112`), and concatenating such blocks yields `2^n` distinct strings sharing one hash (40 characters \u21D2 >1,000,000 colliding keys). \nAll such keys route to a single `HashCollisionNode`, whose `get`\/`update` walk the entire bucket testing `is()`. There is no per-process salt, so the colliding set is fully precomputable from the open-source algorithm.\n\n## Proof of concept\n\nInserting N colliding keys (e.g. via `Immutable.Map(obj)` \/ `Immutable.fromJS(obj)`) is O(N\u00B2). Measured on one machine, ~8,000 colliding\nkeys take ~0.7 s to build and ~0.6 s to read, scaling \u00D74 per doubling; ~16,000 keys exceed several seconds.\n\n## Impact\n\nCPU-bound denial of service in applications that ingest attacker-controlled object **keys** into Immutable structures, e.g. `Immutable.Map(req.body)`, `Immutable.fromJS(req.body)`, `state.merge(userObject)` \/ `mergeDeep(...)`. Applications that only store attacker input as **values** under fixed keys are not affected.\n\n## Affected versions\n\nAll versions through `5.1.7` (the deterministic string hash and linear collision bucket have existed since the 4.x line).\n\n## Patches\n\nFixed in `5.1.8` _(adjust to the actual release)_: large collision buckets are indexed by a per-process **seeded** secondary hash, restoring near-linear behavior for the affected paths. The public `hash()` is unchanged (no breaking change), and `is()` remains the sole authority on key equality.\n\n## Workarounds\n\nBefore passing untrusted data to Immutable.js: cap request body size, limit object key count\/length, and reject high-cardinality payloads; avoid building Maps directly from untrusted object keys.\n\n## References\n\n- CWE-407 (Inefficient Algorithmic Complexity), CWE-400 (Uncontrolled Resource Consumption)\n- OWASP API4:2023 (Unrestricted Resource Consumption)",
+                "description": "## Summary\n\n`Immutable.Map` and `Immutable.Set` keep keys that share the same 32-bit hash in a collision bucket that is scanned linearly. The string hash is public and deterministic, so an attacker who controls the **keys** inserted into a Map can craft many keys that all collide, degrading insertion and lookup from amortized O(1) to O(n) per operation \u2014 and O(n\u00B2) to build or read the whole set. A small, attacker-shaped payload can therefore consume disproportionate CPU and, on a single-threaded runtime such as Node.js, stall the event loop and deny service.\n\n## Details\n\nThe string hash uses the JVM-style polynomial `hashed = (31 * hashed + charCode) | 0`. Strings such as `\"Aa\"` and `\"BB\"` hash to the same value (`65*31+97 == 66*31+66 == 2112`), and concatenating such blocks yields `2^n` distinct strings sharing one hash (40 characters \u21D2 >1,000,000 colliding keys). \nAll such keys route to a single `HashCollisionNode`, whose `get`\/`update` walk the entire bucket testing `is()`. There is no per-process salt, so the colliding set is fully precomputable from the open-source algorithm.\n\n## Proof of concept\n\nInserting N colliding keys (e.g. via `Immutable.Map(obj)` \/ `Immutable.fromJS(obj)`) is O(N\u00B2). Measured on one machine, ~8,000 colliding\nkeys take ~0.7 s to build and ~0.6 s to read, scaling \u00D74 per doubling; ~16,000 keys exceed several seconds.\n\n## Impact\n\nCPU-bound denial of service in applications that ingest attacker-controlled object **keys** into Immutable structures, e.g. `Immutable.Map(req.body)`, `Immutable.fromJS(req.body)`, `state.merge(userObject)` \/ `mergeDeep(...)`. Applications that only store attacker input as **values** under fixed keys are not affected.\n\n## Affected versions\n\n- >= 4.0.0-beta.1, < 4.3.9\n- >= 5.0.0-beta.1, < 5.1.8\n- < 3.8.4\n\n## Patches\n\nFixed in `5.1.8` _(adjust to the actual release)_: large collision buckets are indexed by a per-process **seeded** secondary hash, restoring near-linear behavior for the affected paths. The public `hash()` is unchanged (no breaking change), and `is()` remains the sole authority on key equality. Also fixed in 4.3.9 and 3.8.4.\n\n## Workarounds\n\nBefore passing untrusted data to Immutable.js: cap request body size, limit object key count\/length, and reject high-cardinality payloads; avoid building Maps directly from untrusted object keys.\n\n## References\n\n- CWE-407 (Inefficient Algorithmic Complexity), CWE-400 (Uncontrolled Resource Consumption)\n- OWASP API4:2023 (Unrestricted Resource Consumption)",
                 "notes": "",
                 "references": [
  {
@@ -115859,6 +115859,8 @@
 ,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/commit\/e51d49fc612ded5ec4dfb94ff294d22074269b0f","name": "https:\/\/github.com\/immutable-js\/immutable-js\/commit\/e51d49fc612ded5ec4dfb94ff294d22074269b0f"                    }, {
                         "source": "NPM Advisory reference: "
 ,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-59880","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-59880"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v3.8.4","name": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v3.8.4"                    }, {
                         "source": "NPM Advisory reference: "
 ,"url": "https:\/\/github.com\/advisories\/GHSA-xvcm-6775-5m9r","name": "https:\/\/github.com\/advisories\/GHSA-xvcm-6775-5m9r"                    }, {
                         "source": "NPM Advisory reference: "
@@ -115872,7 +115874,7 @@
                 "vulnerableSoftware": [
  {
                         "software": { 
-                            "id":"cpe:2.3:a:*:immutable:\\<4.3.9:*:*:*:*:*:*:*"
+                            "id":"cpe:2.3:a:*:immutable:\\<3.8.4:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }            ]        },{
@@ -148263,6 +148265,8 @@
 ,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:11493"                    }, {
                         "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
 ,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:41944"                    }, {
+                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:60023"                    }, {
                         "source": "info"
 ,"url": "https:\/\/snyk.io\/vuln\/SNYK-JAVA-ORGWEBJARSNPM-1074929","name": "https:\/\/snyk.io\/vuln\/SNYK-JAVA-ORGWEBJARSNPM-1074929"                    }, {
                         "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
@@ -149527,6 +149531,8 @@
 ,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:11493"                    }, {
                         "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
 ,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:41944"                    }, {
+                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:60023"                    }, {
                         "source": "info"
 ,"url": "https:\/\/snyk.io\/vuln\/SNYK-JAVA-ORGWEBJARSNPM-1074929","name": "https:\/\/snyk.io\/vuln\/SNYK-JAVA-ORGWEBJARSNPM-1074929"                    }, {
                         "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
@@ -152725,6 +152731,8 @@
 ,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:11493"                    }, {
                         "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
 ,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:41944"                    }, {
+                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:60023"                    }, {
                         "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
 ,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:21658"                    }, {
                         "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
@@ -169525,9 +169533,9 @@
             "isVirtual": false,
             "fileName": "openconceptlab-3.3.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-3.3.0-SNAPSHOT-javadoc.jar"
-,"md5": "a9eec0d7a20e421acb6fc453c5c1adad",
-            "sha1": "1cc42e820da147ab73bf1d907798913168a43762",
-            "sha256": "962f69e785cfaa2b381fcc04b26d34b15ac972aa1b3797955f4ee70fe96abb09"            ,"evidenceCollected": {
+,"md5": "2444a2c02d717cf7ba608fe67d68c3b0",
+            "sha1": "f95218a3936b6e2ee8077534ef3af6e0c8ac767d",
+            "sha256": "615ac4ceb3a3efa97373940c784dce485aceae88535d746d5a399d20c189fdba"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -169654,9 +169662,9 @@
             "isVirtual": false,
             "fileName": "openconceptlab-3.3.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-3.3.0-SNAPSHOT.jar"
-,"md5": "3201602727df0a8f62b0fbdaf0cd055d",
-            "sha1": "abb8b8f0e75a46325fc8e398001a7dad6e3331e1",
-            "sha256": "c00ec0bb5858daa9e180ecfb875d95b5ee43fc3bb27b1d8a36691bf50b970ff1"            ,"evidenceCollected": {
+,"md5": "768f8056bf8b78e5e3378b844f3e1d9f",
+            "sha1": "2b0fce5de7ba31a7b91934961685b3009c176634",
+            "sha256": "f5a7af51422d5e8f782017abbda6fdd74ab1ae09879352f0e1672e6f25f447e2"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -169760,9 +169768,9 @@
             "isVirtual": false,
             "fileName": "openconceptlab-api-3.3.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/api\/target\/openconceptlab-api-3.3.0-SNAPSHOT-javadoc.jar"
-,"md5": "f7010d21afef7c6c980210d7d73179b1",
-            "sha1": "7e04740d0d672514eb65fea9f5b66ca2ae9424cd",
-            "sha256": "803f02900f40cb16f7f237b21279c825ef06a3611f645fd0b985fe1007ea1a7a"            ,"evidenceCollected": {
+,"md5": "bce710a1b1223b0f45dca9c5a2a0e550",
+            "sha1": "44519a7675593e2bc3623293a6de74c69710a5e5",
+            "sha256": "0246f95886f6afe6373c9fbea244209266e754e8314f163708f7910f87067820"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -169844,16 +169852,16 @@
             "isVirtual": false,
             "fileName": "openconceptlab-api-3.3.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/openconceptlab-api-3.3.0-SNAPSHOT.jar"
-,"md5": "4af5b4ac88642a86582632727875882d",
-            "sha1": "d95d0f8d314056f5349b747f170ca3385daa2766",
-            "sha256": "9fbcb052df0b93e7da3e7bd8a92d366ab143187a764d7907bb3c742f30c17a53","description": "API project for OpenConceptLab"            ,"relatedDependencies": [
+,"md5": "09e82e8e0fc9d921973aa73ad2f96948",
+            "sha1": "d51b06dcae0e2d4d70007be785e8a5dc627cb1b8",
+            "sha256": "cbe204a018d512143571284f90e9016afe94f085cac12bde99dbb92834b85890","description": "API project for OpenConceptLab"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "openconceptlab-api-3.3.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-3.3.0-SNAPSHOT\/lib\/openconceptlab-api-3.3.0-SNAPSHOT.jar"
-,"sha256": "9fbcb052df0b93e7da3e7bd8a92d366ab143187a764d7907bb3c742f30c17a53",
-                    "sha1": "d95d0f8d314056f5349b747f170ca3385daa2766",
-                    "md5": "4af5b4ac88642a86582632727875882d"
+,"sha256": "cbe204a018d512143571284f90e9016afe94f085cac12bde99dbb92834b85890",
+                    "sha1": "d51b06dcae0e2d4d70007be785e8a5dc627cb1b8",
+                    "md5": "09e82e8e0fc9d921973aa73ad2f96948"
                 }
             ]
             ,"evidenceCollected": {
