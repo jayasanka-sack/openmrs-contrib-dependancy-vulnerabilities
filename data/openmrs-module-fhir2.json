@@ -5,27 +5,117 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-09-03T15:05:29Z"
+                "timestamp": "2026-09-08T15:13:29Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-09-03T14:54:13Z"
+                "timestamp": "2026-09-08T14:55:04Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-09-03T15:05:29Z"
+                "timestamp": "2026-09-08T15:13:29Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-09-03T14:54:13Z"
+                "timestamp": "2026-09-08T14:55:04Z"
             }
         ]
 
+            ,"analysisExceptions":[
+{            
+            
+            
+            "exception":{"message":"org.owasp.dependencycheck.analyzer.exception.AnalysisException: Could not connect to Central search. Analysis failed; disabling Central analyzer - this could lead to both false positives and false negatives."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:332)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"java.io.IOException: Finally failed connecting to Central search. Giving up after 3 tries."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:380)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"java.net.SocketTimeoutException: Read timed out"
+                ,"stackTrace":[
+"java.base\/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:277)"
+,"java.base\/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:302)"
+,"java.base\/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:354)"
+,"java.base\/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:798)"
+,"java.base\/java.net.Socket$SocketInputStream.implRead(Socket.java:985)"
+,"java.base\/java.net.Socket$SocketInputStream.read(Socket.java:975)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.bytesInCompletePacket(SSLSocketInputRecord.java:70)"
+,"java.base\/sun.security.ssl.SSLSocketImpl.readApplicationRecord(SSLSocketImpl.java:1461)"
+,"java.base\/sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:1068)"
+,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.fillBuffer(SessionInputBufferImpl.java:149)"
+,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.readLine(SessionInputBufferImpl.java:280)"
+,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:250)"
+,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:56)"
+,"org.apache.hc.core5.http.impl.io.DefaultBHttpClientConnection.receiveResponseHeader(DefaultBHttpClientConnection.java:331)"
+,"org.apache.hc.core5.http.impl.io.HttpRequestExecutor.execute(HttpRequestExecutor.java:197)"
+,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.lambda$execute$0(InternalExecRuntime.java:236)"
+,"org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager$InternalConnectionEndpoint.execute(PoolingHttpClientConnectionManager.java:851)"
+,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.execute(InternalExecRuntime.java:233)"
+,"org.apache.hc.client5.http.impl.classic.MainClientExec.execute(MainClientExec.java:120)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:192)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:138)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:186)"
+,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:245)"
+,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:188)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:714)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:684)"
+,"org.owasp.dependencycheck.data.central.CentralSearch.searchSha1(CentralSearch.java:163)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:357)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+            }
+
+            }
+
+            }
+}
+            ]
 
     },
     "projectInfo": {
         "name": "openmrs-module-fhir2",
-        "reportDate": "2026-09-03T15:35:31.540423831Z",
+        "reportDate": "2026-09-08T20:38:04.233800551Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -382,23 +472,9 @@
             "filePath": "\/github\/workspace\/omod\/target\/fhir2-4.3.0-SNAPSHOT\/lib\/btf-1.3.jar"
 ,"md5": "884a930eed6ea9212ae61521fa655af3",
             "sha1": "6cf5405e214cbc83337a107cdef8401fb6aa6383",
-            "sha256": "67c3e462eb50807f4e0a5f4dee304bbf17cd986a42ee5eb0b2f4c9bf64d130d9","description": "Generic interfaces to the classical builder pattern and the less classical \"freeze\/thaw\" pattern","license": "Lesser General Public License, version 3 or greater: http:\/\/www.gnu.org\/licenses\/lgpl.html\nApache Software License, version 2.0: http:\/\/www.apache.org\/licenses\/LICENSE-2.0"            ,"evidenceCollected": {
+            "sha256": "67c3e462eb50807f4e0a5f4dee304bbf17cd986a42ee5eb0b2f4c9bf64d130d9"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "btf"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "groupid",
-                            "value": "com.github.java-json-tools"
-                        }
-,{
                             "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
@@ -433,65 +509,9 @@
                             "name": "bundle-symbolicname",
                             "value": "com.github.java-json-tools.btf"
                         }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "btf"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "jhuffaker+java-json-tools@gmail.com"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "huggsboson"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "John Huffaker"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "com.github.java-json-tools"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "btf"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "java-json-tools\/btf"
-                        }
                 ],
                 "productEvidence": [
 {
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "btf"
-                    }
-,{
                             "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
@@ -526,63 +546,14 @@
                             "name": "bundle-symbolicname",
                             "value": "com.github.java-json-tools.btf"
                     }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "btf"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "jhuffaker+java-json-tools@gmail.com"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "huggsboson"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "John Huffaker"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "com.github.java-json-tools"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "btf"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "java-json-tools\/btf"
-                    }
                 ],
                 "versionEvidence": [
                     {
                         "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "central",
-                        "name": "version",
-                        "value": "1.3"
+                        "confidence": "MEDIUM",
+                        "source": "file",
+                        "name": "name",
+                        "value": "btf"
                     }
 ,                    {
                         "type": "version",
@@ -598,43 +569,18 @@
                         "name": "Bundle-Version",
                         "value": "1.3"
                     }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "pom",
-                        "name": "version",
-                        "value": "1.3"
-                    }
                 ]
             }
-                ,"packages": [
-                    {
-                        "id": "pkg:maven\/com.github.java-json-tools\/btf@1.3"
-,"confidence": "HIGH"                    }
-            ]
+
         },{
             "isVirtual": false,
             "fileName": "caffeine-2.9.3.jar",
             "filePath": "\/github\/workspace\/omod\/target\/fhir2-4.3.0-SNAPSHOT\/lib\/caffeine-2.9.3.jar"
 ,"md5": "e0b9c5ccd60a1b5403df1dfe6de37d8e",
             "sha1": "b162491f768824d21487551873f9b3b374a7fe19",
-            "sha256": "1e0a7bbef1dd791653143f3f05d0e489934bf5481e58a87c9e619cd46b68729b","description": "A high performance caching library","license": "Apache License, Version 2.0: https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
+            "sha256": "1e0a7bbef1dd791653143f3f05d0e489934bf5481e58a87c9e619cd46b68729b","license": "https:\/\/www.apache.org\/licenses\/LICENSE-2.0"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "caffeine"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "groupid",
-                            "value": "com.github.ben-manes.caffeine"
-                        }
-,{
                             "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
@@ -697,65 +643,9 @@
                             "name": "bundle-symbolicname",
                             "value": "com.github.ben-manes.caffeine"
                         }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "caffeine"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "ben.manes@gmail.com"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "ben-manes"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Ben Manes"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "com.github.ben-manes.caffeine"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "Caffeine cache"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "ben-manes\/caffeine"
-                        }
                 ],
                 "productEvidence": [
 {
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "caffeine"
-                    }
-,{
                             "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
@@ -825,63 +715,14 @@
                             "name": "bundle-symbolicname",
                             "value": "com.github.ben-manes.caffeine"
                     }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "caffeine"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "ben.manes@gmail.com"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "ben-manes"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Ben Manes"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "com.github.ben-manes.caffeine"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "Caffeine cache"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "ben-manes\/caffeine"
-                    }
                 ],
                 "versionEvidence": [
                     {
                         "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "central",
-                        "name": "version",
-                        "value": "2.9.3"
+                        "confidence": "MEDIUM",
+                        "source": "file",
+                        "name": "name",
+                        "value": "caffeine"
                     }
 ,                    {
                         "type": "version",
@@ -897,43 +738,18 @@
                         "name": "Bundle-Version",
                         "value": "2.9.3"
                     }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "pom",
-                        "name": "version",
-                        "value": "2.9.3"
-                    }
                 ]
             }
-                ,"packages": [
-                    {
-                        "id": "pkg:maven\/com.github.ben-manes.caffeine\/caffeine@2.9.3"
-,"confidence": "HIGH"                    }
-            ]
+
         },{
             "isVirtual": false,
             "fileName": "checker-qual-3.19.0.jar",
             "filePath": "\/github\/workspace\/omod\/target\/fhir2-4.3.0-SNAPSHOT\/lib\/checker-qual-3.19.0.jar"
 ,"md5": "a70912824bb142a53d6cb50a349dab1a",
             "sha1": "838b42bb6f7f73315167b359d24649845cef1c48",
-            "sha256": "a827c49183f3a632277d27a0a4673686cb341507447b9d570261094bd748aa68","description": "checker-qual contains annotations (type qualifiers) that a programmer\nwrites to specify Java code for type-checking by the Checker Framework.\n","license": "The MIT License: http:\/\/opensource.org\/licenses\/MIT"            ,"evidenceCollected": {
+            "sha256": "a827c49183f3a632277d27a0a4673686cb341507447b9d570261094bd748aa68","license": "MIT"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "checker-qual"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "groupid",
-                            "value": "org.checkerframework"
-                        }
-,{
                             "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
@@ -996,100 +812,9 @@
                             "name": "implementation-url",
                             "value": "https:\/\/checkerframework.org"
                         }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "checker-qual"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "mernst@cs.washington.edu"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "smillst@cs.washington.edu"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "mernst"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "smillst"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Michael Ernst"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Suzanne Millstein"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer org",
-                            "value": "University of Washington"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer org URL",
-                            "value": "https:\/\/www.cs.washington.edu\/"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.checkerframework"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "Checker Qual"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "https:\/\/checkerframework.org"
-                        }
                 ],
                 "productEvidence": [
 {
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "checker-qual"
-                    }
-,{
                             "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
@@ -1159,100 +884,9 @@
                             "name": "implementation-url",
                             "value": "https:\/\/checkerframework.org"
                     }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "checker-qual"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "mernst@cs.washington.edu"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "smillst@cs.washington.edu"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "mernst"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "smillst"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Michael Ernst"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Suzanne Millstein"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer org",
-                            "value": "University of Washington"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer org URL",
-                            "value": "https:\/\/www.cs.washington.edu\/"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.checkerframework"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "Checker Qual"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "https:\/\/checkerframework.org"
-                    }
                 ],
                 "versionEvidence": [
                     {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "central",
-                        "name": "version",
-                        "value": "3.19.0"
-                    }
-,                    {
                         "type": "version",
                         "confidence": "HIGH",
                         "source": "file",
@@ -1263,30 +897,12 @@
                         "type": "version",
                         "confidence": "HIGH",
                         "source": "Manifest",
-                        "name": "Bundle-Version",
-                        "value": "3.19.0"
-                    }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGH",
-                        "source": "Manifest",
                         "name": "Implementation-Version",
-                        "value": "3.19.0"
-                    }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "pom",
-                        "name": "version",
                         "value": "3.19.0"
                     }
                 ]
             }
-                ,"packages": [
-                    {
-                        "id": "pkg:maven\/org.checkerframework\/checker-qual@3.19.0"
-,"confidence": "HIGH"                    }
-            ]
+
         },{
             "isVirtual": false,
             "fileName": "commons-codec-1.15.jar",
@@ -4923,9 +4539,9 @@
             "isVirtual": false,
             "fileName": "fhir2-4.3.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/omod\/target\/fhir2-4.3.0-SNAPSHOT-tests.jar"
-,"md5": "4f18e83b11a1d40d1ed3cf2f87c942dc",
-            "sha1": "9dd77b66a6caeacd4c1e9a16d6e06b6c0f81d50d",
-            "sha256": "32884daa59512c57bccb7b13c91ce08faba7754b8c5dc086527aca25349265ee"            ,"evidenceCollected": {
+,"md5": "b73dbf68f4cbd64b21f24c51619d4d43",
+            "sha1": "1549f1fb61598b9e8facd647d8442f834863ee5c",
+            "sha256": "e477a803b225fd3335db0ff7bb927cd2d82ff9bb0b8053c91c1708fb7283b03b"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -5029,9 +4645,9 @@
             "isVirtual": false,
             "fileName": "fhir2-4.3.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/fhir2-4.3.0-SNAPSHOT.jar"
-,"md5": "7b4b1879af2c5e8794f991f9b53816f9",
-            "sha1": "88d858a663974af49051504197583f9ca0f3e034",
-            "sha256": "34ae49f7525c4c1b032991f0042bb95e97b1fdd0a6a0a057c692a46bfb589dd6"            ,"evidenceCollected": {
+,"md5": "2772a6f8ad538a7d3c7ea4152ec6ab4c",
+            "sha1": "940a32f8d522e560135446f368a893319e87e9ec",
+            "sha256": "e7a943dc4957ff160f0cb89a1bd40bdfec87362db30b472fb0cd987e47a8fcd6"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -5135,16 +4751,16 @@
             "isVirtual": false,
             "fileName": "fhir2-api-4.3.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/fhir2-api-4.3.0-SNAPSHOT.jar"
-,"md5": "1829343831b1bcf9b34bd4c91d2bf6bb",
-            "sha1": "6ee7ab8be2cd541f3f771af5a487fe8dec1830fd",
-            "sha256": "a05c03297a24ab1588f4982982027782f3003f69da69770bfaa4433916ca3e30","description": "API for FHIR2"            ,"relatedDependencies": [
+,"md5": "75649930b0c5cca41f7c77d44511e291",
+            "sha1": "126c100f5c042247f8fff66d489a08533c34aaa1",
+            "sha256": "7d46230a1f4fb76e7d0f31fb41e7b9fe0d066effe98d8b8d55859bc507644f3d","description": "API for FHIR2"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "fhir2-api-4.3.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/fhir2-api-4.3.0-SNAPSHOT-tests.jar"
-,"sha256": "f21d55928fc617dea0ed4eea79121c52eb64151f1db909cfa43253e2a4637cd7",
-                    "sha1": "407faf0902d25a0a5c4eeb50d9e62325e5486020",
-                    "md5": "77fa7f1bc7ec79a2f04cc58d458258d1",
+,"sha256": "059709f58f73e62c6a5d492c5119844dbd1f1658ac84fddd949bc96dd8c26a6e",
+                    "sha1": "5629550ee2eae59e7dba6af8037235f25fdb5fbb",
+                    "md5": "2ea36388d63251b20144e47a4335275e",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/fhir2-api@4.3.0-SNAPSHOT"
@@ -5155,9 +4771,9 @@
                     "isVirtual": false,
                     "fileName": "fhir2-api-4.3.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/fhir2-4.3.0-SNAPSHOT\/lib\/fhir2-api-4.3.0-SNAPSHOT.jar"
-,"sha256": "a05c03297a24ab1588f4982982027782f3003f69da69770bfaa4433916ca3e30",
-                    "sha1": "6ee7ab8be2cd541f3f771af5a487fe8dec1830fd",
-                    "md5": "1829343831b1bcf9b34bd4c91d2bf6bb"
+,"sha256": "7d46230a1f4fb76e7d0f31fb41e7b9fe0d066effe98d8b8d55859bc507644f3d",
+                    "sha1": "126c100f5c042247f8fff66d489a08533c34aaa1",
+                    "md5": "75649930b0c5cca41f7c77d44511e291"
                 }
             ]
             ,"evidenceCollected": {
@@ -5328,9 +4944,9 @@
             "isVirtual": false,
             "fileName": "fhir2-integration-tests-4.3.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/integration-tests\/target\/fhir2-integration-tests-4.3.0-SNAPSHOT-tests.jar"
-,"md5": "557621974eae15e75dfcd692d2ea7f7a",
-            "sha1": "45ecc94055b74b0677b4274d90472f29093fca5c",
-            "sha256": "bb00530d1c6b7ef859fad19406a334013ae4078a2d7c7f3990fdf281776293b7","description": "Integration Tests for the FHIR2 Module"            ,"evidenceCollected": {
+,"md5": "79bdbeb63e80dfa987703951a266af33",
+            "sha1": "d9a1e3a162ce2c0eef81c15afc6f1670470acadb",
+            "sha256": "bba0893274aeff3f420db544eeb02e0d7745658d66734de9c2741e78eae77a9d","description": "Integration Tests for the FHIR2 Module"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -5484,16 +5100,16 @@
             "isVirtual": false,
             "fileName": "fhir2-test-data-4.3.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/test-data\/target\/fhir2-test-data-4.3.0-SNAPSHOT.jar"
-,"md5": "c3b65e1e489de33079c9bb253d27182e",
-            "sha1": "65bb6b27e1c14b02f3d73e0c54cac932541bea46",
-            "sha256": "20b97fa4700b788835c5cf016b59b0df766fda4beae4aba31c4a0c6b480d9135","description": "This submodule holds the various data file for FHIR2 unit and integration tests"            ,"relatedDependencies": [
+,"md5": "ea6114381ecebd043af76a15916c2589",
+            "sha1": "03d7289bdee61c333cf878af38ddbace1d44a222",
+            "sha256": "d4037beac3343f6385ee99fc84870c23495e5ea1a48db77ebd6cd0b506140fcf","description": "This submodule holds the various data file for FHIR2 unit and integration tests"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "fhir2-test-data-4.3.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/test-data\/target\/fhir2-test-data-4.3.0-SNAPSHOT-tests.jar"
-,"sha256": "8d34c0c15ca3d825e6c1a00c2bc0e6fa8a23a5bfc3948fc2c29dc856c71d1e15",
-                    "sha1": "8a740b679264acd172d9dd75619a7dfedf39907f",
-                    "md5": "15d91c5272652c1c2fba8bd5e37b17ba",
+,"sha256": "4c812d53374dec7be12cff89501f5e28564d4a804df68cd0dac5e712e1ddf735",
+                    "sha1": "afa647ee222238984a4ae720a9a8e2d528cfdc99",
+                    "md5": "f74dcb9830716eb72c22e926780ada7d",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/fhir2-test-data@4.3.0-SNAPSHOT"
@@ -6802,23 +6418,9 @@
             "filePath": "\/github\/workspace\/omod\/target\/fhir2-4.3.0-SNAPSHOT\/lib\/jackson-coreutils-2.0.jar"
 ,"md5": "7d2699a50f92f6ee224d1d75fbd884ef",
             "sha1": "6374371261b91b829d10f21256b2feefdf8f0a78",
-            "sha256": "16b3aabd3a9eb25655dda433e35f9bd9c7c1aa7991427702f5f11f000813dbb0","description": "JSON Pointer (RFC 6901) and numeric equality for Jackson (2.2.x)","license": "Lesser General Public License, version 3 or greater: http:\/\/www.gnu.org\/licenses\/lgpl.html\nApache Software License, version 2.0: http:\/\/www.apache.org\/licenses\/LICENSE-2.0"            ,"evidenceCollected": {
+            "sha256": "16b3aabd3a9eb25655dda433e35f9bd9c7c1aa7991427702f5f11f000813dbb0"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "jackson-coreutils"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "groupid",
-                            "value": "com.github.java-json-tools"
-                        }
-,{
                             "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
@@ -6860,65 +6462,9 @@
                             "name": "bundle-symbolicname",
                             "value": "jackson-coreutils"
                         }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "jackson-coreutils"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "jhuffaker+java-json-tools@gmail.com"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "huggsboson"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "John Huffaker"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "com.github.java-json-tools"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "jackson-coreutils"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "java-json-tools\/jackson-coreutils"
-                        }
                 ],
                 "productEvidence": [
 {
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "jackson-coreutils"
-                    }
-,{
                             "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
@@ -6960,63 +6506,14 @@
                             "name": "bundle-symbolicname",
                             "value": "jackson-coreutils"
                     }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "jackson-coreutils"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "jhuffaker+java-json-tools@gmail.com"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "huggsboson"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "John Huffaker"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "com.github.java-json-tools"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "jackson-coreutils"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "java-json-tools\/jackson-coreutils"
-                    }
                 ],
                 "versionEvidence": [
                     {
                         "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "central",
-                        "name": "version",
-                        "value": "2.0"
+                        "confidence": "MEDIUM",
+                        "source": "file",
+                        "name": "name",
+                        "value": "jackson-coreutils"
                     }
 ,                    {
                         "type": "version",
@@ -7027,18 +6524,14 @@
                     }
 ,                    {
                         "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "pom",
-                        "name": "version",
-                        "value": "2.0"
+                        "confidence": "HIGH",
+                        "source": "Manifest",
+                        "name": "Bundle-Version",
+                        "value": "2.0.0"
                     }
                 ]
             }
-                ,"packages": [
-                    {
-                        "id": "pkg:maven\/com.github.java-json-tools\/jackson-coreutils@2.0"
-,"confidence": "HIGH"                    }
-            ]
+
         },{
             "isVirtual": false,
             "fileName": "javassist-3.30.2-GA.jar",
@@ -7470,23 +6963,9 @@
             "filePath": "\/github\/workspace\/omod\/target\/fhir2-4.3.0-SNAPSHOT\/lib\/json-patch-1.13.jar"
 ,"md5": "2cca1a560d862f9d0e74da8cf4d5fca3",
             "sha1": "c8b72249e50fe778e7df223e5b1fed1931a4a688",
-            "sha256": "1f794d256965b53ef37e70b55505e2ed00ddc0184d44e2e8e1fdce5a3cacc7de","description": "JSON Patch (RFC 6902) and JSON Merge Patch (RFC 7386) implementation in Java","license": "Lesser General Public License, version 3 or greater: http:\/\/www.gnu.org\/licenses\/lgpl.html\nApache Software License, version 2.0: http:\/\/www.apache.org\/licenses\/LICENSE-2.0"            ,"evidenceCollected": {
+            "sha256": "1f794d256965b53ef37e70b55505e2ed00ddc0184d44e2e8e1fdce5a3cacc7de"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "json-patch"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "groupid",
-                            "value": "com.github.java-json-tools"
-                        }
-,{
                             "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
@@ -7528,65 +7007,9 @@
                             "name": "bundle-symbolicname",
                             "value": "json-patch"
                         }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "json-patch"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "jhuffaker+java-json-tools@gmail.com"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "huggsboson"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "John Huffaker"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "com.github.java-json-tools"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "json-patch"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "java-json-tools\/json-patch"
-                        }
                 ],
                 "productEvidence": [
 {
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "json-patch"
-                    }
-,{
                             "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
@@ -7628,63 +7051,14 @@
                             "name": "bundle-symbolicname",
                             "value": "json-patch"
                     }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "json-patch"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "jhuffaker+java-json-tools@gmail.com"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "huggsboson"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "John Huffaker"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "com.github.java-json-tools"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "json-patch"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "java-json-tools\/json-patch"
-                    }
                 ],
                 "versionEvidence": [
                     {
                         "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "central",
-                        "name": "version",
-                        "value": "1.13"
+                        "confidence": "MEDIUM",
+                        "source": "file",
+                        "name": "name",
+                        "value": "json-patch"
                     }
 ,                    {
                         "type": "version",
@@ -7695,41 +7069,23 @@
                     }
 ,                    {
                         "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "pom",
-                        "name": "version",
-                        "value": "1.13"
+                        "confidence": "HIGH",
+                        "source": "Manifest",
+                        "name": "Bundle-Version",
+                        "value": "1.13.0"
                     }
                 ]
             }
-                ,"packages": [
-                    {
-                        "id": "pkg:maven\/com.github.java-json-tools\/json-patch@1.13"
-,"confidence": "HIGH"                    }
-            ]
+
         },{
             "isVirtual": false,
             "fileName": "jspecify-1.0.0.jar",
             "filePath": "\/github\/workspace\/omod\/target\/fhir2-4.3.0-SNAPSHOT\/lib\/jspecify-1.0.0.jar"
 ,"md5": "9133aba420d0ca3b001dbb6ae9992cf6",
             "sha1": "7425a601c1c7ec76645a78d22b8c6a627edee507",
-            "sha256": "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab","description": "An artifact of well-named and well-specified annotations to power static analysis checks","license": "The Apache License, Version 2.0: http:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
+            "sha256": "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab","description": "An artifact of well-specified annotations to power static analysis checks and JVM language interop.","license": "https:\/\/www.apache.org\/licenses\/LICENSE-2.0"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "jspecify"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "groupid",
-                            "value": "org.jspecify"
-                        }
-,{
                             "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
@@ -7778,65 +7134,9 @@
                             "name": "multi-release",
                             "value": "true"
                         }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "jspecify"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "kevinb9n@gmail.com"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "kevinb9n"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Kevin Bourrillion"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.jspecify"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "JSpecify annotations"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "http:\/\/jspecify.org\/"
-                        }
                 ],
                 "productEvidence": [
 {
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "jspecify"
-                    }
-,{
                             "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
@@ -7892,65 +7192,9 @@
                             "name": "multi-release",
                             "value": "true"
                     }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "jspecify"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "kevinb9n@gmail.com"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "kevinb9n"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Kevin Bourrillion"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.jspecify"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "JSpecify annotations"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "http:\/\/jspecify.org\/"
-                    }
                 ],
                 "versionEvidence": [
                     {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "central",
-                        "name": "version",
-                        "value": "1.0.0"
-                    }
-,                    {
                         "type": "version",
                         "confidence": "HIGH",
                         "source": "file",
@@ -7961,30 +7205,12 @@
                         "type": "version",
                         "confidence": "HIGH",
                         "source": "Manifest",
-                        "name": "Bundle-Version",
-                        "value": "1.0.0"
-                    }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGH",
-                        "source": "Manifest",
                         "name": "Implementation-Version",
-                        "value": "1.0.0"
-                    }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "pom",
-                        "name": "version",
                         "value": "1.0.0"
                     }
                 ]
             }
-                ,"packages": [
-                    {
-                        "id": "pkg:maven\/org.jspecify\/jspecify@1.0.0"
-,"confidence": "HIGH"                    }
-            ]
+
         },{
             "isVirtual": false,
             "fileName": "jsr305-3.0.2.jar",
@@ -8122,23 +7348,9 @@
             "filePath": "\/github\/workspace\/omod\/target\/fhir2-4.3.0-SNAPSHOT\/lib\/kotlin-stdlib-common-1.9.10.jar"
 ,"md5": "de4024a53c843e959f2d50ecd1f0e951",
             "sha1": "dafaf2c27f27c09220cee312df10917d9a5d97ce",
-            "sha256": "cde3341ba18a2ba262b0b7cf6c55b20c90e8d434e42c9a13e6a3f770db965a88","description": "Kotlin Common Standard Library","license": "The Apache License, Version 2.0: http:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
+            "sha256": "cde3341ba18a2ba262b0b7cf6c55b20c90e8d434e42c9a13e6a3f770db965a88"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "kotlin-stdlib-common"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "groupid",
-                            "value": "org.jetbrains.kotlin"
-                        }
-,{
                             "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
@@ -8159,65 +7371,9 @@
                             "name": "kotlin-runtime-component",
                             "value": "Main"
                         }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "kotlin-stdlib-common"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Kotlin Team"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer org",
-                            "value": "JetBrains"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer org URL",
-                            "value": "https:\/\/www.jetbrains.com"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.jetbrains.kotlin"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "Kotlin Stdlib Common"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "https:\/\/kotlinlang.org\/"
-                        }
                 ],
                 "productEvidence": [
 {
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "kotlin-stdlib-common"
-                    }
-,{
                             "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
@@ -8238,63 +7394,14 @@
                             "name": "kotlin-runtime-component",
                             "value": "Main"
                     }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "kotlin-stdlib-common"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Kotlin Team"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer org",
-                            "value": "JetBrains"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer org URL",
-                            "value": "https:\/\/www.jetbrains.com"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.jetbrains.kotlin"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "Kotlin Stdlib Common"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "https:\/\/kotlinlang.org\/"
-                    }
                 ],
                 "versionEvidence": [
                     {
                         "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "central",
-                        "name": "version",
-                        "value": "1.9.10"
+                        "confidence": "MEDIUM",
+                        "source": "file",
+                        "name": "name",
+                        "value": "kotlin-stdlib-common"
                     }
 ,                    {
                         "type": "version",
@@ -8305,21 +7412,17 @@
                     }
 ,                    {
                         "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "pom",
-                        "name": "version",
-                        "value": "1.9.10"
+                        "confidence": "HIGH",
+                        "source": "Manifest",
+                        "name": "Implementation-Version",
+                        "value": "1.9.10-release-459"
                     }
                 ]
             }
-                ,"packages": [
-                    {
-                        "id": "pkg:maven\/org.jetbrains.kotlin\/kotlin-stdlib-common@1.9.10"
-,"confidence": "HIGH"                    }
-            ]                ,"vulnerabilityIds": [
+                ,"vulnerabilityIds": [
                 {
                     "id": "cpe:2.3:a:jetbrains:kotlin:1.9.10:*:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Ajetbrains%3Akotlin%3A1.9.10%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+,"confidence": "LOW"                }
             ]
             ,"vulnerabilities": [
  {
@@ -8535,23 +7638,9 @@
             "filePath": "\/github\/workspace\/omod\/target\/fhir2-4.3.0-SNAPSHOT\/lib\/msg-simple-1.2.jar"
 ,"md5": "b0ad6fb398838287f1993c44bafb18e2",
             "sha1": "a06afa2d5d75c98e54ab370107930978fc3f9937",
-            "sha256": "bef4111b993a5b3e6148d8f585621cceac2a1889cdbc34448b11632e0d8a9a8f","description": "A lightweight, UTF-8 capable, printf() capable alternative to Java's ResourceBundle","license": "Lesser General Public License, version 3 or greater: http:\/\/www.gnu.org\/licenses\/lgpl.html\nApache Software License, version 2.0: http:\/\/www.apache.org\/licenses\/LICENSE-2.0"            ,"evidenceCollected": {
+            "sha256": "bef4111b993a5b3e6148d8f585621cceac2a1889cdbc34448b11632e0d8a9a8f"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "msg-simple"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "groupid",
-                            "value": "com.github.java-json-tools"
-                        }
-,{
                             "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
@@ -8593,65 +7682,9 @@
                             "name": "bundle-symbolicname",
                             "value": "com.github.java-json-tools.msg-simple"
                         }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "msg-simple"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "jhuffaker+java-json-tools@gmail.com"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "huggsboson"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "John Huffaker"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "com.github.java-json-tools"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "msg-simple"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "java-json-tools\/msg-simple"
-                        }
                 ],
                 "productEvidence": [
 {
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "msg-simple"
-                    }
-,{
                             "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
@@ -8693,63 +7726,14 @@
                             "name": "bundle-symbolicname",
                             "value": "com.github.java-json-tools.msg-simple"
                     }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "msg-simple"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "jhuffaker+java-json-tools@gmail.com"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "huggsboson"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "John Huffaker"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "com.github.java-json-tools"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "msg-simple"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "java-json-tools\/msg-simple"
-                    }
                 ],
                 "versionEvidence": [
                     {
                         "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "central",
-                        "name": "version",
-                        "value": "1.2"
+                        "confidence": "MEDIUM",
+                        "source": "file",
+                        "name": "name",
+                        "value": "msg-simple"
                     }
 ,                    {
                         "type": "version",
@@ -8765,20 +7749,9 @@
                         "name": "Bundle-Version",
                         "value": "1.2"
                     }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "pom",
-                        "name": "version",
-                        "value": "1.2"
-                    }
                 ]
             }
-                ,"packages": [
-                    {
-                        "id": "pkg:maven\/com.github.java-json-tools\/msg-simple@1.2"
-,"confidence": "HIGH"                    }
-            ]
+
         },{
             "isVirtual": false,
             "fileName": "ognl-3.3.4.jar",
@@ -9290,152 +8263,131 @@
             "filePath": "\/github\/workspace\/omod\/target\/fhir2-4.3.0-SNAPSHOT\/lib\/okio-3.6.0.jar"
 ,"md5": "990f7b25bbd4fee8787ffabf89aa229f",
             "sha1": "8bf9683c80762d7dd47db12b68e99abea2a7ae05",
-            "sha256": "8e63292e5c53bb93c4a6b0c213e79f15990fed250c1340f1c343880e1c9c39b5","description": "A modern I\/O library for Android, Java, and Kotlin Multiplatform.","license": "The Apache Software License, Version 2.0: http:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "okio-jvm-3.6.0.jar",
-                    "filePath": "\/github\/workspace\/omod\/target\/fhir2-4.3.0-SNAPSHOT\/lib\/okio-jvm-3.6.0.jar"
-,"sha256": "67543f0736fc422ae927ed0e504b98bc5e269fda0d3500579337cb713da28412",
-                    "sha1": "5600569133b7bdefe1daf9ec7f4abeb6d13e1786",
-                    "md5": "26370180ff99a7e8a12dcaac2a70cc6e",
-                    "packageIds": [
-                            {
-                                "id": "pkg:maven/com.squareup.okio/okio-jvm@3.6.0"
-                            }
-                    ]
-                }
-            ]
-            ,"evidenceCollected": {
+            "sha256": "8e63292e5c53bb93c4a6b0c213e79f15990fed250c1340f1c343880e1c9c39b5"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "okio"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "central",
-                            "name": "groupid",
-                            "value": "com.squareup.okio"
-                        }
-,{
                             "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
                             "name": "name",
                             "value": "okio"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "okio"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "square"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Square, Inc."
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "com.squareup.okio"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "okio"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "square\/okio\/"
                         }
                 ],
                 "productEvidence": [
 {
                             "type": "product",
                             "confidence": "HIGH",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "okio"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
                             "source": "file",
                             "name": "name",
                             "value": "okio"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "okio"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "square"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Square, Inc."
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "com.squareup.okio"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "okio"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "square\/okio\/"
                     }
                 ],
                 "versionEvidence": [
                     {
                         "type": "version",
+                        "confidence": "MEDIUM",
+                        "source": "file",
+                        "name": "name",
+                        "value": "okio"
+                    }
+,                    {
+                        "type": "version",
                         "confidence": "HIGH",
-                        "source": "central",
+                        "source": "file",
                         "name": "version",
                         "value": "3.6.0"
+                    }
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "okio-jvm-3.6.0.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/fhir2-4.3.0-SNAPSHOT\/lib\/okio-jvm-3.6.0.jar"
+,"md5": "26370180ff99a7e8a12dcaac2a70cc6e",
+            "sha1": "5600569133b7bdefe1daf9ec7f4abeb6d13e1786",
+            "sha256": "67543f0736fc422ae927ed0e504b98bc5e269fda0d3500579337cb713da28412"            ,"evidenceCollected": {
+                "vendorEvidence": [
+{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "okio-jvm"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "okio"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "okio"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "Manifest",
+                            "name": "automatic-module-name",
+                            "value": "okio"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "Manifest",
+                            "name": "bundle-symbolicname",
+                            "value": "com.squareup.okio"
+                        }
+                ],
+                "productEvidence": [
+{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "okio-jvm"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "okio"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "Manifest",
+                            "name": "automatic-module-name",
+                            "value": "okio"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "Manifest",
+                            "name": "Bundle-Name",
+                            "value": "com.squareup.okio"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "Manifest",
+                            "name": "bundle-symbolicname",
+                            "value": "com.squareup.okio"
+                    }
+                ],
+                "versionEvidence": [
+                    {
+                        "type": "version",
+                        "confidence": "MEDIUM",
+                        "source": "file",
+                        "name": "name",
+                        "value": "okio-jvm"
                     }
 ,                    {
                         "type": "version",
@@ -9446,21 +8398,17 @@
                     }
 ,                    {
                         "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "pom",
-                        "name": "version",
+                        "confidence": "HIGH",
+                        "source": "Manifest",
+                        "name": "Bundle-Version",
                         "value": "3.6.0"
                     }
                 ]
             }
-                ,"packages": [
-                    {
-                        "id": "pkg:maven\/com.squareup.okio\/okio@3.6.0"
-,"confidence": "HIGHEST","url": "https:\/\/search.maven.org\/search?q=1:8bf9683c80762d7dd47db12b68e99abea2a7ae05"                    }
-            ]                ,"vulnerabilityIds": [
+                ,"vulnerabilityIds": [
                 {
                     "id": "cpe:2.3:a:squareup:okio:3.6.0:*:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Asquareup%3Aokio%3A3.6.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+,"confidence": "LOW"                }
             ]
         },{
             "isVirtual": false,
@@ -9703,20 +8651,6 @@
                 "vendorEvidence": [
 {
                             "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "thymeleaf"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "groupid",
-                            "value": "org.thymeleaf"
-                        }
-,{
-                            "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
                             "name": "name",
@@ -9764,44 +8698,9 @@
                             "name": "specification-vendor",
                             "value": "Thymeleaf"
                         }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "thymeleaf"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.thymeleaf"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "thymeleaf"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "parent-artifactid",
-                            "value": "thymeleaf-lib"
-                        }
                 ],
                 "productEvidence": [
 {
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "thymeleaf"
-                    }
-,{
                             "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
@@ -9843,42 +8742,14 @@
                             "name": "specification-title",
                             "value": "thymeleaf"
                     }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "thymeleaf"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.thymeleaf"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "thymeleaf"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "parent-artifactid",
-                            "value": "thymeleaf-lib"
-                    }
                 ],
                 "versionEvidence": [
                     {
                         "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "central",
+                        "confidence": "HIGH",
+                        "source": "file",
                         "name": "version",
-                        "value": "3.1.3.RELEASE"
+                        "value": "3.1.3.release"
                     }
 ,                    {
                         "type": "version",
@@ -9887,20 +8758,9 @@
                         "name": "Implementation-Version",
                         "value": "3.1.3.RELEASE"
                     }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "pom",
-                        "name": "version",
-                        "value": "3.1.3.RELEASE"
-                    }
                 ]
             }
-                ,"packages": [
-                    {
-                        "id": "pkg:maven\/org.thymeleaf\/thymeleaf@3.1.3.RELEASE"
-,"confidence": "HIGH"                    }
-            ]                ,"vulnerabilityIds": [
+                ,"vulnerabilityIds": [
                 {
                     "id": "cpe:2.3:a:thymeleaf:thymeleaf:3.1.3:release:*:*:*:*:*:*"
 ,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Athymeleaf%3Athymeleaf%3A3.1.3%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
@@ -10168,23 +9028,9 @@
             "filePath": "\/github\/workspace\/omod\/target\/fhir2-4.3.0-SNAPSHOT\/lib\/unbescape-1.1.6.RELEASE.jar"
 ,"md5": "d95ed94e1624e307a1958ee105ccbf39",
             "sha1": "7b90360afb2b860e09e8347112800d12c12b2a13",
-            "sha256": "597cf87d5b1a4f385b9d1cec974b7b483abb3ee85fc5b3f8b62af8e4bec95c2c","description": "Advanced yet easy-to-use escape\/unescape library for Java","license": "The Apache Software License, Version 2.0: http:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
+            "sha256": "597cf87d5b1a4f385b9d1cec974b7b483abb3ee85fc5b3f8b62af8e4bec95c2c","description": "Advanced yet easy-to-use escape\/unescape library for Java","license": "http:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "unbescape"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "groupid",
-                            "value": "org.unbescape"
-                        }
-,{
                             "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
@@ -10254,79 +9100,9 @@
                             "name": "specification-vendor",
                             "value": "The UNBESCAPE team"
                         }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "unbescape"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "daniel.fernandez AT 11thlabs DOT org"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "danielfernandez"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Daniel Fernandez"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.unbescape"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "unbescape"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "organization name",
-                            "value": "The UNBESCAPE team"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "organization url",
-                            "value": "http:\/\/www.unbescape.org"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "http:\/\/www.unbescape.org"
-                        }
                 ],
                 "productEvidence": [
 {
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "unbescape"
-                    }
-,{
                             "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
@@ -10396,84 +9172,14 @@
                             "name": "specification-title",
                             "value": "unbescape"
                     }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "unbescape"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "daniel.fernandez AT 11thlabs DOT org"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "danielfernandez"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Daniel Fernandez"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.unbescape"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "unbescape"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "organization name",
-                            "value": "The UNBESCAPE team"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "organization url",
-                            "value": "http:\/\/www.unbescape.org"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "http:\/\/www.unbescape.org"
-                    }
                 ],
                 "versionEvidence": [
                     {
                         "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "central",
-                        "name": "version",
-                        "value": "1.1.6.RELEASE"
-                    }
-,                    {
-                        "type": "version",
                         "confidence": "HIGH",
-                        "source": "Manifest",
-                        "name": "Bundle-Version",
-                        "value": "1.1.6.RELEASE"
+                        "source": "file",
+                        "name": "version",
+                        "value": "1.1.6.release"
                     }
 ,                    {
                         "type": "version",
@@ -10482,43 +9188,18 @@
                         "name": "Implementation-Version",
                         "value": "1.1.6.RELEASE"
                     }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "pom",
-                        "name": "version",
-                        "value": "1.1.6.RELEASE"
-                    }
                 ]
             }
-                ,"packages": [
-                    {
-                        "id": "pkg:maven\/org.unbescape\/unbescape@1.1.6.RELEASE"
-,"confidence": "HIGH"                    }
-            ]
+
         },{
             "isVirtual": false,
             "fileName": "xpp3_xpath-1.1.4c.jar",
             "filePath": "\/github\/workspace\/omod\/target\/fhir2-4.3.0-SNAPSHOT\/lib\/xpp3_xpath-1.1.4c.jar"
 ,"md5": "df9d10774c135d7ae0da36d9b9bde282",
             "sha1": "e203cc104f0bd203bebc823e577d7b922c074add",
-            "sha256": "e46d604469989325ace868cbb71a142b71d43a2d9b39262e9045b03aa84c65eb","description": "MXP1 is a stable XmlPull parsing engine that is based on ideas from XPP and in particular XPP2 but completely revised and rewritten to take the best advantage of latest JIT JVMs such as Hotspot in JDK 1.4+.","license": "Indiana University Extreme! Lab Software License, vesion 1.1.1: http:\/\/www.extreme.indiana.edu\/viewcvs\/~checkout~\/XPP3\/java\/LICENSE.txt"            ,"evidenceCollected": {
+            "sha256": "e46d604469989325ace868cbb71a142b71d43a2d9b39262e9045b03aa84c65eb"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "xpp3_xpath"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "groupid",
-                            "value": "xpp3"
-                        }
-,{
                             "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
@@ -10546,58 +9227,9 @@
                             "name": "package name",
                             "value": "xmlpull"
                         }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "xpp3_xpath"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "xpp3"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "MXP1: Xml Pull Parser 3rd Edition (XPP3)"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "organization name",
-                            "value": "Extreme! Lab, Indiana University"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "organization url",
-                            "value": "http:\/\/www.extreme.indiana.edu\/"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "http:\/\/www.extreme.indiana.edu\/xgws\/xsoap\/xpp\/mxp1\/"
-                        }
                 ],
                 "productEvidence": [
 {
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "xpp3_xpath"
-                    }
-,{
                             "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
@@ -10625,56 +9257,14 @@
                             "name": "package name",
                             "value": "xpath"
                     }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "xpp3_xpath"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "xpp3"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "MXP1: Xml Pull Parser 3rd Edition (XPP3)"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "organization name",
-                            "value": "Extreme! Lab, Indiana University"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "organization url",
-                            "value": "http:\/\/www.extreme.indiana.edu\/"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "http:\/\/www.extreme.indiana.edu\/xgws\/xsoap\/xpp\/mxp1\/"
-                    }
                 ],
                 "versionEvidence": [
                     {
                         "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "central",
-                        "name": "version",
-                        "value": "1.1.4c"
+                        "confidence": "MEDIUM",
+                        "source": "file",
+                        "name": "name",
+                        "value": "xpp3_xpath"
                     }
 ,                    {
                         "type": "version",
@@ -10683,19 +9273,8 @@
                         "name": "version",
                         "value": "1.1.4c"
                     }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "pom",
-                        "name": "version",
-                        "value": "1.1.4c"
-                    }
                 ]
             }
-                ,"packages": [
-                    {
-                        "id": "pkg:maven\/xpp3\/xpp3_xpath@1.1.4c"
-,"confidence": "HIGH"                    }
-            ]
+
         }    ]
 }
