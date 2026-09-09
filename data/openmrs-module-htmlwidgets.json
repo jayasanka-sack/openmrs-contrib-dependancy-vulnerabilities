@@ -1,23 +1,23 @@
 {
     "reportSchema": "1.1",
     "scanInfo": {
-        "engineVersion": "12.2.2",
+        "engineVersion": "13.0.0",
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-05-26T14:12:13Z"
+                "timestamp": "2026-09-09T15:13:28Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-05-26T13:50:13Z"
+                "timestamp": "2026-09-09T15:03:00Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-05-26T14:12:13Z"
+                "timestamp": "2026-09-09T15:13:28Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-05-26T13:50:13Z"
+                "timestamp": "2026-09-09T15:03:00Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-htmlwidgets",
-        "reportDate": "2026-05-27T13:12:20.187093896Z",
+        "reportDate": "2026-09-09T16:58:18.563338748Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -39,9 +39,9 @@
             "isVirtual": false,
             "fileName": "htmlwidgets-2.1.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-2.1.0-SNAPSHOT-javadoc.jar"
-,"md5": "980fc80b307280ab8f02111bc89941c8",
-            "sha1": "2fbd60612bff003fb699b8b53da8cb1cd748b973",
-            "sha256": "08232398ca23544be5d82855e77eb3756979b43a9cfc0f1426e2f988562290dd"            ,"evidenceCollected": {
+,"md5": "e41a064326e79516ad094d746cf8703a",
+            "sha1": "70a190093e09f2cacaed3c38435cbb8c07327dd5",
+            "sha256": "77e1663db2e8dd852c4d857840075efe45dcbba35cb6ec1006463c81fef98699"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -804,9 +804,9 @@
             "isVirtual": false,
             "fileName": "htmlwidgets-2.1.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-2.1.0-SNAPSHOT.jar"
-,"md5": "98bc43b8c909cf46014f9a1a22ab2c5a",
-            "sha1": "3d9c45abcf8e3f651e3925132228d30b113d784a",
-            "sha256": "3fe489477f82f3acf624174a2ee840d8155c84d2ca8d616eb759377f365e6c29"            ,"evidenceCollected": {
+,"md5": "8ee11028ad6f4ef23b874e9f909ae2d6",
+            "sha1": "f45bacdeea5e913f7baa0bdd1e15e200c6d483ba",
+            "sha256": "22121b8fbe30c9845af4fc52a8a47a732cb8ca8c7f838e3c464e097aa8a5b8d4"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -917,9 +917,9 @@
             "isVirtual": false,
             "fileName": "htmlwidgets-api-2.1.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/api\/target\/htmlwidgets-api-2.1.0-SNAPSHOT-javadoc.jar"
-,"md5": "dea78c7e4828e3816b29f78d6c5fadef",
-            "sha1": "14efb157d25d53efded884841ede6101ff282387",
-            "sha256": "a477ad369a01f622079b9b4fceabf3d76bb03117580534429570cd8731a46030"            ,"evidenceCollected": {
+,"md5": "edcecbfe7e300bb793904a31d0e9adde",
+            "sha1": "fd6fd1dd2a1a0f2302e6bd8e3754cd92b73c12aa",
+            "sha256": "23dc8c502a4116d76a9d4c3ee32cfad1f6d9263d3d2aa74f917713b67ae11aeb"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1001,16 +1001,16 @@
             "isVirtual": false,
             "fileName": "htmlwidgets-api-2.1.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/htmlwidgets-api-2.1.0-SNAPSHOT.jar"
-,"md5": "9110cfa0dd800f54a809483f1b8acc09",
-            "sha1": "fd8aa4c6421f2b98e8a19c3d5f475a5804159e2d",
-            "sha256": "6df0e6805b4472617a1f5fd221342e9e30895328b729a32400da5813e5df07e2","description": "API project for HTML Widgets"            ,"relatedDependencies": [
+,"md5": "f4b342665f18b112765766f19de27963",
+            "sha1": "44e879649c7f6b006df7a916ae305226849f4447",
+            "sha256": "d7a26843a6ab7b7ebc788ffcf3b17566b3632e04aacea0c6092fbb6189f6dd05","description": "API project for HTML Widgets"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "htmlwidgets-api-2.1.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-2.1.0-SNAPSHOT\/lib\/htmlwidgets-api-2.1.0-SNAPSHOT.jar"
-,"sha256": "6df0e6805b4472617a1f5fd221342e9e30895328b729a32400da5813e5df07e2",
-                    "sha1": "fd8aa4c6421f2b98e8a19c3d5f475a5804159e2d",
-                    "md5": "9110cfa0dd800f54a809483f1b8acc09"
+,"sha256": "d7a26843a6ab7b7ebc788ffcf3b17566b3632e04aacea0c6092fbb6189f6dd05",
+                    "sha1": "44e879649c7f6b006df7a916ae305226849f4447",
+                    "md5": "f4b342665f18b112765766f19de27963"
                 }
             ]
             ,"evidenceCollected": {
