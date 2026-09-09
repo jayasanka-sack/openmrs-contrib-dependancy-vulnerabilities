@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-09-07T16:35:27Z"
+                "timestamp": "2026-09-09T15:13:28Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-09-07T16:17:30Z"
+                "timestamp": "2026-09-09T15:03:00Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-09-07T16:35:27Z"
+                "timestamp": "2026-09-09T15:13:28Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-09-07T16:17:30Z"
+                "timestamp": "2026-09-09T15:03:00Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-querystore",
-        "reportDate": "2026-09-08T14:53:06.444290456Z",
+        "reportDate": "2026-09-09T19:07:09.924470484Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -6425,6 +6425,8 @@
                     "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
 ,"url": "https:\/\/security.access.redhat.com\/data\/csaf\/v2\/vex\/2026\/cve-2026-39883.json"                    }, {
                     "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:63140"                    }, {
+                    "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
 ,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:54286"                    }, {
                     "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
 ,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:54274"                    }, {
@@ -7272,9 +7274,9 @@
             "isVirtual": false,
             "fileName": "querystore-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/querystore-1.0.0-SNAPSHOT.jar"
-,"md5": "4820ea2536372466691c217a68b5532a",
-            "sha1": "cfe15bbce8beafe2dfa42e49724efb3cfa8503ff",
-            "sha256": "4f275191b58ee1eb813ccff157ee389c4de99ff218ac6a60d659486d7735c8da"            ,"evidenceCollected": {
+,"md5": "30a42241ff8ad567192f23c47ddecc8f",
+            "sha1": "f2cd227ba241b53211c0d70758d9c4b08a2a1f4a",
+            "sha256": "b05fca8ee0bfcc0ac2df80b447f2774cfbdc90737255a4952d25d668d9193b5a"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -7378,16 +7380,16 @@
             "isVirtual": false,
             "fileName": "querystore-api-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/querystore-api-1.0.0-SNAPSHOT.jar"
-,"md5": "dd808ff40658668f607fdddacd33f764",
-            "sha1": "16348ff99fafd9fb3bc65fc2a3175e39098c66b3",
-            "sha256": "33bc2825dc4027e524acfbd7282d77e8abe5240107b4bf112b8394374312dbf5","description": "API code for the OpenMRS Query Store Module."            ,"relatedDependencies": [
+,"md5": "84cd722adfb8445a7dcdd1f2101e529b",
+            "sha1": "d5c01fac09426e3c4e0f99ee601915ca5f64b902",
+            "sha256": "0f179ba4ca52aa01592bde21965c3a19dde2c3d3cd9c924efaa335431a989fde","description": "API code for the OpenMRS Query Store Module."            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "querystore-api-1.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/querystore-1.0.0-SNAPSHOT\/lib\/querystore-api-1.0.0-SNAPSHOT.jar"
-,"sha256": "33bc2825dc4027e524acfbd7282d77e8abe5240107b4bf112b8394374312dbf5",
-                    "sha1": "16348ff99fafd9fb3bc65fc2a3175e39098c66b3",
-                    "md5": "dd808ff40658668f607fdddacd33f764"
+,"sha256": "0f179ba4ca52aa01592bde21965c3a19dde2c3d3cd9c924efaa335431a989fde",
+                    "sha1": "d5c01fac09426e3c4e0f99ee601915ca5f64b902",
+                    "md5": "84cd722adfb8445a7dcdd1f2101e529b"
                 }
             ]
             ,"evidenceCollected": {
