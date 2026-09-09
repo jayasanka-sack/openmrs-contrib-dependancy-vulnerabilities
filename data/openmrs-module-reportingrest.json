@@ -5,27 +5,117 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-09-03T15:05:29Z"
+                "timestamp": "2026-09-09T15:13:28Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-09-03T14:54:13Z"
+                "timestamp": "2026-09-09T15:03:00Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-09-03T15:05:29Z"
+                "timestamp": "2026-09-09T15:13:28Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-09-03T14:54:13Z"
+                "timestamp": "2026-09-09T15:03:00Z"
             }
         ]
 
+            ,"analysisExceptions":[
+{            
+            
+            
+            "exception":{"message":"org.owasp.dependencycheck.analyzer.exception.AnalysisException: Could not connect to Central search. Analysis failed; disabling Central analyzer - this could lead to both false positives and false negatives."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:332)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"java.io.IOException: Finally failed connecting to Central search. Giving up after 3 tries."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:380)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"java.net.SocketTimeoutException: Read timed out"
+                ,"stackTrace":[
+"java.base\/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:277)"
+,"java.base\/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:302)"
+,"java.base\/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:354)"
+,"java.base\/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:798)"
+,"java.base\/java.net.Socket$SocketInputStream.implRead(Socket.java:985)"
+,"java.base\/java.net.Socket$SocketInputStream.read(Socket.java:975)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.bytesInCompletePacket(SSLSocketInputRecord.java:70)"
+,"java.base\/sun.security.ssl.SSLSocketImpl.readApplicationRecord(SSLSocketImpl.java:1461)"
+,"java.base\/sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:1068)"
+,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.fillBuffer(SessionInputBufferImpl.java:149)"
+,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.readLine(SessionInputBufferImpl.java:280)"
+,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:250)"
+,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:56)"
+,"org.apache.hc.core5.http.impl.io.DefaultBHttpClientConnection.receiveResponseHeader(DefaultBHttpClientConnection.java:331)"
+,"org.apache.hc.core5.http.impl.io.HttpRequestExecutor.execute(HttpRequestExecutor.java:197)"
+,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.lambda$execute$0(InternalExecRuntime.java:236)"
+,"org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager$InternalConnectionEndpoint.execute(PoolingHttpClientConnectionManager.java:851)"
+,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.execute(InternalExecRuntime.java:233)"
+,"org.apache.hc.client5.http.impl.classic.MainClientExec.execute(MainClientExec.java:120)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:192)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:138)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:186)"
+,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:245)"
+,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:188)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:714)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:684)"
+,"org.owasp.dependencycheck.data.central.CentralSearch.searchSha1(CentralSearch.java:163)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:357)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+            }
+
+            }
+
+            }
+}
+            ]
 
     },
     "projectInfo": {
         "name": "openmrs-module-reportingrest",
-        "reportDate": "2026-09-03T15:34:13.954590259Z",
+        "reportDate": "2026-09-09T16:48:53.719643966Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -39,9 +129,9 @@
             "isVirtual": false,
             "fileName": "reportingrest-2.1.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/omod\/target\/reportingrest-2.1.0-SNAPSHOT-javadoc.jar"
-,"md5": "12bd060de65bbb5456f31383e9b6cba5",
-            "sha1": "4216efab6f0f54cbcc69ca48f76100511a0c0b30",
-            "sha256": "1f2710880ec10793285e0c1097fe33ea155f440eac2de6c3193566120875d9dc"            ,"evidenceCollected": {
+,"md5": "3728751c3526fa0674917b7f63582aa5",
+            "sha1": "13c4110022ae912eb3e17378f53c87241ecd7686",
+            "sha256": "5ee019db552ec7a33416128b44c9b1e321704f1326cd3b1d72a1f03fb637b3e9"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -807,9 +897,9 @@
             "isVirtual": false,
             "fileName": "reportingrest-2.1.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/reportingrest-2.1.0-SNAPSHOT.jar"
-,"md5": "252a6b21e0967ec99c5ab1666ece8e09",
-            "sha1": "1b538bc583faf8118b8db1526dbf8e897404794d",
-            "sha256": "d10a61ef0d3f1429625b894eaf7f5d1535f1cf2d8bc1e5fbfe478564a804eedd"            ,"evidenceCollected": {
+,"md5": "5ba978ccd53f7d160944154d52e8c677",
+            "sha1": "3b39bea8d267f8b524f342103b3c1ebfb5b1cf7c",
+            "sha256": "30b2abce110286fcbd180a191fff87509e4c690e8c73cd260b043a3e6f0cc78b"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -920,9 +1010,9 @@
             "isVirtual": false,
             "fileName": "reportingrest-api-2.1.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/api\/target\/reportingrest-api-2.1.0-SNAPSHOT-javadoc.jar"
-,"md5": "307051ae155efbc20957f3ace4d48055",
-            "sha1": "70894ffe771c7867aef06891e2936440af5a1224",
-            "sha256": "74a74d68f2923b337128b0ba040ef9a6e8fa075bd59a9608b2a5849c8ba4e17c"            ,"evidenceCollected": {
+,"md5": "9eb2c2d45512ef1804aeb4223c37d53d",
+            "sha1": "891d09a9555cc4da10ef6d435b2c7d608a88f314",
+            "sha256": "b1ec9351da35bf08045c8b10a82c753d9b994edcdca00d3b5283e2ac4ec8d034"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1004,16 +1094,16 @@
             "isVirtual": false,
             "fileName": "reportingrest-api-2.1.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/reportingrest-api-2.1.0-SNAPSHOT.jar"
-,"md5": "01631804dc0cf90b5718cea352f3a452",
-            "sha1": "61919b15dd79a8fe29e81dcd033136a2cf3b407d",
-            "sha256": "d2064df5d8539e8ba6d6b6fa2bd79132a6ccd73e93df9af3d50c0692cb7998bf","description": "API project for reportingrest"            ,"relatedDependencies": [
+,"md5": "d3eed6d9cdf0037c368cb2e5fd19545d",
+            "sha1": "9ad8f259f19f4f4e6fc326d70d6333e68ce09e28",
+            "sha256": "8bf44fbfb250bdf8c55f9065a104a494dfb1776794a03c566aacf0488cd20772","description": "API project for reportingrest"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "reportingrest-api-2.1.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/reportingrest-2.1.0-SNAPSHOT\/lib\/reportingrest-api-2.1.0-SNAPSHOT.jar"
-,"sha256": "d2064df5d8539e8ba6d6b6fa2bd79132a6ccd73e93df9af3d50c0692cb7998bf",
-                    "sha1": "61919b15dd79a8fe29e81dcd033136a2cf3b407d",
-                    "md5": "01631804dc0cf90b5718cea352f3a452"
+,"sha256": "8bf44fbfb250bdf8c55f9065a104a494dfb1776794a03c566aacf0488cd20772",
+                    "sha1": "9ad8f259f19f4f4e6fc326d70d6333e68ce09e28",
+                    "md5": "d3eed6d9cdf0037c368cb2e5fd19545d"
                 }
             ]
             ,"evidenceCollected": {
