@@ -5,27 +5,117 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-09-07T16:35:27Z"
+                "timestamp": "2026-09-10T15:05:11Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-09-07T16:17:30Z"
+                "timestamp": "2026-09-10T14:55:18Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-09-07T16:35:27Z"
+                "timestamp": "2026-09-10T15:05:11Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-09-07T16:17:30Z"
+                "timestamp": "2026-09-10T14:55:18Z"
             }
         ]
 
+            ,"analysisExceptions":[
+{            
+            
+            
+            "exception":{"message":"org.owasp.dependencycheck.analyzer.exception.AnalysisException: Could not connect to Central search. Analysis failed; disabling Central analyzer - this could lead to both false positives and false negatives."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:332)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"java.io.IOException: Finally failed connecting to Central search. Giving up after 3 tries."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:380)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"java.net.SocketTimeoutException: Read timed out"
+                ,"stackTrace":[
+"java.base\/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:277)"
+,"java.base\/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:302)"
+,"java.base\/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:354)"
+,"java.base\/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:798)"
+,"java.base\/java.net.Socket$SocketInputStream.implRead(Socket.java:985)"
+,"java.base\/java.net.Socket$SocketInputStream.read(Socket.java:975)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.bytesInCompletePacket(SSLSocketInputRecord.java:70)"
+,"java.base\/sun.security.ssl.SSLSocketImpl.readApplicationRecord(SSLSocketImpl.java:1461)"
+,"java.base\/sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:1068)"
+,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.fillBuffer(SessionInputBufferImpl.java:149)"
+,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.readLine(SessionInputBufferImpl.java:280)"
+,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:250)"
+,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:56)"
+,"org.apache.hc.core5.http.impl.io.DefaultBHttpClientConnection.receiveResponseHeader(DefaultBHttpClientConnection.java:331)"
+,"org.apache.hc.core5.http.impl.io.HttpRequestExecutor.execute(HttpRequestExecutor.java:197)"
+,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.lambda$execute$0(InternalExecRuntime.java:236)"
+,"org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager$InternalConnectionEndpoint.execute(PoolingHttpClientConnectionManager.java:851)"
+,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.execute(InternalExecRuntime.java:233)"
+,"org.apache.hc.client5.http.impl.classic.MainClientExec.execute(MainClientExec.java:120)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:192)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:138)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:186)"
+,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:245)"
+,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:188)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:714)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:684)"
+,"org.owasp.dependencycheck.data.central.CentralSearch.searchSha1(CentralSearch.java:163)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:357)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+            }
+
+            }
+
+            }
+}
+            ]
 
     },
     "projectInfo": {
         "name": "openmrs-module-idgen",
-        "reportDate": "2026-09-08T10:13:00.563336950Z",
+        "reportDate": "2026-09-10T21:22:28.946959304Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -6395,9 +6485,9 @@
             "isVirtual": false,
             "fileName": "idgen-6.0.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-javadoc.jar"
-,"md5": "14661abb52db7ecf69bb9de15678baaa",
-            "sha1": "f5aae0586620cafbb2b167f8e46e67a5a6a2bd67",
-            "sha256": "cde1d58b29581b07d624fef7ed900d8c84f254671a4ae7383691e70ab59ab22b"            ,"evidenceCollected": {
+,"md5": "87b9d4b933d20aae4cc6c39a725068e8",
+            "sha1": "0d7e12c81372fc2196d5db87fa51556274205c83",
+            "sha256": "867afed00d3101fefa9ff737eed550bc88e6c8d2f53adcd852843c9ad8552843"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -6438,9 +6528,9 @@
             "isVirtual": false,
             "fileName": "idgen-6.0.0-SNAPSHOT-sources.jar",
             "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-sources.jar"
-,"md5": "a0603d77bf09ee9db600f1d12c720a47",
-            "sha1": "dcc938e0465941ea9ffad5ff3a75819a50abb60d",
-            "sha256": "a7882ec18fb9b26cf3f39979a3f66057cb2329380e2894d74fc9a536291b4afa"            ,"evidenceCollected": {
+,"md5": "75c9d0b3d37fdf622dd81654c7d360e6",
+            "sha1": "376601000aeb4cc4c32d034804cc06cb3bdfb656",
+            "sha256": "b42c83cb2571b8f8f0e3585bd4905b25e3c32ccc95976ecbf98ff2760632a70f"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -6582,9 +6672,9 @@
             "isVirtual": false,
             "fileName": "idgen-6.0.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-tests.jar"
-,"md5": "863fcb294be80483db074feb1a081709",
-            "sha1": "3af8e553eed31b1c93d85a62e60afb48938e5726",
-            "sha256": "f9b2c1a3cc9b9a57d673f839c7626ba849e3dc2d26fa77be3842e3b3a7274bac"            ,"evidenceCollected": {
+,"md5": "1e1d60c5cf265841de909a87822adb1d",
+            "sha1": "429fb0e0987909a76645fd9ea0e459a7f5a70f43",
+            "sha256": "96295776cc1b7ec56d01bc2dab4d5d6a44bd45b58bd2398d747bf252b3a42e94"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -6695,9 +6785,9 @@
             "isVirtual": false,
             "fileName": "idgen-6.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT.jar"
-,"md5": "b1d4aa9f2bf62dd7694bbc4343f96862",
-            "sha1": "1c0a113823bb914d0e7dfcd962837c19549017eb",
-            "sha256": "bb7e66f6dad044a1ccfb2f888b1d4a70b6fa292818c98d1828f12cc93a812e34"            ,"evidenceCollected": {
+,"md5": "c050db2fa58d6431d52c64835b3750e9",
+            "sha1": "ebee9d705ea6c721bf71f73fbe08438d70dcc114",
+            "sha256": "069c78577a70a64e6fc83a02fdb13fa8b53ffea5f3cf5237085e914ad1ee4370"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -6808,9 +6898,9 @@
             "isVirtual": false,
             "fileName": "idgen-api-6.0.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-SNAPSHOT-javadoc.jar"
-,"md5": "397f35a60b2449df69cbdaaf1c652485",
-            "sha1": "6f66877219f2c6db543fab4fe1263f4fe6a4804b",
-            "sha256": "f291ab8743b5827f74d9e53cfd1be81db47c307b07a7e3d88666daa6f7c89359"            ,"evidenceCollected": {
+,"md5": "906db9f2898e3e8613d8c91b4431ec7d",
+            "sha1": "d83b72e61ebe9b0c2b1b45be4a43151502385663",
+            "sha256": "2daa8e64d00f3acfa2c3c96f51bedb208d7d4b28e4c1d2f987595f6a82919267"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -6892,9 +6982,9 @@
             "isVirtual": false,
             "fileName": "idgen-api-6.0.0-SNAPSHOT-sources.jar",
             "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-SNAPSHOT-sources.jar"
-,"md5": "6a22e2b8ccbbcb6f362b3b61bd6f02bc",
-            "sha1": "1d51b678924fced9bbc958ad5f613ca5343ca422",
-            "sha256": "add3a560e0aded7000ec205d18e9c289d88128633d56c0e9dd35c3a92d2cbdb2"            ,"evidenceCollected": {
+,"md5": "314935d02d8d4bf411598c8b0b214b0e",
+            "sha1": "57f2b3e68b4007cd82d08d131b8a47fad914ded7",
+            "sha256": "f88fff3a4d78e44c0286bb1039258766190240c14fd7aff83fbef407ac769859"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -6935,16 +7025,16 @@
             "isVirtual": false,
             "fileName": "idgen-api-6.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-SNAPSHOT.jar"
-,"md5": "4e2b977d4ffd7bbd1702d6e4893e9655",
-            "sha1": "fde6df892eaa3a13f6a53b9716b07ec03a852aff",
-            "sha256": "62177eff23581b275c83734c326f1d7bd67cb16d5c90333b0b479547d07b8f0e","description": "API project for ID Generation"            ,"relatedDependencies": [
+,"md5": "c2979572b223d62f19bfadb898f4bf42",
+            "sha1": "9a221bbf76e5fb493a8f6c646e51f134efcd5ec0",
+            "sha256": "3ece957432dbf4fbeb8190ae5eb948c8cdd99bbc66b7e568ac9cfa0489eec8bc","description": "API project for ID Generation"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "idgen-api-6.0.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-SNAPSHOT-tests.jar"
-,"sha256": "b2ce9be03ffcccd02b085fb1cecc341df90127080493bee15d71874a59a02e17",
-                    "sha1": "e1d2ee5e27f3519b5a998f1ab8d39095dde465a0",
-                    "md5": "8a72fcf73d90567dd64e2e7c86c7d574",
+,"sha256": "23ce4a9ee40f63db58258cfd159e80b89cbb8817c7eb3fb0eaed8d6430822121",
+                    "sha1": "1f87941fec48641c25b75ca935a799063b1b64ad",
+                    "md5": "e2ae56556a3f899753202d77189c9cc5",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/idgen-api@6.0.0-SNAPSHOT"
@@ -6955,9 +7045,9 @@
                     "isVirtual": false,
                     "fileName": "idgen-api-6.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT\/lib\/idgen-api-6.0.0-SNAPSHOT.jar"
-,"sha256": "62177eff23581b275c83734c326f1d7bd67cb16d5c90333b0b479547d07b8f0e",
-                    "sha1": "fde6df892eaa3a13f6a53b9716b07ec03a852aff",
-                    "md5": "4e2b977d4ffd7bbd1702d6e4893e9655"
+,"sha256": "3ece957432dbf4fbeb8190ae5eb948c8cdd99bbc66b7e568ac9cfa0489eec8bc",
+                    "sha1": "9a221bbf76e5fb493a8f6c646e51f134efcd5ec0",
+                    "md5": "c2979572b223d62f19bfadb898f4bf42"
                 }
             ]
             ,"evidenceCollected": {
@@ -10391,6 +10481,52 @@
             ]
             ,"vulnerabilities": [
  {
+                "source": "NPM",
+                "name": "GHSA-2883-xcg3-v3hh",
+"unscored": "true", "severity" : "high",
+                    "cvssv3": {
+                        "baseScore": 7.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "HIGH"
+,"version": "3.1"                    },
+                    "cwes": [
+                        "CWE-400",                        "CWE-407"                    ],
+                "description": "## Summary\n\n`maxTotalMergeKeys` does not count empty mappings. An attacker can repeatedly merge a large sequence of them and consume significant CPU without reaching the configured limit.\n\n## Example\n\n```yaml\narr: &arr [{}, {}, {}, ...] # N empty mappings\ntargets:\n  - <<: *arr                # repeated K times\n```\n\nFor every target, the loader iterates all `N` elements of `arr`. This results in `O(N * K)` work while `totalMergeKeys` remains unchanged.\n\n## PoC\n\n```js\nimport { performance } from 'node:perf_hooks'\nimport { load, YAML11_SCHEMA } from 'js-yaml'\n\nconst n = 20000\n\nconst src =\n  'arr: &arr [' + '{},'.repeat(n).slice(0, -1) + ']\\n' +\n  'targets:\\n' +\n  '  - <<: *arr\\n'.repeat(n)\n\nconst started = performance.now()\n\nload(src, { schema: YAML11_SCHEMA })\n\nconsole.log(`${(performance.now() - started).toFixed(1)} ms`)\n```\n\nObserved results:\n\n| N | YAML size | Time |\n|---:|---:|---:|\n| 800 | ~13 KB | ~20 ms |\n| 3200 | ~50 KB | ~180 ms |\n| 20000 | ~500 KB | ~13 s |\n\n## Impact\n\nAn attacker can submit a relatively small YAML document that causes prolonged CPU consumption despite the default `maxTotalMergeKeys` limit.\n\n## Fix\n\nCount each merge-source mapping as one budget unit, in addition to counting its keys.\n\n## Difference with v5\n\nIn v3 & v4, merge is enabled by default. So, the severity score is higher.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/advisories\/GHSA-2883-xcg3-v3hh","name": "https:\/\/github.com\/advisories\/GHSA-2883-xcg3-v3hh"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/nodeca\/js-yaml\/security\/advisories\/GHSA-2883-xcg3-v3hh","name": "https:\/\/github.com\/nodeca\/js-yaml\/security\/advisories\/GHSA-2883-xcg3-v3hh"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/nodeca\/js-yaml\/commit\/3485bc06ff8a0251505f44a00414d90df2466639","name": "https:\/\/github.com\/nodeca\/js-yaml\/commit\/3485bc06ff8a0251505f44a00414d90df2466639"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/nodeca\/js-yaml\/commit\/6a8e05f9a485188ed730ac81e81ae221352ef480","name": "https:\/\/github.com\/nodeca\/js-yaml\/commit\/6a8e05f9a485188ed730ac81e81ae221352ef480"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/nodeca\/js-yaml\/releases\/tag\/3.15.2","name": "https:\/\/github.com\/nodeca\/js-yaml\/releases\/tag\/3.15.2"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-84375","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-84375"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/nodeca\/js-yaml\/commit\/d90b6612a5a84385bdcb556c44578eac76dc0f6b","name": "https:\/\/github.com\/nodeca\/js-yaml\/commit\/d90b6612a5a84385bdcb556c44578eac76dc0f6b"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/nodeca\/js-yaml\/pull\/797","name": "https:\/\/github.com\/nodeca\/js-yaml\/pull\/797"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/nodeca\/js-yaml\/releases\/tag\/4.3.2","name": "https:\/\/github.com\/nodeca\/js-yaml\/releases\/tag\/4.3.2"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:js-yaml:\\>\\=3.0.0\\<3.15.2:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
                 "source": "NPM",
                 "name": "GHSA-52cp-r559-cp3m",
 "unscored": "true", "severity" : "high",
