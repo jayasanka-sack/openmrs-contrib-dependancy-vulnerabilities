@@ -21,11 +21,101 @@
             }
         ]
 
+            ,"analysisExceptions":[
+{            
+            
+            
+            "exception":{"message":"org.owasp.dependencycheck.analyzer.exception.AnalysisException: Could not connect to Central search. Analysis failed; disabling Central analyzer - this could lead to both false positives and false negatives."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:332)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"java.io.IOException: Finally failed connecting to Central search. Giving up after 3 tries."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:380)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"java.net.SocketTimeoutException: Read timed out"
+                ,"stackTrace":[
+"java.base\/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:277)"
+,"java.base\/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:302)"
+,"java.base\/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:354)"
+,"java.base\/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:798)"
+,"java.base\/java.net.Socket$SocketInputStream.implRead(Socket.java:985)"
+,"java.base\/java.net.Socket$SocketInputStream.read(Socket.java:975)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.bytesInCompletePacket(SSLSocketInputRecord.java:70)"
+,"java.base\/sun.security.ssl.SSLSocketImpl.readApplicationRecord(SSLSocketImpl.java:1461)"
+,"java.base\/sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:1068)"
+,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.fillBuffer(SessionInputBufferImpl.java:149)"
+,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.readLine(SessionInputBufferImpl.java:280)"
+,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:250)"
+,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:56)"
+,"org.apache.hc.core5.http.impl.io.DefaultBHttpClientConnection.receiveResponseHeader(DefaultBHttpClientConnection.java:331)"
+,"org.apache.hc.core5.http.impl.io.HttpRequestExecutor.execute(HttpRequestExecutor.java:197)"
+,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.lambda$execute$0(InternalExecRuntime.java:236)"
+,"org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager$InternalConnectionEndpoint.execute(PoolingHttpClientConnectionManager.java:851)"
+,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.execute(InternalExecRuntime.java:233)"
+,"org.apache.hc.client5.http.impl.classic.MainClientExec.execute(MainClientExec.java:120)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:192)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:138)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:186)"
+,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:245)"
+,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:188)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:714)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:684)"
+,"org.owasp.dependencycheck.data.central.CentralSearch.searchSha1(CentralSearch.java:163)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:357)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+            }
+
+            }
+
+            }
+}
+            ]
 
     },
     "projectInfo": {
         "name": "openmrs-module-idgen",
-        "reportDate": "2026-09-11T20:50:49.932882903Z",
+        "reportDate": "2026-09-11T21:55:16.508978530Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -6395,9 +6485,9 @@
             "isVirtual": false,
             "fileName": "idgen-6.0.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-javadoc.jar"
-,"md5": "246034bdc53df7de5869649c9dac2bc2",
-            "sha1": "1c5d16ca50c232dade13671f87d2517d570b70e2",
-            "sha256": "801110c11e4ba776f748e8576662f4ced5c5765d1a256dea7200be8e9af94727"            ,"evidenceCollected": {
+,"md5": "6abd228812786b29b19171f3720b5776",
+            "sha1": "f124e09c363d536e132b5305937d57865e93f972",
+            "sha256": "29b9c30c8d3747810e55e53e2d36ed11cc8f8ca86e8fa27a0b2e2f08f09c7ca2"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -6438,9 +6528,9 @@
             "isVirtual": false,
             "fileName": "idgen-6.0.0-SNAPSHOT-sources.jar",
             "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-sources.jar"
-,"md5": "f6cf0fccde38a80754c806e2fcd39e18",
-            "sha1": "907550c5504b7198950a739338d819e6395d20d5",
-            "sha256": "344eb579d28520a5a16f6e87007acc470561bccd14ef404a10a3d30b3d319acc"            ,"evidenceCollected": {
+,"md5": "b8b339818cd7a79f550f69bd9b436fa8",
+            "sha1": "3e3bd3a21e18e13da8b1b733100cd904d19da14c",
+            "sha256": "8f0d7e7978c3fee8a855a4e0b9d58e795fb002530d462e7a25e09f494a73cf2c"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -6582,9 +6672,9 @@
             "isVirtual": false,
             "fileName": "idgen-6.0.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-tests.jar"
-,"md5": "627e2ccd7408199bc5516f3717ac202e",
-            "sha1": "e632bcfd18b345441c496b046658aa4ba917e627",
-            "sha256": "8b7f7c893d69dc3e061fdc3916cc24304abd33f9d9e413fc64e2e056b1928707"            ,"evidenceCollected": {
+,"md5": "a31828630fe017e38d43170111d86594",
+            "sha1": "cb70ffab03f16e303ce75266c71ceffa935c8886",
+            "sha256": "a20e936f8691979391ae6676d08d0cfead8a3a3f5f911ac432adca5f5c9ee7af"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -6695,9 +6785,9 @@
             "isVirtual": false,
             "fileName": "idgen-6.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT.jar"
-,"md5": "4da3ddf89659f9695c72adc4237d6c49",
-            "sha1": "4322f66c181a84dd7bc4b398064558efad97cb67",
-            "sha256": "1fea3d98da22b4d74113dfa23d99e45333c4be84842d52f3cb9c66518faa2cad"            ,"evidenceCollected": {
+,"md5": "fee5586cc888df333cab9aa02cd66409",
+            "sha1": "08eaa6b0b8ddb819976ec64de8797eef57b7615d",
+            "sha256": "0bd0bed0f4030c681316dbe7c4c2c13beb92d78bdd95bdef79d4127c837746b4"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -6808,9 +6898,9 @@
             "isVirtual": false,
             "fileName": "idgen-api-6.0.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-SNAPSHOT-javadoc.jar"
-,"md5": "632d7b2d7859b4bc8aa9ff2183ed02d6",
-            "sha1": "df7f8b29bf5bb0ed6760e0940a4b0dc654b37aee",
-            "sha256": "007d07a20173a4457d32c4c475c883b21e070636af44e249c8aba2a8749f78fc"            ,"evidenceCollected": {
+,"md5": "dbd3f08c2fcf3f3ada49b44b54a379bb",
+            "sha1": "53d9a179831d21aea273e12d0879c8fad46b69b4",
+            "sha256": "d2e3d5451d77bcf804f7713923c09bd061e3a024873a0045c30d662305ac3e7b"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -6892,9 +6982,9 @@
             "isVirtual": false,
             "fileName": "idgen-api-6.0.0-SNAPSHOT-sources.jar",
             "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-SNAPSHOT-sources.jar"
-,"md5": "fcd5642df99699581243411b74d92edc",
-            "sha1": "9dd80fc1b22e066568fbfd747aed34bbf05ffe54",
-            "sha256": "fd6a816fc4367a82c436b66d30a0076095a369c47abc0eb8ac2022f7a03bfbaf"            ,"evidenceCollected": {
+,"md5": "f23c50ff9dc73bab974481abc8ec40a5",
+            "sha1": "b01f158d365b1a9197f0c7f35318c0f804f74f51",
+            "sha256": "2edf60bdb393f3c94267bdabac565725dd817540c40abab003292188a27d2864"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -6935,16 +7025,16 @@
             "isVirtual": false,
             "fileName": "idgen-api-6.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-SNAPSHOT.jar"
-,"md5": "1110ccb006b84b8d1b98fcd35ceeda73",
-            "sha1": "01a715e4e2df57246ea0ad4390a7933df8d308f4",
-            "sha256": "c5b871d5e832c73dc25b6b5b2f2d4f453f3b4e8c6e936ef793cf02af854244f5","description": "API project for ID Generation"            ,"relatedDependencies": [
+,"md5": "d59756e126e9082d5441144057f210ff",
+            "sha1": "4cc3cee655cdb842bd19478db5dab2b3b9d5a017",
+            "sha256": "4359db8280c893bf8eaebb571769869afb46de1a4691a85b1a6abf3eed5837f1","description": "API project for ID Generation"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "idgen-api-6.0.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-SNAPSHOT-tests.jar"
-,"sha256": "961e4b5508abf9b8870b3940ecd6a621156d707e8cfb9b2f5ab720be2ad4f49f",
-                    "sha1": "e8d6f86b024f004ff539ec141c86d4babcac012e",
-                    "md5": "3ba2d69d855076e2fa4fb4ca7b0fdbb1",
+,"sha256": "fcf81e8dd9a6c20493f498dbc37114a394303fe7efc3078877c7caaa649e04ca",
+                    "sha1": "6bea2f0b05b6915f8894c5c428b041f1ddc4d45b",
+                    "md5": "bfe71a579ba26a2f73bbad47c323db7c",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/idgen-api@6.0.0-SNAPSHOT"
@@ -6955,9 +7045,9 @@
                     "isVirtual": false,
                     "fileName": "idgen-api-6.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT\/lib\/idgen-api-6.0.0-SNAPSHOT.jar"
-,"sha256": "c5b871d5e832c73dc25b6b5b2f2d4f453f3b4e8c6e936ef793cf02af854244f5",
-                    "sha1": "01a715e4e2df57246ea0ad4390a7933df8d308f4",
-                    "md5": "1110ccb006b84b8d1b98fcd35ceeda73"
+,"sha256": "4359db8280c893bf8eaebb571769869afb46de1a4691a85b1a6abf3eed5837f1",
+                    "sha1": "4cc3cee655cdb842bd19478db5dab2b3b9d5a017",
+                    "md5": "d59756e126e9082d5441144057f210ff"
                 }
             ]
             ,"evidenceCollected": {
