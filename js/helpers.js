@@ -9,6 +9,38 @@ export const SEVERITY_ORDER = {
   "-": 4,
 };
 
+/**
+ * Some scanners (NPM advisories) label severities differently to CVSS.
+ * Map those onto the four canonical levels so sorting, tag colours and the
+ * severity filter all agree on a single vocabulary.
+ */
+const SEVERITY_ALIASES = {
+  moderate: "medium",
+  important: "high",
+};
+
+/**
+ * Reduce any scanner-supplied severity string to one of
+ * "critical" | "high" | "medium" | "low" | "-".
+ */
+export function normalizeSeverity(severity) {
+  if (!severity) return "-";
+  const lower = String(severity).trim().toLowerCase();
+  const canonical = SEVERITY_ALIASES[lower] ?? lower;
+  return canonical in SEVERITY_ORDER ? canonical : "-";
+}
+
+/**
+ * The options offered by the global severity filter, in display order.
+ */
+export const SEVERITY_FILTERS = [
+  { value: "all", label: "All" },
+  { value: "critical", label: "Critical" },
+  { value: "high", label: "High" },
+  { value: "medium", label: "Medium" },
+  { value: "low", label: "Low" },
+];
+
 export function getHighestSeverity(vulnerabilities) {
   if (!vulnerabilities || vulnerabilities.length === 0) return "-";
 
@@ -16,11 +48,7 @@ export function getHighestSeverity(vulnerabilities) {
   let highestSeverity = "-";
 
   for (const vuln of vulnerabilities) {
-    const sev = (
-      vuln.cvssv3?.baseSeverity ||
-      vuln.severity ||
-      ""
-    ).toLowerCase();
+    const sev = normalizeSeverity(vuln.cvssv3?.baseSeverity || vuln.severity);
     const order = SEVERITY_ORDER[sev] ?? SEVERITY_ORDER["-"];
 
     if (order < highestOrder) {
@@ -32,10 +60,10 @@ export function getHighestSeverity(vulnerabilities) {
   return highestSeverity !== "-" ? capitalizeSeverity(highestSeverity) : "-";
 }
 
-//Capitalize severity text.
+//Capitalize severity text (after normalising scanner-specific labels).
 export function capitalizeSeverity(severity) {
-  if (!severity || severity === "-") return "-";
-  const lower = severity.toLowerCase();
+  const lower = normalizeSeverity(severity);
+  if (lower === "-") return "-";
   return lower.charAt(0).toUpperCase() + lower.slice(1);
 }
 
@@ -132,8 +160,7 @@ export function getAffectedVersion(vulnerability) {
  * Map severity to Carbon tag color attribute.
  */
 export function getSeverityTagColor(severity) {
-  if (!severity) return "gray";
-  switch (severity.toLowerCase()) {
+  switch (normalizeSeverity(severity)) {
     case "critical":
       return "red";
     case "high":

@@ -1,4 +1,8 @@
-import { getSeverityTagColor, escapeHtml } from "../helpers.js";
+import {
+  getSeverityTagColor,
+  escapeHtml,
+  normalizeSeverity,
+} from "../helpers.js";
 
 export function renderProjectAccordion(project) {
   const tagColor = getSeverityTagColor(project.highestSeverity);
@@ -33,15 +37,15 @@ function renderDependencySection(dependencies) {
       const cveTableHtml = renderCVETable(dep.cves);
 
       return `
-        <cds-table-row>
+        <cds-table-row class="dep-row" data-severity="${normalizeSeverity(dep.severity)}">
           <cds-table-cell class="dep-name">${escapeHtml(dep.name)}</cds-table-cell>
           <cds-table-cell class="dep-version">${escapeHtml(dep.version)}</cds-table-cell>
           <cds-table-cell><cds-tag type="${tagColor}" size="sm" style="padding: 0.2rem 0.5rem;">${escapeHtml(dep.severity)}</cds-tag></cds-table-cell>
-          <cds-table-cell class="dep-cve-count">${dep.cveCount}</cds-table-cell>
+          <cds-table-cell class="dep-cve-count" data-total="${dep.cveCount}">${dep.cveCount}</cds-table-cell>
           <cds-table-cell class="dep-exploit">${escapeHtml(dep.exploit)}</cds-table-cell>
           <cds-table-cell class="dep-fix">${escapeHtml(dep.fixVersion)}</cds-table-cell>
         </cds-table-row>
-        <cds-table-expanded-row col-span="7">
+        <cds-table-expanded-row class="dep-expanded-row" col-span="7">
           <div class="cve-details-wrapper">
             ${cveTableHtml}
           </div>
@@ -66,6 +70,7 @@ function renderDependencySection(dependencies) {
         ${rows}
       </cds-table-body>
     </cds-table>
+    <p class="module-no-results filtered-out"></p>
   `;
 }
 
@@ -85,7 +90,7 @@ function renderCVETable(cves) {
       const scoreDisplay = roundedScore !== "-" ? `${roundedScore}/10` : "-";
 
       return `
-        <cds-table-row >
+        <cds-table-row class="cve-row" data-severity="${normalizeSeverity(cve.severity)}">
           <cds-table-cell class="cve-id-cell">${escapeHtml(cve.cveId)}</cds-table-cell>
           <cds-table-cell><cds-tag type="${tagColor}" size="sm" style="padding: 0 0.5rem;">${escapeHtml(cve.severity)}</cds-tag></cds-table-cell>
           <cds-table-cell>${escapeHtml(String(scoreDisplay))}</cds-table-cell>

@@ -1,6 +1,11 @@
 /**
- * Fetch all three vulnerability report JSON files.
- * Returns an array of parsed JSON objects.
+ * Fetch every vulnerability report JSON file.
+ *
+ * Individual modules are loaded independently: a missing or malformed report
+ * is skipped instead of failing the whole dashboard, and never surfaces as an
+ * uncaught error.
+ *
+ * @returns {Promise<{reports: object[], failed: string[]}>}
  */
 export async function fetchReports() {
   const reports = [
@@ -46,9 +51,31 @@ export async function fetchReports() {
     "openmrs-module-xforms.json",
   ];
 
-  const responses = await Promise.all(
-    reports.map((report) => fetch(`data/${report}`).then((r) => r.json())),
-  );
+  const results = await Promise.all(reports.map((report) => loadReport(report)));
 
-  return responses;
+  return {
+    reports: results.filter((result) => result !== null),
+    failed: reports.filter((_, index) => results[index] === null),
+  };
+}
+
+/**
+ * Load a single report, resolving to `null` if it cannot be read.
+ */
+async function loadReport(fileName) {
+  try {
+    const response = await fetch(`data/${fileName}`);
+    if (!response.ok) {
+      console.warn(
+        `Skipping ${fileName}: request failed with status ${response.status}.`,
+      );
+      return null;
+    }
+
+    const report = await response.json();
+    return { ...report, sourceFile: fileName };
+  } catch (error) {
+    console.warn(`Skipping ${fileName}: ${error.message}`);
+    return null;
+  }
 }
