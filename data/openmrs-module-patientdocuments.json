@@ -5,117 +5,27 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-09-09T15:13:28Z"
+                "timestamp": "2026-09-15T15:37:55Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-09-09T15:03:00Z"
+                "timestamp": "2026-09-15T15:29:13Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-09-09T15:13:28Z"
+                "timestamp": "2026-09-15T15:37:55Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-09-09T15:03:00Z"
+                "timestamp": "2026-09-15T15:29:13Z"
             }
         ]
 
-            ,"analysisExceptions":[
-{            
-            
-            
-            "exception":{"message":"org.owasp.dependencycheck.analyzer.exception.AnalysisException: Could not connect to Central search. Analysis failed; disabling Central analyzer - this could lead to both false positives and false negatives."
-                ,"stackTrace":[
-"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:332)"
-,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
-,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
-,"java.base\/java.lang.Thread.run(Thread.java:1474)"
-                ]
-                ,            
-            
-            
-            "cause":{"message":"java.io.IOException: Finally failed connecting to Central search. Giving up after 3 tries."
-                ,"stackTrace":[
-"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:380)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
-,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
-,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
-,"java.base\/java.lang.Thread.run(Thread.java:1474)"
-                ]
-                ,            
-            
-            
-            "cause":{"message":"java.net.SocketTimeoutException: Read timed out"
-                ,"stackTrace":[
-"java.base\/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:277)"
-,"java.base\/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:302)"
-,"java.base\/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:354)"
-,"java.base\/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:798)"
-,"java.base\/java.net.Socket$SocketInputStream.implRead(Socket.java:985)"
-,"java.base\/java.net.Socket$SocketInputStream.read(Socket.java:975)"
-,"java.base\/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489)"
-,"java.base\/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)"
-,"java.base\/sun.security.ssl.SSLSocketInputRecord.bytesInCompletePacket(SSLSocketInputRecord.java:70)"
-,"java.base\/sun.security.ssl.SSLSocketImpl.readApplicationRecord(SSLSocketImpl.java:1461)"
-,"java.base\/sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:1068)"
-,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.fillBuffer(SessionInputBufferImpl.java:149)"
-,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.readLine(SessionInputBufferImpl.java:280)"
-,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:250)"
-,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:56)"
-,"org.apache.hc.core5.http.impl.io.DefaultBHttpClientConnection.receiveResponseHeader(DefaultBHttpClientConnection.java:331)"
-,"org.apache.hc.core5.http.impl.io.HttpRequestExecutor.execute(HttpRequestExecutor.java:197)"
-,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.lambda$execute$0(InternalExecRuntime.java:236)"
-,"org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager$InternalConnectionEndpoint.execute(PoolingHttpClientConnectionManager.java:851)"
-,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.execute(InternalExecRuntime.java:233)"
-,"org.apache.hc.client5.http.impl.classic.MainClientExec.execute(MainClientExec.java:120)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:192)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:138)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:186)"
-,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:245)"
-,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:188)"
-,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:714)"
-,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:684)"
-,"org.owasp.dependencycheck.data.central.CentralSearch.searchSha1(CentralSearch.java:163)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:357)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
-,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
-,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
-,"java.base\/java.lang.Thread.run(Thread.java:1474)"
-                ]
-            }
-
-            }
-
-            }
-}
-            ]
 
     },
     "projectInfo": {
         "name": "openmrs-module-patientdocuments",
-        "reportDate": "2026-09-10T12:36:02.568160479Z",
+        "reportDate": "2026-09-15T17:25:13.829486597Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -2174,9 +2084,37 @@
             "filePath": "\/github\/workspace\/omod\/target\/patientdocuments-1.2.0-SNAPSHOT\/lib\/commons-cli-1.0.jar"
 ,"md5": "f6feeb3b3d95f7d09180fd71e96cead4",
             "sha1": "6dac9733315224fc562f6268df58e92d65fd0137",
-            "sha256": "43f24850b7b7b7d79c5fa652418518fbdf427e602b1edabe6f11b85fb93eb013"            ,"evidenceCollected": {
+            "sha256": "43f24850b7b7b7d79c5fa652418518fbdf427e602b1edabe6f11b85fb93eb013","description": "Commons CLI provides a simple API for working with the command line arguments and options."            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "central",
+                            "name": "artifactid",
+                            "value": "commons-cli"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "central",
+                            "name": "artifactid",
+                            "value": "commons-cli-1.0"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "central",
+                            "name": "groupid",
+                            "value": "commons-cli"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "central",
+                            "name": "groupid",
+                            "value": "org.zenframework.z8.dependencies.commons"
+                        }
+,{
                             "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
@@ -2218,9 +2156,163 @@
                             "name": "Implementation-Vendor",
                             "value": "Apache Software Foundation"
                         }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "artifactid",
+                            "value": "commons-cli"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "artifactid",
+                            "value": "commons-cli-1.0"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "bob@werken.com"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "jbjk@mac.com"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "jstrachan@apache.org"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "bob"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "jkeyes"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "jstrachan"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "bob mcwhirter"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "James Strachan"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "John Keyes"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer org",
+                            "value": "integral Source"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer org",
+                            "value": "SpiritSoft, Inc."
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer org",
+                            "value": "Werken"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "groupid",
+                            "value": "commons-cli"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "groupid",
+                            "value": "org.zenframework.z8.dependencies.commons"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "pom",
+                            "name": "name",
+                            "value": "CLI"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "pom",
+                            "name": "name",
+                            "value": "Zenframework Z8 Dependencies - Commons - commons-cli-1.0"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "parent-artifactid",
+                            "value": "z8-dependencies"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "parent-groupid",
+                            "value": "org.zenframework.z8.dependencies"
+                        }
                 ],
                 "productEvidence": [
 {
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "central",
+                            "name": "artifactid",
+                            "value": "commons-cli"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "central",
+                            "name": "artifactid",
+                            "value": "commons-cli-1.0"
+                    }
+,{
                             "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
@@ -2276,82 +2368,173 @@
                             "name": "Specification-Title",
                             "value": "commons-cli"
                     }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "artifactid",
+                            "value": "commons-cli"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "artifactid",
+                            "value": "commons-cli-1.0"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "bob@werken.com"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "jbjk@mac.com"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "jstrachan@apache.org"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "bob"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "jkeyes"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "jstrachan"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "bob mcwhirter"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "James Strachan"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "John Keyes"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer org",
+                            "value": "integral Source"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer org",
+                            "value": "SpiritSoft, Inc."
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer org",
+                            "value": "Werken"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "groupid",
+                            "value": "commons-cli"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "groupid",
+                            "value": "org.zenframework.z8.dependencies.commons"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "pom",
+                            "name": "name",
+                            "value": "CLI"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "pom",
+                            "name": "name",
+                            "value": "Zenframework Z8 Dependencies - Commons - commons-cli-1.0"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "parent-artifactid",
+                            "value": "z8-dependencies"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "parent-groupid",
+                            "value": "org.zenframework.z8.dependencies"
+                    }
                 ],
                 "versionEvidence": [
                     {
                         "type": "version",
-                        "confidence": "MEDIUM",
-                        "source": "file",
-                        "name": "name",
-                        "value": "commons-cli"
-                    }
-,                    {
-                        "type": "version",
                         "confidence": "HIGH",
-                        "source": "file",
+                        "source": "central",
                         "name": "version",
-                        "value": "1.0"
+                        "value": "2.0"
                     }
 ,                    {
                         "type": "version",
-                        "confidence": "MEDIUM",
-                        "source": "manifest: org.apache.commons.*",
-                        "name": "Implementation-Version",
-                        "value": "1.0"
+                        "confidence": "HIGHEST",
+                        "source": "pom",
+                        "name": "version",
+                        "value": "2.0"
                     }
                 ]
             }
-                ,"vulnerabilityIds": [
-                {
-                    "id": "cpe:2.3:a:apache:commons_net:1.0:*:*:*:*:*:*:*"
-,"confidence": "LOW"                }
+                ,"packages": [
+                    {
+                        "id": "pkg:maven\/commons-cli\/commons-cli@1.0"
+,"confidence": "HIGH"                    }
+,                    {
+                        "id": "pkg:maven\/org.zenframework.z8.dependencies.commons\/commons-cli-1.0@2.0"
+,"confidence": "HIGH"                    }
             ]
-            ,"vulnerabilities": [
- {
-                "source": "NVD",
-                "name": "CVE-2021-37533",
-                    "severity" : "MEDIUM",
-                    "cvssv3": {
-                        "baseScore": 6.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "REQUIRED"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-20"                    ],
-                "description": "Prior to Apache Commons Net 3.9.0, Net's FTP client trusts the host from PASV response by default. A malicious server can redirect the Commons Net code to use a different host, but the user has to connect to the malicious server in the first place. This may lead to leakage of information about services running on the private network of the client. The default in version 3.9.0 is now false to ignore such hosts, as cURL does. See https:\/\/issues.apache.org\/jira\/browse\/NET-711.",
-                "notes": "",
-                "references": [
- {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/lists.apache.org\/thread\/o6yn9r9x6s94v97264hmgol1sf48mvx7","name": "ISSUE_TRACKING,MAILING_LIST,VENDOR_ADVISORY"                    }, {
-                        "source": "security@apache.org"
-,"url": "https:\/\/lists.apache.org\/thread\/o6yn9r9x6s94v97264hmgol1sf48mvx7","name": "ISSUE_TRACKING,MAILING_LIST,VENDOR_ADVISORY"                    }, {
-                        "source": "security@apache.org"
-,"url": "http:\/\/www.openwall.com\/lists\/oss-security\/2022\/12\/03\/1","name": "ISSUE_TRACKING,MAILING_LIST,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/lists.debian.org\/debian-lts-announce\/2022\/12\/msg00038.html","name": "MAILING_LIST,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "http:\/\/www.openwall.com\/lists\/oss-security\/2022\/12\/03\/1","name": "ISSUE_TRACKING,MAILING_LIST,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "security@apache.org"
-,"url": "https:\/\/lists.debian.org\/debian-lts-announce\/2022\/12\/msg00038.html","name": "MAILING_LIST,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "security@apache.org"
-,"url": "https:\/\/www.debian.org\/security\/2022\/dsa-5307","name": "THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/www.debian.org\/security\/2022\/dsa-5307","name": "THIRD_PARTY_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:apache:commons_net:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndExcluding":"3.9.0"                        }
-                    }                ]
-                }            ]        },{
+        },{
             "isVirtual": false,
             "fileName": "commons-logging-1.2.jar",
             "filePath": "\/github\/workspace\/omod\/target\/patientdocuments-1.2.0-SNAPSHOT\/lib\/commons-logging-1.2.jar"
@@ -4753,9 +4936,9 @@
             "isVirtual": false,
             "fileName": "patientdocuments-1.2.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/omod\/target\/patientdocuments-1.2.0-SNAPSHOT-tests.jar"
-,"md5": "256324f6719020efc85b18d8e4276080",
-            "sha1": "d978b1b4c5147f09d17b1ae6f89c879719f6447b",
-            "sha256": "b1c5c8eae5a4c17ceab96e298f3bba7e4a13de698ac668a8e762ea3eecd04d86"            ,"evidenceCollected": {
+,"md5": "72b1efdfd3bde3170d9f45be91ba680d",
+            "sha1": "924d297b0ec466ab9cea086e980f6131a17b6f20",
+            "sha256": "421cc4dec69504f4d36ad396c352635546c68e99e6edec0c59d7b984a677d029"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -4866,9 +5049,9 @@
             "isVirtual": false,
             "fileName": "patientdocuments-1.2.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/patientdocuments-1.2.0-SNAPSHOT.jar"
-,"md5": "5a4c8a44c6f1ad524f28cd3242a4a9ef",
-            "sha1": "8fc46abee6fd693096e0ac1270d6e3173e4ab972",
-            "sha256": "e7a638c06e38dba807a88b465de792b906eda114b35a121e2f2b814324675b2b"            ,"evidenceCollected": {
+,"md5": "6f2ac3d91c359d24ddefe2bbfb056f4e",
+            "sha1": "ced9fcfaeb7287b6ad75ef452aae7375abf492b0",
+            "sha256": "6904c1d6ce2bb2de67472ca5d55409ef0e1bee31f11631a46a151b381987ca69"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -4979,16 +5162,16 @@
             "isVirtual": false,
             "fileName": "patientdocuments-api-1.2.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/patientdocuments-api-1.2.0-SNAPSHOT.jar"
-,"md5": "60edc8c3b3915a8c26d1b3b992fe07ef",
-            "sha1": "3933779025b9d75aff658e0682bfdc3606734659",
-            "sha256": "e89aa8d4b649675423325fcd34eea3a65d7f0aeee874f55aeb807ad9bce67339","description": "API project for Patient Documents"            ,"relatedDependencies": [
+,"md5": "1f085a037d8162e49149ad95e6d7cb43",
+            "sha1": "fa0bf342aee122927e7e37f555997aeeae4c5a40",
+            "sha256": "e7df529443f14b91115ba46500e14d4f32190e738e1d6fe723d883d184289951","description": "API project for Patient Documents"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "patientdocuments-api-1.2.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/patientdocuments-api-1.2.0-SNAPSHOT-tests.jar"
-,"sha256": "eb9dbeaf8ce4ac66b3c4decd21b50cf9aa604b6960fa080da9fb3d2a58fa0472",
-                    "sha1": "c1adb22e643b8527136f347bf6c3793e6492e346",
-                    "md5": "6133f647a009b4162d125bc7a8708f43",
+,"sha256": "d1910b321bcdceff27ae504fce6a16e12951c70629f2061769ab2fb320ecdb32",
+                    "sha1": "649219a0995aa5784ec200ea50fbd0ef621c511d",
+                    "md5": "ec7e81d0ebcf268f822f9f292b16d16b",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/patientdocuments-api@1.2.0-SNAPSHOT"
@@ -4999,9 +5182,9 @@
                     "isVirtual": false,
                     "fileName": "patientdocuments-api-1.2.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/patientdocuments-1.2.0-SNAPSHOT\/lib\/patientdocuments-api-1.2.0-SNAPSHOT.jar"
-,"sha256": "e89aa8d4b649675423325fcd34eea3a65d7f0aeee874f55aeb807ad9bce67339",
-                    "sha1": "3933779025b9d75aff658e0682bfdc3606734659",
-                    "md5": "60edc8c3b3915a8c26d1b3b992fe07ef"
+,"sha256": "e7df529443f14b91115ba46500e14d4f32190e738e1d6fe723d883d184289951",
+                    "sha1": "fa0bf342aee122927e7e37f555997aeeae4c5a40",
+                    "md5": "1f085a037d8162e49149ad95e6d7cb43"
                 }
             ]
             ,"evidenceCollected": {
@@ -6035,9 +6218,23 @@
             "filePath": "\/github\/workspace\/omod\/target\/patientdocuments-1.2.0-SNAPSHOT\/lib\/xml-apis-ext-1.3.04.jar"
 ,"md5": "bcb07d3b8d2397db7a3013b6465d347b",
             "sha1": "41a8b86b358e87f3f13cf46069721719105aff66",
-            "sha256": "d0b4887dc34d57de49074a58affad439a013d0baffa1a8034f8ef2a5ea191646"            ,"evidenceCollected": {
+            "sha256": "d0b4887dc34d57de49074a58affad439a013d0baffa1a8034f8ef2a5ea191646","description": "xml-commons provides an Apache-hosted set of DOM, SAX, and \n    JAXP interfaces for use in other xml-based projects. Our hope is that we \n    can standardize on both a common version and packaging scheme for these \n    critical XML standards interfaces to make the lives of both our developers \n    and users easier. The External Components portion of xml-commons contains \n    interfaces that are defined by external standards organizations. For DOM, \n    that's the W3C; for SAX it's David Megginson and sax.sourceforge.net; for \n    JAXP it's Sun."            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "central",
+                            "name": "artifactid",
+                            "value": "xml-apis-ext"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "central",
+                            "name": "groupid",
+                            "value": "xml-apis"
+                        }
+,{
                             "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
@@ -6086,9 +6283,58 @@
                             "name": "Implementation-Vendor",
                             "value": "World Wide Web Consortium"
                         }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "artifactid",
+                            "value": "xml-apis-ext"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "groupid",
+                            "value": "xml-apis"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "pom",
+                            "name": "name",
+                            "value": "XML Commons External Components XML APIs Extensions"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "parent-artifactid",
+                            "value": "apache"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "parent-groupid",
+                            "value": "org.apache"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "url",
+                            "value": "http:\/\/xml.apache.org\/commons\/components\/external\/"
+                        }
                 ],
                 "productEvidence": [
 {
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "central",
+                            "name": "artifactid",
+                            "value": "xml-apis-ext"
+                    }
+,{
                             "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
@@ -6193,14 +6439,56 @@
                             "name": "Specification-Title",
                             "value": "Document Object Model (DOM) for Scalable Vector Graphics (SVG)"
                     }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "artifactid",
+                            "value": "xml-apis-ext"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "groupid",
+                            "value": "xml-apis"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "pom",
+                            "name": "name",
+                            "value": "XML Commons External Components XML APIs Extensions"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "parent-artifactid",
+                            "value": "apache"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "parent-groupid",
+                            "value": "org.apache"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "url",
+                            "value": "http:\/\/xml.apache.org\/commons\/components\/external\/"
+                    }
                 ],
                 "versionEvidence": [
                     {
                         "type": "version",
-                        "confidence": "MEDIUM",
-                        "source": "file",
-                        "name": "name",
-                        "value": "xml-apis-ext"
+                        "confidence": "HIGHEST",
+                        "source": "central",
+                        "name": "version",
+                        "value": "1.3.04"
                     }
 ,                    {
                         "type": "version",
@@ -6211,30 +6499,52 @@
                     }
 ,                    {
                         "type": "version",
-                        "confidence": "MEDIUM",
-                        "source": "manifest: org\/w3c\/css\/sac\/",
-                        "name": "Implementation-Version",
-                        "value": "1.3"
+                        "confidence": "LOW",
+                        "source": "pom",
+                        "name": "parent-version",
+                        "value": "1.3.04"
                     }
 ,                    {
                         "type": "version",
-                        "confidence": "MEDIUM",
-                        "source": "manifest: org\/w3c\/dom\/svg\/",
-                        "name": "Implementation-Version",
-                        "value": "1.1"
+                        "confidence": "HIGHEST",
+                        "source": "pom",
+                        "name": "version",
+                        "value": "1.3.04"
                     }
                 ]
             }
-
+                ,"packages": [
+                    {
+                        "id": "pkg:maven\/xml-apis\/xml-apis-ext@1.3.04"
+,"confidence": "HIGH"                    }
+            ]                ,"vulnerabilityIds": [
+                {
+                    "id": "cpe:2.3:a:apache:commons_lang:1.3.04:*:*:*:*:*:*:*"
+,"confidence": "LOW"                }
+            ]
         },{
             "isVirtual": false,
             "fileName": "xmlgraphics-commons-2.9.jar",
             "filePath": "\/github\/workspace\/omod\/target\/patientdocuments-1.2.0-SNAPSHOT\/lib\/xmlgraphics-commons-2.9.jar"
 ,"md5": "f398edbe3eb048508d88158378b55c48",
             "sha1": "de2d1bd8d40474bbe876bb269410c750489f08e5",
-            "sha256": "2ebd333ab2a624514793c336e3af086608673286fe37ba1e639e0ac3e1b58be2"            ,"evidenceCollected": {
+            "sha256": "2ebd333ab2a624514793c336e3af086608673286fe37ba1e639e0ac3e1b58be2","description": "\n    Apache XML Graphics Commons is a library that consists of several reusable \n    components used by Apache Batik and Apache FOP. Many of these components \n    can easily be used separately outside the domains of SVG and XSL-FO.\n  ","license": "The Apache Software License, Version 2.0: http:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "central",
+                            "name": "artifactid",
+                            "value": "xmlgraphics-commons"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "central",
+                            "name": "groupid",
+                            "value": "org.apache.xmlgraphics"
+                        }
+,{
                             "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
@@ -6276,9 +6586,72 @@
                             "name": "Implementation-Vendor",
                             "value": "The Apache Software Foundation (http:\/\/xmlgraphics.apache.org\/)"
                         }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "artifactid",
+                            "value": "xmlgraphics-commons"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "groupid",
+                            "value": "org.apache.xmlgraphics"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "pom",
+                            "name": "name",
+                            "value": "Apache XML Graphics Commons"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "pom",
+                            "name": "organization name",
+                            "value": "Apache Software Foundation"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "organization url",
+                            "value": "http:\/\/www.apache.org\/"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "parent-artifactid",
+                            "value": "apache"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "parent-groupid",
+                            "value": "org.apache"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "url",
+                            "value": "http:\/\/xmlgraphics.apache.org\/commons\/"
+                        }
                 ],
                 "productEvidence": [
 {
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "central",
+                            "name": "artifactid",
+                            "value": "xmlgraphics-commons"
+                    }
+,{
                             "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
@@ -6306,9 +6679,72 @@
                             "name": "Implementation-Title",
                             "value": "Apache XML Graphics Commons"
                     }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "artifactid",
+                            "value": "xmlgraphics-commons"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "groupid",
+                            "value": "org.apache.xmlgraphics"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "pom",
+                            "name": "name",
+                            "value": "Apache XML Graphics Commons"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "organization name",
+                            "value": "Apache Software Foundation"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "organization url",
+                            "value": "http:\/\/www.apache.org\/"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "parent-artifactid",
+                            "value": "apache"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "parent-groupid",
+                            "value": "org.apache"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "url",
+                            "value": "http:\/\/xmlgraphics.apache.org\/commons\/"
+                    }
                 ],
                 "versionEvidence": [
                     {
+                        "type": "version",
+                        "confidence": "HIGHEST",
+                        "source": "central",
+                        "name": "version",
+                        "value": "2.9"
+                    }
+,                    {
                         "type": "version",
                         "confidence": "HIGH",
                         "source": "file",
@@ -6322,60 +6758,30 @@
                         "name": "Implementation-Version",
                         "value": "2.9"
                     }
+,                    {
+                        "type": "version",
+                        "confidence": "LOW",
+                        "source": "pom",
+                        "name": "parent-version",
+                        "value": "2.9"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGHEST",
+                        "source": "pom",
+                        "name": "version",
+                        "value": "2.9"
+                    }
                 ]
             }
-                ,"vulnerabilityIds": [
+                ,"packages": [
+                    {
+                        "id": "pkg:maven\/org.apache.xmlgraphics\/xmlgraphics-commons@2.9"
+,"confidence": "HIGH"                    }
+            ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:apache:commons_net:2.9:*:*:*:*:*:*:*"
-,"confidence": "HIGH","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aapache%3Acommons_net%3A2.9%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
-,                {
                     "id": "cpe:2.3:a:apache:xmlgraphics_commons:2.9:*:*:*:*:*:*:*"
-,"confidence": "HIGH","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aapache%3Axmlgraphics_commons%3A2.9%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aapache%3Axmlgraphics_commons%3A2.9%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
-            ,"vulnerabilities": [
- {
-                "source": "NVD",
-                "name": "CVE-2021-37533",
-                    "severity" : "MEDIUM",
-                    "cvssv3": {
-                        "baseScore": 6.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "REQUIRED"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-20"                    ],
-                "description": "Prior to Apache Commons Net 3.9.0, Net's FTP client trusts the host from PASV response by default. A malicious server can redirect the Commons Net code to use a different host, but the user has to connect to the malicious server in the first place. This may lead to leakage of information about services running on the private network of the client. The default in version 3.9.0 is now false to ignore such hosts, as cURL does. See https:\/\/issues.apache.org\/jira\/browse\/NET-711.",
-                "notes": "",
-                "references": [
- {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/lists.apache.org\/thread\/o6yn9r9x6s94v97264hmgol1sf48mvx7","name": "ISSUE_TRACKING,MAILING_LIST,VENDOR_ADVISORY"                    }, {
-                        "source": "security@apache.org"
-,"url": "https:\/\/lists.apache.org\/thread\/o6yn9r9x6s94v97264hmgol1sf48mvx7","name": "ISSUE_TRACKING,MAILING_LIST,VENDOR_ADVISORY"                    }, {
-                        "source": "security@apache.org"
-,"url": "http:\/\/www.openwall.com\/lists\/oss-security\/2022\/12\/03\/1","name": "ISSUE_TRACKING,MAILING_LIST,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/lists.debian.org\/debian-lts-announce\/2022\/12\/msg00038.html","name": "MAILING_LIST,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "http:\/\/www.openwall.com\/lists\/oss-security\/2022\/12\/03\/1","name": "ISSUE_TRACKING,MAILING_LIST,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "security@apache.org"
-,"url": "https:\/\/lists.debian.org\/debian-lts-announce\/2022\/12\/msg00038.html","name": "MAILING_LIST,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "security@apache.org"
-,"url": "https:\/\/www.debian.org\/security\/2022\/dsa-5307","name": "THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/www.debian.org\/security\/2022\/dsa-5307","name": "THIRD_PARTY_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:apache:commons_net:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndExcluding":"3.9.0"                        }
-                    }                ]
-                }            ]        }    ]
+        }    ]
 }
