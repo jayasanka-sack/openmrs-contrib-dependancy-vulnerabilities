@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-report-builder",
-        "reportDate": "2026-09-16T14:52:14.052808193Z",
+        "reportDate": "2026-09-16T14:52:20.111862263Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -38,7 +38,7 @@
 {
             "isVirtual": false,
             "fileName": "commons-codec-1.5.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/reportbuilder-1.0.0\/lib\/commons-codec-1.5.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/reportbuilder-1.0.1-SNAPSHOT\/lib\/commons-codec-1.5.jar"
 ,"md5": "4686be8303e04b41a0b5c37710b9a09d",
             "sha1": "cf993e250ff71804754ec2734a16f23c0be99f70",
             "sha256": "c7956fe621708e45314ebdf6a35e35c57f2ff80ba9c85dfafb1e43620af6c797","description": "\n     The codec package contains simple encoder and decoders for\n     various formats such as Base64 and Hexadecimal.  In addition to these\n     widely used encoders and decoders, the codec package also maintains a\n     collection of phonetic encoding utilities.\n    ","license": "http:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
@@ -736,7 +736,7 @@
         },{
             "isVirtual": false,
             "fileName": "commons-logging-1.2.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/reportbuilder-1.0.0\/lib\/commons-logging-1.2.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/reportbuilder-1.0.1-SNAPSHOT\/lib\/commons-logging-1.2.jar"
 ,"md5": "040b4b4d8eac886f6b4a2a3bd2f31b00",
             "sha1": "4bfc12adfe4842bf07b657f0369c4cb522955686",
             "sha256": "daddea1ea0be0f56978ab3006b8ac92834afeefbd9b7e4e6316fca57df0fa636","description": "Apache Commons Logging is a thin adapter allowing configurable bridging to other,\n    well known logging systems.","license": "http:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
@@ -1567,7 +1567,7 @@
         },{
             "isVirtual": false,
             "fileName": "httpclient-4.5.14.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/reportbuilder-1.0.0\/lib\/httpclient-4.5.14.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/reportbuilder-1.0.1-SNAPSHOT\/lib\/httpclient-4.5.14.jar"
 ,"md5": "2cb357c4b763f47e58af6cad47df6ba3",
             "sha1": "1194890e6f56ec29177673f2f12d0b8e627dec98",
             "sha256": "c8bc7e1c51a6d4ce72f40d2ebbabf1c4b68bfe76e732104b04381b493478e9d6","description": "\n   Apache HttpComponents Client\n  "            ,"evidenceCollected": {
@@ -1807,7 +1807,7 @@
         },{
             "isVirtual": false,
             "fileName": "httpcore-4.4.16.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/reportbuilder-1.0.0\/lib\/httpcore-4.4.16.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/reportbuilder-1.0.1-SNAPSHOT\/lib\/httpcore-4.4.16.jar"
 ,"md5": "28d2cd9bf8789fd2ec774fb88436ebd1",
             "sha1": "51cf043c87253c9f58b539c9f7e44c8894223850",
             "sha256": "6c9b3dd142a09dc468e23ad39aad6f75a0f2b85125104469f026e52a474e464f","description": "\n   Apache HttpComponents Core (blocking I\/O)\n  "            ,"evidenceCollected": {
@@ -2046,21 +2046,21 @@
             ]
         },{
             "isVirtual": false,
-            "fileName": "reportbuilder-1.0.0-tests.jar (shaded: org.openmrs.module:reportbuilder-omod:1.0.0)",
-            "filePath": "\/github\/workspace\/omod\/target\/reportbuilder-1.0.0-tests.jar\/META-INF\/maven\/org.openmrs.module\/reportbuilder-omod\/pom.xml"
-,"md5": "02af487137dd5cd7f84495c6799b68bd",
-            "sha1": "7a3a7ccb9c0133b0d6f8f273ec1f89eda69971f1",
-            "sha256": "e99385d9ad825d7b3701b32f6a23134fef0dc7e57006129d6c10cc47f0608e5d","description": "Omod submodule for Report Builder"            ,"relatedDependencies": [
+            "fileName": "reportbuilder-1.0.1-SNAPSHOT-tests.jar (shaded: org.openmrs.module:reportbuilder-omod:1.0.1-SNAPSHOT)",
+            "filePath": "\/github\/workspace\/omod\/target\/reportbuilder-1.0.1-SNAPSHOT-tests.jar\/META-INF\/maven\/org.openmrs.module\/reportbuilder-omod\/pom.xml"
+,"md5": "668e335e1b11413b7d2e0bef1fbcfbd0",
+            "sha1": "b512f4d48100045825c458bb91c896ce161c08b3",
+            "sha256": "25aac53e39772873177320e478645474cf0453449adaa135b52b95cf714b8468","description": "Omod submodule for Report Builder"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "reportbuilder-1.0.0.jar (shaded: org.openmrs.module:reportbuilder-omod:1.0.0)",
-                    "filePath": "\/github\/workspace\/omod\/target\/reportbuilder-1.0.0.jar\/META-INF\/maven\/org.openmrs.module\/reportbuilder-omod\/pom.xml"
-,"sha256": "e99385d9ad825d7b3701b32f6a23134fef0dc7e57006129d6c10cc47f0608e5d",
-                    "sha1": "7a3a7ccb9c0133b0d6f8f273ec1f89eda69971f1",
-                    "md5": "02af487137dd5cd7f84495c6799b68bd",
+                    "fileName": "reportbuilder-1.0.1-SNAPSHOT.jar (shaded: org.openmrs.module:reportbuilder-omod:1.0.1-SNAPSHOT)",
+                    "filePath": "\/github\/workspace\/omod\/target\/reportbuilder-1.0.1-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/reportbuilder-omod\/pom.xml"
+,"sha256": "25aac53e39772873177320e478645474cf0453449adaa135b52b95cf714b8468",
+                    "sha1": "b512f4d48100045825c458bb91c896ce161c08b3",
+                    "md5": "668e335e1b11413b7d2e0bef1fbcfbd0",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/reportbuilder-omod@1.0.0"
+                                "id": "pkg:maven/org.openmrs.module/reportbuilder-omod@1.0.1-SNAPSHOT"
                             }
                     ]
                 }
@@ -2132,18 +2132,18 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "1.0.0"
+                        "value": "1.0.1-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/reportbuilder-omod@1.0.0"
+                        "id": "pkg:maven\/org.openmrs.module\/reportbuilder-omod@1.0.1-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:1.0.0:*:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A1.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:1.0.1:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A1.0.1%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
             ,"suppressedVulnerabilities": [
  {
@@ -2646,11 +2646,11 @@
                     }                ]
                 }            ]        },{
             "isVirtual": false,
-            "fileName": "reportbuilder-1.0.0-tests.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/reportbuilder-1.0.0-tests.jar"
-,"md5": "f591a2b681a7582df6f81fe8fb7827c3",
-            "sha1": "c6acc40ecba307fb0194938f6920f909aed9ed96",
-            "sha256": "2467fc8cc5f4fd4e844dbe4817c58b08ae0081a4e450b042172c19c851530091"            ,"evidenceCollected": {
+            "fileName": "reportbuilder-1.0.1-SNAPSHOT-tests.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/reportbuilder-1.0.1-SNAPSHOT-tests.jar"
+,"md5": "76e60408117c6b60c4def45ac3c45fc7",
+            "sha1": "9f34d49d1a488ed9ebb72941408fa590b3a0c62b",
+            "sha256": "bd6b848392594f98efde6ccb7c3a8272072ca5e048038d981b0085cc51bf1554"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -2682,18 +2682,18 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "1.0.0"
+                        "value": "1.0.1.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "reportbuilder-1.0.0.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/reportbuilder-1.0.0.jar"
-,"md5": "95bb574faf67de820feb66aaab06860c",
-            "sha1": "c48b59a272d189fbd03f531fe3189cb78c9c6b8b",
-            "sha256": "ab349aac25a2f463e52b413c53fff940c75c82e8dbbcc239112484afe39663da"            ,"evidenceCollected": {
+            "fileName": "reportbuilder-1.0.1-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/reportbuilder-1.0.1-SNAPSHOT.jar"
+,"md5": "33afa57a7a8412fed6433e5085cdd03c",
+            "sha1": "b7e46ab67022c02d8cd5b5e50161292b94993897",
+            "sha256": "b72722eae59339b9d3887b7934e7e644649c14a31e17a669a19507d5df5a52f4"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -2767,38 +2767,38 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "1.0.0"
+                        "value": "1.0.1.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "reportbuilder-api-1.0.0.jar",
-            "filePath": "\/github\/workspace\/api\/target\/reportbuilder-api-1.0.0.jar"
-,"md5": "20ccdee427f77348d38cfc403c1dd779",
-            "sha1": "91b898eb14451235b08ca8ab7ac1469ba3c80ad0",
-            "sha256": "df2dec90560601eb18343add3fb54ebb6826f3b0103121d629acc4ef89e77e16","description": "API project for Report Builder"            ,"relatedDependencies": [
+            "fileName": "reportbuilder-api-1.0.1-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/api\/target\/reportbuilder-api-1.0.1-SNAPSHOT.jar"
+,"md5": "b617a1c180e72515ad274238d33eebed",
+            "sha1": "0ce0b172f9c499b0c7f3bc4ea3efcafdc18e044a",
+            "sha256": "e92179526a8a03ab2b4b722e2df900991e944f76b2fbb570e4830bf0fc88f618","description": "API project for Report Builder"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "reportbuilder-api-1.0.0-tests.jar",
-                    "filePath": "\/github\/workspace\/api\/target\/reportbuilder-api-1.0.0-tests.jar"
-,"sha256": "6e56328ca5b3742db673b828ca5ea48fd90f440df9cf7e5bd96312727602d241",
-                    "sha1": "1d5486cfe10381eccd7adc1b01b43dbee006012e",
-                    "md5": "5e684b6b99c56ea70b3d3cf1c2128c96",
+                    "fileName": "reportbuilder-api-1.0.1-SNAPSHOT-tests.jar",
+                    "filePath": "\/github\/workspace\/api\/target\/reportbuilder-api-1.0.1-SNAPSHOT-tests.jar"
+,"sha256": "4e084b6bef1d088f5de8816dea2b5b3b630327f36455d33be62f3caa6b20e01b",
+                    "sha1": "7b0aadfa671a89a9c55c801894f95567c31526a5",
+                    "md5": "fba8321efdf416d0e1407ecb2c93abb0",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/reportbuilder-api@1.0.0"
+                                "id": "pkg:maven/org.openmrs.module/reportbuilder-api@1.0.1-SNAPSHOT"
                             }
                     ]
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "reportbuilder-api-1.0.0.jar",
-                    "filePath": "\/github\/workspace\/omod\/target\/reportbuilder-1.0.0\/lib\/reportbuilder-api-1.0.0.jar"
-,"sha256": "df2dec90560601eb18343add3fb54ebb6826f3b0103121d629acc4ef89e77e16",
-                    "sha1": "91b898eb14451235b08ca8ab7ac1469ba3c80ad0",
-                    "md5": "20ccdee427f77348d38cfc403c1dd779"
+                    "fileName": "reportbuilder-api-1.0.1-SNAPSHOT.jar",
+                    "filePath": "\/github\/workspace\/omod\/target\/reportbuilder-1.0.1-SNAPSHOT\/lib\/reportbuilder-api-1.0.1-SNAPSHOT.jar"
+,"sha256": "e92179526a8a03ab2b4b722e2df900991e944f76b2fbb570e4830bf0fc88f618",
+                    "sha1": "0ce0b172f9c499b0c7f3bc4ea3efcafdc18e044a",
+                    "md5": "b617a1c180e72515ad274238d33eebed"
                 }
             ]
             ,"evidenceCollected": {
@@ -2970,28 +2970,21 @@
                 "versionEvidence": [
                     {
                         "type": "version",
-                        "confidence": "HIGH",
-                        "source": "file",
-                        "name": "version",
-                        "value": "1.0.0"
-                    }
-,                    {
-                        "type": "version",
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "1.0.0"
+                        "value": "1.0.1-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/reportbuilder-api@1.0.0"
+                        "id": "pkg:maven\/org.openmrs.module\/reportbuilder-api@1.0.1-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:1.0.0:*:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A1.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:1.0.1:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A1.0.1%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
             ,"suppressedVulnerabilities": [
  {
