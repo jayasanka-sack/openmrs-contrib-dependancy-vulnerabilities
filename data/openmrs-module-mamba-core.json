@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-mamba-core",
-        "reportDate": "2026-09-17T05:02:32.184101189Z",
+        "reportDate": "2026-09-17T05:04:29.563095435Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -38,7 +38,7 @@
 {
             "isVirtual": false,
             "fileName": "commons-dbcp2-2.11.0.jar",
-            "filePath": "\/github\/workspace\/api\/target\/mamba-core-api-3.0.1-SNAPSHOT\/lib\/commons-dbcp2-2.11.0.jar"
+            "filePath": "\/github\/workspace\/api\/target\/mamba-core-api-3.0.0\/lib\/commons-dbcp2-2.11.0.jar"
 ,"md5": "f4b4862aa3f2fd796f4f0e822f41cf5c",
             "sha1": "5553126edbdc3d2dd24118f687d09d6d066fca1b",
             "sha256": "58d144d6327b4a054ca0e71a4438456bd66c0ca8d0c1aa799f59dcfb0ec599cc","description": "Apache Commons DBCP software implements Database Connection Pooling","license": "https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
@@ -820,7 +820,7 @@
         },{
             "isVirtual": false,
             "fileName": "commons-pool2-2.12.0.jar",
-            "filePath": "\/github\/workspace\/api\/target\/mamba-core-api-3.0.1-SNAPSHOT\/lib\/commons-pool2-2.12.0.jar"
+            "filePath": "\/github\/workspace\/api\/target\/mamba-core-api-3.0.0\/lib\/commons-pool2-2.12.0.jar"
 ,"md5": "0516bf5ac1549e8ba78f6b7c49d09ed2",
             "sha1": "458563f69fbdaebf7daadfe10dc3a22e42a7de50",
             "sha256": "6d3bd18df8410f3e31b031aca582cc109342358a62a2759ebd0c4cdf30d06f8b","description": "The Apache Commons Object Pooling Library.","license": "https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
@@ -1489,21 +1489,21 @@
             ]
         },{
             "isVirtual": false,
-            "fileName": "mamba-core-api-3.0.1-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/api\/target\/mamba-core-api-3.0.1-SNAPSHOT.jar"
-,"md5": "86827968d0d742846cc6982538f7f40e",
-            "sha1": "89da3ec15a534b1124056b96ff9a5674bbd12f0c",
-            "sha256": "1e6719bb103ad452ae4428dc58ff043943567ba66961c922eee1d5f087eefddf","description": "OpenMRS MambaETL Core [API module] - Extensible core functions for the OpenMRS MambaETL"            ,"relatedDependencies": [
+            "fileName": "mamba-core-api-3.0.0.jar",
+            "filePath": "\/github\/workspace\/api\/target\/mamba-core-api-3.0.0.jar"
+,"md5": "66f4ecb28b51f2941468d36e5b8399d2",
+            "sha1": "9e94d6b1471c0d80c7df76236e92502de34a4c32",
+            "sha256": "b2c09d480a1c7564c6c4c9571f8431c01540140137084b2a3af50ecda668a35a","description": "OpenMRS MambaETL Core [API module] - Extensible core functions for the OpenMRS MambaETL"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "mamba-core-api-3.0.1-SNAPSHOT-tests.jar",
-                    "filePath": "\/github\/workspace\/api\/target\/mamba-core-api-3.0.1-SNAPSHOT-tests.jar"
-,"sha256": "1862e5bd9ca387a7123832eb3d7b3406a81df58a6004879c0b29f01aea090abd",
-                    "sha1": "6d518c52b5a3ed03b5fc6cab2e463c4a4f36f166",
-                    "md5": "82d8f46018e7603995ad444871e46386",
+                    "fileName": "mamba-core-api-3.0.0-tests.jar",
+                    "filePath": "\/github\/workspace\/api\/target\/mamba-core-api-3.0.0-tests.jar"
+,"sha256": "250b7635e13219ff174cfc3201790796451e2fe3b5d4b44be2a6ae534afbace5",
+                    "sha1": "76b9223f18e6ce28d976a245ad9573613b63aba1",
+                    "md5": "7c0ebceac17633aeabcade62fb6d875c",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/mamba-core-api@3.0.1-SNAPSHOT"
+                                "id": "pkg:maven/org.openmrs.module/mamba-core-api@3.0.0"
                             }
                     ]
                 }
@@ -1670,21 +1670,28 @@
                 "versionEvidence": [
                     {
                         "type": "version",
+                        "confidence": "HIGH",
+                        "source": "file",
+                        "name": "version",
+                        "value": "3.0.0"
+                    }
+,                    {
+                        "type": "version",
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "3.0.1-SNAPSHOT"
+                        "value": "3.0.0"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/mamba-core-api@3.0.1-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/mamba-core-api@3.0.0"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:3.0.1:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.0.1%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:3.0.0:*:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         }    ]
 }
