@@ -5,117 +5,27 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-09-07T16:35:27Z"
+                "timestamp": "2026-09-22T15:35:00Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-09-07T16:17:30Z"
+                "timestamp": "2026-09-22T15:24:03Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-09-07T16:35:27Z"
+                "timestamp": "2026-09-22T15:35:00Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-09-07T16:17:30Z"
+                "timestamp": "2026-09-22T15:24:03Z"
             }
         ]
 
-            ,"analysisExceptions":[
-{            
-            
-            
-            "exception":{"message":"org.owasp.dependencycheck.analyzer.exception.AnalysisException: Could not connect to Central search. Analysis failed; disabling Central analyzer - this could lead to both false positives and false negatives."
-                ,"stackTrace":[
-"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:332)"
-,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
-,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
-,"java.base\/java.lang.Thread.run(Thread.java:1474)"
-                ]
-                ,            
-            
-            
-            "cause":{"message":"java.io.IOException: Finally failed connecting to Central search. Giving up after 3 tries."
-                ,"stackTrace":[
-"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:380)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
-,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
-,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
-,"java.base\/java.lang.Thread.run(Thread.java:1474)"
-                ]
-                ,            
-            
-            
-            "cause":{"message":"java.net.SocketTimeoutException: Read timed out"
-                ,"stackTrace":[
-"java.base\/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:277)"
-,"java.base\/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:302)"
-,"java.base\/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:354)"
-,"java.base\/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:798)"
-,"java.base\/java.net.Socket$SocketInputStream.implRead(Socket.java:985)"
-,"java.base\/java.net.Socket$SocketInputStream.read(Socket.java:975)"
-,"java.base\/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489)"
-,"java.base\/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)"
-,"java.base\/sun.security.ssl.SSLSocketInputRecord.bytesInCompletePacket(SSLSocketInputRecord.java:70)"
-,"java.base\/sun.security.ssl.SSLSocketImpl.readApplicationRecord(SSLSocketImpl.java:1461)"
-,"java.base\/sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:1068)"
-,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.fillBuffer(SessionInputBufferImpl.java:149)"
-,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.readLine(SessionInputBufferImpl.java:280)"
-,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:250)"
-,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:56)"
-,"org.apache.hc.core5.http.impl.io.DefaultBHttpClientConnection.receiveResponseHeader(DefaultBHttpClientConnection.java:331)"
-,"org.apache.hc.core5.http.impl.io.HttpRequestExecutor.execute(HttpRequestExecutor.java:197)"
-,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.lambda$execute$0(InternalExecRuntime.java:236)"
-,"org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager$InternalConnectionEndpoint.execute(PoolingHttpClientConnectionManager.java:851)"
-,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.execute(InternalExecRuntime.java:233)"
-,"org.apache.hc.client5.http.impl.classic.MainClientExec.execute(MainClientExec.java:120)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:192)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:138)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:186)"
-,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:245)"
-,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:188)"
-,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:714)"
-,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:684)"
-,"org.owasp.dependencycheck.data.central.CentralSearch.searchSha1(CentralSearch.java:163)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:357)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
-,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
-,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
-,"java.base\/java.lang.Thread.run(Thread.java:1474)"
-                ]
-            }
-
-            }
-
-            }
-}
-            ]
 
     },
     "projectInfo": {
         "name": "openmrs-module-billing",
-        "reportDate": "2026-09-08T12:56:25.489231104Z",
+        "reportDate": "2026-09-22T17:27:42.702060940Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -306,9 +216,9 @@
             "isVirtual": false,
             "fileName": "billing-2.5.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-SNAPSHOT-javadoc.jar"
-,"md5": "197f46a3b87362f79048af14da84773c",
-            "sha1": "2181e46176bbac60ea7b070c7dce87a3cd0cb4b0",
-            "sha256": "c407a463f657e84cea36cf3b73faac95060851c9ad78a1e347a4726ca740fb88"            ,"evidenceCollected": {
+,"md5": "a5a9a8ef6be518754329b93ef42ac2ed",
+            "sha1": "2c20ac798b5b8a8c4e86186e0e188961e05e787f",
+            "sha256": "cf6c9b949362a8f0d8024764d76fde1e00c716791843b0e3eff120657b19a62b"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -349,9 +259,9 @@
             "isVirtual": false,
             "fileName": "billing-2.5.0-SNAPSHOT-sources.jar",
             "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-SNAPSHOT-sources.jar"
-,"md5": "0105acc42e90952e238f29a59c882533",
-            "sha1": "e1842f317fa70825011428abfb5092301714fabf",
-            "sha256": "c60745935b4a1613abb000d26e4f1252eba4a90f4d007b58f4709f3e5584c130"            ,"evidenceCollected": {
+,"md5": "e22806270e32d9287900dfeb02649f9e",
+            "sha1": "dbd19fd972f32887e7bbc894f264948145849659",
+            "sha256": "a8e5e85c85aa4fd39802211a17644816b2c80b01c4d024187e3f2f5c6fbe0ea5"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1010,9 +920,9 @@
             "isVirtual": false,
             "fileName": "billing-2.5.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-SNAPSHOT-tests.jar"
-,"md5": "aa1ba84a5b085b28739bcb8f5e0cc068",
-            "sha1": "de48c99574a6bdd4437614746254a3980da20a22",
-            "sha256": "dbaf61e4c573d4551978b1c6984b19e91aa8a85c306605a559461348acef1bd3"            ,"evidenceCollected": {
+,"md5": "d45924b63317afd7031b19fee060e4ab",
+            "sha1": "ab70de5d5b330c6a3cf2e1b25d41010d4f7c325f",
+            "sha256": "0cd3a0b202efab1c9ae8a80016be834b6927f33dd2a050df991fe27459a9bc61"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1123,9 +1033,9 @@
             "isVirtual": false,
             "fileName": "billing-2.5.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-SNAPSHOT.jar"
-,"md5": "4762e1d5af60a84cbaa0efb7d76eaf92",
-            "sha1": "44317e664cc1b934a1f18cc799e2abbbf2abd180",
-            "sha256": "b9cbd78d8e63e9d9f70e0e037f833baa48496d550354892a230d56bfaacd93a2"            ,"evidenceCollected": {
+,"md5": "8a2a683f65e921c1e52f52e076dbabec",
+            "sha1": "a49b798ea24936c9eda34178a7db3da91dd88b68",
+            "sha256": "12b5b90b4804bb3aea31a3795e8259f660026971520262e2a9529e422e4938d9"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1236,9 +1146,9 @@
             "isVirtual": false,
             "fileName": "billing-api-2.5.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/api\/target\/billing-api-2.5.0-SNAPSHOT-javadoc.jar"
-,"md5": "8f08eb52ab96942a8de3151b630b4121",
-            "sha1": "04bd6cd413795d32d43fd321d9002c2d48cc2984",
-            "sha256": "842eacc412b716989de2f0f27cd442d8ab334efcf51fb9b42d6053a60d8e79fa"            ,"evidenceCollected": {
+,"md5": "96098368e6b6309ca5e22e5dc67a5ccf",
+            "sha1": "c8071d23dd0ce7c9e3d429b2e4abda3118cbb51c",
+            "sha256": "3a52f1d0d16b1e46682b39199ead398a485116d3338196907484927b00968d8b"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1336,9 +1246,9 @@
             "isVirtual": false,
             "fileName": "billing-api-2.5.0-SNAPSHOT-sources.jar",
             "filePath": "\/github\/workspace\/api\/target\/billing-api-2.5.0-SNAPSHOT-sources.jar"
-,"md5": "0a3c347d0d9079f84408ccc65f6f9bf2",
-            "sha1": "f91f16c7442f4adf0577809aaa6168817dc7502b",
-            "sha256": "e541435aaa4ae67bbd479224362eee500b573a01cb2364ceb10d73fcd1fd7125"            ,"evidenceCollected": {
+,"md5": "6dae9b1a2ce2173d283c7bef19d7d67b",
+            "sha1": "afa197db5ad05c40efa6caa25eb1feff5764ca2a",
+            "sha256": "d8058cbd85181e14901487e95ad6132b2b03634aff8d88096e20738c81e96d43"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1379,16 +1289,16 @@
             "isVirtual": false,
             "fileName": "billing-api-2.5.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/billing-api-2.5.0-SNAPSHOT.jar"
-,"md5": "38485c1ad47e6793b269355b743c8d30",
-            "sha1": "81beccf1acbfc47f2f2a14de8bb71cf467ee5044",
-            "sha256": "81395a2de291b7423d70b350fa76c5c0a3707d1b00a65e18c4d1bf9b43ea7f5e","description": "API project for the OpenMRS Billing module"            ,"relatedDependencies": [
+,"md5": "d53214015f840c4907fc427e2159c1ab",
+            "sha1": "06b20df221ae96eecaa66597712bb1415a405179",
+            "sha256": "586f5257b66fb1fe2a6791684850feba4af8e8712e7bfa5ab92ce3d3fd95873f","description": "API project for the OpenMRS Billing module"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "billing-api-2.5.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/billing-api-2.5.0-SNAPSHOT-tests.jar"
-,"sha256": "9a10ad4343e81852cef21bf28a0605c3d4c96e05f99fa3f4e9db0b24d659a41d",
-                    "sha1": "28ce6ed3ed64001cd1538581e14023428d2cbb41",
-                    "md5": "12728d757d11acb1913904f7411a4868",
+,"sha256": "e92bea8a36168726789c71009d89fbd6d1691c91d83b65c034b3506e902b0a45",
+                    "sha1": "6c158124d4842807cbab79dcc4a2c63c6127d593",
+                    "md5": "d6a7a5b03732de9fca03b8b107354369",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/billing-api@2.5.0-SNAPSHOT"
@@ -1399,17 +1309,17 @@
                     "isVirtual": false,
                     "fileName": "billing-api-2.5.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-SNAPSHOT\/lib\/billing-api-2.5.0-SNAPSHOT.jar"
-,"sha256": "81395a2de291b7423d70b350fa76c5c0a3707d1b00a65e18c4d1bf9b43ea7f5e",
-                    "sha1": "81beccf1acbfc47f2f2a14de8bb71cf467ee5044",
-                    "md5": "38485c1ad47e6793b269355b743c8d30"
+,"sha256": "586f5257b66fb1fe2a6791684850feba4af8e8712e7bfa5ab92ce3d3fd95873f",
+                    "sha1": "06b20df221ae96eecaa66597712bb1415a405179",
+                    "md5": "d53214015f840c4907fc427e2159c1ab"
                 }
  , {
                     "isVirtual": false,
                     "fileName": "billing-fhir-2.5.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/fhir\/target\/billing-fhir-2.5.0-SNAPSHOT.jar"
-,"sha256": "4851d884045bd9ff5855083f7a3c17181012c5c240b21554ad8e9487156dfee4",
-                    "sha1": "fa53fe62dc9abd22283ae58bd1db45f6931edffe",
-                    "md5": "e1cc1e937197ad39b9933611bca405ed",
+,"sha256": "1d836c4b8ca518c5b40d72306cf83761e6608ca55e0daf65f2570fee14bc3bef",
+                    "sha1": "dd12972e8311b68c8fc90d985de9832e343517bd",
+                    "md5": "5bb4caabeff4f7335dcc9a1e7ab7e5db",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/billing-fhir@2.5.0-SNAPSHOT"
@@ -1420,9 +1330,9 @@
                     "isVirtual": false,
                     "fileName": "billing-fhir-2.5.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-SNAPSHOT\/lib\/billing-fhir-2.5.0-SNAPSHOT.jar"
-,"sha256": "4851d884045bd9ff5855083f7a3c17181012c5c240b21554ad8e9487156dfee4",
-                    "sha1": "fa53fe62dc9abd22283ae58bd1db45f6931edffe",
-                    "md5": "e1cc1e937197ad39b9933611bca405ed"
+,"sha256": "1d836c4b8ca518c5b40d72306cf83761e6608ca55e0daf65f2570fee14bc3bef",
+                    "sha1": "dd12972e8311b68c8fc90d985de9832e343517bd",
+                    "md5": "5bb4caabeff4f7335dcc9a1e7ab7e5db"
                 }
             ]
             ,"evidenceCollected": {
@@ -2110,9 +2020,9 @@
             "isVirtual": false,
             "fileName": "billing-fhir-2.5.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/fhir\/target\/billing-fhir-2.5.0-SNAPSHOT-javadoc.jar"
-,"md5": "d59184f4419c73070bcf18d5e9211146",
-            "sha1": "83c7b66862e8febdfeaa2e52497edb71ae90d6c0",
-            "sha256": "4ab37cc32547996c634cac2a32cc6d2f62754465dd44585acc2717704c8a56d2"            ,"evidenceCollected": {
+,"md5": "121d1817235cdfbc7b92d7e74302ce6e",
+            "sha1": "e6d29f32b0cc15cddb7da596b90008e6159fa045",
+            "sha256": "76fd627fe842e88f09288123f90c61abaf574a5c4d1f1264b8c9b5d421058c5b"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -2153,9 +2063,9 @@
             "isVirtual": false,
             "fileName": "billing-fhir-2.5.0-SNAPSHOT-sources.jar",
             "filePath": "\/github\/workspace\/fhir\/target\/billing-fhir-2.5.0-SNAPSHOT-sources.jar"
-,"md5": "cef4a4e859084dba7cd7f4e98f2516eb",
-            "sha1": "c6a149516fecab004d2fa6e0e4d9b8895da88121",
-            "sha256": "b11fcc5fd0c8ff9da1fbf949015beb63d6bb790aa7eb279d297c68d910860a7b"            ,"evidenceCollected": {
+,"md5": "a39ab93636941b1938748ff975cf6f10",
+            "sha1": "758908951cb3157a2ceae29944cbb2d438b4dedb",
+            "sha256": "572b4b8796d6daad9c1a4c68a6ada6e0cb5313080ba8db19fff3411d335d3466"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
