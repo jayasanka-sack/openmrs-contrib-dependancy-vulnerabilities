@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-09-22T15:35:00Z"
+                "timestamp": "2026-09-23T15:30:39Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-09-22T15:24:03Z"
+                "timestamp": "2026-09-23T15:21:27Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-09-22T15:35:00Z"
+                "timestamp": "2026-09-23T15:30:39Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-09-22T15:24:03Z"
+                "timestamp": "2026-09-23T15:21:27Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-billing",
-        "reportDate": "2026-09-22T17:27:42.702060940Z",
+        "reportDate": "2026-09-24T12:07:55.296766218Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -38,7 +38,7 @@
 {
             "isVirtual": false,
             "fileName": "barcodes-8.0.5.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-SNAPSHOT\/lib\/barcodes-8.0.5.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0\/lib\/barcodes-8.0.5.jar"
 ,"md5": "d6497865e4e14cb9b91ad2efb5f8ed25",
             "sha1": "b42d60ffcec4d8e0288b76393a1e1408aa01f294",
             "sha256": "2712e17eed8cc62cf0edced97d923e5814a8f4fcb73e28999817f2ede3d33542"            ,"evidenceCollected": {
@@ -214,11 +214,11 @@
             ]
         },{
             "isVirtual": false,
-            "fileName": "billing-2.5.0-SNAPSHOT-javadoc.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-SNAPSHOT-javadoc.jar"
-,"md5": "a5a9a8ef6be518754329b93ef42ac2ed",
-            "sha1": "2c20ac798b5b8a8c4e86186e0e188961e05e787f",
-            "sha256": "cf6c9b949362a8f0d8024764d76fde1e00c716791843b0e3eff120657b19a62b"            ,"evidenceCollected": {
+            "fileName": "billing-2.5.0-javadoc.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-javadoc.jar"
+,"md5": "85008e559cdb7a04a9e059f2f67cd40a",
+            "sha1": "8a766eb85f428b5c33e24ac7bc5d71be9369c802",
+            "sha256": "d023760dd7363aba3d44e012861f0b130f1ed77a660ce97c3d51fc4b56540f73"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -250,18 +250,18 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "2.5.0.snapshot"
+                        "value": "2.5.0"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "billing-2.5.0-SNAPSHOT-sources.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-SNAPSHOT-sources.jar"
-,"md5": "e22806270e32d9287900dfeb02649f9e",
-            "sha1": "dbd19fd972f32887e7bbc894f264948145849659",
-            "sha256": "a8e5e85c85aa4fd39802211a17644816b2c80b01c4d024187e3f2f5c6fbe0ea5"            ,"evidenceCollected": {
+            "fileName": "billing-2.5.0-sources.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-sources.jar"
+,"md5": "fe9ec27af3d0f9e359013b29680284d1",
+            "sha1": "937584b6d661903c70557d50371f64f918fb6458",
+            "sha256": "f1a2562a7a689923c4f9a32b74e618a47b2e0cd8d80780c9e522bc3b66cd46ca"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -293,28 +293,28 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "2.5.0.snapshot"
+                        "value": "2.5.0"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "billing-2.5.0-SNAPSHOT-tests.jar (shaded: org.openmrs.module:billing-omod:2.5.0-SNAPSHOT)",
-            "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-SNAPSHOT-tests.jar\/META-INF\/maven\/org.openmrs.module\/billing-omod\/pom.xml"
-,"md5": "81bd005405dc5143bddb0ca5fc2d9aa5",
-            "sha1": "ec4e16ed02027c73768f6781a8d6582342690898",
-            "sha256": "6a79099e14e05666bddb90bae3b1a0c296bff32a91ed899fc37df8cdc4d98a62","description": "OMOD project for the OpenMRS Billing module"            ,"relatedDependencies": [
+            "fileName": "billing-2.5.0-tests.jar (shaded: org.openmrs.module:billing-omod:2.5.0)",
+            "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-tests.jar\/META-INF\/maven\/org.openmrs.module\/billing-omod\/pom.xml"
+,"md5": "28f04badf00a36d859bb3d8bd081789b",
+            "sha1": "f07f68ab131c34c3b4069a81574d5f4359f8780b",
+            "sha256": "c9493124deea5e6558a525daf7eed579c2873478d1dd2d406d6ef11c26c98c34","description": "OMOD project for the OpenMRS Billing module"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "billing-2.5.0-SNAPSHOT.jar (shaded: org.openmrs.module:billing-omod:2.5.0-SNAPSHOT)",
-                    "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/billing-omod\/pom.xml"
-,"sha256": "6a79099e14e05666bddb90bae3b1a0c296bff32a91ed899fc37df8cdc4d98a62",
-                    "sha1": "ec4e16ed02027c73768f6781a8d6582342690898",
-                    "md5": "81bd005405dc5143bddb0ca5fc2d9aa5",
+                    "fileName": "billing-2.5.0.jar (shaded: org.openmrs.module:billing-omod:2.5.0)",
+                    "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0.jar\/META-INF\/maven\/org.openmrs.module\/billing-omod\/pom.xml"
+,"sha256": "c9493124deea5e6558a525daf7eed579c2873478d1dd2d406d6ef11c26c98c34",
+                    "sha1": "f07f68ab131c34c3b4069a81574d5f4359f8780b",
+                    "md5": "28f04badf00a36d859bb3d8bd081789b",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/billing-omod@2.5.0-SNAPSHOT"
+                                "id": "pkg:maven/org.openmrs.module/billing-omod@2.5.0"
                             }
                     ]
                 }
@@ -386,17 +386,17 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "2.5.0-SNAPSHOT"
+                        "value": "2.5.0"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/billing-omod@2.5.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/billing-omod@2.5.0"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:2.5.0:snapshot:*:*:*:*:*:*"
+                    "id": "cpe:2.3:a:openmrs:openmrs:2.5.0:*:*:*:*:*:*:*"
 ,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A2.5.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
             ,"vulnerabilities": [
@@ -918,11 +918,11 @@
                     }                ]
                 }            ]        },{
             "isVirtual": false,
-            "fileName": "billing-2.5.0-SNAPSHOT-tests.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-SNAPSHOT-tests.jar"
-,"md5": "d45924b63317afd7031b19fee060e4ab",
-            "sha1": "ab70de5d5b330c6a3cf2e1b25d41010d4f7c325f",
-            "sha256": "0cd3a0b202efab1c9ae8a80016be834b6927f33dd2a050df991fe27459a9bc61"            ,"evidenceCollected": {
+            "fileName": "billing-2.5.0-tests.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-tests.jar"
+,"md5": "1548dead62df1cb834fcbd8dffdaccec",
+            "sha1": "8d31002f7bbd5fec3f687eeb517c79bd2c8e61f0",
+            "sha256": "c5bd7e1fcf0b7e3eccef3e23dcc3b8e70ad991e66c2430e1cb027163675f331d"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1010,7 +1010,7 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "2.5.0.snapshot"
+                        "value": "2.5.0"
                     }
 ,                    {
                         "type": "version",
@@ -1031,11 +1031,11 @@
 
         },{
             "isVirtual": false,
-            "fileName": "billing-2.5.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-SNAPSHOT.jar"
-,"md5": "8a2a683f65e921c1e52f52e076dbabec",
-            "sha1": "a49b798ea24936c9eda34178a7db3da91dd88b68",
-            "sha256": "12b5b90b4804bb3aea31a3795e8259f660026971520262e2a9529e422e4938d9"            ,"evidenceCollected": {
+            "fileName": "billing-2.5.0.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0.jar"
+,"md5": "14a3e0fffe3c5bb5df90bffb892ffcea",
+            "sha1": "41644d80984b1c262a69f123fb74ec2b22dc16d0",
+            "sha256": "1dfd4e22b25c13ad842c7e7cf3bf04e607088f11122554b897ec200ba01d67ac"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1123,7 +1123,7 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "2.5.0.snapshot"
+                        "value": "2.5.0"
                     }
 ,                    {
                         "type": "version",
@@ -1144,11 +1144,11 @@
 
         },{
             "isVirtual": false,
-            "fileName": "billing-api-2.5.0-SNAPSHOT-javadoc.jar",
-            "filePath": "\/github\/workspace\/api\/target\/billing-api-2.5.0-SNAPSHOT-javadoc.jar"
-,"md5": "96098368e6b6309ca5e22e5dc67a5ccf",
-            "sha1": "c8071d23dd0ce7c9e3d429b2e4abda3118cbb51c",
-            "sha256": "3a52f1d0d16b1e46682b39199ead398a485116d3338196907484927b00968d8b"            ,"evidenceCollected": {
+            "fileName": "billing-api-2.5.0-javadoc.jar",
+            "filePath": "\/github\/workspace\/api\/target\/billing-api-2.5.0-javadoc.jar"
+,"md5": "2336039d35e22837d8fa0c0b115c64b4",
+            "sha1": "4abee1c60c9500631b09a5c49321891a5d17e0d4",
+            "sha256": "43068c6d1617562f2e922dcd89f13beaa2a754b583d1dc2d69c9901bec13f6b3"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1180,30 +1180,30 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "2.5.0.snapshot"
+                        "value": "2.5.0"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "billing-api-2.5.0-SNAPSHOT-javadoc.jar: script.js",
-            "filePath": "\/github\/workspace\/api\/target\/billing-api-2.5.0-SNAPSHOT-javadoc.jar\/script.js"
+            "fileName": "billing-api-2.5.0-javadoc.jar: script.js",
+            "filePath": "\/github\/workspace\/api\/target\/billing-api-2.5.0-javadoc.jar\/script.js"
 ,"md5": "4a010b8264c9873452f055748133bb29",
             "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
             "sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "billing-2.5.0-SNAPSHOT-javadoc.jar: script.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-SNAPSHOT-javadoc.jar\/script.js"
+                    "fileName": "billing-2.5.0-javadoc.jar: script.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-javadoc.jar\/script.js"
 ,"sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7",
                     "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
                     "md5": "4a010b8264c9873452f055748133bb29"
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "billing-fhir-2.5.0-SNAPSHOT-javadoc.jar: script.js",
-                    "filePath": "\/github\/workspace\/fhir\/target\/billing-fhir-2.5.0-SNAPSHOT-javadoc.jar\/script.js"
+                    "fileName": "billing-fhir-2.5.0-javadoc.jar: script.js",
+                    "filePath": "\/github\/workspace\/fhir\/target\/billing-fhir-2.5.0-javadoc.jar\/script.js"
 ,"sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7",
                     "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
                     "md5": "4a010b8264c9873452f055748133bb29"
@@ -1244,11 +1244,11 @@
 
         },{
             "isVirtual": false,
-            "fileName": "billing-api-2.5.0-SNAPSHOT-sources.jar",
-            "filePath": "\/github\/workspace\/api\/target\/billing-api-2.5.0-SNAPSHOT-sources.jar"
-,"md5": "6dae9b1a2ce2173d283c7bef19d7d67b",
-            "sha1": "afa197db5ad05c40efa6caa25eb1feff5764ca2a",
-            "sha256": "d8058cbd85181e14901487e95ad6132b2b03634aff8d88096e20738c81e96d43"            ,"evidenceCollected": {
+            "fileName": "billing-api-2.5.0-sources.jar",
+            "filePath": "\/github\/workspace\/api\/target\/billing-api-2.5.0-sources.jar"
+,"md5": "b74894b755caf908893b18b36fcc4e6c",
+            "sha1": "fabb62e616b1801f851c127e7fd9095cf009a95e",
+            "sha256": "b9b45ff57e2f124b40de3f01e64b46ce901a398a58e76a87283bdfb7f0f6373c"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1280,59 +1280,59 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "2.5.0.snapshot"
+                        "value": "2.5.0"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "billing-api-2.5.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/api\/target\/billing-api-2.5.0-SNAPSHOT.jar"
-,"md5": "d53214015f840c4907fc427e2159c1ab",
-            "sha1": "06b20df221ae96eecaa66597712bb1415a405179",
-            "sha256": "586f5257b66fb1fe2a6791684850feba4af8e8712e7bfa5ab92ce3d3fd95873f","description": "API project for the OpenMRS Billing module"            ,"relatedDependencies": [
+            "fileName": "billing-api-2.5.0.jar",
+            "filePath": "\/github\/workspace\/api\/target\/billing-api-2.5.0.jar"
+,"md5": "074f5e51b7a8d63f19edf66f1eee1cc9",
+            "sha1": "96613543b197dff307a9e02704067fe837bb3e73",
+            "sha256": "b5a17ba7fe9aa67a20df78b252c5dbacda47f0d44f6fbbcb73b84661318989d6","description": "API project for the OpenMRS Billing module"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "billing-api-2.5.0-SNAPSHOT-tests.jar",
-                    "filePath": "\/github\/workspace\/api\/target\/billing-api-2.5.0-SNAPSHOT-tests.jar"
-,"sha256": "e92bea8a36168726789c71009d89fbd6d1691c91d83b65c034b3506e902b0a45",
-                    "sha1": "6c158124d4842807cbab79dcc4a2c63c6127d593",
-                    "md5": "d6a7a5b03732de9fca03b8b107354369",
+                    "fileName": "billing-api-2.5.0-tests.jar",
+                    "filePath": "\/github\/workspace\/api\/target\/billing-api-2.5.0-tests.jar"
+,"sha256": "df11ee1d70cf026b4c5ae46c3552662fec63ac17a48953b5dc1fb37476cae4a6",
+                    "sha1": "51c1773cb22c8009646908b71e6352ae53f2349c",
+                    "md5": "4038f497292ec39bc15fbbf65469fa23",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/billing-api@2.5.0-SNAPSHOT"
+                                "id": "pkg:maven/org.openmrs.module/billing-api@2.5.0"
                             }
                     ]
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "billing-api-2.5.0-SNAPSHOT.jar",
-                    "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-SNAPSHOT\/lib\/billing-api-2.5.0-SNAPSHOT.jar"
-,"sha256": "586f5257b66fb1fe2a6791684850feba4af8e8712e7bfa5ab92ce3d3fd95873f",
-                    "sha1": "06b20df221ae96eecaa66597712bb1415a405179",
-                    "md5": "d53214015f840c4907fc427e2159c1ab"
+                    "fileName": "billing-api-2.5.0.jar",
+                    "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0\/lib\/billing-api-2.5.0.jar"
+,"sha256": "b5a17ba7fe9aa67a20df78b252c5dbacda47f0d44f6fbbcb73b84661318989d6",
+                    "sha1": "96613543b197dff307a9e02704067fe837bb3e73",
+                    "md5": "074f5e51b7a8d63f19edf66f1eee1cc9"
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "billing-fhir-2.5.0-SNAPSHOT.jar",
-                    "filePath": "\/github\/workspace\/fhir\/target\/billing-fhir-2.5.0-SNAPSHOT.jar"
-,"sha256": "1d836c4b8ca518c5b40d72306cf83761e6608ca55e0daf65f2570fee14bc3bef",
-                    "sha1": "dd12972e8311b68c8fc90d985de9832e343517bd",
-                    "md5": "5bb4caabeff4f7335dcc9a1e7ab7e5db",
+                    "fileName": "billing-fhir-2.5.0.jar",
+                    "filePath": "\/github\/workspace\/fhir\/target\/billing-fhir-2.5.0.jar"
+,"sha256": "37af50396c72e36ef70592479edf9af857c88b5ad1c45c1c67f13e8075aece9b",
+                    "sha1": "bf1fa49f30e12fc6b761aacc2893b3cdf987a6bd",
+                    "md5": "337ffd5ac876c3dde3acdb0ee078148f",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/billing-fhir@2.5.0-SNAPSHOT"
+                                "id": "pkg:maven/org.openmrs.module/billing-fhir@2.5.0"
                             }
                     ]
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "billing-fhir-2.5.0-SNAPSHOT.jar",
-                    "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-SNAPSHOT\/lib\/billing-fhir-2.5.0-SNAPSHOT.jar"
-,"sha256": "1d836c4b8ca518c5b40d72306cf83761e6608ca55e0daf65f2570fee14bc3bef",
-                    "sha1": "dd12972e8311b68c8fc90d985de9832e343517bd",
-                    "md5": "5bb4caabeff4f7335dcc9a1e7ab7e5db"
+                    "fileName": "billing-fhir-2.5.0.jar",
+                    "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0\/lib\/billing-fhir-2.5.0.jar"
+,"sha256": "37af50396c72e36ef70592479edf9af857c88b5ad1c45c1c67f13e8075aece9b",
+                    "sha1": "bf1fa49f30e12fc6b761aacc2893b3cdf987a6bd",
+                    "md5": "337ffd5ac876c3dde3acdb0ee078148f"
                 }
             ]
             ,"evidenceCollected": {
@@ -1483,20 +1483,27 @@
                 "versionEvidence": [
                     {
                         "type": "version",
+                        "confidence": "HIGH",
+                        "source": "file",
+                        "name": "version",
+                        "value": "2.5.0"
+                    }
+,                    {
+                        "type": "version",
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "2.5.0-SNAPSHOT"
+                        "value": "2.5.0"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/billing-api@2.5.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/billing-api@2.5.0"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:2.5.0:snapshot:*:*:*:*:*:*"
+                    "id": "cpe:2.3:a:openmrs:openmrs:2.5.0:*:*:*:*:*:*:*"
 ,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A2.5.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
             ,"vulnerabilities": [
@@ -2018,11 +2025,11 @@
                     }                ]
                 }            ]        },{
             "isVirtual": false,
-            "fileName": "billing-fhir-2.5.0-SNAPSHOT-javadoc.jar",
-            "filePath": "\/github\/workspace\/fhir\/target\/billing-fhir-2.5.0-SNAPSHOT-javadoc.jar"
-,"md5": "121d1817235cdfbc7b92d7e74302ce6e",
-            "sha1": "e6d29f32b0cc15cddb7da596b90008e6159fa045",
-            "sha256": "76fd627fe842e88f09288123f90c61abaf574a5c4d1f1264b8c9b5d421058c5b"            ,"evidenceCollected": {
+            "fileName": "billing-fhir-2.5.0-javadoc.jar",
+            "filePath": "\/github\/workspace\/fhir\/target\/billing-fhir-2.5.0-javadoc.jar"
+,"md5": "bfc603374e2b1a838d28700e3108b55e",
+            "sha1": "7c5a9580a8f082f150d93f70d67d871fde13f500",
+            "sha256": "f381362642d4b1c24ad2bf90058ea1daab077486030606c259b84244981838ea"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -2054,18 +2061,18 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "2.5.0.snapshot"
+                        "value": "2.5.0"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "billing-fhir-2.5.0-SNAPSHOT-sources.jar",
-            "filePath": "\/github\/workspace\/fhir\/target\/billing-fhir-2.5.0-SNAPSHOT-sources.jar"
-,"md5": "a39ab93636941b1938748ff975cf6f10",
-            "sha1": "758908951cb3157a2ceae29944cbb2d438b4dedb",
-            "sha256": "572b4b8796d6daad9c1a4c68a6ada6e0cb5313080ba8db19fff3411d335d3466"            ,"evidenceCollected": {
+            "fileName": "billing-fhir-2.5.0-sources.jar",
+            "filePath": "\/github\/workspace\/fhir\/target\/billing-fhir-2.5.0-sources.jar"
+,"md5": "393b208982bea418a4f3d80875a5d0fa",
+            "sha1": "7a24f1c1f53f5b8d9866fee383d5e02bb70a40ac",
+            "sha256": "bedaaf531b78bcb52635ca258b2beb700e959bdce630fb20ce46b7a8ea561f6c"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -2097,7 +2104,7 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "2.5.0.snapshot"
+                        "value": "2.5.0"
                     }
                 ]
             }
@@ -2105,7 +2112,7 @@
         },{
             "isVirtual": false,
             "fileName": "bouncy-castle-connector-8.0.5.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-SNAPSHOT\/lib\/bouncy-castle-connector-8.0.5.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0\/lib\/bouncy-castle-connector-8.0.5.jar"
 ,"md5": "2c0748d83f9463f117495eafddb46b30",
             "sha1": "730366271216667b537da864444846bb6a0fc83b",
             "sha256": "d0c4f844f49b5062b33e2056882f7676bfd443a2794e17218e612fbe651d403f"            ,"evidenceCollected": {
@@ -2261,7 +2268,7 @@
         },{
             "isVirtual": false,
             "fileName": "commons-8.0.5.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-SNAPSHOT\/lib\/commons-8.0.5.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0\/lib\/commons-8.0.5.jar"
 ,"md5": "2c729c7818ad8d58cd8d96c2d492f3b2",
             "sha1": "b6d7d322892527ee067fc3a888e2836d161f4353",
             "sha256": "d6dd6bfa4bb39425fa77317892b83c98be2b92a981d80de033f65b8ddad1b714"            ,"evidenceCollected": {
@@ -2445,7 +2452,7 @@
         },{
             "isVirtual": false,
             "fileName": "font-asian-8.0.5.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-SNAPSHOT\/lib\/font-asian-8.0.5.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0\/lib\/font-asian-8.0.5.jar"
 ,"md5": "7ef4caab974f7643232ceba0a9104a6c",
             "sha1": "8bc8da66f094fa13ff7bc00d42b271fb85a75b7b",
             "sha256": "b2e833ef3ce0904f66f15085702ea5310c913fdac91064971ff17149f44ba7b2","description": "iText Asian fonts for use in conjunction with iText, a free Java-PDF library","license": "Various licenses (see individual files)"            ,"evidenceCollected": {
@@ -2566,7 +2573,7 @@
         },{
             "isVirtual": false,
             "fileName": "io-8.0.5.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-SNAPSHOT\/lib\/io-8.0.5.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0\/lib\/io-8.0.5.jar"
 ,"md5": "1f3c2a22975844f9acaa7d31dd6aa496",
             "sha1": "67062c6d240855c2b45f2a7ce4ff2eb06e9bfb45",
             "sha256": "bf77ff993c7fc9bde43db504c72942b8853ba2a5c6c34236c197497d4652aac8"            ,"evidenceCollected": {
@@ -2750,7 +2757,7 @@
         },{
             "isVirtual": false,
             "fileName": "kernel-8.0.5.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-SNAPSHOT\/lib\/kernel-8.0.5.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0\/lib\/kernel-8.0.5.jar"
 ,"md5": "f4f5924bd1ab1053235a768e761a004f",
             "sha1": "45beaf2cb5133de074afcccdbbc66ff26dbf8bf7",
             "sha256": "44558ecac9f4f8d9e6d86271d35c9be31dc325d3dda7558088ee991bd08c1f48"            ,"evidenceCollected": {
@@ -2934,7 +2941,7 @@
         },{
             "isVirtual": false,
             "fileName": "layout-8.0.5.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0-SNAPSHOT\/lib\/layout-8.0.5.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.0\/lib\/layout-8.0.5.jar"
 ,"md5": "6e6a283868f7ff81c7bc2eb5f1df6331",
             "sha1": "4117f0047dccb33a2331e0709cbf702c965268a7",
             "sha256": "97c41d5769ad516500ea7ee98ef928764f1070b48ef4e46ebc16659253d8ee15"            ,"evidenceCollected": {
