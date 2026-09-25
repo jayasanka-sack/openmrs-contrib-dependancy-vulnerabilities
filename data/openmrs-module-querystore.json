@@ -21,11 +21,101 @@
             }
         ]
 
+            ,"analysisExceptions":[
+{            
+            
+            
+            "exception":{"message":"org.owasp.dependencycheck.analyzer.exception.AnalysisException: Could not connect to Central search. Analysis failed; disabling Central analyzer - this could lead to both false positives and false negatives."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:332)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"java.io.IOException: Finally failed connecting to Central search. Giving up after 3 tries."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:380)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"java.net.SocketTimeoutException: Read timed out"
+                ,"stackTrace":[
+"java.base\/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:277)"
+,"java.base\/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:302)"
+,"java.base\/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:354)"
+,"java.base\/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:798)"
+,"java.base\/java.net.Socket$SocketInputStream.implRead(Socket.java:985)"
+,"java.base\/java.net.Socket$SocketInputStream.read(Socket.java:975)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.bytesInCompletePacket(SSLSocketInputRecord.java:70)"
+,"java.base\/sun.security.ssl.SSLSocketImpl.readApplicationRecord(SSLSocketImpl.java:1461)"
+,"java.base\/sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:1068)"
+,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.fillBuffer(SessionInputBufferImpl.java:149)"
+,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.readLine(SessionInputBufferImpl.java:280)"
+,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:250)"
+,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:56)"
+,"org.apache.hc.core5.http.impl.io.DefaultBHttpClientConnection.receiveResponseHeader(DefaultBHttpClientConnection.java:331)"
+,"org.apache.hc.core5.http.impl.io.HttpRequestExecutor.execute(HttpRequestExecutor.java:197)"
+,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.lambda$execute$0(InternalExecRuntime.java:236)"
+,"org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager$InternalConnectionEndpoint.execute(PoolingHttpClientConnectionManager.java:851)"
+,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.execute(InternalExecRuntime.java:233)"
+,"org.apache.hc.client5.http.impl.classic.MainClientExec.execute(MainClientExec.java:120)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:192)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:138)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:186)"
+,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:245)"
+,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:188)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:714)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:684)"
+,"org.owasp.dependencycheck.data.central.CentralSearch.searchSha1(CentralSearch.java:163)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:357)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+            }
+
+            }
+
+            }
+}
+            ]
 
     },
     "projectInfo": {
         "name": "openmrs-module-querystore",
-        "reportDate": "2026-09-24T20:22:34.647241561Z",
+        "reportDate": "2026-09-25T02:28:49.723797172Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -1724,23 +1814,9 @@
             "filePath": "\/github\/workspace\/omod\/target\/querystore-1.0.0-SNAPSHOT\/lib\/elasticsearch-java-8.13.4.jar"
 ,"md5": "d35425939500c2b2fe3b127f210c924d",
             "sha1": "3c8e5b92bef09595d94dd607810a1c2697a743ad",
-            "sha256": "dc8d804fa79626b1edf0b0dc8dfa79bf0b686db54dee02cf239ec9529f6c0df4","description": "Elasticsearch Java API Client","license": "The Apache Software License, Version 2.0: https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
+            "sha256": "dc8d804fa79626b1edf0b0dc8dfa79bf0b686db54dee02cf239ec9529f6c0df4"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "elasticsearch-java"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "groupid",
-                            "value": "co.elastic.clients"
-                        }
-,{
                             "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
@@ -1810,51 +1886,9 @@
                             "name": "x-git-revision",
                             "value": "2b8e64fb8aec5ed8a2a7ec6ef7cae685230e8dd7"
                         }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "elasticsearch-java"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Elastic"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "co.elastic.clients"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "Elasticsearch Java API Client"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "elastic\/elasticsearch-java\/"
-                        }
                 ],
                 "productEvidence": [
 {
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "elasticsearch-java"
-                    }
-,{
                             "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
@@ -1931,49 +1965,14 @@
                             "name": "x-git-revision",
                             "value": "2b8e64fb8aec5ed8a2a7ec6ef7cae685230e8dd7"
                     }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "elasticsearch-java"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Elastic"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "co.elastic.clients"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "Elasticsearch Java API Client"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "elastic\/elasticsearch-java\/"
-                    }
                 ],
                 "versionEvidence": [
                     {
                         "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "central",
-                        "name": "version",
-                        "value": "8.13.4"
+                        "confidence": "MEDIUM",
+                        "source": "file",
+                        "name": "name",
+                        "value": "elasticsearch-java"
                     }
 ,                    {
                         "type": "version",
@@ -1985,28 +1984,29 @@
 ,                    {
                         "type": "version",
                         "confidence": "HIGHEST",
-                        "source": "pom",
-                        "name": "version",
-                        "value": "8.13.4"
+                        "source": "jar",
+                        "name": "package name",
+                        "value": "elastic"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGHEST",
+                        "source": "jar",
+                        "name": "package name",
+                        "value": "elasticsearch"
                     }
                 ]
             }
-                ,"packages": [
-                    {
-                        "id": "pkg:maven\/co.elastic.clients\/elasticsearch-java@8.13.4"
-,"confidence": "HIGH"                    }
-            ]                ,"suppressedVulnerabilityIds": [
-                    {
-                        "id": "cpe:2.3:a:elastic:elasticsearch:8.13.4:*:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aelastic%3Aelasticsearch%3A8.13.4%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A","notes": "The Elasticsearch Java client family \u2014 co.elastic.clients (the typed client) and\n        org.elasticsearch.client (the low-level rest-client and rest-client-sniffer it pulls in\n        transitively) \u2014 are client libraries, not the Elasticsearch server. The scanner's CPE\n        matcher conflates these client jars with cpe:\/a:elastic:elasticsearch and\n        cpe:\/a:elasticsearch:elasticsearch (the server product), so every server-only CVE\n        published against that Elasticsearch version is falsely attributed to them (e.g.\n        CVE-2024-23445, CVE-2024-52979\/52980\/52981, CVE-2025-37731, CVE-2025-68384 \u2014 all\n        server-side: cross-cluster API keys, query StackOverflow\/DoS in the server, etc.).\n        Suppress the two server CPEs for the client groups rather than enumerating CVEs, so the\n        suppression survives client version bumps and future server-only CVEs. The actual server\n        ships as org.elasticsearch:elasticsearch, which this packageUrl does NOT match, so a real\n        server dependency would still fire. A genuine client-library CVE would carry a\n        client-specific CPE, not these server CPEs, so it still surfaces."                    }
-,                    {
-                        "id": "cpe:2.3:a:elasticsearch:elasticsearch:8.13.4:*:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aelasticsearch%3Aelasticsearch%3A8.13.4%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A","notes": "The Elasticsearch Java client family \u2014 co.elastic.clients (the typed client) and\n        org.elasticsearch.client (the low-level rest-client and rest-client-sniffer it pulls in\n        transitively) \u2014 are client libraries, not the Elasticsearch server. The scanner's CPE\n        matcher conflates these client jars with cpe:\/a:elastic:elasticsearch and\n        cpe:\/a:elasticsearch:elasticsearch (the server product), so every server-only CVE\n        published against that Elasticsearch version is falsely attributed to them (e.g.\n        CVE-2024-23445, CVE-2024-52979\/52980\/52981, CVE-2025-37731, CVE-2025-68384 \u2014 all\n        server-side: cross-cluster API keys, query StackOverflow\/DoS in the server, etc.).\n        Suppress the two server CPEs for the client groups rather than enumerating CVEs, so the\n        suppression survives client version bumps and future server-only CVEs. The actual server\n        ships as org.elasticsearch:elasticsearch, which this packageUrl does NOT match, so a real\n        server dependency would still fire. A genuine client-library CVE would carry a\n        client-specific CPE, not these server CPEs, so it still surfaces."                    }
+                ,"vulnerabilityIds": [
+                {
+                    "id": "cpe:2.3:a:elastic:elasticsearch:8.13.4:*:*:*:*:*:*:*"
+,"confidence": "LOW"                }
             ]
-            ,"suppressedVulnerabilities": [
+            ,"vulnerabilities": [
  {
                 "source": "NVD",
                 "name": "CVE-2026-72649",
+                    "severity" : "HIGH",
                     "cvssv3": {
                         "baseScore": 8.8
                         ,"attackVector": "NETWORK"
@@ -2025,7 +2025,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-9-5-1-security-update-esa-2026-114\/390087","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2044,6 +2044,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2024-52979",
+                    "severity" : "HIGH",
                     "cvssv3": {
                         "baseScore": 7.5
                         ,"attackVector": "NETWORK"
@@ -2062,7 +2063,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-7-17-25-and-8-16-0-security-update-esa-2024-40\/377709","name": "PATCH,VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2077,6 +2078,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2024-52981",
+                    "severity" : "HIGH",
                     "cvssv3": {
                         "baseScore": 7.5
                         ,"attackVector": "NETWORK"
@@ -2095,7 +2097,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-7-17-24-and-8-15-1-security-update-esa-2024-37\/376924","name": "PATCH,VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2110,6 +2112,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2025-37731",
+                    "severity" : "HIGH",
                     "cvssv3": {
                         "baseScore": 7.4
                         ,"attackVector": "NETWORK"
@@ -2128,7 +2131,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-8-9-1-8-and-9-2-2-security-update-esa-2025-27\/384063","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2151,6 +2154,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2026-78607",
+                    "severity" : "HIGH",
                     "cvssv3": {
                         "baseScore": 7.1
                         ,"attackVector": "NETWORK"
@@ -2169,7 +2173,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-19-9-3-8-9-4-4-9-5-1-security-update-esa-2026-143\/390094","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2192,6 +2196,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2024-23445",
+                    "severity" : "MEDIUM",
                     "cvssv3": {
                         "baseScore": 6.5
                         ,"attackVector": "NETWORK"
@@ -2210,9 +2215,9 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-14-0-security-update-esa-2024-13\/360898","name": "PATCH"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
+                        "source": "af854a3a-2127-422b-91ae-364da2661108"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-14-0-security-update-esa-2024-13\/360898","name": "PATCH"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2223,6 +2228,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2024-52980",
+                    "severity" : "MEDIUM",
                     "cvssv3": {
                         "baseScore": 6.5
                         ,"attackVector": "NETWORK"
@@ -2241,7 +2247,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-15-1-security-update-esa-2024-34\/376919","name": "ISSUE_TRACKING,PATCH,VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2252,6 +2258,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2025-68384",
+                    "severity" : "MEDIUM",
                     "cvssv3": {
                         "baseScore": 6.5
                         ,"attackVector": "NETWORK"
@@ -2270,7 +2277,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-9-9-1-9-and-9-2-3-security-update-esa-2025-33\/384181","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2293,6 +2300,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2026-49090",
+                    "severity" : "MEDIUM",
                     "cvssv3": {
                         "baseScore": 6.5
                         ,"attackVector": "NETWORK"
@@ -2311,7 +2319,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-7-17-24-8-15-0-security-update-esa-2026-52","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2326,6 +2334,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2026-56144",
+                    "severity" : "MEDIUM",
                     "cvssv3": {
                         "baseScore": 6.5
                         ,"attackVector": "NETWORK"
@@ -2344,7 +2353,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-18-9-3-7-9-4-4-security-update-esa-2026-56\/388555","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2363,6 +2372,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2026-56145",
+                    "severity" : "MEDIUM",
                     "cvssv3": {
                         "baseScore": 6.5
                         ,"attackVector": "NETWORK"
@@ -2381,7 +2391,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-18-9-3-7-9-4-4-security-update-esa-2026-57\/388556","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2400,6 +2410,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2026-56148",
+                    "severity" : "MEDIUM",
                     "cvssv3": {
                         "baseScore": 6.5
                         ,"attackVector": "NETWORK"
@@ -2418,7 +2429,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-17-9-3-6-9-4-3-security-update-esa-2026-42","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2437,6 +2448,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2026-63136",
+                    "severity" : "MEDIUM",
                     "cvssv3": {
                         "baseScore": 6.5
                         ,"attackVector": "NETWORK"
@@ -2455,7 +2467,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-15-9-2-9-9-3-4-security-update-esa-2026-60\/388559","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2474,6 +2486,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2026-63140",
+                    "severity" : "MEDIUM",
                     "cvssv3": {
                         "baseScore": 6.5
                         ,"attackVector": "NETWORK"
@@ -2492,7 +2505,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-19-9-3-8-9-4-4-security-update-esa-2026-64\/388565","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2511,6 +2524,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2026-63263",
+                    "severity" : "MEDIUM",
                     "cvssv3": {
                         "baseScore": 6.5
                         ,"attackVector": "NETWORK"
@@ -2529,7 +2543,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-19-9-3-8-9-4-4-security-update-esa-2026-74\/388577","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2548,6 +2562,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2026-72636",
+                    "severity" : "MEDIUM",
                     "cvssv3": {
                         "baseScore": 6.5
                         ,"attackVector": "NETWORK"
@@ -2566,7 +2581,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-security-update-esa-2026-133\/389499","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2581,6 +2596,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2026-72638",
+                    "severity" : "MEDIUM",
                     "cvssv3": {
                         "baseScore": 6.5
                         ,"attackVector": "NETWORK"
@@ -2599,7 +2615,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-security-update-esa-2026-119\/389498","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2614,6 +2630,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2026-72645",
+                    "severity" : "MEDIUM",
                     "cvssv3": {
                         "baseScore": 6.5
                         ,"attackVector": "NETWORK"
@@ -2632,7 +2649,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-9-5-1-security-update-esa-2026-116\/389502","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2651,6 +2668,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2026-72647",
+                    "severity" : "MEDIUM",
                     "cvssv3": {
                         "baseScore": 6.5
                         ,"attackVector": "NETWORK"
@@ -2669,7 +2687,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-9-5-1-security-update-esa-2026-118\/389497","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2684,6 +2702,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2026-72656",
+                    "severity" : "MEDIUM",
                     "cvssv3": {
                         "baseScore": 6.5
                         ,"attackVector": "NETWORK"
@@ -2702,7 +2721,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-18-0-9-0-0-security-update-esa-2026-111\/389495","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2713,6 +2732,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2026-72683",
+                    "severity" : "MEDIUM",
                     "cvssv3": {
                         "baseScore": 6.5
                         ,"attackVector": "NETWORK"
@@ -2731,7 +2751,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-19-9-3-8-9-4-4-security-update-esa-2026-75\/389496","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2750,6 +2770,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2026-72684",
+                    "severity" : "MEDIUM",
                     "cvssv3": {
                         "baseScore": 6.5
                         ,"attackVector": "NETWORK"
@@ -2768,7 +2789,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-security-update-esa-2026-76\/389508","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2783,6 +2804,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2026-72686",
+                    "severity" : "MEDIUM",
                     "cvssv3": {
                         "baseScore": 6.5
                         ,"attackVector": "NETWORK"
@@ -2801,7 +2823,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-9-5-1-security-update-esa-2026-78\/389505","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2820,6 +2842,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2026-72687",
+                    "severity" : "MEDIUM",
                     "cvssv3": {
                         "baseScore": 6.5
                         ,"attackVector": "NETWORK"
@@ -2838,7 +2861,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-9-5-1-security-update-esa-2026-79\/389506","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2857,6 +2880,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2025-37727",
+                    "severity" : "MEDIUM",
                     "cvssv3": {
                         "baseScore": 5.7
                         ,"attackVector": "ADJACENT_NETWORK"
@@ -2875,7 +2899,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-18-8-8-19-5-9-0-8-9-1-5-security-update-esa-2025-18\/382453","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2902,6 +2926,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2024-37280",
+                    "severity" : "MEDIUM",
                     "cvssv3": {
                         "baseScore": 4.9
                         ,"attackVector": "NETWORK"
@@ -2920,11 +2945,11 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
+                        "source": "af854a3a-2127-422b-91ae-364da2661108"
 ,"url": "https:\/\/security.netapp.com\/advisory\/ntap-20240816-0003\/"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
+                        "source": "af854a3a-2127-422b-91ae-364da2661108"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-14-0-security-update-esa-2024-14\/361007","name": "VENDOR_ADVISORY"                    }, {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-14-0-security-update-esa-2024-14\/361007","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2935,6 +2960,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2025-68390",
+                    "severity" : "MEDIUM",
                     "cvssv3": {
                         "baseScore": 4.9
                         ,"attackVector": "NETWORK"
@@ -2953,7 +2979,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-8-9-1-8-and-9-2-2-security-update-esa-2025-37\/384185","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -2976,6 +3002,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2026-56143",
+                    "severity" : "MEDIUM",
                     "cvssv3": {
                         "baseScore": 4.9
                         ,"attackVector": "NETWORK"
@@ -2994,7 +3021,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-3-0-security-update-esa-2026-47\/390084","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -3009,6 +3036,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2026-56149",
+                    "severity" : "MEDIUM",
                     "cvssv3": {
                         "baseScore": 4.9
                         ,"attackVector": "NETWORK"
@@ -3027,7 +3055,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-17-9-3-6-9-4-3-security-update-esa-2026-43","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -3046,6 +3074,7 @@
                 }, {
                 "source": "NVD",
                 "name": "CVE-2026-72685",
+                    "severity" : "MEDIUM",
                     "cvssv3": {
                         "baseScore": 4.3
                         ,"attackVector": "NETWORK"
@@ -3064,7 +3093,7 @@
                 "notes": "",
                 "references": [
  {
-                    "source": "security@elastic.co"
+                        "source": "security@elastic.co"
 ,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-security-update-esa-2026-77\/389500","name": "VENDOR_ADVISORY"                    }                ],
                 "vulnerableSoftware": [
  {
@@ -3082,23 +3111,9 @@
             "filePath": "\/github\/workspace\/omod\/target\/querystore-1.0.0-SNAPSHOT\/lib\/elasticsearch-rest-client-8.13.4.jar"
 ,"md5": "6f943a417a01c23e33131953b61c6272",
             "sha1": "eb5be3f924f72faaec1df2a6a3890147e00d27ec",
-            "sha256": "579267b1137bd701e2210602c7c15950a410f3dbc6f6009798b07e7c2b800ac8","description": "Elasticsearch subproject :client:rest","license": "The Apache Software License, Version 2.0: http:\/\/www.apache.org\/licenses\/LICENSE-2.0"            ,"evidenceCollected": {
+            "sha256": "579267b1137bd701e2210602c7c15950a410f3dbc6f6009798b07e7c2b800ac8"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "elasticsearch-rest-client"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "groupid",
-                            "value": "org.elasticsearch.client"
-                        }
-,{
                             "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
@@ -3175,51 +3190,9 @@
                             "name": "x-compile-elasticsearch-snapshot",
                             "value": "false"
                         }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "elasticsearch-rest-client"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Elastic"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.elasticsearch.client"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "rest"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "elastic\/elasticsearch"
-                        }
                 ],
                 "productEvidence": [
 {
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "elasticsearch-rest-client"
-                    }
-,{
                             "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
@@ -3310,51 +3283,9 @@
                             "name": "x-compile-elasticsearch-snapshot",
                             "value": "false"
                     }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "elasticsearch-rest-client"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Elastic"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.elasticsearch.client"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "rest"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "elastic\/elasticsearch"
-                    }
                 ],
                 "versionEvidence": [
                     {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "central",
-                        "name": "version",
-                        "value": "8.13.4"
-                    }
-,                    {
                         "type": "version",
                         "confidence": "HIGH",
                         "source": "file",
@@ -3368,1108 +3299,14 @@
                         "name": "Implementation-Version",
                         "value": "8.13.4"
                     }
-,                    {
-                        "type": "version",
-                        "confidence": "MEDIUM",
-                        "source": "Manifest",
-                        "name": "x-compile-elasticsearch-version",
-                        "value": "8.13.4"
-                    }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "pom",
-                        "name": "version",
-                        "value": "8.13.4"
-                    }
                 ]
             }
-                ,"packages": [
-                    {
-                        "id": "pkg:maven\/org.elasticsearch.client\/elasticsearch-rest-client@8.13.4"
-,"confidence": "HIGH"                    }
-            ]                ,"suppressedVulnerabilityIds": [
-                    {
-                        "id": "cpe:2.3:a:elastic:elasticsearch:8.13.4:*:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aelastic%3Aelasticsearch%3A8.13.4%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A","notes": "The Elasticsearch Java client family \u2014 co.elastic.clients (the typed client) and\n        org.elasticsearch.client (the low-level rest-client and rest-client-sniffer it pulls in\n        transitively) \u2014 are client libraries, not the Elasticsearch server. The scanner's CPE\n        matcher conflates these client jars with cpe:\/a:elastic:elasticsearch and\n        cpe:\/a:elasticsearch:elasticsearch (the server product), so every server-only CVE\n        published against that Elasticsearch version is falsely attributed to them (e.g.\n        CVE-2024-23445, CVE-2024-52979\/52980\/52981, CVE-2025-37731, CVE-2025-68384 \u2014 all\n        server-side: cross-cluster API keys, query StackOverflow\/DoS in the server, etc.).\n        Suppress the two server CPEs for the client groups rather than enumerating CVEs, so the\n        suppression survives client version bumps and future server-only CVEs. The actual server\n        ships as org.elasticsearch:elasticsearch, which this packageUrl does NOT match, so a real\n        server dependency would still fire. A genuine client-library CVE would carry a\n        client-specific CPE, not these server CPEs, so it still surfaces."                    }
-,                    {
-                        "id": "cpe:2.3:a:elasticsearch:elasticsearch:8.13.4:*:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aelasticsearch%3Aelasticsearch%3A8.13.4%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A","notes": "The Elasticsearch Java client family \u2014 co.elastic.clients (the typed client) and\n        org.elasticsearch.client (the low-level rest-client and rest-client-sniffer it pulls in\n        transitively) \u2014 are client libraries, not the Elasticsearch server. The scanner's CPE\n        matcher conflates these client jars with cpe:\/a:elastic:elasticsearch and\n        cpe:\/a:elasticsearch:elasticsearch (the server product), so every server-only CVE\n        published against that Elasticsearch version is falsely attributed to them (e.g.\n        CVE-2024-23445, CVE-2024-52979\/52980\/52981, CVE-2025-37731, CVE-2025-68384 \u2014 all\n        server-side: cross-cluster API keys, query StackOverflow\/DoS in the server, etc.).\n        Suppress the two server CPEs for the client groups rather than enumerating CVEs, so the\n        suppression survives client version bumps and future server-only CVEs. The actual server\n        ships as org.elasticsearch:elasticsearch, which this packageUrl does NOT match, so a real\n        server dependency would still fire. A genuine client-library CVE would carry a\n        client-specific CPE, not these server CPEs, so it still surfaces."                    }
+                ,"vulnerabilityIds": [
+                {
+                    "id": "cpe:2.3:a:elasticsearch:elasticsearch:8.13.4:*:*:*:*:*:*:*"
+,"confidence": "HIGH","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aelasticsearch%3Aelasticsearch%3A8.13.4%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
-            ,"suppressedVulnerabilities": [
- {
-                "source": "NVD",
-                "name": "CVE-2026-72649",
-                    "cvssv3": {
-                        "baseScore": 8.8
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "HIGH"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "HIGH"
-,"exploitabilityScore": "2.8","impactScore": "5.9","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-502"                    ],
-                "description": "Deserialization of Untrusted Data (CWE-502) in the Elasticsearch machine learning component can lead to remote code execution via Object Injection (CAPEC-586). A specially crafted trained model artifact could cause attacker-controlled logic to execute with a materially broader system-call surface than intended. Exploitation requires an authenticated user with sufficient privileges to create and deploy trained models.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-9-5-1-security-update-esa-2026-114\/390087","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.20"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.5"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:9.5.0:*:*:*:*:*:*:*"
-                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2024-52979",
-                    "cvssv3": {
-                        "baseScore": 7.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "HIGH"
-,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-400"                    ],
-                "description": "Uncontrolled Resource Consumption in Elasticsearch while evaluating specifically crafted search templates with Mustache functions can lead to Denial of Service by causing the Elasticsearch node to crash.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-7-17-25-and-8-16-0-security-update-esa-2024-40\/377709","name": "PATCH,VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionEndExcluding":"7.17.25"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.16.0"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2024-52981",
-                    "cvssv3": {
-                        "baseScore": 7.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "HIGH"
-,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-400"                    ],
-                "description": "An issue was discovered in Elasticsearch, where a large recursion using the Well-KnownText formatted string with nested GeometryCollection objects could cause a stackoverflow.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-7-17-24-and-8-15-1-security-update-esa-2024-37\/376924","name": "PATCH,VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"7.17.0","versionEndExcluding":"7.17.24"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.15.1"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2025-37731",
-                    "cvssv3": {
-                        "baseScore": 7.4
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "HIGH"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "HIGH"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "HIGH"
-,"exploitabilityScore": "2.2","impactScore": "5.2","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-287",                        "NVD-CWE-noinfo"                    ],
-                "description": "Improper Authentication in Elasticsearch PKI realm can lead to user impersonation via specially crafted client certificates. A malicious actor would need to have such a crafted client certificate signed by a legitimate, trusted Certificate Authority.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-8-9-1-8-and-9-2-2-security-update-esa-2025-27\/384063","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"7.0.0","versionEndIncluding":"7.17.29"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.8"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.1.8"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.2.0","versionEndExcluding":"9.2.2"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-78607",
-                    "cvssv3": {
-                        "baseScore": 7.1
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "LOW"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "HIGH"
-,"exploitabilityScore": "2.8","impactScore": "4.2","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-862"                    ],
-                "description": "Missing Authorization (CWE-862) in the Elasticsearch custom inference service can lead to information disclosure via Privilege Abuse (CAPEC-122). A user holding only inference execution privileges could cause outbound inference traffic to be directed to a destination of their choosing and could cause administrator-provisioned credentials to be exposed.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-19-9-3-8-9-4-4-9-5-1-security-update-esa-2026-143\/390094","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.19"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.3.8"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.4.0","versionEndExcluding":"9.4.4"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:9.5.0:*:*:*:*:*:*:*"
-                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2024-23445",
-                    "cvssv3": {
-                        "baseScore": 6.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-922"                    ],
-                "description": "It was identified that if a  cross-cluster API key https:\/\/www.elastic.co\/guide\/en\/elasticsearch\/reference\/8.14\/security-api-create-cross-cluster-api-key.html#security-api-create-cross-cluster-api-key-request-body \u00A0restricts search for a given index using the query\u00A0or the field_security\u00A0parameter, and the same cross-cluster API key also grants replication for the same index, the search restrictions are not enforced during cross cluster search operations and search results may include documents and terms that should not be returned.\n\nThis issue only affects the  API key based security model for remote clusters https:\/\/www.elastic.co\/guide\/en\/elasticsearch\/reference\/8.14\/remote-clusters.html#remote-clusters-security-models \u00A0that was previously a beta feature and is released as GA with 8.14.0",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-14-0-security-update-esa-2024-13\/360898","name": "PATCH"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-14-0-security-update-esa-2024-13\/360898","name": "PATCH"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.10.0","versionEndExcluding":"8.14.0"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2024-52980",
-                    "cvssv3": {
-                        "baseScore": 6.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-400"                    ],
-                "description": "A flaw was discovered in Elasticsearch, where a large recursion using the innerForbidCircularReferences function of the PatternBank class could cause the Elasticsearch node to crash.\n\nA successful attack requires a malicious user to have read_pipeline Elasticsearch cluster privilege assigned to them.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-15-1-security-update-esa-2024-34\/376919","name": "ISSUE_TRACKING,PATCH,VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"7.17.0","versionEndExcluding":"8.15.1"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2025-68384",
-                    "cvssv3": {
-                        "baseScore": 6.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-770"                    ],
-                "description": "Allocation of Resources Without Limits or Throttling (CWE-770) in Elasticsearch can allow a low-privileged authenticated user to cause Excessive Allocation (CAPEC-130) causing a persistent denial of service (OOM crash) via submission of oversized user settings data.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-9-9-1-9-and-9-2-3-security-update-esa-2025-33\/384181","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"7.0.0","versionEndIncluding":"7.17.29"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.9"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.1.9"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.2.0","versionEndExcluding":"9.2.3"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-49090",
-                    "cvssv3": {
-                        "baseScore": 6.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-400"                    ],
-                "description": "Uncontrolled Resource Consumption (CWE-400) in Elasticsearch can lead to a denial of service via Excessive Allocation (CAPEC-130). An authenticated user can submit a specially crafted bulk request that causes sustained high CPU consumption, which can render the affected node unable to process requests.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-7-17-24-8-15-0-security-update-esa-2026-52","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"7.0.0","versionEndExcluding":"7.17.24"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.15.0"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-56144",
-                    "cvssv3": {
-                        "baseScore": 6.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-863"                    ],
-                "description": "Incorrect Authorization (CWE-863) in Elasticsearch can allow an authenticated user with limited index privileges to exploit insufficient authorization controls in the ingest simulation feature. By targeting indices they are not authorized to access directly, the user can cause those indices' configured ingest pipelines to execute and return their output, potentially disclosing data processed or enriched by those pipelines. Additionally, the same feature can be used to retrieve index mapping metadata for indices the user are not authorized to access directly.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-18-9-3-7-9-4-4-security-update-esa-2026-56\/388555","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.12.0","versionEndExcluding":"8.19.18"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.3.7"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.4.0","versionEndExcluding":"9.4.4"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-56145",
-                    "cvssv3": {
-                        "baseScore": 6.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-400"                    ],
-                "description": "Uncontrolled Resource Consumption (CWE-400) in Elasticsearch can lead to denial of service via Excessive Allocation (CAPEC-130). A low-privileged authenticated user with permission to execute EQL sequence queries against an index they control can send a specially crafted query that triggers excessive memory consumption, causing the Elasticsearch node to crash.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-18-9-3-7-9-4-4-security-update-esa-2026-57\/388556","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.18"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.3.7"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.4.0","versionEndExcluding":"9.4.4"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-56148",
-                    "cvssv3": {
-                        "baseScore": 6.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-674"                    ],
-                "description": "Uncontrolled Recursion (CWE-674) in Elasticsearch can lead to a denial of service via Excessive Allocation (CAPEC-130). An authenticated user can submit a specially crafted query that causes excessive resource consumption while the request is processed, which may render the affected node unavailable.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-17-9-3-6-9-4-3-security-update-esa-2026-42","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.17"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.3.6"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.4.0","versionEndExcluding":"9.4.3"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-63136",
-                    "cvssv3": {
-                        "baseScore": 6.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-400"                    ],
-                "description": "Uncontrolled Resource Consumption (CWE-400) in Elasticsearch can lead to denial of service via Excessive Allocation (CAPEC-130). A user with search privileges can submit a specially crafted search request that causes a data node to exhaust available heap memory, resulting in node unavailability and cluster degradation. An attacker could leverage this vulnerability to cause cluster downtime requiring manual intervention to restore service.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-15-9-2-9-9-3-4-security-update-esa-2026-60\/388559","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.15"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.2.9"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.3.0","versionEndExcluding":"9.3.4"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-63140",
-                    "cvssv3": {
-                        "baseScore": 6.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-617"                    ],
-                "description": "Reachable Assertion (CWE-617) in Elasticsearch can lead to denial of service via Input Data Manipulation (CAPEC-153). A specially crafted search request containing a null value in a specific query clause causes an internal assertion to be raised during query parsing. Because Elasticsearch treats assertion failures as fatal errors, this terminates the affected node process. A low-privileged authenticated user with read access to at least one index can exploit this condition with a single request to cause a node to terminate, disrupting search availability. In a single-node deployment this fully stops Elasticsearch; in a multi-node cluster it reduces cluster capacity for each affected node.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-19-9-3-8-9-4-4-security-update-esa-2026-64\/388565","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.19"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.3.8"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.4.0","versionEndExcluding":"9.4.4"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-63263",
-                    "cvssv3": {
-                        "baseScore": 6.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-400"                    ],
-                "description": "Uncontrolled Resource Consumption (CWE-400) in Elasticsearch can lead to denial of service via Exponential Data Expansion (CAPEC-197). An authenticated user may submit a specially crafted query to the ES|QL engine that causes exponential CPU consumption during query evaluation. Because the resource exhaustion persists beyond query completion, repeated requests can fully exhaust the available query worker resources, rendering ES|QL queries unavailable until the node is restarted.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-19-9-3-8-9-4-4-security-update-esa-2026-74\/388577","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.19"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.3.8"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.4.0","versionEndExcluding":"9.4.4"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-72636",
-                    "cvssv3": {
-                        "baseScore": 6.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-674"                    ],
-                "description": "Uncontrolled Recursion (CWE-674) in the Elasticsearch wildcard matching helper can lead to a denial of service via Excessive Allocation (CAPEC-130). The matcher used to resolve wildcard patterns against names is implemented recursively and had no bound on recursion depth or on the total number of match operations performed. A search request containing a wildcard pattern with a large number of wildcard groups, evaluated against a sufficiently long name, exhausts the thread stack. Elasticsearch treats a stack overflow as an unrecoverable condition and shuts the node down, so the request terminates the affected node rather than failing gracefully.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-security-update-esa-2026-133\/389499","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.20"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.5"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-72638",
-                    "cvssv3": {
-                        "baseScore": 6.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-674"                    ],
-                "description": "Uncontrolled Recursion (CWE-674) in Elasticsearch can lead to denial of service via Input Data Manipulation (CAPEC-153). An authenticated user holding only low-privileged index creation permissions can submit a single request containing a specially crafted, malformed custom analysis definition that is resolved recursively without a cycle or depth check, exhausting the thread stack and terminating the affected node.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-security-update-esa-2026-119\/389498","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.20"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.5"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-72645",
-                    "cvssv3": {
-                        "baseScore": 6.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-789"                    ],
-                "description": "Memory Allocation with Excessive Size Value (CWE-789) in Elasticsearch can lead to denial of service via Excessive Allocation (CAPEC-130). An authenticated user holding only read privileges on a single index can submit one small, specially crafted search request that causes an excessively large memory allocation, exhausting the JVM heap and terminating the affected node.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-9-5-1-security-update-esa-2026-116\/389502","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.20"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.5"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.5.0","versionEndExcluding":"9.5.1"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-72647",
-                    "cvssv3": {
-                        "baseScore": 6.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-674"                    ],
-                "description": "Uncontrolled Recursion (CWE-674) in Elasticsearch can lead to denial of service via Serialized Data with Nested Payloads (CAPEC-230). An authenticated user holding only read privileges on a single index can submit one specially crafted search request whose deeply nested structure is processed without a depth limit, exhausting the thread stack and terminating the affected node.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-9-5-1-security-update-esa-2026-118\/389497","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.20"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.5"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-72656",
-                    "cvssv3": {
-                        "baseScore": 6.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-789"                    ],
-                "description": "Memory Allocation with Excessive Size Value (CWE-789) in the ES|QL query processing of Elasticsearch can lead to denial of service via Excessive Allocation (CAPEC-130). An authenticated user able to submit ES|QL queries could send a specially crafted query whose evaluation allocates an unbounded amount of heap memory, exhausting the available heap on the receiving node and causing the node to become unavailable.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-18-0-9-0-0-security-update-esa-2026-111\/389495","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.11.0","versionEndExcluding":"8.18.0"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-72683",
-                    "cvssv3": {
-                        "baseScore": 6.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-674"                    ],
-                "description": "A flaw in Elasticsearch allows an authenticated user with the privileges required to invoke the simulate pipeline API endpoint (https:\/\/www.elastic.co\/docs\/api\/doc\/elasticsearch\/operation\/operation-ingest-simulate) to submit a request that causes a self-referential data structure to be created. When a specific internal component later processes that structure, the operation recurses without bound and raises a fatal error that is not handled by the surrounding execution path, terminating the affected node process and resulting in a denial of service.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-19-9-3-8-9-4-4-security-update-esa-2026-75\/389496","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"5.0.0","versionEndExcluding":"8.19.19"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.3.0","versionEndExcluding":"9.3.8"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.4.0","versionEndExcluding":"9.4.4"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-72684",
-                    "cvssv3": {
-                        "baseScore": 6.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-770"                    ],
-                "description": "A flaw in Elasticsearch allows an authenticated user holding only read privileges to submit a small search request containing a crafted user-supplied input. Processing that input causes a specific internal component to allocate memory without any upper bound, and the allocation occurs outside the scope of the existing memory accounting controls that were intended to constrain it. The resulting out-of-memory condition is fatal and terminates the affected node process, causing a denial of service.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-security-update-esa-2026-76\/389508","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.20"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.5"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-72686",
-                    "cvssv3": {
-                        "baseScore": 6.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-674"                    ],
-                "description": "A flaw in Elasticsearch allows a low-privileged authenticated user to submit a single request containing a crafted user-supplied input. A specific internal component validates the input using a recursive routine and applies no bound to the length of the value being validated, so the validation causes the thread to exhaust its stack. The resulting fatal error is not handled by the surrounding execution paths and terminates the affected node process, producing a denial of service.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-9-5-1-security-update-esa-2026-78\/389505","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.20"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.5"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.5.0","versionEndExcluding":"9.5.1"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-72687",
-                    "cvssv3": {
-                        "baseScore": 6.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-789"                    ],
-                "description": "A flaw in Elasticsearch allows a low-privileged authenticated user to submit a single small request containing a forged opaque identifier. Elasticsearch decodes and deserializes the identifier before confirming that it was legitimately issued by the cluster, and a size value carried inside the identifier drives an allocation that is neither capped nor accounted for by the available memory-usage controls. The resulting out-of-memory condition is fatal and terminates the affected node process, resulting in a denial of service.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-9-5-1-security-update-esa-2026-79\/389506","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.20"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.5"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.5.0","versionEndExcluding":"9.5.1"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2025-37727",
-                    "cvssv3": {
-                        "baseScore": 5.7
-                        ,"attackVector": "ADJACENT_NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.1","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-532"                    ],
-                "description": "Insertion of sensitive information in log file in Elasticsearch can lead to loss of confidentiality under specific preconditions when auditing requests to the  reindex API https:\/\/www.elastic.co\/docs\/api\/doc\/elasticsearch\/operation\/operation-reindex",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-18-8-8-19-5-9-0-8-9-1-5-security-update-esa-2025-18\/382453","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"7.0.0","versionEndIncluding":"7.17.29"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.18.8"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"8.19.0","versionEndExcluding":"8.19.5"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.0.8"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.1.0","versionEndExcluding":"9.1.5"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2024-37280",
-                    "cvssv3": {
-                        "baseScore": 4.9
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "HIGH"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "1.2","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-787",                        "CWE-122"                    ],
-                "description": "A flaw was discovered in Elasticsearch, affecting document ingestion when an index template contains a dynamic field mapping of \u201Cpassthrough\u201D type. Under certain circumstances, ingesting documents in this index would cause a StackOverflow exception to be thrown and ultimately lead to a Denial of Service. Note that passthrough fields is an experimental feature.",
-                "notes": "",
-                "references": [
- {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/security.netapp.com\/advisory\/ntap-20240816-0003\/"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-14-0-security-update-esa-2024-14\/361007","name": "VENDOR_ADVISORY"                    }, {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-14-0-security-update-esa-2024-14\/361007","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.13.1","versionEndExcluding":"8.14.0"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2025-68390",
-                    "cvssv3": {
-                        "baseScore": 4.9
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "HIGH"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "1.2","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-770"                    ],
-                "description": "Allocation of Resources Without Limits or Throttling (CWE-770) in Elasticsearch can allow an authenticated user with snapshot restore privileges to cause Excessive Allocation (CAPEC-130) of memory and a denial of service (DoS) via crafted HTTP request.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-8-9-1-8-and-9-2-2-security-update-esa-2025-37\/384185","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"7.0.0","versionEndIncluding":"7.17.29"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.8"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.1.8"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.2.0","versionEndExcluding":"9.2.2"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-56143",
-                    "cvssv3": {
-                        "baseScore": 4.9
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "HIGH"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "1.2","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-770"                    ],
-                "description": "Allocation of Resources Without Limits or Throttling (CWE-770) in Elasticsearch can lead to a denial of service via Excessive Allocation (CAPEC-130). A user with elevated privileges can submit a specially crafted request that causes excessive memory consumption, which may render the affected node unavailable.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-3-0-security-update-esa-2026-47\/390084","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.20"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.3.0"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-56149",
-                    "cvssv3": {
-                        "baseScore": 4.9
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "HIGH"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "1.2","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-770"                    ],
-                "description": "Allocation of Resources Without Limits or Throttling (CWE-770) in Elasticsearch can lead to a denial of service via Excessive Allocation (CAPEC-130). A user with elevated privileges can submit a specially crafted machine learning request that causes excessive memory consumption, which may render the affected node unavailable.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-17-9-3-6-9-4-3-security-update-esa-2026-43","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.17"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.3.6"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.4.0","versionEndExcluding":"9.4.3"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-72685",
-                    "cvssv3": {
-                        "baseScore": 4.3
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "LOW"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "1.4","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-407"                    ],
-                "description": "A flaw in Elasticsearch allows a low-privileged authenticated user who can index documents to submit a single small document containing a crafted user-supplied input. Processing one such document occupies a worker thread from a bounded pool for a disproportionate amount of time, degrading the availability of indexing operations on the affected node.",
-                "notes": "",
-                "references": [
- {
-                    "source": "security@elastic.co"
-,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-20-9-4-5-security-update-esa-2026-77\/389500","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.20"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.5"                        }
-                    }                ]
-                }            ]        },{
+        },{
             "isVirtual": false,
             "fileName": "httpasyncclient-4.1.5.jar",
             "filePath": "\/github\/workspace\/omod\/target\/querystore-1.0.0-SNAPSHOT\/lib\/httpasyncclient-4.1.5.jar"
@@ -5974,38 +4811,19 @@
             "filePath": "\/github\/workspace\/omod\/target\/querystore-1.0.0-SNAPSHOT\/lib\/opentelemetry-api-1.29.0.jar"
 ,"md5": "536f2733b01c5fdd6f8b9e99fa5c9dcb",
             "sha1": "45010687a1181dc886fd12403e48cf76e94c65b1",
-            "sha256": "58616acc0a8d98f8ac85b667d5935fd4ce51d973df05fe98abfcb27171e89b65","description": "OpenTelemetry API","license": "The Apache License, Version 2.0: http:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"relatedDependencies": [
+            "sha256": "58616acc0a8d98f8ac85b667d5935fd4ce51d973df05fe98abfcb27171e89b65"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "opentelemetry-context-1.29.0.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/querystore-1.0.0-SNAPSHOT\/lib\/opentelemetry-context-1.29.0.jar"
 ,"sha256": "29c0a28fc8f8a026dde8c4ffac5ad55f1b7409a75e8aa82e200c5b860443f8f2",
                     "sha1": "a4cf6857f268b9637ea330fffc70c1e6421d1d55",
-                    "md5": "e56f08ba31fb86ba76719e320e05f371",
-                    "packageIds": [
-                            {
-                                "id": "pkg:maven/io.opentelemetry/opentelemetry-context@1.29.0"
-                            }
-                    ]
+                    "md5": "e56f08ba31fb86ba76719e320e05f371"
                 }
             ]
             ,"evidenceCollected": {
                 "vendorEvidence": [
 {
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "opentelemetry-api"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "groupid",
-                            "value": "io.opentelemetry"
-                        }
-,{
                             "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
@@ -6061,58 +4879,9 @@
                             "name": "automatic-module-name",
                             "value": "io.opentelemetry.api"
                         }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "opentelemetry-api"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "opentelemetry"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "OpenTelemetry"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "io.opentelemetry"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "OpenTelemetry Java"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "open-telemetry\/opentelemetry-java"
-                        }
                 ],
                 "productEvidence": [
 {
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "opentelemetry-api"
-                    }
-,{
                             "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
@@ -6168,58 +4937,9 @@
                             "name": "Implementation-Title",
                             "value": "all"
                     }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "opentelemetry-api"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "opentelemetry"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "OpenTelemetry"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "io.opentelemetry"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "OpenTelemetry Java"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "open-telemetry\/opentelemetry-java"
-                    }
                 ],
                 "versionEvidence": [
                     {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "central",
-                        "name": "version",
-                        "value": "1.29.0"
-                    }
-,                    {
                         "type": "version",
                         "confidence": "HIGH",
                         "source": "file",
@@ -6233,26 +4953,137 @@
                         "name": "Implementation-Version",
                         "value": "1.29.0"
                     }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "pom",
-                        "name": "version",
-                        "value": "1.29.0"
-                    }
                 ]
             }
-                ,"packages": [
-                    {
-                        "id": "pkg:maven\/io.opentelemetry\/opentelemetry-api@1.29.0"
-,"confidence": "HIGH"                    }
-            ]                ,"vulnerabilityIds": [
+                ,"vulnerabilityIds": [
                 {
                     "id": "cpe:2.3:a:opentelemetry:opentelemetry:1.29.0:*:*:*:*:*:*:*"
 ,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopentelemetry%3Aopentelemetry%3A1.29.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
             ,"vulnerabilities": [
  {
+                "source": "NVD",
+                "name": "CVE-2026-39883",
+                    "severity" : "HIGH",
+                    "cvssv3": {
+                        "baseScore": 7.0
+                        ,"attackVector": "LOCAL"
+                        ,"attackComplexity": "HIGH"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "HIGH"
+                        ,"integrityImpact": "HIGH"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "HIGH"
+,"exploitabilityScore": "1.0","impactScore": "5.9","version": "3.1"                    },
+                    "cvssv4": {
+                        "vectorString": "CVSS:4.0\/AV:L\/AC:H\/AT:N\/PR:L\/UI:N\/VC:H\/VI:H\/VA:H\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
+                        ,"source": "security-advisories@github.com"
+                        ,"type": "Secondary"
+                        ,"version": "4.0"
+                        ,"attackVector": "LOCAL"
+                        ,"attackComplexity": "HIGH"
+                        ,"attackRequirements": "NONE"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"vulnerableSystemConfidentiality": "HIGH"
+                        ,"vulnerableSystemIntegrity": "HIGH"
+                        ,"vulnerableSystemAvailability": "HIGH"
+                        ,"subsequentSystemConfidentiality": "NONE"
+                        ,"subsequentSystemIntegrity": "NONE"
+                        ,"subsequentSystemAvailability": "NONE"
+                        ,"exploitMaturity": "NOT_DEFINED"
+                        ,"confidentialityRequirements": "NOT_DEFINED"
+                        ,"integrityRequirements": "NOT_DEFINED"
+                        ,"availabilityRequirements": "NOT_DEFINED"
+                        ,"modifiedAttackVector": "NOT_DEFINED"
+                        ,"modifiedAttackComplexity": "NOT_DEFINED"
+                        ,"modifiedAttackRequirements": "NOT_DEFINED"
+                        ,"modifiedPrivilegesRequired": "NOT_DEFINED"
+                        ,"modifiedUserInteraction": "NOT_DEFINED"
+                        ,"modifiedVulnerableSystemConfidentiality": "NOT_DEFINED"
+                        ,"modifiedVulnerableSystemIntegrity": "NOT_DEFINED"
+                        ,"modifiedVulnerableSystemAvailability": "NOT_DEFINED"
+                        ,"modifiedSubsequentSystemConfidentiality": "NOT_DEFINED"
+                        ,"modifiedSubsequentSystemIntegrity": "NOT_DEFINED"
+                        ,"modifiedSubsequentSystemAvailability": "NOT_DEFINED"
+                        ,"safety": "NOT_DEFINED"
+                        ,"automatable": "NOT_DEFINED"
+                        ,"recovery": "NOT_DEFINED"
+                        ,"valueDensity": "NOT_DEFINED"
+                        ,"vulnerabilityResponseEffort": "NOT_DEFINED"
+                        ,"providerUrgency": "NOT_DEFINED"
+                        ,"baseScore": 7.3
+                        ,"baseSeverity": "HIGH"
+                    },
+                    "cwes": [
+                        "CWE-426"                    ],
+                "description": "OpenTelemetry-Go is the Go implementation of OpenTelemetry. From 1.15.0 to 1.42.0, the fix for CVE-2026-24051 changed the Darwin ioreg command to use an absolute path but left the BSD kenv command using a bare name, allowing the same PATH hijacking attack on BSD and Solaris platforms. This vulnerability is fixed in 1.43.0.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "security-advisories@github.com"
+,"url": "https:\/\/github.com\/open-telemetry\/opentelemetry-go\/security\/advisories\/GHSA-hfvc-g4fc-pqhx","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }, {
+                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:37387"                    }, {
+                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:26254"                    }, {
+                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+,"url": "https:\/\/access.redhat.com\/security\/cve\/CVE-2026-39883"                    }, {
+                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+,"url": "https:\/\/security.access.redhat.com\/data\/csaf\/v2\/vex\/2026\/cve-2026-39883.json"                    }, {
+                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:63140"                    }, {
+                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:54286"                    }, {
+                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:54274"                    }, {
+                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+,"url": "https:\/\/bugzilla.redhat.com\/show_bug.cgi?id=2456718"                    }, {
+                        "source": "security-advisories@github.com"
+,"url": "http:\/\/github.com\/open-telemetry\/opentelemetry-go\/releases\/tag\/v1.43.0","name": "RELEASE_NOTES"                    }, {
+                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
+,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:26257"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:opentelemetry:opentelemetry:*:*:*:*:*:go:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"1.15.0","versionEndExcluding":"1.43.0"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-24051",
+                    "severity" : "HIGH",
+                    "cvssv3": {
+                        "baseScore": 7.0
+                        ,"attackVector": "LOCAL"
+                        ,"attackComplexity": "HIGH"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "HIGH"
+                        ,"integrityImpact": "HIGH"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "HIGH"
+,"exploitabilityScore": "1.0","impactScore": "5.9","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-426"                    ],
+                "description": "OpenTelemetry-Go is the Go implementation of OpenTelemetry. The OpenTelemetry Go SDK in version v1.20.0-1.39.0 is vulnerable to Path Hijacking (Untrusted Search Paths) on macOS\/Darwin systems. The resource detection code in sdk\/resource\/host_id.go executes the ioreg system command using a search path. An attacker with the ability to locally modify the PATH environment variable can achieve Arbitrary Code Execution (ACE) within the context of the application. A fix was released with v1.40.0.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "security-advisories@github.com"
+,"url": "https:\/\/github.com\/open-telemetry\/opentelemetry-go\/commit\/d45961bcda453fcbdb6469c22d6e88a1f9970a53","name": "PATCH"                    }, {
+                        "source": "security-advisories@github.com"
+,"url": "https:\/\/github.com\/open-telemetry\/opentelemetry-go\/security\/advisories\/GHSA-9h8m-3fm2-qjrq","name": "PATCH,VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:opentelemetry:opentelemetry:*:*:*:*:*:go:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"1.21.0","versionEndExcluding":"1.40.0"                        }
+                    }                ]
+                }, {
                 "source": "NVD",
                 "name": "CVE-2026-39882",
                     "severity" : "MEDIUM",
@@ -6351,127 +5182,6 @@
                         "software": { 
                             "id":"cpe:2.3:a:opentelemetry:opentelemetry:*:*:*:*:*:node.js:*:*"
 ,"vulnerabilityIdMatched":"true","versionEndExcluding":"2.8.0"                        }
-                    }                ]
-                }            ]            ,"suppressedVulnerabilities": [
- {
-                "source": "NVD",
-                "name": "CVE-2026-39883",
-                    "cvssv3": {
-                        "baseScore": 7.0
-                        ,"attackVector": "LOCAL"
-                        ,"attackComplexity": "HIGH"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "HIGH"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "HIGH"
-,"exploitabilityScore": "1.0","impactScore": "5.9","version": "3.1"                    },
-                    "cvssv4": {
-                        "vectorString": "CVSS:4.0\/AV:L\/AC:H\/AT:N\/PR:L\/UI:N\/VC:H\/VI:H\/VA:H\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
-                        ,"source": "security-advisories@github.com"
-                        ,"type": "Secondary"
-                        ,"version": "4.0"
-                        ,"attackVector": "LOCAL"
-                        ,"attackComplexity": "HIGH"
-                        ,"attackRequirements": "NONE"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"vulnerableSystemConfidentiality": "HIGH"
-                        ,"vulnerableSystemIntegrity": "HIGH"
-                        ,"vulnerableSystemAvailability": "HIGH"
-                        ,"subsequentSystemConfidentiality": "NONE"
-                        ,"subsequentSystemIntegrity": "NONE"
-                        ,"subsequentSystemAvailability": "NONE"
-                        ,"exploitMaturity": "NOT_DEFINED"
-                        ,"confidentialityRequirements": "NOT_DEFINED"
-                        ,"integrityRequirements": "NOT_DEFINED"
-                        ,"availabilityRequirements": "NOT_DEFINED"
-                        ,"modifiedAttackVector": "NOT_DEFINED"
-                        ,"modifiedAttackComplexity": "NOT_DEFINED"
-                        ,"modifiedAttackRequirements": "NOT_DEFINED"
-                        ,"modifiedPrivilegesRequired": "NOT_DEFINED"
-                        ,"modifiedUserInteraction": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemConfidentiality": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemIntegrity": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemAvailability": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemConfidentiality": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemIntegrity": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemAvailability": "NOT_DEFINED"
-                        ,"safety": "NOT_DEFINED"
-                        ,"automatable": "NOT_DEFINED"
-                        ,"recovery": "NOT_DEFINED"
-                        ,"valueDensity": "NOT_DEFINED"
-                        ,"vulnerabilityResponseEffort": "NOT_DEFINED"
-                        ,"providerUrgency": "NOT_DEFINED"
-                        ,"baseScore": 7.3
-                        ,"baseSeverity": "HIGH"
-                    },
-                    "cwes": [
-                        "CWE-426"                    ],
-                "description": "OpenTelemetry-Go is the Go implementation of OpenTelemetry. From 1.15.0 to 1.42.0, the fix for CVE-2026-24051 changed the Darwin ioreg command to use an absolute path but left the BSD kenv command using a bare name, allowing the same PATH hijacking attack on BSD and Solaris platforms. This vulnerability is fixed in 1.43.0.",
-                "notes": "CVE-2026-24051 and CVE-2026-39883 are PATH-hijacking flaws in OpenTelemetry-Go, whose\n        resource detector (sdk\/resource\/host_id.go) execs the `ioreg` (Darwin) and `kenv`\n        (BSD\/Solaris) commands by bare name, so a locally modified PATH gives arbitrary code\n        execution. NVD scopes both to cpe:2.3:a:opentelemetry:opentelemetry:*:*:*:*:*:go:*:* --\n        the `go` target_sw -- fixed in the Go SDK v1.40.0 and v1.43.0 respectively.\n\n        The jars flagged here are the Java implementation (io.opentelemetry:opentelemetry-api and\n        the opentelemetry-context it pulls in), which arrives transitively from\n        co.elastic.clients:elasticsearch-java. It contains no Go code and no resource detector that\n        execs an external command, so neither CVE applies to it. Dependency-Check's CPE matcher\n        drops the target_sw field when it matches a jar to cpe:\/a:opentelemetry:opentelemetry, so\n        the Java jar's version falls inside the Go SDK's affected range and the finding fires.\n\n        Suppressed by CVE ID scoped to the OpenTelemetry Java groups rather than by CPE, because\n        that same CPE legitimately covers the Java implementation (target_sw=java); suppressing the\n        CPE outright would hide a future advisory that really does affect these jars. The packageUrl\n        covers io.opentelemetry and its sibling groups (io.opentelemetry.instrumentation,\n        io.opentelemetry.semconv, ...) because they are all Java artifacts of the same project and\n        carry the same CPE, so a version bump or a new transitive otel jar does not reopen this.",
-                "references": [
- {
-                    "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/open-telemetry\/opentelemetry-go\/security\/advisories\/GHSA-hfvc-g4fc-pqhx","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }, {
-                    "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:37387"                    }, {
-                    "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:26254"                    }, {
-                    "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/security\/cve\/CVE-2026-39883"                    }, {
-                    "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/security.access.redhat.com\/data\/csaf\/v2\/vex\/2026\/cve-2026-39883.json"                    }, {
-                    "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:63140"                    }, {
-                    "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:54286"                    }, {
-                    "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:54274"                    }, {
-                    "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/bugzilla.redhat.com\/show_bug.cgi?id=2456718"                    }, {
-                    "source": "security-advisories@github.com"
-,"url": "http:\/\/github.com\/open-telemetry\/opentelemetry-go\/releases\/tag\/v1.43.0","name": "RELEASE_NOTES"                    }, {
-                    "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:26257"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:opentelemetry:opentelemetry:*:*:*:*:*:go:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"1.15.0","versionEndExcluding":"1.43.0"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-24051",
-                    "cvssv3": {
-                        "baseScore": 7.0
-                        ,"attackVector": "LOCAL"
-                        ,"attackComplexity": "HIGH"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "HIGH"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "HIGH"
-,"exploitabilityScore": "1.0","impactScore": "5.9","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-426"                    ],
-                "description": "OpenTelemetry-Go is the Go implementation of OpenTelemetry. The OpenTelemetry Go SDK in version v1.20.0-1.39.0 is vulnerable to Path Hijacking (Untrusted Search Paths) on macOS\/Darwin systems. The resource detection code in sdk\/resource\/host_id.go executes the ioreg system command using a search path. An attacker with the ability to locally modify the PATH environment variable can achieve Arbitrary Code Execution (ACE) within the context of the application. A fix was released with v1.40.0.",
-                "notes": "CVE-2026-24051 and CVE-2026-39883 are PATH-hijacking flaws in OpenTelemetry-Go, whose\n        resource detector (sdk\/resource\/host_id.go) execs the `ioreg` (Darwin) and `kenv`\n        (BSD\/Solaris) commands by bare name, so a locally modified PATH gives arbitrary code\n        execution. NVD scopes both to cpe:2.3:a:opentelemetry:opentelemetry:*:*:*:*:*:go:*:* --\n        the `go` target_sw -- fixed in the Go SDK v1.40.0 and v1.43.0 respectively.\n\n        The jars flagged here are the Java implementation (io.opentelemetry:opentelemetry-api and\n        the opentelemetry-context it pulls in), which arrives transitively from\n        co.elastic.clients:elasticsearch-java. It contains no Go code and no resource detector that\n        execs an external command, so neither CVE applies to it. Dependency-Check's CPE matcher\n        drops the target_sw field when it matches a jar to cpe:\/a:opentelemetry:opentelemetry, so\n        the Java jar's version falls inside the Go SDK's affected range and the finding fires.\n\n        Suppressed by CVE ID scoped to the OpenTelemetry Java groups rather than by CPE, because\n        that same CPE legitimately covers the Java implementation (target_sw=java); suppressing the\n        CPE outright would hide a future advisory that really does affect these jars. The packageUrl\n        covers io.opentelemetry and its sibling groups (io.opentelemetry.instrumentation,\n        io.opentelemetry.semconv, ...) because they are all Java artifacts of the same project and\n        carry the same CPE, so a version bump or a new transitive otel jar does not reopen this.",
-                "references": [
- {
-                    "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/open-telemetry\/opentelemetry-go\/commit\/d45961bcda453fcbdb6469c22d6e88a1f9970a53","name": "PATCH"                    }, {
-                    "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/open-telemetry\/opentelemetry-go\/security\/advisories\/GHSA-9h8m-3fm2-qjrq","name": "PATCH,VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:opentelemetry:opentelemetry:*:*:*:*:*:go:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"1.21.0","versionEndExcluding":"1.40.0"                        }
                     }                ]
                 }            ]        },{
             "isVirtual": false,
@@ -7274,9 +5984,9 @@
             "isVirtual": false,
             "fileName": "querystore-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/querystore-1.0.0-SNAPSHOT.jar"
-,"md5": "d416b79bb0cbbaf92b5151b5eb9fe032",
-            "sha1": "e8f59ba812a00b9455c2b3b84bafab9f49645c0f",
-            "sha256": "72f5881673215fb814787dab3ac54ebf85f271e5c768ef953feb1a161c5f1eb4"            ,"evidenceCollected": {
+,"md5": "4d1d64008132bf1d967bafbe5a0a4843",
+            "sha1": "b1c51d091353d07f99a0ccf0018c2e26ddf3ae72",
+            "sha256": "543afa78f0073f33c772c6488f53dd30aba5f3a01c8008c6dff56165d2e924c4"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -7380,16 +6090,16 @@
             "isVirtual": false,
             "fileName": "querystore-api-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/querystore-api-1.0.0-SNAPSHOT.jar"
-,"md5": "5891844ad4cea3568f7f3ca662c9e6be",
-            "sha1": "74eff7ac45d5c59a186e0d1a66371f39bbfdd367",
-            "sha256": "73ab9cae2725a491e1081ed9da5f834e7b20996d6287585224dd9cb291b3292b","description": "API code for the OpenMRS Query Store Module."            ,"relatedDependencies": [
+,"md5": "853ab3cf749326a6b9db56550549f028",
+            "sha1": "40cd66f1c55994473398291ca53bd13a34c294bf",
+            "sha256": "07e9a91504a2054f7c40b0e4c149d3175af248bf056db248af1d8d4e073be4ec","description": "API code for the OpenMRS Query Store Module."            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "querystore-api-1.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/querystore-1.0.0-SNAPSHOT\/lib\/querystore-api-1.0.0-SNAPSHOT.jar"
-,"sha256": "73ab9cae2725a491e1081ed9da5f834e7b20996d6287585224dd9cb291b3292b",
-                    "sha1": "74eff7ac45d5c59a186e0d1a66371f39bbfdd367",
-                    "md5": "5891844ad4cea3568f7f3ca662c9e6be"
+,"sha256": "07e9a91504a2054f7c40b0e4c149d3175af248bf056db248af1d8d4e073be4ec",
+                    "sha1": "40cd66f1c55994473398291ca53bd13a34c294bf",
+                    "md5": "853ab3cf749326a6b9db56550549f028"
                 }
             ]
             ,"evidenceCollected": {
