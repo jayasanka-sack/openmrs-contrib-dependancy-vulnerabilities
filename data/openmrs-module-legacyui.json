@@ -5,117 +5,27 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-09-08T15:13:29Z"
+                "timestamp": "2026-09-27T15:45:17Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-09-08T14:55:04Z"
+                "timestamp": "2026-09-27T15:16:27Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-09-08T15:13:29Z"
+                "timestamp": "2026-09-27T15:45:17Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-09-08T14:55:04Z"
+                "timestamp": "2026-09-27T15:16:27Z"
             }
         ]
 
-            ,"analysisExceptions":[
-{            
-            
-            
-            "exception":{"message":"org.owasp.dependencycheck.analyzer.exception.AnalysisException: Could not connect to Central search. Analysis failed; disabling Central analyzer - this could lead to both false positives and false negatives."
-                ,"stackTrace":[
-"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:332)"
-,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
-,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
-,"java.base\/java.lang.Thread.run(Thread.java:1474)"
-                ]
-                ,            
-            
-            
-            "cause":{"message":"java.io.IOException: Finally failed connecting to Central search. Giving up after 3 tries."
-                ,"stackTrace":[
-"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:380)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
-,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
-,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
-,"java.base\/java.lang.Thread.run(Thread.java:1474)"
-                ]
-                ,            
-            
-            
-            "cause":{"message":"java.net.SocketTimeoutException: Read timed out"
-                ,"stackTrace":[
-"java.base\/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:277)"
-,"java.base\/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:302)"
-,"java.base\/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:354)"
-,"java.base\/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:798)"
-,"java.base\/java.net.Socket$SocketInputStream.implRead(Socket.java:985)"
-,"java.base\/java.net.Socket$SocketInputStream.read(Socket.java:975)"
-,"java.base\/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489)"
-,"java.base\/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)"
-,"java.base\/sun.security.ssl.SSLSocketInputRecord.bytesInCompletePacket(SSLSocketInputRecord.java:70)"
-,"java.base\/sun.security.ssl.SSLSocketImpl.readApplicationRecord(SSLSocketImpl.java:1461)"
-,"java.base\/sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:1068)"
-,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.fillBuffer(SessionInputBufferImpl.java:149)"
-,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.readLine(SessionInputBufferImpl.java:280)"
-,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:250)"
-,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:56)"
-,"org.apache.hc.core5.http.impl.io.DefaultBHttpClientConnection.receiveResponseHeader(DefaultBHttpClientConnection.java:331)"
-,"org.apache.hc.core5.http.impl.io.HttpRequestExecutor.execute(HttpRequestExecutor.java:197)"
-,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.lambda$execute$0(InternalExecRuntime.java:236)"
-,"org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager$InternalConnectionEndpoint.execute(PoolingHttpClientConnectionManager.java:851)"
-,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.execute(InternalExecRuntime.java:233)"
-,"org.apache.hc.client5.http.impl.classic.MainClientExec.execute(MainClientExec.java:120)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:192)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:138)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:186)"
-,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:245)"
-,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:188)"
-,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:714)"
-,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:684)"
-,"org.owasp.dependencycheck.data.central.CentralSearch.searchSha1(CentralSearch.java:163)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:357)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
-,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
-,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
-,"java.base\/java.lang.Thread.run(Thread.java:1474)"
-                ]
-            }
-
-            }
-
-            }
-}
-            ]
 
     },
     "projectInfo": {
         "name": "openmrs-module-legacyui",
-        "reportDate": "2026-09-08T20:50:40.478613873Z",
+        "reportDate": "2026-09-28T14:30:21.036908106Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -7743,9 +7653,23 @@
             "filePath": "\/github\/workspace\/omod\/target\/legacyui-3.0.0-SNAPSHOT\/lib\/jfreechart-1.0.12.jar"
 ,"md5": "7e2f2803f493174c7a4352e6f130733d",
             "sha1": "47e8a2e9e052d292e416a6fd5292a77b54c48fac",
-            "sha256": "b90e35874f89cf910c20214dce84c4906a09b908e4761ac32e248fe1b36102c3"            ,"evidenceCollected": {
+            "sha256": "b90e35874f89cf910c20214dce84c4906a09b908e4761ac32e248fe1b36102c3","description": "\n        JFreeChart is a class library, written in Java, for generating charts. Utilising the Java2D APIs, it currently\n        supports bar charts, pie charts, line charts, XY-plots and time series plots.\n    ","license": "GNU Lesser General Public Licence: http:\/\/www.gnu.org\/licenses\/lgpl.txt"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "central",
+                            "name": "artifactid",
+                            "value": "jfreechart"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "central",
+                            "name": "groupid",
+                            "value": "jfree"
+                        }
+,{
                             "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
@@ -7766,9 +7690,58 @@
                             "name": "package name",
                             "value": "jfree"
                         }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "artifactid",
+                            "value": "jfreechart"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "groupid",
+                            "value": "jfree"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "pom",
+                            "name": "name",
+                            "value": "jfreechart"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "pom",
+                            "name": "organization name",
+                            "value": "JFree.org"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "organization url",
+                            "value": "http:\/\/www.jfree.org\/"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "url",
+                            "value": "http:\/\/www.jfree.org\/jfreechart\/"
+                        }
                 ],
                 "productEvidence": [
 {
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "central",
+                            "name": "artifactid",
+                            "value": "jfreechart"
+                    }
+,{
                             "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
@@ -7782,14 +7755,56 @@
                             "name": "package name",
                             "value": "chart"
                     }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "artifactid",
+                            "value": "jfreechart"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "groupid",
+                            "value": "jfree"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "pom",
+                            "name": "name",
+                            "value": "jfreechart"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "organization name",
+                            "value": "JFree.org"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "organization url",
+                            "value": "http:\/\/www.jfree.org\/"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "url",
+                            "value": "http:\/\/www.jfree.org\/jfreechart\/"
+                    }
                 ],
                 "versionEvidence": [
                     {
                         "type": "version",
-                        "confidence": "MEDIUM",
-                        "source": "file",
-                        "name": "name",
-                        "value": "jfreechart"
+                        "confidence": "HIGHEST",
+                        "source": "central",
+                        "name": "version",
+                        "value": "1.0.12"
                     }
 ,                    {
                         "type": "version",
@@ -7798,12 +7813,23 @@
                         "name": "version",
                         "value": "1.0.12"
                     }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGHEST",
+                        "source": "pom",
+                        "name": "version",
+                        "value": "1.0.12"
+                    }
                 ]
             }
-                ,"vulnerabilityIds": [
+                ,"packages": [
+                    {
+                        "id": "pkg:maven\/jfree\/jfreechart@1.0.12"
+,"confidence": "HIGH"                    }
+            ]                ,"vulnerabilityIds": [
                 {
                     "id": "cpe:2.3:a:jfree:jfreechart:1.0.12:*:*:*:*:*:*:*"
-,"confidence": "LOW"                }
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Ajfree%3Ajfreechart%3A1.0.12%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
@@ -8607,9 +8633,9 @@
             "isVirtual": false,
             "fileName": "legacyui-3.0.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/omod\/target\/legacyui-3.0.0-SNAPSHOT-tests.jar"
-,"md5": "7244e6611111a6543b76d8ece6cd5b85",
-            "sha1": "b7a5ae5b7faa7219685d284c1b2fcba5bb4a064c",
-            "sha256": "9291eddc34e27f852cef6f0814779810194fd78ec91424d288ccf9eb046f48ed"            ,"evidenceCollected": {
+,"md5": "ad57ebade37624a746e67b26b5ce4db6",
+            "sha1": "b100b7a153cc63b8c248ad15462f76e2a3fbf5d7",
+            "sha256": "3288f072824adc63b24acfeb28de6233779587f51c865b34e5fcba90f90f4055"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -8699,9 +8725,9 @@
             "isVirtual": false,
             "fileName": "legacyui-3.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/legacyui-3.0.0-SNAPSHOT.jar"
-,"md5": "520453984f6e3ab167270913d7ffac67",
-            "sha1": "a51b831e7b4ea15639e310cb02b39941e2127eb6",
-            "sha256": "25ac1ff57b1ca57945128c204d454029a298043692ef6d8f3c51522093ac6764"            ,"evidenceCollected": {
+,"md5": "64f91179263315efdb8e59420a2fc5b5",
+            "sha1": "1b97f10a59625d3ae8c753403805818fa2ba65fd",
+            "sha256": "b0f7aa90a52a2fe10f8290ec2625c9ba337e43323f96f95990bf6b3915a87dd3"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -8791,16 +8817,16 @@
             "isVirtual": false,
             "fileName": "legacyui-api-3.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/legacyui-api-3.0.0-SNAPSHOT.jar"
-,"md5": "ef875f2e19665502e0faca9bab26acc1",
-            "sha1": "37c56ce9d25f5dcab9994d7b36f476cbce349160",
-            "sha256": "46b87c5c98593c44dc4eec2ebf387eda8efa6a89eb31af3a21a0bccd687d1a3e","description": "API project for LegacyUI"            ,"relatedDependencies": [
+,"md5": "576856497679f5e335a00bc09e5ccd1d",
+            "sha1": "1a4d5a692929af0475bc0e869f1e22181d78da16",
+            "sha256": "02ab4eabd9db11b2c49041501b191389264b7254bf4fcef037f61945aca7ee0a","description": "API project for LegacyUI"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "legacyui-api-3.0.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/legacyui-api-3.0.0-SNAPSHOT-tests.jar"
-,"sha256": "a3777b6d70494a639f37680f844f18442c135dc48519e3e5ee5bad5563784841",
-                    "sha1": "3dcf574ba9cd65fc7b2cff922501d4b304f5190c",
-                    "md5": "3a774ff5d60b289ea72af4c2e5f2856a",
+,"sha256": "b91e75ee5651c5c9599e12db10548f666f4f173a4ed8056fd2f1d2efdde75a3c",
+                    "sha1": "98a827223cd93b94ab1478684555c8078ffabf65",
+                    "md5": "8579e35742533abc6d6e4ef72f72b18d",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/legacyui-api@3.0.0-SNAPSHOT"
@@ -8811,9 +8837,9 @@
                     "isVirtual": false,
                     "fileName": "legacyui-api-3.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/legacyui-3.0.0-SNAPSHOT\/lib\/legacyui-api-3.0.0-SNAPSHOT.jar"
-,"sha256": "46b87c5c98593c44dc4eec2ebf387eda8efa6a89eb31af3a21a0bccd687d1a3e",
-                    "sha1": "37c56ce9d25f5dcab9994d7b36f476cbce349160",
-                    "md5": "ef875f2e19665502e0faca9bab26acc1"
+,"sha256": "02ab4eabd9db11b2c49041501b191389264b7254bf4fcef037f61945aca7ee0a",
+                    "sha1": "1a4d5a692929af0475bc0e869f1e22181d78da16",
+                    "md5": "576856497679f5e335a00bc09e5ccd1d"
                 }
             ]
             ,"evidenceCollected": {
