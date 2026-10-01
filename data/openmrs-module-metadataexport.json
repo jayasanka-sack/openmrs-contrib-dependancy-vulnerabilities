@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-metadataexport",
-        "reportDate": "2026-10-01T05:53:04.435087401Z",
+        "reportDate": "2026-10-01T06:01:21.850606137Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -38,7 +38,7 @@
 {
             "isVirtual": false,
             "fileName": "lombok-1.18.38.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/metadataexport-1.0.0\/lib\/lombok-1.18.38.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/metadataexport-1.1.0-SNAPSHOT\/lib\/lombok-1.18.38.jar"
 ,"md5": "789cacd8d3969e9d23e6e6baec747f70",
             "sha1": "57f8f5e02e92a30fd21b80cbd426a4172b5f8e29",
             "sha256": "1e1e427c36ff63c44fd30ef292d9e773ea3154460ab6265d3fed7e6f5bc50fb9","description": "Spice up your java: Automatic Resource Management, automatic generation of getters, setters, equals, hashCode and toString, and more!","license": "The MIT License: https:\/\/projectlombok.org\/LICENSE"            ,"evidenceCollected": {
@@ -309,7 +309,7 @@
         },{
             "isVirtual": false,
             "fileName": "lombok-1.18.38.jar: mavenEcjBootstrapAgent.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/metadataexport-1.0.0\/lib\/lombok-1.18.38.jar\/lombok\/launch\/mavenEcjBootstrapAgent.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/metadataexport-1.1.0-SNAPSHOT\/lib\/lombok-1.18.38.jar\/lombok\/launch\/mavenEcjBootstrapAgent.jar"
 ,"md5": "885d5d6be90a5dcd4b82cdf741e3f31a",
             "sha1": "e1f7f1779f40157fd0b984c1bc32a0cb45cae66e",
             "sha256": "74a80a6ee84e5c6fe497dfcc46a46dbe30578525e747eb531e918ee0750c8da9"            ,"evidenceCollected": {
@@ -372,11 +372,11 @@
 
         },{
             "isVirtual": false,
-            "fileName": "metadataexport-1.0.0-javadoc.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/metadataexport-1.0.0-javadoc.jar"
-,"md5": "f69f9852f22e4f41e8c36bb129b37d24",
-            "sha1": "30191876ea54b18a8adc1a957ddd0470213b0825",
-            "sha256": "bd017c2f7770e445f3fc626badc28c867519e827344cda002f63cbbde514aa38"            ,"evidenceCollected": {
+            "fileName": "metadataexport-1.1.0-SNAPSHOT-javadoc.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/metadataexport-1.1.0-SNAPSHOT-javadoc.jar"
+,"md5": "2265bed982ae3e74e35c364fa60af9fc",
+            "sha1": "e4d6bbbd4ccce994af4c538759f1e19f043f3923",
+            "sha256": "4e739d8fcc170a02c5c984d51e98af24765a9eabbccfb079d77c30c71c542380"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -408,18 +408,18 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "1.0.0"
+                        "value": "1.1.0.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "metadataexport-1.0.0-sources.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/metadataexport-1.0.0-sources.jar"
-,"md5": "9d8607a5f4c4a9e63527e128ec1a7954",
-            "sha1": "566d9b2f23fb621818532f18eed26ec4fc8f925d",
-            "sha256": "07ebe5d012c29fb6d928a7a312b95440fc98945a512abd441a0b41fdc0a4fa08"            ,"evidenceCollected": {
+            "fileName": "metadataexport-1.1.0-SNAPSHOT-sources.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/metadataexport-1.1.0-SNAPSHOT-sources.jar"
+,"md5": "a1862ddc761c39600c46f4c2e5f56551",
+            "sha1": "a63f694e63845b568d66f84e1f7c72c9ee55d6da",
+            "sha256": "e53deba291609c8a1c37dd327a5966b047ce4b10ad6167c1bac35d62b0359331"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -451,28 +451,28 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "1.0.0"
+                        "value": "1.1.0.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "metadataexport-1.0.0-tests.jar (shaded: org.openmrs.module:metadataexport-omod:1.0.0)",
-            "filePath": "\/github\/workspace\/omod\/target\/metadataexport-1.0.0-tests.jar\/META-INF\/maven\/org.openmrs.module\/metadataexport-omod\/pom.xml"
-,"md5": "63c95fb923de8423ba092c862763185a",
-            "sha1": "dbfb6ed66aaee6a6ceea80ee901b431ac598a636",
-            "sha256": "31c7688a48b84be88186e2852e45c7b75bfb0c861a6dc8e7fb998275febee3fd","description": "Omod submodule for Metadata Export"            ,"relatedDependencies": [
+            "fileName": "metadataexport-1.1.0-SNAPSHOT-tests.jar (shaded: org.openmrs.module:metadataexport-omod:1.1.0-SNAPSHOT)",
+            "filePath": "\/github\/workspace\/omod\/target\/metadataexport-1.1.0-SNAPSHOT-tests.jar\/META-INF\/maven\/org.openmrs.module\/metadataexport-omod\/pom.xml"
+,"md5": "4070f5d24454ed769a76c47480564b5c",
+            "sha1": "f8b6070015929ea267b63bb9284d0cafe2428227",
+            "sha256": "15f9c8685956b9d0ccb96b2613d96ad5c17dbd60341251bde45ee5cb5c9e23db","description": "Omod submodule for Metadata Export"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "metadataexport-1.0.0.jar (shaded: org.openmrs.module:metadataexport-omod:1.0.0)",
-                    "filePath": "\/github\/workspace\/omod\/target\/metadataexport-1.0.0.jar\/META-INF\/maven\/org.openmrs.module\/metadataexport-omod\/pom.xml"
-,"sha256": "31c7688a48b84be88186e2852e45c7b75bfb0c861a6dc8e7fb998275febee3fd",
-                    "sha1": "dbfb6ed66aaee6a6ceea80ee901b431ac598a636",
-                    "md5": "63c95fb923de8423ba092c862763185a",
+                    "fileName": "metadataexport-1.1.0-SNAPSHOT.jar (shaded: org.openmrs.module:metadataexport-omod:1.1.0-SNAPSHOT)",
+                    "filePath": "\/github\/workspace\/omod\/target\/metadataexport-1.1.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/metadataexport-omod\/pom.xml"
+,"sha256": "15f9c8685956b9d0ccb96b2613d96ad5c17dbd60341251bde45ee5cb5c9e23db",
+                    "sha1": "f8b6070015929ea267b63bb9284d0cafe2428227",
+                    "md5": "4070f5d24454ed769a76c47480564b5c",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/metadataexport-omod@1.0.0"
+                                "id": "pkg:maven/org.openmrs.module/metadataexport-omod@1.1.0-SNAPSHOT"
                             }
                     ]
                 }
@@ -544,18 +544,18 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "1.0.0"
+                        "value": "1.1.0-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/metadataexport-omod@1.0.0"
+                        "id": "pkg:maven\/org.openmrs.module\/metadataexport-omod@1.1.0-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:1.0.0:*:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A1.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:1.1.0:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A1.1.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
             ,"suppressedVulnerabilities": [
  {
@@ -1058,11 +1058,11 @@
                     }                ]
                 }            ]        },{
             "isVirtual": false,
-            "fileName": "metadataexport-1.0.0-tests.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/metadataexport-1.0.0-tests.jar"
-,"md5": "8c4a7e5c6d220c520027ebaac04379a5",
-            "sha1": "2645011a91d12c3c393208bc507be937c74f4e08",
-            "sha256": "e3b0aa91592da71d8b0e9085b18084e3e662420011adac7ab936452ec752aa9e"            ,"evidenceCollected": {
+            "fileName": "metadataexport-1.1.0-SNAPSHOT-tests.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/metadataexport-1.1.0-SNAPSHOT-tests.jar"
+,"md5": "3ee41b4629b13c9e139e5f4c4153b4e7",
+            "sha1": "2b5313a2656385e02d8406be2ac80b887ca6fba4",
+            "sha256": "37958968a185e9bce6c7258bea5f7b6bf614db063e63e9cb38488ea763ca556a"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1150,7 +1150,7 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "1.0.0"
+                        "value": "1.1.0.snapshot"
                     }
 ,                    {
                         "type": "version",
@@ -1164,11 +1164,11 @@
 
         },{
             "isVirtual": false,
-            "fileName": "metadataexport-1.0.0.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/metadataexport-1.0.0.jar"
-,"md5": "0525747d114d14662f551ee2a2187657",
-            "sha1": "fe619fcfddd2b2a0712aeef726583dcbfd85fd06",
-            "sha256": "ed17838021f7279efb30d6dbf4cb180b91ef09be4929740251dfa10eca8c299c"            ,"evidenceCollected": {
+            "fileName": "metadataexport-1.1.0-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/metadataexport-1.1.0-SNAPSHOT.jar"
+,"md5": "078d88e38bbe573ee259e0bde2d42614",
+            "sha1": "2882c16962017ef4b7cbc02bc5cae23433b26185",
+            "sha256": "e9ead1f72c95c8131aff0dce711b0ec50b9b8a04c68859fdd03edd980653eb32"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1256,7 +1256,7 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "1.0.0"
+                        "value": "1.1.0.snapshot"
                     }
 ,                    {
                         "type": "version",
@@ -1270,11 +1270,11 @@
 
         },{
             "isVirtual": false,
-            "fileName": "metadataexport-api-1.0.0-javadoc.jar",
-            "filePath": "\/github\/workspace\/api\/target\/metadataexport-api-1.0.0-javadoc.jar"
-,"md5": "3fb6dda1b2dcef6a8d6d994d0e03fc3c",
-            "sha1": "9100d3773a75eee519c521838cf87f1cfaec04e4",
-            "sha256": "59408a90539506ee36a99427ddb77d1fa5d435332801f69858ea7c800c78adba"            ,"evidenceCollected": {
+            "fileName": "metadataexport-api-1.1.0-SNAPSHOT-javadoc.jar",
+            "filePath": "\/github\/workspace\/api\/target\/metadataexport-api-1.1.0-SNAPSHOT-javadoc.jar"
+,"md5": "fe496d56750eb0478302104e2c2472f0",
+            "sha1": "37f0a7a7706046a191771cbcc7dbb46fdec3ce86",
+            "sha256": "5043c51d4c76e813c19bfee6045f21c3823371802da5e6795cc353768fa0883a"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1306,22 +1306,22 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "1.0.0"
+                        "value": "1.1.0.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "metadataexport-api-1.0.0-javadoc.jar: script.js",
-            "filePath": "\/github\/workspace\/api\/target\/metadataexport-api-1.0.0-javadoc.jar\/script.js"
+            "fileName": "metadataexport-api-1.1.0-SNAPSHOT-javadoc.jar: script.js",
+            "filePath": "\/github\/workspace\/api\/target\/metadataexport-api-1.1.0-SNAPSHOT-javadoc.jar\/script.js"
 ,"md5": "4a010b8264c9873452f055748133bb29",
             "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
             "sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "metadataexport-1.0.0-javadoc.jar: script.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/metadataexport-1.0.0-javadoc.jar\/script.js"
+                    "fileName": "metadataexport-1.1.0-SNAPSHOT-javadoc.jar: script.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/metadataexport-1.1.0-SNAPSHOT-javadoc.jar\/script.js"
 ,"sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7",
                     "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
                     "md5": "4a010b8264c9873452f055748133bb29"
@@ -1354,11 +1354,11 @@
 
         },{
             "isVirtual": false,
-            "fileName": "metadataexport-api-1.0.0-sources.jar",
-            "filePath": "\/github\/workspace\/api\/target\/metadataexport-api-1.0.0-sources.jar"
-,"md5": "77c6246800f57e461e0f0e5a6eb7ebf4",
-            "sha1": "72d680ce8f5fc1157dc18426cce540ca2b26919a",
-            "sha256": "3b7657c448a04250f1b8b01ea101eb01c6b89d68d32932ad736610d80b910f27"            ,"evidenceCollected": {
+            "fileName": "metadataexport-api-1.1.0-SNAPSHOT-sources.jar",
+            "filePath": "\/github\/workspace\/api\/target\/metadataexport-api-1.1.0-SNAPSHOT-sources.jar"
+,"md5": "39b55ad290151c5fe646d80d9f9dadf2",
+            "sha1": "353766b67cbaec9a7c0ca96ab74282cb9e4e193b",
+            "sha256": "0760ec69d13e0697ecd3854a9bbb07b79d5b81b2dc4541a5853cd8e0bb174540"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1390,38 +1390,38 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "1.0.0"
+                        "value": "1.1.0.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "metadataexport-api-1.0.0.jar",
-            "filePath": "\/github\/workspace\/api\/target\/metadataexport-api-1.0.0.jar"
-,"md5": "c4de453a9808afb97d8c1e64385e38e4",
-            "sha1": "27775dea2c2b7058f505adc41a5360a5667aa3c3",
-            "sha256": "2eba3553064131924028e0d8b0a9670c9e32c315cef1a346d9ab8eefa7ef7661","description": "API project for Metadata Export"            ,"relatedDependencies": [
+            "fileName": "metadataexport-api-1.1.0-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/api\/target\/metadataexport-api-1.1.0-SNAPSHOT.jar"
+,"md5": "31f07e71fed8a4456a8a2508528c1fd4",
+            "sha1": "8e4c53229d3281c351ab84a59042fc4214ec2adc",
+            "sha256": "02de0ae7e20ed9725ad8c9df1b47e14505cddd5514da675aa2aebaa6a4bfa4b6","description": "API project for Metadata Export"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "metadataexport-api-1.0.0-tests.jar",
-                    "filePath": "\/github\/workspace\/api\/target\/metadataexport-api-1.0.0-tests.jar"
-,"sha256": "9fcd9c37d8022468e1973304e6b2f0f4ee86a09b5172ac401138d9939ae2aabe",
-                    "sha1": "17b7a082d8d71b36a9c4e9926623d7c682fa7265",
-                    "md5": "3629f3cf942e9a21c9e4645ab085157e",
+                    "fileName": "metadataexport-api-1.1.0-SNAPSHOT-tests.jar",
+                    "filePath": "\/github\/workspace\/api\/target\/metadataexport-api-1.1.0-SNAPSHOT-tests.jar"
+,"sha256": "1ebfd1708e6e9982aed210e4e981bb3daf88af9fbbb98867d4d296fdd2f1acc4",
+                    "sha1": "ae60f3f4e5d26d811eaafa8823794d9b65c3a4f2",
+                    "md5": "adf8336c95ae5e0ce6506310bf71b920",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/metadataexport-api@1.0.0"
+                                "id": "pkg:maven/org.openmrs.module/metadataexport-api@1.1.0-SNAPSHOT"
                             }
                     ]
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "metadataexport-api-1.0.0.jar",
-                    "filePath": "\/github\/workspace\/omod\/target\/metadataexport-1.0.0\/lib\/metadataexport-api-1.0.0.jar"
-,"sha256": "2eba3553064131924028e0d8b0a9670c9e32c315cef1a346d9ab8eefa7ef7661",
-                    "sha1": "27775dea2c2b7058f505adc41a5360a5667aa3c3",
-                    "md5": "c4de453a9808afb97d8c1e64385e38e4"
+                    "fileName": "metadataexport-api-1.1.0-SNAPSHOT.jar",
+                    "filePath": "\/github\/workspace\/omod\/target\/metadataexport-1.1.0-SNAPSHOT\/lib\/metadataexport-api-1.1.0-SNAPSHOT.jar"
+,"sha256": "02de0ae7e20ed9725ad8c9df1b47e14505cddd5514da675aa2aebaa6a4bfa4b6",
+                    "sha1": "8e4c53229d3281c351ab84a59042fc4214ec2adc",
+                    "md5": "31f07e71fed8a4456a8a2508528c1fd4"
                 }
             ]
             ,"evidenceCollected": {
@@ -1586,28 +1586,21 @@
                 "versionEvidence": [
                     {
                         "type": "version",
-                        "confidence": "HIGH",
-                        "source": "file",
-                        "name": "version",
-                        "value": "1.0.0"
-                    }
-,                    {
-                        "type": "version",
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "1.0.0"
+                        "value": "1.1.0-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/metadataexport-api@1.0.0"
+                        "id": "pkg:maven\/org.openmrs.module\/metadataexport-api@1.1.0-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:1.0.0:*:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A1.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:1.1.0:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A1.1.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
             ,"suppressedVulnerabilities": [
  {
