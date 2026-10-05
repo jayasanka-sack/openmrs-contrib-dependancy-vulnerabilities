@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-09-09T15:13:28Z"
+                "timestamp": "2026-10-04T15:54:37Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-09-09T15:03:00Z"
+                "timestamp": "2026-10-04T15:16:33Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-09-09T15:13:28Z"
+                "timestamp": "2026-10-04T15:54:37Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-09-09T15:03:00Z"
+                "timestamp": "2026-10-04T15:16:33Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-htmlwidgets",
-        "reportDate": "2026-09-09T16:58:18.563338748Z",
+        "reportDate": "2026-10-05T11:16:03.627192507Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -37,11 +37,11 @@
     "dependencies": [
 {
             "isVirtual": false,
-            "fileName": "htmlwidgets-2.1.0-SNAPSHOT-javadoc.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-2.1.0-SNAPSHOT-javadoc.jar"
-,"md5": "e41a064326e79516ad094d746cf8703a",
-            "sha1": "70a190093e09f2cacaed3c38435cbb8c07327dd5",
-            "sha256": "77e1663db2e8dd852c4d857840075efe45dcbba35cb6ec1006463c81fef98699"            ,"evidenceCollected": {
+            "fileName": "htmlwidgets-3.0.0-SNAPSHOT-javadoc.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-3.0.0-SNAPSHOT-javadoc.jar"
+,"md5": "9cddb8e6e08650378e8137aa04edfb6f",
+            "sha1": "008d988e14789bb1a4005401da0d3fc61e4163d8",
+            "sha256": "97635d43d8a7f80a21033ab6c1d48459d7d86b279b6bcc2cf97d25d97e403311"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -73,18 +73,118 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "2.1.0.snapshot"
+                        "value": "3.0.0.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "htmlwidgets-2.1.0-SNAPSHOT.jar (shaded: org.openmrs.module:htmlwidgets-omod:2.1.0-SNAPSHOT)",
-            "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-2.1.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/htmlwidgets-omod\/pom.xml"
-,"md5": "8166f666c5681730556999c3369b0414",
-            "sha1": "0feaafdd7c3eff4e96d6c35a5043b85b630e25dd",
-            "sha256": "b49a6f1de3f39e44bc5c92f99796eafc1a7722b0932268f23dd81791de9177ea","description": "OpenMRS module project for HTML Widgets"            ,"evidenceCollected": {
+            "fileName": "htmlwidgets-3.0.0-SNAPSHOT-javadoc.jar: member-search-index.js",
+            "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-3.0.0-SNAPSHOT-javadoc.jar\/member-search-index.js"
+,"md5": "6629b4657a0fcc23586c85f18cf331a4",
+            "sha1": "aeed8afebaa627d92d5242b5c5d23bdc4a484240",
+            "sha256": "931557fd4f9ac6035a27f3dde1f789f22cb901e951c519686a51de8b327f0976"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "member-search-index.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/member-search-index.js"
+,"sha256": "931557fd4f9ac6035a27f3dde1f789f22cb901e951c519686a51de8b327f0976",
+                    "sha1": "aeed8afebaa627d92d5242b5c5d23bdc4a484240",
+                    "md5": "6629b4657a0fcc23586c85f18cf331a4"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "htmlwidgets-3.0.0-SNAPSHOT-javadoc.jar: package-search-index.js",
+            "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-3.0.0-SNAPSHOT-javadoc.jar\/package-search-index.js"
+,"md5": "0399f2d65e23f67b8713c5ebbfac9189",
+            "sha1": "2b88d3acd2f305262f032169029535119fbf646e",
+            "sha256": "afc7f618d6ef0981ffab4b6104b457b925561ec728708aea7b66f4db3579625c"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "package-search-index.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/package-search-index.js"
+,"sha256": "afc7f618d6ef0981ffab4b6104b457b925561ec728708aea7b66f4db3579625c",
+                    "sha1": "2b88d3acd2f305262f032169029535119fbf646e",
+                    "md5": "0399f2d65e23f67b8713c5ebbfac9189"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "htmlwidgets-3.0.0-SNAPSHOT-javadoc.jar: tag-search-index.js",
+            "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-3.0.0-SNAPSHOT-javadoc.jar\/tag-search-index.js"
+,"md5": "95810a7878ddd3f49d938eb6b5c0f1b2",
+            "sha1": "4d0358e131242bfb1a29d1db368e9e24381ad979",
+            "sha256": "e31bd7c6847cd8b49a884fe01244f740ad184cdb7aa6449830be21985158f0d9"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "tag-search-index.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/tag-search-index.js"
+,"sha256": "e31bd7c6847cd8b49a884fe01244f740ad184cdb7aa6449830be21985158f0d9",
+                    "sha1": "4d0358e131242bfb1a29d1db368e9e24381ad979",
+                    "md5": "95810a7878ddd3f49d938eb6b5c0f1b2"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "htmlwidgets-3.0.0-SNAPSHOT-javadoc.jar: type-search-index.js",
+            "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-3.0.0-SNAPSHOT-javadoc.jar\/type-search-index.js"
+,"md5": "a6184deb16a5808d3706092c42df5d9d",
+            "sha1": "92b03f30a509f2ebae6b308bbbd6d2d431d6cda4",
+            "sha256": "1b3b95bbb37f0b74a1115d6f585a861394811b6b4ef265846a7b07a1ab017c23"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "type-search-index.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/type-search-index.js"
+,"sha256": "1b3b95bbb37f0b74a1115d6f585a861394811b6b4ef265846a7b07a1ab017c23",
+                    "sha1": "92b03f30a509f2ebae6b308bbbd6d2d431d6cda4",
+                    "md5": "a6184deb16a5808d3706092c42df5d9d"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "htmlwidgets-3.0.0-SNAPSHOT.jar (shaded: org.openmrs.module:htmlwidgets-omod:3.0.0-SNAPSHOT)",
+            "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-3.0.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/htmlwidgets-omod\/pom.xml"
+,"md5": "4b086a8ff4ec6a0ba49b7929f205c248",
+            "sha1": "e9ccde5e3ef70d4d9b62a836a1730a86f0e7f8b7",
+            "sha256": "88b06081ee401baadd849900452fdd2f4ba0731669d93967f9fbe4c47f02bb8d","description": "OpenMRS module project for HTML Widgets"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -151,662 +251,26 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "2.1.0-SNAPSHOT"
+                        "value": "3.0.0-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/htmlwidgets-omod@2.1.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/htmlwidgets-omod@3.0.0-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:2.1.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A2.1.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:3.0.0:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
-            ,"vulnerabilities": [
- {
-                "source": "NVD",
-                "name": "CVE-2018-19276",
-                    "severity" : "CRITICAL",
-                    "cvssv2": {
-                        "score": 10.0
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "LOW"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "COMPLETE"
-                        ,"integrityImpact": "COMPLETE"
-                        ,"availabilityImpact": "COMPLETE"
-                        ,"severity": "HIGH"
-,"version": "2.0","exploitabilityScore": "10.0","impactScore": "10.0"                    },
-                    "cvssv3": {
-                        "baseScore": 9.8
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "HIGH"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "CRITICAL"
-,"exploitabilityScore": "3.9","impactScore": "5.9","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-502"                    ],
-                "description": "OpenMRS before 2.24.0 is affected by an Insecure Object Deserialization vulnerability that allows an unauthenticated user to execute arbitrary commands on the targeted system via crafted XML data in a request body.",
-                "notes": "",
-                "references": [
- {
-                        "source": "cve@mitre.org"
-,"url": "https:\/\/know.bishopfox.com\/advisories\/news\/2019\/02\/openmrs-insecure-object-deserialization","name": "THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/know.bishopfox.com\/advisories\/news\/2019\/02\/openmrs-insecure-object-deserialization","name": "THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "http:\/\/packetstormsecurity.com\/files\/151553\/OpenMRS-Platform-Insecure-Object-Deserialization.html","name": "EXPLOIT,THIRD_PARTY_ADVISORY,VDB_ENTRY"                    }, {
-                        "source": "cve@mitre.org"
-,"url": "http:\/\/packetstormsecurity.com\/files\/155691\/OpenMRS-Java-Deserialization-Remote-Code-Execution.html","name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"                    }, {
-                        "source": "cve@mitre.org"
-,"url": "https:\/\/talk.openmrs.org\/t\/critical-security-advisory-cve-2018-19276-2019-02-04\/21607","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "cve@mitre.org"
-,"url": "https:\/\/www.exploit-db.com\/exploits\/46327\/","name": "EXPLOIT,THIRD_PARTY_ADVISORY,VDB_ENTRY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/www.exploit-db.com\/exploits\/46327\/","name": "EXPLOIT,THIRD_PARTY_ADVISORY,VDB_ENTRY"                    }, {
-                        "source": "cve@mitre.org"
-,"url": "http:\/\/packetstormsecurity.com\/files\/151553\/OpenMRS-Platform-Insecure-Object-Deserialization.html","name": "EXPLOIT,THIRD_PARTY_ADVISORY,VDB_ENTRY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "http:\/\/packetstormsecurity.com\/files\/155691\/OpenMRS-Java-Deserialization-Remote-Code-Execution.html","name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/talk.openmrs.org\/t\/critical-security-advisory-cve-2018-19276-2019-02-04\/21607","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"1.12.0","versionEndExcluding":"1.12.1"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.0.0","versionEndExcluding":"2.0.8"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"2.1.0","versionEndExcluding":"2.1.4"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2022-23612",
-                    "severity" : "HIGH",
-                    "cvssv2": {
-                        "score": 5.0
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "LOW"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "PARTIAL"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "NONE"
-                        ,"severity": "MEDIUM"
-,"version": "2.0","exploitabilityScore": "10.0","impactScore": "2.9"                    },
-                    "cvssv3": {
-                        "baseScore": 7.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "HIGH"
-,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-22"                    ],
-                "description": "OpenMRS is a patient-based medical record system focusing on giving providers a free customizable electronic medical record system. Affected versions are subject to arbitrary file exfiltration due to failure to sanitize request when satisfying GET requests for `\/images` & `\/initfilter\/scripts`. This can allow an attacker to access any file on a system running OpenMRS that is accessible to the user id OpenMRS is running under. Affected implementations should update to the latest patch version of OpenMRS Core for the minor version they use. These are: 2.1.5, 2.2.1, 2.3.5, 2.4.5 and 2.5.3. As a general rule, this vulnerability is already mitigated by Tomcat's URL normalization in Tomcat 7.0.28+. Users on older versions of Tomcat should consider upgrading their Tomcat instance as well as their OpenMRS instance.",
-                "notes": "",
-                "references": [
- {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/commit\/db8454bf19a092a78d53ee4dba2af628b730a6e7#diff-7c64d9f61d4d4e2ddba92920d7cf63ec96091b308d43904956b3846bc0c26d80R128","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/security\/advisories\/GHSA-8rgr-ww69-jv65","name": "EXPLOIT,PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/blob\/ee3373a7a775bfdfa263e2e912c72e64342fb4f0\/web\/src\/main\/java\/org\/openmrs\/web\/filter\/StartupFilter.java#L123","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/security\/advisories\/GHSA-8rgr-ww69-jv65","name": "EXPLOIT,PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/lgtm.com\/projects\/g\/openmrs\/openmrs-core\/snapshot\/fb1335c925ca4c94be5a546707b90d2c1efa4dcc\/files\/web\/src\/main\/java\/org\/openmrs\/web\/filter\/StartupFilter.java#L123","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/commit\/db8454bf19a092a78d53ee4dba2af628b730a6e7#diff-7c64d9f61d4d4e2ddba92920d7cf63ec96091b308d43904956b3846bc0c26d80R128","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/blob\/ee3373a7a775bfdfa263e2e912c72e64342fb4f0\/web\/src\/main\/java\/org\/openmrs\/web\/filter\/StartupFilter.java#L123","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/lgtm.com\/projects\/g\/openmrs\/openmrs-core\/snapshot\/fb1335c925ca4c94be5a546707b90d2c1efa4dcc\/files\/web\/src\/main\/java\/org\/openmrs\/web\/filter\/StartupFilter.java#L123","name": "PATCH,THIRD_PARTY_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"1.6","versionEndExcluding":"2.1.5"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.2.0","versionEndExcluding":"2.2.1"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.3.0","versionEndExcluding":"2.3.5"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.4.0","versionEndExcluding":"2.4.5"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.5.0","versionEndExcluding":"2.5.3"                        }
-                    }                ]
-                }            ]            ,"suppressedVulnerabilities": [
- {
-                "source": "NVD",
-                "name": "CVE-2017-12796",
-                    "cvssv2": {
-                        "score": 10.0
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "LOW"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "COMPLETE"
-                        ,"integrityImpact": "COMPLETE"
-                        ,"availabilityImpact": "COMPLETE"
-                        ,"severity": "HIGH"
-,"version": "2.0","exploitabilityScore": "10.0","impactScore": "10.0"                    },
-                    "cvssv3": {
-                        "baseScore": 9.8
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "HIGH"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "CRITICAL"
-,"exploitabilityScore": "3.9","impactScore": "5.9","version": "3.0"                    },
-                    "cwes": [
-                        "CWE-502"                    ],
-                "description": "The Reporting Compatibility Add On before 2.0.4 for OpenMRS, as distributed in OpenMRS Reference Application before 2.6.1, does not authenticate users when deserializing XML input into ReportSchema objects. The result is that remote unauthenticated users are able to execute operating system commands by crafting malicious XML payloads, as demonstrated by a single admin\/reports\/reportSchemaXml.form request.",
-                "notes": "CVE-2017-12796: Unauthenticated XML deserialization RCE in the Reporting Compatibility Add On\n        (reportingcompatibility module) before 2.0.4, as shipped in OpenMRS Reference Application\n        before 2.6.1. This finding is a false positive if the scanned artifact is not the\n        reportingcompatibility module itself. The CVE scanner incorrectly matches on the shared\n        openmrs namespace rather than the specific affected artifact.",
-                "references": [
- {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/talk.openmrs.org\/t\/critical-security-advisory-2017-09-12\/13291","name": "VENDOR_ADVISORY"                    }, {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/wiki.openmrs.org\/display\/RES\/Release+Notes+2.6.1","name": "RELEASE_NOTES,VENDOR_ADVISORY"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/isears.github.io\/jekyll\/update\/2017\/10\/21\/openmrs-rce.html","name": "EXPLOIT"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/wiki.openmrs.org\/display\/RES\/Release+Notes+2.6.1","name": "RELEASE_NOTES,VENDOR_ADVISORY"                    }, {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/isears.github.io\/jekyll\/update\/2017\/10\/21\/openmrs-rce.html","name": "EXPLOIT"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/talk.openmrs.org\/t\/critical-security-advisory-2017-09-12\/13291","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndExcluding":"2.6.1"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2021-43094",
-                    "cvssv2": {
-                        "score": 7.5
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "LOW"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "PARTIAL"
-                        ,"integrityImpact": "PARTIAL"
-                        ,"availabilityImpact": "PARTIAL"
-                        ,"severity": "HIGH"
-,"version": "2.0","exploitabilityScore": "10.0","impactScore": "6.4"                    },
-                    "cvssv3": {
-                        "baseScore": 9.8
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "HIGH"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "CRITICAL"
-,"exploitabilityScore": "3.9","impactScore": "5.9","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-89"                    ],
-                "description": "An SQL Injection vulnerability exists in OpenMRS Reference Application Standalone Edition <=2.11 and Platform Standalone Edition <=2.4.0 via GET requests on arbitrary parameters in patient.page.",
-                "notes": "CVE-2021-43094: SQL injection via arbitrary GET parameters in patient.page, affecting\n        OpenMRS Reference Application Standalone Edition <=2.11 and Platform Standalone Edition\n        <=2.4.0. This is a false positive for individual module JARs \u2014 the vulnerability is in the\n        standalone distribution packaging, not in module code. The scanner matches on the shared\n        openmrs namespace.",
-                "references": [
- {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/openmrs.org\/demo\/","name": "PRODUCT"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/wiki.openmrs.org\/display\/docs\/Reporting+Bugs","name": "VENDOR_ADVISORY"                    }, {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/issues.openmrs.org\/browse\/TRUNK-6043","name": "ISSUE_TRACKING,THIRD_PARTY_ADVISORY,VENDOR_ADVISORY"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/issues.openmrs.org\/browse\/TRUNK-6043","name": "ISSUE_TRACKING,THIRD_PARTY_ADVISORY,VENDOR_ADVISORY"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/openmrs.org\/demo\/","name": "PRODUCT"                    }, {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/wiki.openmrs.org\/display\/docs\/Reporting+Bugs","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.4.0"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:reference_application:*:*:*:*:*:*:*:*"
-,"versionEndIncluding":"2.11"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-40076",
-                    "cvssv3": {
-                        "baseScore": 8.8
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "HIGH"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "HIGH"
-,"exploitabilityScore": "2.8","impactScore": "5.9","version": "3.1"                    },
-                    "cvssv4": {
-                        "vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:N\/PR:H\/UI:N\/VC:H\/VI:H\/VA:H\/SC:H\/SI:H\/SA:H\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
-                        ,"source": "security-advisories@github.com"
-                        ,"type": "Secondary"
-                        ,"version": "4.0"
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"attackRequirements": "NONE"
-                        ,"privilegesRequired": "HIGH"
-                        ,"userInteraction": "NONE"
-                        ,"vulnerableSystemConfidentiality": "HIGH"
-                        ,"vulnerableSystemIntegrity": "HIGH"
-                        ,"vulnerableSystemAvailability": "HIGH"
-                        ,"subsequentSystemConfidentiality": "HIGH"
-                        ,"subsequentSystemIntegrity": "HIGH"
-                        ,"subsequentSystemAvailability": "HIGH"
-                        ,"exploitMaturity": "NOT_DEFINED"
-                        ,"confidentialityRequirements": "NOT_DEFINED"
-                        ,"integrityRequirements": "NOT_DEFINED"
-                        ,"availabilityRequirements": "NOT_DEFINED"
-                        ,"modifiedAttackVector": "NOT_DEFINED"
-                        ,"modifiedAttackComplexity": "NOT_DEFINED"
-                        ,"modifiedAttackRequirements": "NOT_DEFINED"
-                        ,"modifiedPrivilegesRequired": "NOT_DEFINED"
-                        ,"modifiedUserInteraction": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemConfidentiality": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemIntegrity": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemAvailability": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemConfidentiality": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemIntegrity": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemAvailability": "NOT_DEFINED"
-                        ,"safety": "NOT_DEFINED"
-                        ,"automatable": "NOT_DEFINED"
-                        ,"recovery": "NOT_DEFINED"
-                        ,"valueDensity": "NOT_DEFINED"
-                        ,"vulnerabilityResponseEffort": "NOT_DEFINED"
-                        ,"providerUrgency": "NOT_DEFINED"
-                        ,"baseScore": 9.4
-                        ,"baseSeverity": "CRITICAL"
-                    },
-                    "cwes": [
-                        "CWE-22"                    ],
-                "description": "OpenMRS Core is an open source electronic medical record system platform. In versions 2.7.8 and earlier and versions 2.8.0 through 2.8.5, the module upload endpoint at POST `\/openmrs\/ws\/rest\/v1\/module` is vulnerable to a Zip Slip path traversal attack. During automatic extraction of uploaded .omod archives in `WebModuleUtil.startModule()`, ZIP entries under web\/module\/ are checked only to see whether the full entry path starts with `..,` and the remaining path is then concatenated into the destination path without normalization or a boundary check. A crafted archive can therefore include entries such as `web\/module\/..\/..\/..\/..\/malicious.jsp` and cause files to be written outside the intended module directory.\n\nAn authenticated attacker with module upload access can write arbitrary files to locations such as the web application root and achieve remote code execution by uploading a JSP file and then requesting it. The issue is compounded by the fact that the module.allow_web_admin runtime property is enforced in the legacy UI controller but not in the REST API upload path, so deployments relying on that property to block web-based module administration remain exposed through the REST endpoint. This issue has been fixed in versions after 2.7.8 in the 2.7.x line and in version 2.8.6 and later.",
-                "notes": "CVE-2026-40076: Zip Slip path traversal in the module upload endpoint\n        (POST \/openmrs\/ws\/rest\/v1\/module) of openmrs-core 2.7.8 and prior and 2.8.0 through 2.8.5,\n        allowing an authenticated attacker with module upload access to write files outside the\n        module directory and achieve RCE. Fixed in openmrs-core 2.8.6. This is a false positive\n        for module JARs \u2014 the vulnerable extraction logic lives in openmrs-core, not in any module.\n        The scanner matches on the shared openmrs namespace.",
-                "references": [
- {
-                    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/security\/advisories\/GHSA-78fc-9688-w8xw","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
-                    "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/security\/advisories\/GHSA-78fc-9688-w8xw","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.7.8"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.8.0","versionEndIncluding":"2.8.5"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-40075",
-                    "cvssv3": {
-                        "baseScore": 7.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "HIGH"
-,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
-                    "cvssv4": {
-                        "vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:P\/PR:N\/UI:N\/VC:H\/VI:N\/VA:N\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
-                        ,"source": "security-advisories@github.com"
-                        ,"type": "Secondary"
-                        ,"version": "4.0"
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"attackRequirements": "PRESENT"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"vulnerableSystemConfidentiality": "HIGH"
-                        ,"vulnerableSystemIntegrity": "NONE"
-                        ,"vulnerableSystemAvailability": "NONE"
-                        ,"subsequentSystemConfidentiality": "NONE"
-                        ,"subsequentSystemIntegrity": "NONE"
-                        ,"subsequentSystemAvailability": "NONE"
-                        ,"exploitMaturity": "NOT_DEFINED"
-                        ,"confidentialityRequirements": "NOT_DEFINED"
-                        ,"integrityRequirements": "NOT_DEFINED"
-                        ,"availabilityRequirements": "NOT_DEFINED"
-                        ,"modifiedAttackVector": "NOT_DEFINED"
-                        ,"modifiedAttackComplexity": "NOT_DEFINED"
-                        ,"modifiedAttackRequirements": "NOT_DEFINED"
-                        ,"modifiedPrivilegesRequired": "NOT_DEFINED"
-                        ,"modifiedUserInteraction": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemConfidentiality": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemIntegrity": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemAvailability": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemConfidentiality": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemIntegrity": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemAvailability": "NOT_DEFINED"
-                        ,"safety": "NOT_DEFINED"
-                        ,"automatable": "NOT_DEFINED"
-                        ,"recovery": "NOT_DEFINED"
-                        ,"valueDensity": "NOT_DEFINED"
-                        ,"vulnerabilityResponseEffort": "NOT_DEFINED"
-                        ,"providerUrgency": "NOT_DEFINED"
-                        ,"baseScore": 8.2
-                        ,"baseSeverity": "HIGH"
-                    },
-                    "cwes": [
-                        "CWE-22"                    ],
-                "description": "OpenMRS Core is an open source electronic medical record system platform. In versions 2.7.8 and earlier and versions 2.8.0 through 2.8.5, the `\/openmrs\/moduleResources\/{moduleid}` endpoint is vulnerable to a path traversal attack. The ModuleResourcesServlet constructs a filesystem path from user-controlled input without performing path boundary validation \u2014 the getFile() method concatenates the user-supplied path into an absolute filesystem path without calling normalize() or checking that the result stays within the allowed module resources directory. Because this endpoint serves static resources required for rendering the login page, it is not protected by authentication filters, allowing unauthenticated exploitation.\n\nAn attacker can traverse directories and read arbitrary files from the server filesystem, including \/etc\/passwd and application configuration files containing database credentials. Successful exploitation requires the target deployment to run on Apache Tomcat versions prior to 8.5.31, where the ..; path parameter bypass is not mitigated by the container. Deployments on Tomcat 8.5.31 or later and Tomcat 9.0.10 or later are protected at the container level, though the underlying code defect remains. This issue has been fixed in versions after 2.7.8 (within the 2.7.x branch) and in version 2.8.6 and later.",
-                "notes": "CVE-2026-40075: Path traversal in the \/openmrs\/moduleResources\/{moduleid} endpoint of\n        openmrs-core 2.7.8 and prior and 2.8.0 through 2.8.5. ModuleResourcesServlet builds a\n        filesystem path from user-controlled input without boundary validation, and because the\n        endpoint is unauthenticated it allows reading arbitrary files. Fixed in openmrs-core 2.8.6.\n        This is a false positive for module JARs \u2014 the vulnerable servlet belongs to openmrs-core,\n        not to any module. The scanner matches on the shared openmrs namespace.",
-                "references": [
- {
-                    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/security\/advisories\/GHSA-jjgj-cx3q-pw4w","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
-                    "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/security\/advisories\/GHSA-jjgj-cx3q-pw4w","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.7.8"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.8.0","versionEndIncluding":"2.8.5"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2020-5728",
-                    "cvssv2": {
-                        "score": 4.3
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "MEDIUM"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "PARTIAL"
-                        ,"availabilityImpact": "NONE"
-                        ,"severity": "MEDIUM"
-,"version": "2.0","exploitabilityScore": "8.6","impactScore": "2.9","userInteractionRequired": "true"                    },
-                    "cvssv3": {
-                        "baseScore": 6.1
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "REQUIRED"
-                        ,"scope": "CHANGED"
-                        ,"confidentialityImpact": "LOW"
-                        ,"integrityImpact": "LOW"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "2.7","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-79",                        "CWE-20"                    ],
-                "description": "OpenMRS 2.9 and prior copies \"Referrer\" header values into an html element named \"redirectUrl\" within many webpages (such as login.htm). There is insufficient validation for this parameter, which allows for the possibility of cross-site scripting.",
-                "notes": "CVE-2020-5728: XSS via unsanitized Referrer header copied into the redirectUrl field on\n        multiple web pages (e.g. login.htm) in openmrs-core 2.9 and prior. This is a false positive\n        for module JARs \u2014 the vulnerable code lives in the core web layer, not in any module.\n        The scanner matches on the shared openmrs namespace.",
-                "references": [
- {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/www.tenable.com\/security\/research\/tra-2020-18","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }, {
-                    "source": "vulnreport@tenable.com"
-,"url": "https:\/\/www.tenable.com\/security\/research\/tra-2020-18","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.9.0"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2020-5729",
-                    "cvssv2": {
-                        "score": 4.3
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "MEDIUM"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "PARTIAL"
-                        ,"availabilityImpact": "NONE"
-                        ,"severity": "MEDIUM"
-,"version": "2.0","exploitabilityScore": "8.6","impactScore": "2.9","userInteractionRequired": "true"                    },
-                    "cvssv3": {
-                        "baseScore": 6.1
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "REQUIRED"
-                        ,"scope": "CHANGED"
-                        ,"confidentialityImpact": "LOW"
-                        ,"integrityImpact": "LOW"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "2.7","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-79"                    ],
-                "description": "In OpenMRS 2.9 and prior, the UI Framework Error Page reflects arbitrary, user-supplied input back to the browser, which can result in XSS. Any page that is able to trigger a UI Framework Error is susceptible to this issue.",
-                "notes": "CVE-2020-5729: XSS via the UI Framework Error Page reflecting arbitrary user input in\n        openmrs-core 2.9 and prior. This is a false positive for module JARs \u2014 the vulnerable\n        rendering logic belongs to openmrs-core's UI framework, not to any module. The scanner\n        matches on the shared openmrs namespace.",
-                "references": [
- {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/www.tenable.com\/security\/research\/tra-2020-18","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }, {
-                    "source": "vulnreport@tenable.com"
-,"url": "https:\/\/www.tenable.com\/security\/research\/tra-2020-18","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.9.0"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2020-5730",
-                    "cvssv2": {
-                        "score": 4.3
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "MEDIUM"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "PARTIAL"
-                        ,"availabilityImpact": "NONE"
-                        ,"severity": "MEDIUM"
-,"version": "2.0","exploitabilityScore": "8.6","impactScore": "2.9","userInteractionRequired": "true"                    },
-                    "cvssv3": {
-                        "baseScore": 6.1
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "REQUIRED"
-                        ,"scope": "CHANGED"
-                        ,"confidentialityImpact": "LOW"
-                        ,"integrityImpact": "LOW"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "2.7","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-79"                    ],
-                "description": "In OpenMRS 2.9 and prior, the sessionLocation parameter for the login page is vulnerable to cross-site scripting.",
-                "notes": "CVE-2020-5730: XSS via the sessionLocation parameter on the login page in openmrs-core\n        2.9 and prior. This is a false positive for module JARs \u2014 the vulnerable parameter is\n        handled by the core login controller, not by any module. The scanner matches on the\n        shared openmrs namespace.",
-                "references": [
- {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/www.tenable.com\/security\/research\/tra-2020-18","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }, {
-                    "source": "vulnreport@tenable.com"
-,"url": "https:\/\/www.tenable.com\/security\/research\/tra-2020-18","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.9.0"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2020-5731",
-                    "cvssv2": {
-                        "score": 4.3
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "MEDIUM"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "PARTIAL"
-                        ,"availabilityImpact": "NONE"
-                        ,"severity": "MEDIUM"
-,"version": "2.0","exploitabilityScore": "8.6","impactScore": "2.9","userInteractionRequired": "true"                    },
-                    "cvssv3": {
-                        "baseScore": 6.1
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "REQUIRED"
-                        ,"scope": "CHANGED"
-                        ,"confidentialityImpact": "LOW"
-                        ,"integrityImpact": "LOW"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "2.7","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-79"                    ],
-                "description": "In OpenMRS 2.9 and prior, the app parameter for the ActiveVisit's page is vulnerable to cross-site scripting.",
-                "notes": "CVE-2020-5731: XSS via the app parameter on the ActiveVisits page in openmrs-core 2.9\n        and prior. This is a false positive for module JARs \u2014 the vulnerable page and parameter\n        handling are part of openmrs-core, not any module. The scanner matches on the shared\n        openmrs namespace.",
-                "references": [
- {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/www.tenable.com\/security\/research\/tra-2020-18","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }, {
-                    "source": "vulnreport@tenable.com"
-,"url": "https:\/\/www.tenable.com\/security\/research\/tra-2020-18","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.9.0"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2020-5732",
-                    "cvssv2": {
-                        "score": 5.8
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "MEDIUM"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "PARTIAL"
-                        ,"integrityImpact": "PARTIAL"
-                        ,"availabilityImpact": "NONE"
-                        ,"severity": "MEDIUM"
-,"version": "2.0","exploitabilityScore": "8.6","impactScore": "4.9","userInteractionRequired": "true"                    },
-                    "cvssv3": {
-                        "baseScore": 6.1
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "REQUIRED"
-                        ,"scope": "CHANGED"
-                        ,"confidentialityImpact": "LOW"
-                        ,"integrityImpact": "LOW"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "2.7","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-601"                    ],
-                "description": "In OpenMRS 2.9 and prior, he import functionality of the Data Exchange Module does not properly redirect to a login page when an unauthenticated user attempts to access it. This allows unauthenticated users to use a feature typically restricted to administrators.",
-                "notes": "CVE-2020-5732: Missing authentication on the import endpoint of the Data Exchange Module\n        in openmrs-core 2.9 and prior. This is a false positive if the scanned artifact is not\n        the dataexchange module itself. The access control bypass is specific to that module's\n        controller; the scanner incorrectly matches other JARs via the shared openmrs namespace.",
-                "references": [
- {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/www.tenable.com\/security\/research\/tra-2020-18","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }, {
-                    "source": "vulnreport@tenable.com"
-,"url": "https:\/\/www.tenable.com\/security\/research\/tra-2020-18","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.9.0"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2020-5733",
-                    "cvssv2": {
-                        "score": 5.8
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "MEDIUM"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "PARTIAL"
-                        ,"integrityImpact": "PARTIAL"
-                        ,"availabilityImpact": "NONE"
-                        ,"severity": "MEDIUM"
-,"version": "2.0","exploitabilityScore": "8.6","impactScore": "4.9","userInteractionRequired": "true"                    },
-                    "cvssv3": {
-                        "baseScore": 6.1
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "REQUIRED"
-                        ,"scope": "CHANGED"
-                        ,"confidentialityImpact": "LOW"
-                        ,"integrityImpact": "LOW"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "2.7","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-601"                    ],
-                "description": "In OpenMRS 2.9 and prior, the export functionality of the Data Exchange Module does not properly redirect to a login page when an unauthenticated user attempts to access it. This allows the export of potentially sensitive information.",
-                "notes": "CVE-2020-5733: Missing authentication on the export endpoint of the Data Exchange Module\n        in openmrs-core 2.9 and prior, allowing unauthenticated users to export potentially\n        sensitive data. This is a false positive if the scanned artifact is not the dataexchange\n        module itself. Like CVE-2020-5732, the vulnerability is specific to that module's\n        controller; the scanner incorrectly matches other JARs via the shared openmrs namespace.",
-                "references": [
- {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/www.tenable.com\/security\/research\/tra-2020-18","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }, {
-                    "source": "vulnreport@tenable.com"
-,"url": "https:\/\/www.tenable.com\/security\/research\/tra-2020-18","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.9.0"                        }
-                    }                ]
-                }            ]        },{
+        },{
             "isVirtual": false,
-            "fileName": "htmlwidgets-2.1.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-2.1.0-SNAPSHOT.jar"
-,"md5": "8ee11028ad6f4ef23b874e9f909ae2d6",
-            "sha1": "f45bacdeea5e913f7baa0bdd1e15e200c6d483ba",
-            "sha256": "22121b8fbe30c9845af4fc52a8a47a732cb8ca8c7f838e3c464e097aa8a5b8d4"            ,"evidenceCollected": {
+            "fileName": "htmlwidgets-3.0.0-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-3.0.0-SNAPSHOT.jar"
+,"md5": "d664046b4c807a781dc6aa84ee3d290d",
+            "sha1": "6454f8ad7ccdb41c73f19c4f33faeec34244877b",
+            "sha256": "3e5fc766ed6f8c50172d3686aeaff56b57ebb7610b68e229f6c98731be3e97cf"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -841,7 +305,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "1.8"
+                            "value": "21"
                         }
                 ],
                 "productEvidence": [
@@ -878,7 +342,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "1.8"
+                            "value": "21"
                     }
                 ],
                 "versionEvidence": [
@@ -894,32 +358,32 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "2.1.0.snapshot"
+                        "value": "3.0.0.snapshot"
                     }
 ,                    {
                         "type": "version",
                         "confidence": "LOW",
                         "source": "Manifest",
                         "name": "build-jdk-spec",
-                        "value": "1.8"
+                        "value": "21"
                     }
 ,                    {
                         "type": "version",
                         "confidence": "MEDIUM",
                         "source": "Manifest",
                         "name": "java-version",
-                        "value": "8"
+                        "value": "21"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "htmlwidgets-api-2.1.0-SNAPSHOT-javadoc.jar",
-            "filePath": "\/github\/workspace\/api\/target\/htmlwidgets-api-2.1.0-SNAPSHOT-javadoc.jar"
-,"md5": "edcecbfe7e300bb793904a31d0e9adde",
-            "sha1": "fd6fd1dd2a1a0f2302e6bd8e3754cd92b73c12aa",
-            "sha256": "23dc8c502a4116d76a9d4c3ee32cfad1f6d9263d3d2aa74f917713b67ae11aeb"            ,"evidenceCollected": {
+            "fileName": "htmlwidgets-api-3.0.0-SNAPSHOT-javadoc.jar",
+            "filePath": "\/github\/workspace\/api\/target\/htmlwidgets-api-3.0.0-SNAPSHOT-javadoc.jar"
+,"md5": "da4a06bc5752767768c36d1765cd6a50",
+            "sha1": "daa587cb990511770b1d783c16bc881950701e6d",
+            "sha256": "7fdbbaeb9a4d91bb6458b4e137c46bbdc1d6169c73f7ff07d4f0454c884f3547"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -951,41 +415,41 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "2.1.0.snapshot"
+                        "value": "3.0.0.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "htmlwidgets-api-2.1.0-SNAPSHOT-javadoc.jar: script.js",
-            "filePath": "\/github\/workspace\/api\/target\/htmlwidgets-api-2.1.0-SNAPSHOT-javadoc.jar\/script.js"
-,"md5": "4a010b8264c9873452f055748133bb29",
-            "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
-            "sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7"            ,"relatedDependencies": [
+            "fileName": "htmlwidgets-api-3.0.0-SNAPSHOT-javadoc.jar: jquery-3.7.1.min.js",
+            "filePath": "\/github\/workspace\/api\/target\/htmlwidgets-api-3.0.0-SNAPSHOT-javadoc.jar\/script-dir\/jquery-3.7.1.min.js"
+,"md5": "2c872dbe60f4ba70fb85356113d8b35e",
+            "sha1": "ee48592d1fff952fcf06ce0b666ed4785493afdc",
+            "sha256": "fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "htmlwidgets-2.1.0-SNAPSHOT-javadoc.jar: script.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-2.1.0-SNAPSHOT-javadoc.jar\/script.js"
-,"sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7",
-                    "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
-                    "md5": "4a010b8264c9873452f055748133bb29"
+                    "fileName": "htmlwidgets-3.0.0-SNAPSHOT-javadoc.jar: jquery-3.7.1.min.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-3.0.0-SNAPSHOT-javadoc.jar\/script-dir\/jquery-3.7.1.min.js"
+,"sha256": "fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a",
+                    "sha1": "ee48592d1fff952fcf06ce0b666ed4785493afdc",
+                    "md5": "2c872dbe60f4ba70fb85356113d8b35e"
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "script.js",
-                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/script.js"
-,"sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7",
-                    "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
-                    "md5": "4a010b8264c9873452f055748133bb29"
+                    "fileName": "jquery-3.7.1.min.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/script-dir\/jquery-3.7.1.min.js"
+,"sha256": "fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a",
+                    "sha1": "ee48592d1fff952fcf06ce0b666ed4785493afdc",
+                    "md5": "2c872dbe60f4ba70fb85356113d8b35e"
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "script.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/script.js"
-,"sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7",
-                    "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
-                    "md5": "4a010b8264c9873452f055748133bb29"
+                    "fileName": "jquery-3.7.1.min.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/script-dir\/jquery-3.7.1.min.js"
+,"sha256": "fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a",
+                    "sha1": "ee48592d1fff952fcf06ce0b666ed4785493afdc",
+                    "md5": "2c872dbe60f4ba70fb85356113d8b35e"
                 }
             ]
             ,"evidenceCollected": {
@@ -999,18 +463,323 @@
 
         },{
             "isVirtual": false,
-            "fileName": "htmlwidgets-api-2.1.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/api\/target\/htmlwidgets-api-2.1.0-SNAPSHOT.jar"
-,"md5": "f4b342665f18b112765766f19de27963",
-            "sha1": "44e879649c7f6b006df7a916ae305226849f4447",
-            "sha256": "d7a26843a6ab7b7ebc788ffcf3b17566b3632e04aacea0c6092fbb6189f6dd05","description": "API project for HTML Widgets"            ,"relatedDependencies": [
+            "fileName": "htmlwidgets-api-3.0.0-SNAPSHOT-javadoc.jar: jquery-ui.min.js",
+            "filePath": "\/github\/workspace\/api\/target\/htmlwidgets-api-3.0.0-SNAPSHOT-javadoc.jar\/script-dir\/jquery-ui.min.js"
+,"md5": "ab481ee8cd3ebac4edfcbd2cae5b0dde",
+            "sha1": "a3df331b23b1dc7d01d219cf426ff3148da3ac33",
+            "sha256": "4c0b2b6513452adf188402da32faea446b326e0a3362eda6fa8603e73594a567"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "htmlwidgets-api-2.1.0-SNAPSHOT.jar",
-                    "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-2.1.0-SNAPSHOT\/lib\/htmlwidgets-api-2.1.0-SNAPSHOT.jar"
-,"sha256": "d7a26843a6ab7b7ebc788ffcf3b17566b3632e04aacea0c6092fbb6189f6dd05",
-                    "sha1": "44e879649c7f6b006df7a916ae305226849f4447",
-                    "md5": "f4b342665f18b112765766f19de27963"
+                    "fileName": "htmlwidgets-3.0.0-SNAPSHOT-javadoc.jar: jquery-ui.min.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-3.0.0-SNAPSHOT-javadoc.jar\/script-dir\/jquery-ui.min.js"
+,"sha256": "4c0b2b6513452adf188402da32faea446b326e0a3362eda6fa8603e73594a567",
+                    "sha1": "a3df331b23b1dc7d01d219cf426ff3148da3ac33",
+                    "md5": "ab481ee8cd3ebac4edfcbd2cae5b0dde"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "jquery-ui.min.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/script-dir\/jquery-ui.min.js"
+,"sha256": "4c0b2b6513452adf188402da32faea446b326e0a3362eda6fa8603e73594a567",
+                    "sha1": "a3df331b23b1dc7d01d219cf426ff3148da3ac33",
+                    "md5": "ab481ee8cd3ebac4edfcbd2cae5b0dde"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "jquery-ui.min.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/script-dir\/jquery-ui.min.js"
+,"sha256": "4c0b2b6513452adf188402da32faea446b326e0a3362eda6fa8603e73594a567",
+                    "sha1": "a3df331b23b1dc7d01d219cf426ff3148da3ac33",
+                    "md5": "ab481ee8cd3ebac4edfcbd2cae5b0dde"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "htmlwidgets-api-3.0.0-SNAPSHOT-javadoc.jar: member-search-index.js",
+            "filePath": "\/github\/workspace\/api\/target\/htmlwidgets-api-3.0.0-SNAPSHOT-javadoc.jar\/member-search-index.js"
+,"md5": "9c338c41b5ff55fa1316792d1b0b9e5d",
+            "sha1": "11e1a79b17f9b95cc1cf4e1ff6968787af3a37a9",
+            "sha256": "3032d327eeb03f3e3f00524f12c481d360206dc2d1b8fa6f232566bac27c4e2a"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "member-search-index.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/member-search-index.js"
+,"sha256": "3032d327eeb03f3e3f00524f12c481d360206dc2d1b8fa6f232566bac27c4e2a",
+                    "sha1": "11e1a79b17f9b95cc1cf4e1ff6968787af3a37a9",
+                    "md5": "9c338c41b5ff55fa1316792d1b0b9e5d"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "htmlwidgets-api-3.0.0-SNAPSHOT-javadoc.jar: module-search-index.js",
+            "filePath": "\/github\/workspace\/api\/target\/htmlwidgets-api-3.0.0-SNAPSHOT-javadoc.jar\/module-search-index.js"
+,"md5": "a33da0f469acbd03f77bf407bac505f5",
+            "sha1": "1e996ce630c6e1ada3ea86d7b71dabca0180f8e8",
+            "sha256": "814a05983e3267d591c7e62b314eb8eb0504eee844c8a70d494f6edbaa0f4f18"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "htmlwidgets-3.0.0-SNAPSHOT-javadoc.jar: module-search-index.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-3.0.0-SNAPSHOT-javadoc.jar\/module-search-index.js"
+,"sha256": "814a05983e3267d591c7e62b314eb8eb0504eee844c8a70d494f6edbaa0f4f18",
+                    "sha1": "1e996ce630c6e1ada3ea86d7b71dabca0180f8e8",
+                    "md5": "a33da0f469acbd03f77bf407bac505f5"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "module-search-index.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/module-search-index.js"
+,"sha256": "814a05983e3267d591c7e62b314eb8eb0504eee844c8a70d494f6edbaa0f4f18",
+                    "sha1": "1e996ce630c6e1ada3ea86d7b71dabca0180f8e8",
+                    "md5": "a33da0f469acbd03f77bf407bac505f5"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "module-search-index.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/module-search-index.js"
+,"sha256": "814a05983e3267d591c7e62b314eb8eb0504eee844c8a70d494f6edbaa0f4f18",
+                    "sha1": "1e996ce630c6e1ada3ea86d7b71dabca0180f8e8",
+                    "md5": "a33da0f469acbd03f77bf407bac505f5"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "htmlwidgets-api-3.0.0-SNAPSHOT-javadoc.jar: package-search-index.js",
+            "filePath": "\/github\/workspace\/api\/target\/htmlwidgets-api-3.0.0-SNAPSHOT-javadoc.jar\/package-search-index.js"
+,"md5": "659f3f570f16f126b6d59469e3f843f5",
+            "sha1": "8e4911ff1961038e0b8e33f94bede6af6f4e8282",
+            "sha256": "4e13994d678bfe4865a906d68cef0a3454cf704e7cafaa62eee7003673dd53a6"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "package-search-index.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/package-search-index.js"
+,"sha256": "4e13994d678bfe4865a906d68cef0a3454cf704e7cafaa62eee7003673dd53a6",
+                    "sha1": "8e4911ff1961038e0b8e33f94bede6af6f4e8282",
+                    "md5": "659f3f570f16f126b6d59469e3f843f5"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "htmlwidgets-api-3.0.0-SNAPSHOT-javadoc.jar: script.js",
+            "filePath": "\/github\/workspace\/api\/target\/htmlwidgets-api-3.0.0-SNAPSHOT-javadoc.jar\/script.js"
+,"md5": "fb0964d2ee5c2076ddbe79bafec7d76d",
+            "sha1": "ecd203eaed76edd0f3250781f992e69d077f844e",
+            "sha256": "48e5c04d5ae481e9417f76ce4b64532e2c1040ec0470552007846337be17110b"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "htmlwidgets-3.0.0-SNAPSHOT-javadoc.jar: script.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-3.0.0-SNAPSHOT-javadoc.jar\/script.js"
+,"sha256": "48e5c04d5ae481e9417f76ce4b64532e2c1040ec0470552007846337be17110b",
+                    "sha1": "ecd203eaed76edd0f3250781f992e69d077f844e",
+                    "md5": "fb0964d2ee5c2076ddbe79bafec7d76d"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "script.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/script.js"
+,"sha256": "48e5c04d5ae481e9417f76ce4b64532e2c1040ec0470552007846337be17110b",
+                    "sha1": "ecd203eaed76edd0f3250781f992e69d077f844e",
+                    "md5": "fb0964d2ee5c2076ddbe79bafec7d76d"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "script.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/script.js"
+,"sha256": "48e5c04d5ae481e9417f76ce4b64532e2c1040ec0470552007846337be17110b",
+                    "sha1": "ecd203eaed76edd0f3250781f992e69d077f844e",
+                    "md5": "fb0964d2ee5c2076ddbe79bafec7d76d"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "htmlwidgets-api-3.0.0-SNAPSHOT-javadoc.jar: search-page.js",
+            "filePath": "\/github\/workspace\/api\/target\/htmlwidgets-api-3.0.0-SNAPSHOT-javadoc.jar\/search-page.js"
+,"md5": "b99594c9ff2808dc809d261be5629172",
+            "sha1": "571cb40d3a44b94d36b410bf4faa6c13e2c9362d",
+            "sha256": "c3fc7c974b816f6bf9bae605019906d71635477d776418ce1126392308d7ae0c"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "htmlwidgets-3.0.0-SNAPSHOT-javadoc.jar: search-page.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-3.0.0-SNAPSHOT-javadoc.jar\/search-page.js"
+,"sha256": "c3fc7c974b816f6bf9bae605019906d71635477d776418ce1126392308d7ae0c",
+                    "sha1": "571cb40d3a44b94d36b410bf4faa6c13e2c9362d",
+                    "md5": "b99594c9ff2808dc809d261be5629172"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "search-page.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/search-page.js"
+,"sha256": "c3fc7c974b816f6bf9bae605019906d71635477d776418ce1126392308d7ae0c",
+                    "sha1": "571cb40d3a44b94d36b410bf4faa6c13e2c9362d",
+                    "md5": "b99594c9ff2808dc809d261be5629172"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "search-page.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/search-page.js"
+,"sha256": "c3fc7c974b816f6bf9bae605019906d71635477d776418ce1126392308d7ae0c",
+                    "sha1": "571cb40d3a44b94d36b410bf4faa6c13e2c9362d",
+                    "md5": "b99594c9ff2808dc809d261be5629172"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "htmlwidgets-api-3.0.0-SNAPSHOT-javadoc.jar: search.js",
+            "filePath": "\/github\/workspace\/api\/target\/htmlwidgets-api-3.0.0-SNAPSHOT-javadoc.jar\/search.js"
+,"md5": "25b37241068027556f585f9aebe51795",
+            "sha1": "858dcced0545676c93005e5bc50354718dd90ac2",
+            "sha256": "6e13e0f88217ee5dacac33fa57b0b835d71b894207f838712ee751363a828425"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "htmlwidgets-3.0.0-SNAPSHOT-javadoc.jar: search.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-3.0.0-SNAPSHOT-javadoc.jar\/search.js"
+,"sha256": "6e13e0f88217ee5dacac33fa57b0b835d71b894207f838712ee751363a828425",
+                    "sha1": "858dcced0545676c93005e5bc50354718dd90ac2",
+                    "md5": "25b37241068027556f585f9aebe51795"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "search.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/search.js"
+,"sha256": "6e13e0f88217ee5dacac33fa57b0b835d71b894207f838712ee751363a828425",
+                    "sha1": "858dcced0545676c93005e5bc50354718dd90ac2",
+                    "md5": "25b37241068027556f585f9aebe51795"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "search.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/search.js"
+,"sha256": "6e13e0f88217ee5dacac33fa57b0b835d71b894207f838712ee751363a828425",
+                    "sha1": "858dcced0545676c93005e5bc50354718dd90ac2",
+                    "md5": "25b37241068027556f585f9aebe51795"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "htmlwidgets-api-3.0.0-SNAPSHOT-javadoc.jar: tag-search-index.js",
+            "filePath": "\/github\/workspace\/api\/target\/htmlwidgets-api-3.0.0-SNAPSHOT-javadoc.jar\/tag-search-index.js"
+,"md5": "acda0a4d961a2dbb052cf81694d1c50b",
+            "sha1": "4853e0d2a022b5098359e59d740952ee1e187c04",
+            "sha256": "4394bc27c97d0c9018c2fb763bfc045db14433b160e3c1fec16795d1d1967aaf"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "tag-search-index.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/tag-search-index.js"
+,"sha256": "4394bc27c97d0c9018c2fb763bfc045db14433b160e3c1fec16795d1d1967aaf",
+                    "sha1": "4853e0d2a022b5098359e59d740952ee1e187c04",
+                    "md5": "acda0a4d961a2dbb052cf81694d1c50b"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "htmlwidgets-api-3.0.0-SNAPSHOT-javadoc.jar: type-search-index.js",
+            "filePath": "\/github\/workspace\/api\/target\/htmlwidgets-api-3.0.0-SNAPSHOT-javadoc.jar\/type-search-index.js"
+,"md5": "2fe58eff98f7257a419f31472744a522",
+            "sha1": "48228f5d47f3a547860a794eb71e614b235bf5d4",
+            "sha256": "3234b9d3ce834c91d2f9d7922441bb739aabb88c119a1a0cf8e6bbf819821333"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "type-search-index.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/type-search-index.js"
+,"sha256": "3234b9d3ce834c91d2f9d7922441bb739aabb88c119a1a0cf8e6bbf819821333",
+                    "sha1": "48228f5d47f3a547860a794eb71e614b235bf5d4",
+                    "md5": "2fe58eff98f7257a419f31472744a522"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "htmlwidgets-api-3.0.0-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/api\/target\/htmlwidgets-api-3.0.0-SNAPSHOT.jar"
+,"md5": "654876362e537d70756b8ccb7bae12b7",
+            "sha1": "5fb6095523dc776ee1569c01817293f165f60bba",
+            "sha256": "f2d8a4ac3de3077ec3dd94274c1afd1f3220d3b17580d7877b37083b60aaf888","description": "API project for HTML Widgets"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "htmlwidgets-api-3.0.0-SNAPSHOT.jar",
+                    "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-3.0.0-SNAPSHOT\/lib\/htmlwidgets-api-3.0.0-SNAPSHOT.jar"
+,"sha256": "f2d8a4ac3de3077ec3dd94274c1afd1f3220d3b17580d7877b37083b60aaf888",
+                    "sha1": "5fb6095523dc776ee1569c01817293f165f60bba",
+                    "md5": "654876362e537d70756b8ccb7bae12b7"
                 }
             ]
             ,"evidenceCollected": {
@@ -1048,7 +817,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "1.8"
+                            "value": "21"
                         }
 ,{
                             "type": "vendor",
@@ -1113,7 +882,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "1.8"
+                            "value": "21"
                     }
 ,{
                             "type": "product",
@@ -1150,656 +919,20 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "2.1.0-SNAPSHOT"
+                        "value": "3.0.0-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/htmlwidgets-api@2.1.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/htmlwidgets-api@3.0.0-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:2.1.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A2.1.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:3.0.0:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
-            ,"vulnerabilities": [
- {
-                "source": "NVD",
-                "name": "CVE-2018-19276",
-                    "severity" : "CRITICAL",
-                    "cvssv2": {
-                        "score": 10.0
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "LOW"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "COMPLETE"
-                        ,"integrityImpact": "COMPLETE"
-                        ,"availabilityImpact": "COMPLETE"
-                        ,"severity": "HIGH"
-,"version": "2.0","exploitabilityScore": "10.0","impactScore": "10.0"                    },
-                    "cvssv3": {
-                        "baseScore": 9.8
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "HIGH"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "CRITICAL"
-,"exploitabilityScore": "3.9","impactScore": "5.9","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-502"                    ],
-                "description": "OpenMRS before 2.24.0 is affected by an Insecure Object Deserialization vulnerability that allows an unauthenticated user to execute arbitrary commands on the targeted system via crafted XML data in a request body.",
-                "notes": "",
-                "references": [
- {
-                        "source": "cve@mitre.org"
-,"url": "https:\/\/know.bishopfox.com\/advisories\/news\/2019\/02\/openmrs-insecure-object-deserialization","name": "THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/know.bishopfox.com\/advisories\/news\/2019\/02\/openmrs-insecure-object-deserialization","name": "THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "http:\/\/packetstormsecurity.com\/files\/151553\/OpenMRS-Platform-Insecure-Object-Deserialization.html","name": "EXPLOIT,THIRD_PARTY_ADVISORY,VDB_ENTRY"                    }, {
-                        "source": "cve@mitre.org"
-,"url": "http:\/\/packetstormsecurity.com\/files\/155691\/OpenMRS-Java-Deserialization-Remote-Code-Execution.html","name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"                    }, {
-                        "source": "cve@mitre.org"
-,"url": "https:\/\/talk.openmrs.org\/t\/critical-security-advisory-cve-2018-19276-2019-02-04\/21607","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "cve@mitre.org"
-,"url": "https:\/\/www.exploit-db.com\/exploits\/46327\/","name": "EXPLOIT,THIRD_PARTY_ADVISORY,VDB_ENTRY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/www.exploit-db.com\/exploits\/46327\/","name": "EXPLOIT,THIRD_PARTY_ADVISORY,VDB_ENTRY"                    }, {
-                        "source": "cve@mitre.org"
-,"url": "http:\/\/packetstormsecurity.com\/files\/151553\/OpenMRS-Platform-Insecure-Object-Deserialization.html","name": "EXPLOIT,THIRD_PARTY_ADVISORY,VDB_ENTRY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "http:\/\/packetstormsecurity.com\/files\/155691\/OpenMRS-Java-Deserialization-Remote-Code-Execution.html","name": "THIRD_PARTY_ADVISORY,VDB_ENTRY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/talk.openmrs.org\/t\/critical-security-advisory-cve-2018-19276-2019-02-04\/21607","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"1.12.0","versionEndExcluding":"1.12.1"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.0.0","versionEndExcluding":"2.0.8"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"2.1.0","versionEndExcluding":"2.1.4"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2022-23612",
-                    "severity" : "HIGH",
-                    "cvssv2": {
-                        "score": 5.0
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "LOW"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "PARTIAL"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "NONE"
-                        ,"severity": "MEDIUM"
-,"version": "2.0","exploitabilityScore": "10.0","impactScore": "2.9"                    },
-                    "cvssv3": {
-                        "baseScore": 7.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "HIGH"
-,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-22"                    ],
-                "description": "OpenMRS is a patient-based medical record system focusing on giving providers a free customizable electronic medical record system. Affected versions are subject to arbitrary file exfiltration due to failure to sanitize request when satisfying GET requests for `\/images` & `\/initfilter\/scripts`. This can allow an attacker to access any file on a system running OpenMRS that is accessible to the user id OpenMRS is running under. Affected implementations should update to the latest patch version of OpenMRS Core for the minor version they use. These are: 2.1.5, 2.2.1, 2.3.5, 2.4.5 and 2.5.3. As a general rule, this vulnerability is already mitigated by Tomcat's URL normalization in Tomcat 7.0.28+. Users on older versions of Tomcat should consider upgrading their Tomcat instance as well as their OpenMRS instance.",
-                "notes": "",
-                "references": [
- {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/commit\/db8454bf19a092a78d53ee4dba2af628b730a6e7#diff-7c64d9f61d4d4e2ddba92920d7cf63ec96091b308d43904956b3846bc0c26d80R128","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/security\/advisories\/GHSA-8rgr-ww69-jv65","name": "EXPLOIT,PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/blob\/ee3373a7a775bfdfa263e2e912c72e64342fb4f0\/web\/src\/main\/java\/org\/openmrs\/web\/filter\/StartupFilter.java#L123","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/security\/advisories\/GHSA-8rgr-ww69-jv65","name": "EXPLOIT,PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/lgtm.com\/projects\/g\/openmrs\/openmrs-core\/snapshot\/fb1335c925ca4c94be5a546707b90d2c1efa4dcc\/files\/web\/src\/main\/java\/org\/openmrs\/web\/filter\/StartupFilter.java#L123","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/commit\/db8454bf19a092a78d53ee4dba2af628b730a6e7#diff-7c64d9f61d4d4e2ddba92920d7cf63ec96091b308d43904956b3846bc0c26d80R128","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/blob\/ee3373a7a775bfdfa263e2e912c72e64342fb4f0\/web\/src\/main\/java\/org\/openmrs\/web\/filter\/StartupFilter.java#L123","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/lgtm.com\/projects\/g\/openmrs\/openmrs-core\/snapshot\/fb1335c925ca4c94be5a546707b90d2c1efa4dcc\/files\/web\/src\/main\/java\/org\/openmrs\/web\/filter\/StartupFilter.java#L123","name": "PATCH,THIRD_PARTY_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"1.6","versionEndExcluding":"2.1.5"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.2.0","versionEndExcluding":"2.2.1"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.3.0","versionEndExcluding":"2.3.5"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.4.0","versionEndExcluding":"2.4.5"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.5.0","versionEndExcluding":"2.5.3"                        }
-                    }                ]
-                }            ]            ,"suppressedVulnerabilities": [
- {
-                "source": "NVD",
-                "name": "CVE-2017-12796",
-                    "cvssv2": {
-                        "score": 10.0
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "LOW"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "COMPLETE"
-                        ,"integrityImpact": "COMPLETE"
-                        ,"availabilityImpact": "COMPLETE"
-                        ,"severity": "HIGH"
-,"version": "2.0","exploitabilityScore": "10.0","impactScore": "10.0"                    },
-                    "cvssv3": {
-                        "baseScore": 9.8
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "HIGH"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "CRITICAL"
-,"exploitabilityScore": "3.9","impactScore": "5.9","version": "3.0"                    },
-                    "cwes": [
-                        "CWE-502"                    ],
-                "description": "The Reporting Compatibility Add On before 2.0.4 for OpenMRS, as distributed in OpenMRS Reference Application before 2.6.1, does not authenticate users when deserializing XML input into ReportSchema objects. The result is that remote unauthenticated users are able to execute operating system commands by crafting malicious XML payloads, as demonstrated by a single admin\/reports\/reportSchemaXml.form request.",
-                "notes": "CVE-2017-12796: Unauthenticated XML deserialization RCE in the Reporting Compatibility Add On\n        (reportingcompatibility module) before 2.0.4, as shipped in OpenMRS Reference Application\n        before 2.6.1. This finding is a false positive if the scanned artifact is not the\n        reportingcompatibility module itself. The CVE scanner incorrectly matches on the shared\n        openmrs namespace rather than the specific affected artifact.",
-                "references": [
- {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/talk.openmrs.org\/t\/critical-security-advisory-2017-09-12\/13291","name": "VENDOR_ADVISORY"                    }, {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/wiki.openmrs.org\/display\/RES\/Release+Notes+2.6.1","name": "RELEASE_NOTES,VENDOR_ADVISORY"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/isears.github.io\/jekyll\/update\/2017\/10\/21\/openmrs-rce.html","name": "EXPLOIT"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/wiki.openmrs.org\/display\/RES\/Release+Notes+2.6.1","name": "RELEASE_NOTES,VENDOR_ADVISORY"                    }, {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/isears.github.io\/jekyll\/update\/2017\/10\/21\/openmrs-rce.html","name": "EXPLOIT"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/talk.openmrs.org\/t\/critical-security-advisory-2017-09-12\/13291","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndExcluding":"2.6.1"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2021-43094",
-                    "cvssv2": {
-                        "score": 7.5
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "LOW"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "PARTIAL"
-                        ,"integrityImpact": "PARTIAL"
-                        ,"availabilityImpact": "PARTIAL"
-                        ,"severity": "HIGH"
-,"version": "2.0","exploitabilityScore": "10.0","impactScore": "6.4"                    },
-                    "cvssv3": {
-                        "baseScore": 9.8
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "HIGH"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "CRITICAL"
-,"exploitabilityScore": "3.9","impactScore": "5.9","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-89"                    ],
-                "description": "An SQL Injection vulnerability exists in OpenMRS Reference Application Standalone Edition <=2.11 and Platform Standalone Edition <=2.4.0 via GET requests on arbitrary parameters in patient.page.",
-                "notes": "CVE-2021-43094: SQL injection via arbitrary GET parameters in patient.page, affecting\n        OpenMRS Reference Application Standalone Edition <=2.11 and Platform Standalone Edition\n        <=2.4.0. This is a false positive for individual module JARs \u2014 the vulnerability is in the\n        standalone distribution packaging, not in module code. The scanner matches on the shared\n        openmrs namespace.",
-                "references": [
- {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/openmrs.org\/demo\/","name": "PRODUCT"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/wiki.openmrs.org\/display\/docs\/Reporting+Bugs","name": "VENDOR_ADVISORY"                    }, {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/issues.openmrs.org\/browse\/TRUNK-6043","name": "ISSUE_TRACKING,THIRD_PARTY_ADVISORY,VENDOR_ADVISORY"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/issues.openmrs.org\/browse\/TRUNK-6043","name": "ISSUE_TRACKING,THIRD_PARTY_ADVISORY,VENDOR_ADVISORY"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/openmrs.org\/demo\/","name": "PRODUCT"                    }, {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/wiki.openmrs.org\/display\/docs\/Reporting+Bugs","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.4.0"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:reference_application:*:*:*:*:*:*:*:*"
-,"versionEndIncluding":"2.11"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-40076",
-                    "cvssv3": {
-                        "baseScore": 8.8
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "LOW"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "HIGH"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "HIGH"
-,"exploitabilityScore": "2.8","impactScore": "5.9","version": "3.1"                    },
-                    "cvssv4": {
-                        "vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:N\/PR:H\/UI:N\/VC:H\/VI:H\/VA:H\/SC:H\/SI:H\/SA:H\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
-                        ,"source": "security-advisories@github.com"
-                        ,"type": "Secondary"
-                        ,"version": "4.0"
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"attackRequirements": "NONE"
-                        ,"privilegesRequired": "HIGH"
-                        ,"userInteraction": "NONE"
-                        ,"vulnerableSystemConfidentiality": "HIGH"
-                        ,"vulnerableSystemIntegrity": "HIGH"
-                        ,"vulnerableSystemAvailability": "HIGH"
-                        ,"subsequentSystemConfidentiality": "HIGH"
-                        ,"subsequentSystemIntegrity": "HIGH"
-                        ,"subsequentSystemAvailability": "HIGH"
-                        ,"exploitMaturity": "NOT_DEFINED"
-                        ,"confidentialityRequirements": "NOT_DEFINED"
-                        ,"integrityRequirements": "NOT_DEFINED"
-                        ,"availabilityRequirements": "NOT_DEFINED"
-                        ,"modifiedAttackVector": "NOT_DEFINED"
-                        ,"modifiedAttackComplexity": "NOT_DEFINED"
-                        ,"modifiedAttackRequirements": "NOT_DEFINED"
-                        ,"modifiedPrivilegesRequired": "NOT_DEFINED"
-                        ,"modifiedUserInteraction": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemConfidentiality": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemIntegrity": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemAvailability": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemConfidentiality": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemIntegrity": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemAvailability": "NOT_DEFINED"
-                        ,"safety": "NOT_DEFINED"
-                        ,"automatable": "NOT_DEFINED"
-                        ,"recovery": "NOT_DEFINED"
-                        ,"valueDensity": "NOT_DEFINED"
-                        ,"vulnerabilityResponseEffort": "NOT_DEFINED"
-                        ,"providerUrgency": "NOT_DEFINED"
-                        ,"baseScore": 9.4
-                        ,"baseSeverity": "CRITICAL"
-                    },
-                    "cwes": [
-                        "CWE-22"                    ],
-                "description": "OpenMRS Core is an open source electronic medical record system platform. In versions 2.7.8 and earlier and versions 2.8.0 through 2.8.5, the module upload endpoint at POST `\/openmrs\/ws\/rest\/v1\/module` is vulnerable to a Zip Slip path traversal attack. During automatic extraction of uploaded .omod archives in `WebModuleUtil.startModule()`, ZIP entries under web\/module\/ are checked only to see whether the full entry path starts with `..,` and the remaining path is then concatenated into the destination path without normalization or a boundary check. A crafted archive can therefore include entries such as `web\/module\/..\/..\/..\/..\/malicious.jsp` and cause files to be written outside the intended module directory.\n\nAn authenticated attacker with module upload access can write arbitrary files to locations such as the web application root and achieve remote code execution by uploading a JSP file and then requesting it. The issue is compounded by the fact that the module.allow_web_admin runtime property is enforced in the legacy UI controller but not in the REST API upload path, so deployments relying on that property to block web-based module administration remain exposed through the REST endpoint. This issue has been fixed in versions after 2.7.8 in the 2.7.x line and in version 2.8.6 and later.",
-                "notes": "CVE-2026-40076: Zip Slip path traversal in the module upload endpoint\n        (POST \/openmrs\/ws\/rest\/v1\/module) of openmrs-core 2.7.8 and prior and 2.8.0 through 2.8.5,\n        allowing an authenticated attacker with module upload access to write files outside the\n        module directory and achieve RCE. Fixed in openmrs-core 2.8.6. This is a false positive\n        for module JARs \u2014 the vulnerable extraction logic lives in openmrs-core, not in any module.\n        The scanner matches on the shared openmrs namespace.",
-                "references": [
- {
-                    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/security\/advisories\/GHSA-78fc-9688-w8xw","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
-                    "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/security\/advisories\/GHSA-78fc-9688-w8xw","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.7.8"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.8.0","versionEndIncluding":"2.8.5"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-40075",
-                    "cvssv3": {
-                        "baseScore": 7.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "HIGH"
-,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
-                    "cvssv4": {
-                        "vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:P\/PR:N\/UI:N\/VC:H\/VI:N\/VA:N\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
-                        ,"source": "security-advisories@github.com"
-                        ,"type": "Secondary"
-                        ,"version": "4.0"
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"attackRequirements": "PRESENT"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"vulnerableSystemConfidentiality": "HIGH"
-                        ,"vulnerableSystemIntegrity": "NONE"
-                        ,"vulnerableSystemAvailability": "NONE"
-                        ,"subsequentSystemConfidentiality": "NONE"
-                        ,"subsequentSystemIntegrity": "NONE"
-                        ,"subsequentSystemAvailability": "NONE"
-                        ,"exploitMaturity": "NOT_DEFINED"
-                        ,"confidentialityRequirements": "NOT_DEFINED"
-                        ,"integrityRequirements": "NOT_DEFINED"
-                        ,"availabilityRequirements": "NOT_DEFINED"
-                        ,"modifiedAttackVector": "NOT_DEFINED"
-                        ,"modifiedAttackComplexity": "NOT_DEFINED"
-                        ,"modifiedAttackRequirements": "NOT_DEFINED"
-                        ,"modifiedPrivilegesRequired": "NOT_DEFINED"
-                        ,"modifiedUserInteraction": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemConfidentiality": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemIntegrity": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemAvailability": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemConfidentiality": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemIntegrity": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemAvailability": "NOT_DEFINED"
-                        ,"safety": "NOT_DEFINED"
-                        ,"automatable": "NOT_DEFINED"
-                        ,"recovery": "NOT_DEFINED"
-                        ,"valueDensity": "NOT_DEFINED"
-                        ,"vulnerabilityResponseEffort": "NOT_DEFINED"
-                        ,"providerUrgency": "NOT_DEFINED"
-                        ,"baseScore": 8.2
-                        ,"baseSeverity": "HIGH"
-                    },
-                    "cwes": [
-                        "CWE-22"                    ],
-                "description": "OpenMRS Core is an open source electronic medical record system platform. In versions 2.7.8 and earlier and versions 2.8.0 through 2.8.5, the `\/openmrs\/moduleResources\/{moduleid}` endpoint is vulnerable to a path traversal attack. The ModuleResourcesServlet constructs a filesystem path from user-controlled input without performing path boundary validation \u2014 the getFile() method concatenates the user-supplied path into an absolute filesystem path without calling normalize() or checking that the result stays within the allowed module resources directory. Because this endpoint serves static resources required for rendering the login page, it is not protected by authentication filters, allowing unauthenticated exploitation.\n\nAn attacker can traverse directories and read arbitrary files from the server filesystem, including \/etc\/passwd and application configuration files containing database credentials. Successful exploitation requires the target deployment to run on Apache Tomcat versions prior to 8.5.31, where the ..; path parameter bypass is not mitigated by the container. Deployments on Tomcat 8.5.31 or later and Tomcat 9.0.10 or later are protected at the container level, though the underlying code defect remains. This issue has been fixed in versions after 2.7.8 (within the 2.7.x branch) and in version 2.8.6 and later.",
-                "notes": "CVE-2026-40075: Path traversal in the \/openmrs\/moduleResources\/{moduleid} endpoint of\n        openmrs-core 2.7.8 and prior and 2.8.0 through 2.8.5. ModuleResourcesServlet builds a\n        filesystem path from user-controlled input without boundary validation, and because the\n        endpoint is unauthenticated it allows reading arbitrary files. Fixed in openmrs-core 2.8.6.\n        This is a false positive for module JARs \u2014 the vulnerable servlet belongs to openmrs-core,\n        not to any module. The scanner matches on the shared openmrs namespace.",
-                "references": [
- {
-                    "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/security\/advisories\/GHSA-jjgj-cx3q-pw4w","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
-                    "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/security\/advisories\/GHSA-jjgj-cx3q-pw4w","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.7.8"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.8.0","versionEndIncluding":"2.8.5"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2020-5728",
-                    "cvssv2": {
-                        "score": 4.3
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "MEDIUM"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "PARTIAL"
-                        ,"availabilityImpact": "NONE"
-                        ,"severity": "MEDIUM"
-,"version": "2.0","exploitabilityScore": "8.6","impactScore": "2.9","userInteractionRequired": "true"                    },
-                    "cvssv3": {
-                        "baseScore": 6.1
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "REQUIRED"
-                        ,"scope": "CHANGED"
-                        ,"confidentialityImpact": "LOW"
-                        ,"integrityImpact": "LOW"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "2.7","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-79",                        "CWE-20"                    ],
-                "description": "OpenMRS 2.9 and prior copies \"Referrer\" header values into an html element named \"redirectUrl\" within many webpages (such as login.htm). There is insufficient validation for this parameter, which allows for the possibility of cross-site scripting.",
-                "notes": "CVE-2020-5728: XSS via unsanitized Referrer header copied into the redirectUrl field on\n        multiple web pages (e.g. login.htm) in openmrs-core 2.9 and prior. This is a false positive\n        for module JARs \u2014 the vulnerable code lives in the core web layer, not in any module.\n        The scanner matches on the shared openmrs namespace.",
-                "references": [
- {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/www.tenable.com\/security\/research\/tra-2020-18","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }, {
-                    "source": "vulnreport@tenable.com"
-,"url": "https:\/\/www.tenable.com\/security\/research\/tra-2020-18","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.9.0"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2020-5729",
-                    "cvssv2": {
-                        "score": 4.3
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "MEDIUM"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "PARTIAL"
-                        ,"availabilityImpact": "NONE"
-                        ,"severity": "MEDIUM"
-,"version": "2.0","exploitabilityScore": "8.6","impactScore": "2.9","userInteractionRequired": "true"                    },
-                    "cvssv3": {
-                        "baseScore": 6.1
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "REQUIRED"
-                        ,"scope": "CHANGED"
-                        ,"confidentialityImpact": "LOW"
-                        ,"integrityImpact": "LOW"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "2.7","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-79"                    ],
-                "description": "In OpenMRS 2.9 and prior, the UI Framework Error Page reflects arbitrary, user-supplied input back to the browser, which can result in XSS. Any page that is able to trigger a UI Framework Error is susceptible to this issue.",
-                "notes": "CVE-2020-5729: XSS via the UI Framework Error Page reflecting arbitrary user input in\n        openmrs-core 2.9 and prior. This is a false positive for module JARs \u2014 the vulnerable\n        rendering logic belongs to openmrs-core's UI framework, not to any module. The scanner\n        matches on the shared openmrs namespace.",
-                "references": [
- {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/www.tenable.com\/security\/research\/tra-2020-18","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }, {
-                    "source": "vulnreport@tenable.com"
-,"url": "https:\/\/www.tenable.com\/security\/research\/tra-2020-18","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.9.0"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2020-5730",
-                    "cvssv2": {
-                        "score": 4.3
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "MEDIUM"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "PARTIAL"
-                        ,"availabilityImpact": "NONE"
-                        ,"severity": "MEDIUM"
-,"version": "2.0","exploitabilityScore": "8.6","impactScore": "2.9","userInteractionRequired": "true"                    },
-                    "cvssv3": {
-                        "baseScore": 6.1
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "REQUIRED"
-                        ,"scope": "CHANGED"
-                        ,"confidentialityImpact": "LOW"
-                        ,"integrityImpact": "LOW"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "2.7","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-79"                    ],
-                "description": "In OpenMRS 2.9 and prior, the sessionLocation parameter for the login page is vulnerable to cross-site scripting.",
-                "notes": "CVE-2020-5730: XSS via the sessionLocation parameter on the login page in openmrs-core\n        2.9 and prior. This is a false positive for module JARs \u2014 the vulnerable parameter is\n        handled by the core login controller, not by any module. The scanner matches on the\n        shared openmrs namespace.",
-                "references": [
- {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/www.tenable.com\/security\/research\/tra-2020-18","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }, {
-                    "source": "vulnreport@tenable.com"
-,"url": "https:\/\/www.tenable.com\/security\/research\/tra-2020-18","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.9.0"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2020-5731",
-                    "cvssv2": {
-                        "score": 4.3
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "MEDIUM"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "PARTIAL"
-                        ,"availabilityImpact": "NONE"
-                        ,"severity": "MEDIUM"
-,"version": "2.0","exploitabilityScore": "8.6","impactScore": "2.9","userInteractionRequired": "true"                    },
-                    "cvssv3": {
-                        "baseScore": 6.1
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "REQUIRED"
-                        ,"scope": "CHANGED"
-                        ,"confidentialityImpact": "LOW"
-                        ,"integrityImpact": "LOW"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "2.7","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-79"                    ],
-                "description": "In OpenMRS 2.9 and prior, the app parameter for the ActiveVisit's page is vulnerable to cross-site scripting.",
-                "notes": "CVE-2020-5731: XSS via the app parameter on the ActiveVisits page in openmrs-core 2.9\n        and prior. This is a false positive for module JARs \u2014 the vulnerable page and parameter\n        handling are part of openmrs-core, not any module. The scanner matches on the shared\n        openmrs namespace.",
-                "references": [
- {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/www.tenable.com\/security\/research\/tra-2020-18","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }, {
-                    "source": "vulnreport@tenable.com"
-,"url": "https:\/\/www.tenable.com\/security\/research\/tra-2020-18","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.9.0"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2020-5732",
-                    "cvssv2": {
-                        "score": 5.8
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "MEDIUM"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "PARTIAL"
-                        ,"integrityImpact": "PARTIAL"
-                        ,"availabilityImpact": "NONE"
-                        ,"severity": "MEDIUM"
-,"version": "2.0","exploitabilityScore": "8.6","impactScore": "4.9","userInteractionRequired": "true"                    },
-                    "cvssv3": {
-                        "baseScore": 6.1
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "REQUIRED"
-                        ,"scope": "CHANGED"
-                        ,"confidentialityImpact": "LOW"
-                        ,"integrityImpact": "LOW"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "2.7","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-601"                    ],
-                "description": "In OpenMRS 2.9 and prior, he import functionality of the Data Exchange Module does not properly redirect to a login page when an unauthenticated user attempts to access it. This allows unauthenticated users to use a feature typically restricted to administrators.",
-                "notes": "CVE-2020-5732: Missing authentication on the import endpoint of the Data Exchange Module\n        in openmrs-core 2.9 and prior. This is a false positive if the scanned artifact is not\n        the dataexchange module itself. The access control bypass is specific to that module's\n        controller; the scanner incorrectly matches other JARs via the shared openmrs namespace.",
-                "references": [
- {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/www.tenable.com\/security\/research\/tra-2020-18","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }, {
-                    "source": "vulnreport@tenable.com"
-,"url": "https:\/\/www.tenable.com\/security\/research\/tra-2020-18","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.9.0"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2020-5733",
-                    "cvssv2": {
-                        "score": 5.8
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "MEDIUM"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "PARTIAL"
-                        ,"integrityImpact": "PARTIAL"
-                        ,"availabilityImpact": "NONE"
-                        ,"severity": "MEDIUM"
-,"version": "2.0","exploitabilityScore": "8.6","impactScore": "4.9","userInteractionRequired": "true"                    },
-                    "cvssv3": {
-                        "baseScore": 6.1
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "REQUIRED"
-                        ,"scope": "CHANGED"
-                        ,"confidentialityImpact": "LOW"
-                        ,"integrityImpact": "LOW"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "2.8","impactScore": "2.7","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-601"                    ],
-                "description": "In OpenMRS 2.9 and prior, the export functionality of the Data Exchange Module does not properly redirect to a login page when an unauthenticated user attempts to access it. This allows the export of potentially sensitive information.",
-                "notes": "CVE-2020-5733: Missing authentication on the export endpoint of the Data Exchange Module\n        in openmrs-core 2.9 and prior, allowing unauthenticated users to export potentially\n        sensitive data. This is a false positive if the scanned artifact is not the dataexchange\n        module itself. Like CVE-2020-5732, the vulnerability is specific to that module's\n        controller; the scanner incorrectly matches other JARs via the shared openmrs namespace.",
-                "references": [
- {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/www.tenable.com\/security\/research\/tra-2020-18","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }, {
-                    "source": "vulnreport@tenable.com"
-,"url": "https:\/\/www.tenable.com\/security\/research\/tra-2020-18","name": "EXPLOIT,THIRD_PARTY_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.9.0"                        }
-                    }                ]
-                }            ]        },{
+        },{
             "isVirtual": false,
             "fileName": "htmlwidgets.js",
             "filePath": "\/github\/workspace\/omod\/src\/main\/webapp\/resources\/htmlwidgets.js"
@@ -1808,8 +941,8 @@
             "sha256": "dbd9ba8c59ad7ba0797cc0af9877487a6e4414bc519ab514d675582ff42b39e6"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "htmlwidgets-2.1.0-SNAPSHOT.jar: htmlwidgets.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-2.1.0-SNAPSHOT.jar\/web\/module\/resources\/htmlwidgets.js"
+                    "fileName": "htmlwidgets-3.0.0-SNAPSHOT.jar: htmlwidgets.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-3.0.0-SNAPSHOT.jar\/web\/module\/resources\/htmlwidgets.js"
 ,"sha256": "dbd9ba8c59ad7ba0797cc0af9877487a6e4414bc519ab514d675582ff42b39e6",
                     "sha1": "4cc88acfff6f1387816314ca4dbda114526e1a72",
                     "md5": "88823982f594405fb267035d4f721cea"
@@ -1825,7 +958,7 @@
  , {
                     "isVirtual": false,
                     "fileName": "htmlwidgets.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-2.1.0-SNAPSHOT\/web\/module\/resources\/htmlwidgets.js"
+                    "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-3.0.0-SNAPSHOT\/web\/module\/resources\/htmlwidgets.js"
 ,"sha256": "dbd9ba8c59ad7ba0797cc0af9877487a6e4414bc519ab514d675582ff42b39e6",
                     "sha1": "4cc88acfff6f1387816314ca4dbda114526e1a72",
                     "md5": "88823982f594405fb267035d4f721cea"
@@ -1849,8 +982,8 @@
             "sha256": "f3e4ca238cfcab90203fc34a322f2c8e15db4dca24297e8e4d612cb2ee94cb17"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "htmlwidgets-2.1.0-SNAPSHOT.jar: jquery.autocomplete.min.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-2.1.0-SNAPSHOT.jar\/web\/module\/resources\/jquery.autocomplete.min.js"
+                    "fileName": "htmlwidgets-3.0.0-SNAPSHOT.jar: jquery.autocomplete.min.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-3.0.0-SNAPSHOT.jar\/web\/module\/resources\/jquery.autocomplete.min.js"
 ,"sha256": "f3e4ca238cfcab90203fc34a322f2c8e15db4dca24297e8e4d612cb2ee94cb17",
                     "sha1": "2b25fde652831aa07bc11d9e076233e6b18cef29",
                     "md5": "93c11800c9444b16e08f481f3f42c0a4"
@@ -1866,7 +999,7 @@
  , {
                     "isVirtual": false,
                     "fileName": "jquery.autocomplete.min.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-2.1.0-SNAPSHOT\/web\/module\/resources\/jquery.autocomplete.min.js"
+                    "filePath": "\/github\/workspace\/omod\/target\/htmlwidgets-3.0.0-SNAPSHOT\/web\/module\/resources\/jquery.autocomplete.min.js"
 ,"sha256": "f3e4ca238cfcab90203fc34a322f2c8e15db4dca24297e8e4d612cb2ee94cb17",
                     "sha1": "2b25fde652831aa07bc11d9e076233e6b18cef29",
                     "md5": "93c11800c9444b16e08f481f3f42c0a4"
