@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-09-28T18:40:40Z"
+                "timestamp": "2026-10-06T17:20:25Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-09-28T18:30:00Z"
+                "timestamp": "2026-10-06T17:00:55Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-09-28T18:40:40Z"
+                "timestamp": "2026-10-06T17:20:25Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-09-28T18:30:00Z"
+                "timestamp": "2026-10-06T17:00:55Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-authentication",
-        "reportDate": "2026-09-29T16:57:38.546455682Z",
+        "reportDate": "2026-10-06T18:30:14.017766629Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -37,11 +37,11 @@
     "dependencies": [
 {
             "isVirtual": false,
-            "fileName": "authentication-2.4.0-SNAPSHOT-javadoc.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/authentication-2.4.0-SNAPSHOT-javadoc.jar"
-,"md5": "9d4a0dffd85d2a0ba2fd60019111bb6e",
-            "sha1": "3954b12cf405cda5a8f317a28323d08ae26a2c2e",
-            "sha256": "78cdecec47bfb6c809331a099da2845fe1baf192784b18cc2009d4ce34331df6"            ,"evidenceCollected": {
+            "fileName": "authentication-2.5.0-SNAPSHOT-javadoc.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/authentication-2.5.0-SNAPSHOT-javadoc.jar"
+,"md5": "5f97cb919fad67dc63c0557842186c35",
+            "sha1": "4d82d08d00c5f26a472f067f0e9a0f2b2e78ae5a",
+            "sha256": "ef3da5ae38265adb8f543b26936ff46a3da5e6c756a5e70718793c554126052a"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -73,28 +73,28 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "2.4.0.snapshot"
+                        "value": "2.5.0.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "authentication-2.4.0-SNAPSHOT-tests.jar (shaded: org.openmrs.module:authentication-omod:2.4.0-SNAPSHOT)",
-            "filePath": "\/github\/workspace\/omod\/target\/authentication-2.4.0-SNAPSHOT-tests.jar\/META-INF\/maven\/org.openmrs.module\/authentication-omod\/pom.xml"
-,"md5": "646be20d487fa3ecc43b5868e45689f5",
-            "sha1": "62c7579f594b04050338b0c18a187f7ae02e65ce",
-            "sha256": "ea51cdc5e4f30a07a60f18b4a1db95e03f2bee2bd985dec06fe3a1362ab00f25","description": "OMOD for authentication module"            ,"relatedDependencies": [
+            "fileName": "authentication-2.5.0-SNAPSHOT-tests.jar (shaded: org.openmrs.module:authentication-omod:2.5.0-SNAPSHOT)",
+            "filePath": "\/github\/workspace\/omod\/target\/authentication-2.5.0-SNAPSHOT-tests.jar\/META-INF\/maven\/org.openmrs.module\/authentication-omod\/pom.xml"
+,"md5": "e6b612d7541115708cd5a277c247515a",
+            "sha1": "52887601e9261506caf50c18c6de7195fd8a70ea",
+            "sha256": "318093fedd06b2e492c598b313a21ca40847e76eb0add8636f9fa24370f1d181","description": "OMOD for authentication module"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "authentication-2.4.0-SNAPSHOT.jar (shaded: org.openmrs.module:authentication-omod:2.4.0-SNAPSHOT)",
-                    "filePath": "\/github\/workspace\/omod\/target\/authentication-2.4.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/authentication-omod\/pom.xml"
-,"sha256": "ea51cdc5e4f30a07a60f18b4a1db95e03f2bee2bd985dec06fe3a1362ab00f25",
-                    "sha1": "62c7579f594b04050338b0c18a187f7ae02e65ce",
-                    "md5": "646be20d487fa3ecc43b5868e45689f5",
+                    "fileName": "authentication-2.5.0-SNAPSHOT.jar (shaded: org.openmrs.module:authentication-omod:2.5.0-SNAPSHOT)",
+                    "filePath": "\/github\/workspace\/omod\/target\/authentication-2.5.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/authentication-omod\/pom.xml"
+,"sha256": "318093fedd06b2e492c598b313a21ca40847e76eb0add8636f9fa24370f1d181",
+                    "sha1": "52887601e9261506caf50c18c6de7195fd8a70ea",
+                    "md5": "e6b612d7541115708cd5a277c247515a",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/authentication-omod@2.4.0-SNAPSHOT"
+                                "id": "pkg:maven/org.openmrs.module/authentication-omod@2.5.0-SNAPSHOT"
                             }
                     ]
                 }
@@ -166,18 +166,18 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "2.4.0-SNAPSHOT"
+                        "value": "2.5.0-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/authentication-omod@2.4.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/authentication-omod@2.5.0-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:2.4.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A2.4.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:2.5.0:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A2.5.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
             ,"suppressedVulnerabilities": [
  {
@@ -228,59 +228,6 @@
                         "software": { 
                             "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
 ,"vulnerabilityIdMatched":"true","versionEndExcluding":"2.6.1"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2021-43094",
-                    "cvssv2": {
-                        "score": 7.5
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "LOW"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "PARTIAL"
-                        ,"integrityImpact": "PARTIAL"
-                        ,"availabilityImpact": "PARTIAL"
-                        ,"severity": "HIGH"
-,"version": "2.0","exploitabilityScore": "10.0","impactScore": "6.4"                    },
-                    "cvssv3": {
-                        "baseScore": 9.8
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "HIGH"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "CRITICAL"
-,"exploitabilityScore": "3.9","impactScore": "5.9","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-89"                    ],
-                "description": "An SQL Injection vulnerability exists in OpenMRS Reference Application Standalone Edition <=2.11 and Platform Standalone Edition <=2.4.0 via GET requests on arbitrary parameters in patient.page.",
-                "notes": "CVE-2021-43094: SQL injection via arbitrary GET parameters in patient.page, affecting\n        OpenMRS Reference Application Standalone Edition <=2.11 and Platform Standalone Edition\n        <=2.4.0. This is a false positive for individual module JARs \u2014 the vulnerability is in the\n        standalone distribution packaging, not in module code. The scanner matches on the shared\n        openmrs namespace.",
-                "references": [
- {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/openmrs.org\/demo\/","name": "PRODUCT"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/wiki.openmrs.org\/display\/docs\/Reporting+Bugs","name": "VENDOR_ADVISORY"                    }, {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/issues.openmrs.org\/browse\/TRUNK-6043","name": "ISSUE_TRACKING,THIRD_PARTY_ADVISORY,VENDOR_ADVISORY"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/issues.openmrs.org\/browse\/TRUNK-6043","name": "ISSUE_TRACKING,THIRD_PARTY_ADVISORY,VENDOR_ADVISORY"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/openmrs.org\/demo\/","name": "PRODUCT"                    }, {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/wiki.openmrs.org\/display\/docs\/Reporting+Bugs","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.4.0"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:reference_application:*:*:*:*:*:*:*:*"
-,"versionEndIncluding":"2.11"                        }
                     }                ]
                 }, {
                 "source": "NVD",
@@ -495,11 +442,11 @@
                     }, {
                         "software": { 
                             "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"2.4.0","versionEndExcluding":"2.4.5"                        }
+,"versionStartIncluding":"2.4.0","versionEndExcluding":"2.4.5"                        }
                     }, {
                         "software": { 
                             "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.5.0","versionEndExcluding":"2.5.3"                        }
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"2.5.0","versionEndExcluding":"2.5.3"                        }
                     }                ]
                 }, {
                 "source": "NVD",
@@ -749,11 +696,11 @@
                     }                ]
                 }            ]        },{
             "isVirtual": false,
-            "fileName": "authentication-2.4.0-SNAPSHOT-tests.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/authentication-2.4.0-SNAPSHOT-tests.jar"
-,"md5": "69a233eee3575e036a998623e2ebe9d8",
-            "sha1": "25f94f6ad95c1d1c64e05a068bf8e657f6a0c336",
-            "sha256": "1278096fd5cedf2ea5dd212e8e88846e2fb32b8eac3dc502e0b8e68b5d2d3209"            ,"evidenceCollected": {
+            "fileName": "authentication-2.5.0-SNAPSHOT-tests.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/authentication-2.5.0-SNAPSHOT-tests.jar"
+,"md5": "c61fcb93fe76ae4b9a3298dfc54cbb1b",
+            "sha1": "0e49027f0a7d81c33b4550710f9309b747016579",
+            "sha256": "2b4f8c938bae6fbf4fd8d99dd34eb3712cfce9e86b2c336a6d559ccccc72e155"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -841,7 +788,7 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "2.4.0.snapshot"
+                        "value": "2.5.0.snapshot"
                     }
 ,                    {
                         "type": "version",
@@ -862,11 +809,11 @@
 
         },{
             "isVirtual": false,
-            "fileName": "authentication-2.4.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/authentication-2.4.0-SNAPSHOT.jar"
-,"md5": "bf4e5b673c668797f6893fa0c59d4dc5",
-            "sha1": "266acf5b0766285a51e77524079cf5652e2728d9",
-            "sha256": "5004393b83875420f4b55b123472b5bb06ab985809c5cc00719904b9ac4c5bf0"            ,"evidenceCollected": {
+            "fileName": "authentication-2.5.0-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/authentication-2.5.0-SNAPSHOT.jar"
+,"md5": "fc907f0f9398ff7bc49b3d0e21f9b8fe",
+            "sha1": "cb0830fe1591b8d20b5c61de622d664a42dab4b5",
+            "sha256": "97d14d6cc6f0ab5ca06b46fa103708a1139b8477d3a5b105a9ec9ecf527006c6"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -954,7 +901,7 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "2.4.0.snapshot"
+                        "value": "2.5.0.snapshot"
                     }
 ,                    {
                         "type": "version",
@@ -975,11 +922,11 @@
 
         },{
             "isVirtual": false,
-            "fileName": "authentication-api-2.4.0-SNAPSHOT-javadoc.jar",
-            "filePath": "\/github\/workspace\/api\/target\/authentication-api-2.4.0-SNAPSHOT-javadoc.jar"
-,"md5": "0cd4e0b5c7c74c0f426d73da97dd12e3",
-            "sha1": "689ef157d1005c7206820a3b98ff9401fb15f18b",
-            "sha256": "0365b86c7b2b826a133f1e00450a8ec738c85dbb84d39831896a81fed8ea4521"            ,"evidenceCollected": {
+            "fileName": "authentication-api-2.5.0-SNAPSHOT-javadoc.jar",
+            "filePath": "\/github\/workspace\/api\/target\/authentication-api-2.5.0-SNAPSHOT-javadoc.jar"
+,"md5": "620afd5ca49e3b046e445a1063bb313a",
+            "sha1": "4abb4496ff3444af43f3bddfa7f7434c1d07247f",
+            "sha256": "40654398a8655cc352646b4fe8a778e6a61420f938d3979d746e930c6c57ba24"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1011,22 +958,22 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "2.4.0.snapshot"
+                        "value": "2.5.0.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "authentication-api-2.4.0-SNAPSHOT-javadoc.jar: script.js",
-            "filePath": "\/github\/workspace\/api\/target\/authentication-api-2.4.0-SNAPSHOT-javadoc.jar\/script.js"
+            "fileName": "authentication-api-2.5.0-SNAPSHOT-javadoc.jar: script.js",
+            "filePath": "\/github\/workspace\/api\/target\/authentication-api-2.5.0-SNAPSHOT-javadoc.jar\/script.js"
 ,"md5": "4a010b8264c9873452f055748133bb29",
             "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
             "sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "authentication-2.4.0-SNAPSHOT-javadoc.jar: script.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/authentication-2.4.0-SNAPSHOT-javadoc.jar\/script.js"
+                    "fileName": "authentication-2.5.0-SNAPSHOT-javadoc.jar: script.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/authentication-2.5.0-SNAPSHOT-javadoc.jar\/script.js"
 ,"sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7",
                     "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
                     "md5": "4a010b8264c9873452f055748133bb29"
@@ -1059,31 +1006,31 @@
 
         },{
             "isVirtual": false,
-            "fileName": "authentication-api-2.4.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/api\/target\/authentication-api-2.4.0-SNAPSHOT.jar"
-,"md5": "1c9f250fb9f24e7ad33df87c8f56187a",
-            "sha1": "10f1e60f3888aa98d754d45e9c9da5e68a722b3d",
-            "sha256": "316f37d90289f9013776f9966f960f3a1c4eebbc52afa268467a61ba1688163e","description": "API for authentication module"            ,"relatedDependencies": [
+            "fileName": "authentication-api-2.5.0-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/api\/target\/authentication-api-2.5.0-SNAPSHOT.jar"
+,"md5": "f7c1e435ce008ee06353187c9885af7c",
+            "sha1": "7c208b5d66518c154e610db4b864925219a94dbd",
+            "sha256": "59015c19957e3563f330bb1751d5d20297e75a713ef3e6075b83659673ecb716","description": "API for authentication module"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "authentication-api-2.4.0-SNAPSHOT-tests.jar",
-                    "filePath": "\/github\/workspace\/api\/target\/authentication-api-2.4.0-SNAPSHOT-tests.jar"
-,"sha256": "98824230a58cb397222a7e16d58160f9aa2321d30ca8e018953f9963354c775b",
-                    "sha1": "bf4d3dd7aa4f93efdaafe5f0392e5cadddc79935",
-                    "md5": "12977266b675284fca394fe779c752f3",
+                    "fileName": "authentication-api-2.5.0-SNAPSHOT-tests.jar",
+                    "filePath": "\/github\/workspace\/api\/target\/authentication-api-2.5.0-SNAPSHOT-tests.jar"
+,"sha256": "3483a1ddb2f2904cf6ed35123b4a414a31fd1bf3cfa52ada7f535f72cb8e002e",
+                    "sha1": "97b5ad056354f9286669149ed824ee2b711c5a33",
+                    "md5": "12c0cd70c97033461a94c91a0376ae03",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/authentication-api@2.4.0-SNAPSHOT"
+                                "id": "pkg:maven/org.openmrs.module/authentication-api@2.5.0-SNAPSHOT"
                             }
                     ]
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "authentication-api-2.4.0-SNAPSHOT.jar",
-                    "filePath": "\/github\/workspace\/omod\/target\/authentication-2.4.0-SNAPSHOT\/lib\/authentication-api-2.4.0-SNAPSHOT.jar"
-,"sha256": "316f37d90289f9013776f9966f960f3a1c4eebbc52afa268467a61ba1688163e",
-                    "sha1": "10f1e60f3888aa98d754d45e9c9da5e68a722b3d",
-                    "md5": "1c9f250fb9f24e7ad33df87c8f56187a"
+                    "fileName": "authentication-api-2.5.0-SNAPSHOT.jar",
+                    "filePath": "\/github\/workspace\/omod\/target\/authentication-2.5.0-SNAPSHOT\/lib\/authentication-api-2.5.0-SNAPSHOT.jar"
+,"sha256": "59015c19957e3563f330bb1751d5d20297e75a713ef3e6075b83659673ecb716",
+                    "sha1": "7c208b5d66518c154e610db4b864925219a94dbd",
+                    "md5": "f7c1e435ce008ee06353187c9885af7c"
                 }
             ]
             ,"evidenceCollected": {
@@ -1223,18 +1170,18 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "2.4.0-SNAPSHOT"
+                        "value": "2.5.0-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/authentication-api@2.4.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/authentication-api@2.5.0-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:2.4.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A2.4.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:2.5.0:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A2.5.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
             ,"suppressedVulnerabilities": [
  {
@@ -1285,59 +1232,6 @@
                         "software": { 
                             "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
 ,"vulnerabilityIdMatched":"true","versionEndExcluding":"2.6.1"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2021-43094",
-                    "cvssv2": {
-                        "score": 7.5
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "LOW"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "PARTIAL"
-                        ,"integrityImpact": "PARTIAL"
-                        ,"availabilityImpact": "PARTIAL"
-                        ,"severity": "HIGH"
-,"version": "2.0","exploitabilityScore": "10.0","impactScore": "6.4"                    },
-                    "cvssv3": {
-                        "baseScore": 9.8
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "HIGH"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "CRITICAL"
-,"exploitabilityScore": "3.9","impactScore": "5.9","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-89"                    ],
-                "description": "An SQL Injection vulnerability exists in OpenMRS Reference Application Standalone Edition <=2.11 and Platform Standalone Edition <=2.4.0 via GET requests on arbitrary parameters in patient.page.",
-                "notes": "CVE-2021-43094: SQL injection via arbitrary GET parameters in patient.page, affecting\n        OpenMRS Reference Application Standalone Edition <=2.11 and Platform Standalone Edition\n        <=2.4.0. This is a false positive for individual module JARs \u2014 the vulnerability is in the\n        standalone distribution packaging, not in module code. The scanner matches on the shared\n        openmrs namespace.",
-                "references": [
- {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/openmrs.org\/demo\/","name": "PRODUCT"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/wiki.openmrs.org\/display\/docs\/Reporting+Bugs","name": "VENDOR_ADVISORY"                    }, {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/issues.openmrs.org\/browse\/TRUNK-6043","name": "ISSUE_TRACKING,THIRD_PARTY_ADVISORY,VENDOR_ADVISORY"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/issues.openmrs.org\/browse\/TRUNK-6043","name": "ISSUE_TRACKING,THIRD_PARTY_ADVISORY,VENDOR_ADVISORY"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/openmrs.org\/demo\/","name": "PRODUCT"                    }, {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/wiki.openmrs.org\/display\/docs\/Reporting+Bugs","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.4.0"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:reference_application:*:*:*:*:*:*:*:*"
-,"versionEndIncluding":"2.11"                        }
                     }                ]
                 }, {
                 "source": "NVD",
@@ -1552,11 +1446,11 @@
                     }, {
                         "software": { 
                             "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"2.4.0","versionEndExcluding":"2.4.5"                        }
+,"versionStartIncluding":"2.4.0","versionEndExcluding":"2.4.5"                        }
                     }, {
                         "software": { 
                             "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.5.0","versionEndExcluding":"2.5.3"                        }
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"2.5.0","versionEndExcluding":"2.5.3"                        }
                     }                ]
                 }, {
                 "source": "NVD",
@@ -1807,7 +1701,7 @@
                 }            ]        },{
             "isVirtual": false,
             "fileName": "commons-codec-1.14.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/authentication-2.4.0-SNAPSHOT\/lib\/commons-codec-1.14.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/authentication-2.5.0-SNAPSHOT\/lib\/commons-codec-1.14.jar"
 ,"md5": "e9158e0983096d3df09236f7b53125aa",
             "sha1": "3cb1181b2141a7e752f5bdc998b7ef1849f726cf",
             "sha256": "a128e4f93fabe5381ded64cf2873019e06030b718eb43ceeae0b0e5d17ad33e9","description": "\n     The Apache Commons Codec package contains simple encoder and decoders for\n     various formats such as Base64 and Hexadecimal.  In addition to these\n     widely used encoders and decoders, the codec package also maintains a\n     collection of phonetic encoding utilities.\n  ","license": "https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
@@ -2575,7 +2469,7 @@
         },{
             "isVirtual": false,
             "fileName": "core-3.4.0.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/authentication-2.4.0-SNAPSHOT\/lib\/core-3.4.0.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/authentication-2.5.0-SNAPSHOT\/lib\/core-3.4.0.jar"
 ,"md5": "8542da29497cf33e80d7630e62d58a81",
             "sha1": "5264296c46634347890ec9250bc65f14b7362bf8",
             "sha256": "65004806a669234c698fbe0755258100375fb01fe93b538455f3903713d4a50d","description": "Core barcode encoding\/decoding library","license": "\"The Apache Software License, Version 2.0\";link=\"https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt\""            ,"evidenceCollected": {
@@ -2790,7 +2684,7 @@
         },{
             "isVirtual": false,
             "fileName": "jai-imageio-core-1.4.0.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/authentication-2.4.0-SNAPSHOT\/lib\/jai-imageio-core-1.4.0.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/authentication-2.5.0-SNAPSHOT\/lib\/jai-imageio-core-1.4.0.jar"
 ,"md5": "6978d733bfb55c0a82639f724fe5f3bb",
             "sha1": "fb6d79b929556362a241b2f65a04e538062f0077",
             "sha256": "8ad3c68e9efffb10ac87ff8bc589adf64b04a729c5194c079efd0643607fd72a","description": "\n    Java Advanced Imaging Image I\/O Tools API core, but without the classes \n    involved with javax.media.jai dependencies, JPEG2000 or \n    codecLibJIIO, meaning that this library can be distributed under the \n    modified BSD license and should be GPL compatible.\n  ","license": "BSD 3-clause License w\/nuclear disclaimer: LICENSE.txt"            ,"evidenceCollected": {
@@ -3096,7 +2990,7 @@
         },{
             "isVirtual": false,
             "fileName": "javase-3.4.0.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/authentication-2.4.0-SNAPSHOT\/lib\/javase-3.4.0.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/authentication-2.5.0-SNAPSHOT\/lib\/javase-3.4.0.jar"
 ,"md5": "fd431a1d523512b68c4642a2a5fed474",
             "sha1": "8be20100f28515037a31cc0bbe557501c0538147",
             "sha256": "7aeef746a544effcd9e499214d9f315e69c3a835e7c81abfb703be79f859a6d7","description": "Java SE-specific extensions to core ZXing library"            ,"evidenceCollected": {
@@ -3255,7 +3149,7 @@
         },{
             "isVirtual": false,
             "fileName": "jcommander-1.72.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/authentication-2.4.0-SNAPSHOT\/lib\/jcommander-1.72.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/authentication-2.5.0-SNAPSHOT\/lib\/jcommander-1.72.jar"
 ,"md5": "9fde6bc0ba1032eceb7267fd1ad1657b",
             "sha1": "6375e521c1e11d6563d4f25a07ce124ccf8cd171",
             "sha256": "e0de160b129b2414087e01fe845609cd55caec6820cfd4d0c90fabcc7bdb8c1e","description": "Command line parsing","license": "Apache 2.0: http:\/\/www.apache.org\/licenses\/LICENSE-2.0"            ,"evidenceCollected": {
@@ -3498,7 +3392,7 @@
         },{
             "isVirtual": false,
             "fileName": "totp-1.7.1.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/authentication-2.4.0-SNAPSHOT\/lib\/totp-1.7.1.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/authentication-2.5.0-SNAPSHOT\/lib\/totp-1.7.1.jar"
 ,"md5": "ceaed46be1e655c451d11cc5cb33e4ff",
             "sha1": "c2bcced6c255d48223f5626c4db9af9aa9d43c35",
             "sha256": "f02b3fcab62298907d655acc54c0dc85f7103dc26cee95eed44ebe6fc2af3415","description": "A library to help implement time-based one time passwords to enable MFA."            ,"evidenceCollected": {
