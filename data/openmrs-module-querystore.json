@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-10-01T17:26:38Z"
+                "timestamp": "2026-10-06T17:20:25Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-10-01T17:17:36Z"
+                "timestamp": "2026-10-06T17:00:55Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-10-01T17:26:38Z"
+                "timestamp": "2026-10-06T17:20:25Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-10-01T17:17:36Z"
+                "timestamp": "2026-10-06T17:00:55Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-querystore",
-        "reportDate": "2026-10-01T22:55:42.864609440Z",
+        "reportDate": "2026-10-07T17:50:36.519544866Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -3230,6 +3230,43 @@
                     }                ]
                 }, {
                 "source": "NVD",
+                "name": "CVE-2026-94408",
+                    "cvssv3": {
+                        "baseScore": 4.9
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "HIGH"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "1.2","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-400"                    ],
+                "description": "Uncontrolled Resource Consumption (CWE-400) in Elasticsearch can lead denial of service via Excessive Allocation (CAPEC-130)",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-22-9-4-7-9-5-3-security-update-esa-2026-184\/390688","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.22"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.7"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.5.0","versionEndExcluding":"9.5.3"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
                 "name": "CVE-2026-72685",
                     "cvssv3": {
                         "baseScore": 4.3
@@ -4805,6 +4842,43 @@
                         "software": { 
                             "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
 ,"versionStartIncluding":"9.4.0","versionEndExcluding":"9.4.3"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-94408",
+                    "cvssv3": {
+                        "baseScore": 4.9
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "HIGH"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "1.2","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-400"                    ],
+                "description": "Uncontrolled Resource Consumption (CWE-400) in Elasticsearch can lead denial of service via Excessive Allocation (CAPEC-130)",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-22-9-4-7-9-5-3-security-update-esa-2026-184\/390688","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.22"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.7"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.5.0","versionEndExcluding":"9.5.3"                        }
                     }                ]
                 }, {
                 "source": "NVD",
@@ -7644,9 +7718,9 @@
             "isVirtual": false,
             "fileName": "querystore-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/querystore-1.0.0-SNAPSHOT.jar"
-,"md5": "65b0ad1e42ee8a7eb1589909e3c18d8b",
-            "sha1": "5d3797caeb15595a19eb8ee2c1317b98161e6c6b",
-            "sha256": "f11707bb83a7cc8131af97d59e6d8f437fc86de66c551050f40b4fe2330ab113"            ,"evidenceCollected": {
+,"md5": "43a5ffd15e3d74d8ecaf41fca38a7fd0",
+            "sha1": "b8a7151cf13f6f0c714b9dfa39e314c206496058",
+            "sha256": "a2e332b58ab753bc58ab0598264bafb98dc4f8c7c973d28e614862e99ef8cd84"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -7750,16 +7824,16 @@
             "isVirtual": false,
             "fileName": "querystore-api-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/querystore-api-1.0.0-SNAPSHOT.jar"
-,"md5": "573d12af4a6a69875fbbd7d8c284e93c",
-            "sha1": "9e3a6cbde5526d11df2681b96a62066a2152939f",
-            "sha256": "4ea727002799b7970c2f246a1f54687ceb0c8548e264b2b92fdc823f59fa8d35","description": "API code for the OpenMRS Query Store Module."            ,"relatedDependencies": [
+,"md5": "557eeae9e6f8e7e8b0699c5a75ed565a",
+            "sha1": "108cb2cc8ea9a602fdc8be37b06798a1d417f2f2",
+            "sha256": "f7267aa3419450bea6160e3bf52faee40862391c478c634caf5e575dc444db39","description": "API code for the OpenMRS Query Store Module."            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "querystore-api-1.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/querystore-1.0.0-SNAPSHOT\/lib\/querystore-api-1.0.0-SNAPSHOT.jar"
-,"sha256": "4ea727002799b7970c2f246a1f54687ceb0c8548e264b2b92fdc823f59fa8d35",
-                    "sha1": "9e3a6cbde5526d11df2681b96a62066a2152939f",
-                    "md5": "573d12af4a6a69875fbbd7d8c284e93c"
+,"sha256": "f7267aa3419450bea6160e3bf52faee40862391c478c634caf5e575dc444db39",
+                    "sha1": "108cb2cc8ea9a602fdc8be37b06798a1d417f2f2",
+                    "md5": "557eeae9e6f8e7e8b0699c5a75ed565a"
                 }
             ]
             ,"evidenceCollected": {
