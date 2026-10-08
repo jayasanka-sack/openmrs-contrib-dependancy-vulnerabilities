@@ -1,23 +1,23 @@
 {
     "reportSchema": "1.1",
     "scanInfo": {
-        "engineVersion": "12.2.2",
+        "engineVersion": "13.0.0",
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-05-26T14:12:13Z"
+                "timestamp": "2026-10-07T17:54:26Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-05-26T13:50:13Z"
+                "timestamp": "2026-10-07T17:33:53Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-05-26T14:12:13Z"
+                "timestamp": "2026-10-07T17:54:26Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-05-26T13:50:13Z"
+                "timestamp": "2026-10-07T17:33:53Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-ordertemplates",
-        "reportDate": "2026-05-27T13:13:15.711905739Z",
+        "reportDate": "2026-10-08T00:33:16.800274358Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -121,78 +121,7 @@
                     "id": "cpe:2.3:a:openmrs:openmrs:2.3.0:snapshot:*:*:*:*:*:*"
 ,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A2.3.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
-            ,"vulnerabilities": [
- {
-                "source": "NVD",
-                "name": "CVE-2022-23612",
-                    "severity" : "HIGH",
-                    "cvssv2": {
-                        "score": 5.0
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "LOW"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "PARTIAL"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "NONE"
-                        ,"severity": "MEDIUM"
-,"version": "2.0","exploitabilityScore": "10.0","impactScore": "2.9"                    },
-                    "cvssv3": {
-                        "baseScore": 7.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "HIGH"
-,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-22"                    ],
-                "description": "OpenMRS is a patient-based medical record system focusing on giving providers a free customizable electronic medical record system. Affected versions are subject to arbitrary file exfiltration due to failure to sanitize request when satisfying GET requests for `\/images` & `\/initfilter\/scripts`. This can allow an attacker to access any file on a system running OpenMRS that is accessible to the user id OpenMRS is running under. Affected implementations should update to the latest patch version of OpenMRS Core for the minor version they use. These are: 2.1.5, 2.2.1, 2.3.5, 2.4.5 and 2.5.3. As a general rule, this vulnerability is already mitigated by Tomcat's URL normalization in Tomcat 7.0.28+. Users on older versions of Tomcat should consider upgrading their Tomcat instance as well as their OpenMRS instance.",
-                "notes": "",
-                "references": [
- {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/commit\/db8454bf19a092a78d53ee4dba2af628b730a6e7#diff-7c64d9f61d4d4e2ddba92920d7cf63ec96091b308d43904956b3846bc0c26d80R128","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/security\/advisories\/GHSA-8rgr-ww69-jv65","name": "EXPLOIT,PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/blob\/ee3373a7a775bfdfa263e2e912c72e64342fb4f0\/web\/src\/main\/java\/org\/openmrs\/web\/filter\/StartupFilter.java#L123","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/security\/advisories\/GHSA-8rgr-ww69-jv65","name": "EXPLOIT,PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/lgtm.com\/projects\/g\/openmrs\/openmrs-core\/snapshot\/fb1335c925ca4c94be5a546707b90d2c1efa4dcc\/files\/web\/src\/main\/java\/org\/openmrs\/web\/filter\/StartupFilter.java#L123","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/commit\/db8454bf19a092a78d53ee4dba2af628b730a6e7#diff-7c64d9f61d4d4e2ddba92920d7cf63ec96091b308d43904956b3846bc0c26d80R128","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/blob\/ee3373a7a775bfdfa263e2e912c72e64342fb4f0\/web\/src\/main\/java\/org\/openmrs\/web\/filter\/StartupFilter.java#L123","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/lgtm.com\/projects\/g\/openmrs\/openmrs-core\/snapshot\/fb1335c925ca4c94be5a546707b90d2c1efa4dcc\/files\/web\/src\/main\/java\/org\/openmrs\/web\/filter\/StartupFilter.java#L123","name": "PATCH,THIRD_PARTY_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"1.6","versionEndExcluding":"2.1.5"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.2.0","versionEndExcluding":"2.2.1"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"2.3.0","versionEndExcluding":"2.3.5"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.4.0","versionEndExcluding":"2.4.5"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.5.0","versionEndExcluding":"2.5.3"                        }
-                    }                ]
-                }            ]            ,"suppressedVulnerabilities": [
+            ,"suppressedVulnerabilities": [
  {
                 "source": "NVD",
                 "name": "CVE-2017-12796",
@@ -444,6 +373,75 @@
                         "software": { 
                             "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
 ,"versionStartIncluding":"2.8.0","versionEndIncluding":"2.8.5"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2022-23612",
+                    "cvssv2": {
+                        "score": 5.0
+                        ,"accessVector": "NETWORK"
+                        ,"accessComplexity": "LOW"
+                        ,"authenticationr": "NONE"
+                        ,"confidentialityImpact": "PARTIAL"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "NONE"
+                        ,"severity": "MEDIUM"
+,"version": "2.0","exploitabilityScore": "10.0","impactScore": "2.9"                    },
+                    "cvssv3": {
+                        "baseScore": 7.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "HIGH"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "NONE"
+                        ,"baseSeverity": "HIGH"
+,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-22"                    ],
+                "description": "OpenMRS is a patient-based medical record system focusing on giving providers a free customizable electronic medical record system. Affected versions are subject to arbitrary file exfiltration due to failure to sanitize request when satisfying GET requests for `\/images` & `\/initfilter\/scripts`. This can allow an attacker to access any file on a system running OpenMRS that is accessible to the user id OpenMRS is running under. Affected implementations should update to the latest patch version of OpenMRS Core for the minor version they use. These are: 2.1.5, 2.2.1, 2.3.5, 2.4.5 and 2.5.3. As a general rule, this vulnerability is already mitigated by Tomcat's URL normalization in Tomcat 7.0.28+. Users on older versions of Tomcat should consider upgrading their Tomcat instance as well as their OpenMRS instance.",
+                "notes": "CVE-2022-23612: Directory traversal in OpenMRS Core's StartupFilter when serving\n        requests under \/images and \/initfilter\/scripts, allowing arbitrary files readable\n        by the OpenMRS process to be exposed. This is a false positive for module JARs \u2014\n        the vulnerable request handling lives in openmrs-core's web layer, not in any module.\n        The scanner incorrectly matches module artifacts via the shared openmrs namespace.",
+                "references": [
+ {
+                    "source": "security-advisories@github.com"
+,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/commit\/db8454bf19a092a78d53ee4dba2af628b730a6e7#diff-7c64d9f61d4d4e2ddba92920d7cf63ec96091b308d43904956b3846bc0c26d80R128","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
+                    "source": "af854a3a-2127-422b-91ae-364da2661108"
+,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/security\/advisories\/GHSA-8rgr-ww69-jv65","name": "EXPLOIT,PATCH,THIRD_PARTY_ADVISORY"                    }, {
+                    "source": "security-advisories@github.com"
+,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/blob\/ee3373a7a775bfdfa263e2e912c72e64342fb4f0\/web\/src\/main\/java\/org\/openmrs\/web\/filter\/StartupFilter.java#L123","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
+                    "source": "security-advisories@github.com"
+,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/security\/advisories\/GHSA-8rgr-ww69-jv65","name": "EXPLOIT,PATCH,THIRD_PARTY_ADVISORY"                    }, {
+                    "source": "af854a3a-2127-422b-91ae-364da2661108"
+,"url": "https:\/\/lgtm.com\/projects\/g\/openmrs\/openmrs-core\/snapshot\/fb1335c925ca4c94be5a546707b90d2c1efa4dcc\/files\/web\/src\/main\/java\/org\/openmrs\/web\/filter\/StartupFilter.java#L123","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
+                    "source": "af854a3a-2127-422b-91ae-364da2661108"
+,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/commit\/db8454bf19a092a78d53ee4dba2af628b730a6e7#diff-7c64d9f61d4d4e2ddba92920d7cf63ec96091b308d43904956b3846bc0c26d80R128","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
+                    "source": "af854a3a-2127-422b-91ae-364da2661108"
+,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/blob\/ee3373a7a775bfdfa263e2e912c72e64342fb4f0\/web\/src\/main\/java\/org\/openmrs\/web\/filter\/StartupFilter.java#L123","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
+                    "source": "security-advisories@github.com"
+,"url": "https:\/\/lgtm.com\/projects\/g\/openmrs\/openmrs-core\/snapshot\/fb1335c925ca4c94be5a546707b90d2c1efa4dcc\/files\/web\/src\/main\/java\/org\/openmrs\/web\/filter\/StartupFilter.java#L123","name": "PATCH,THIRD_PARTY_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"1.6","versionEndExcluding":"2.1.5"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"2.2.0","versionEndExcluding":"2.2.1"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"2.3.0","versionEndExcluding":"2.3.5"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"2.4.0","versionEndExcluding":"2.4.5"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"2.5.0","versionEndExcluding":"2.5.3"                        }
                     }                ]
                 }, {
                 "source": "NVD",
@@ -777,78 +775,7 @@
                     "id": "cpe:2.3:a:openmrs:openmrs:2.3.0:snapshot:*:*:*:*:*:*"
 ,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A2.3.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
-            ,"vulnerabilities": [
- {
-                "source": "NVD",
-                "name": "CVE-2022-23612",
-                    "severity" : "HIGH",
-                    "cvssv2": {
-                        "score": 5.0
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "LOW"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "PARTIAL"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "NONE"
-                        ,"severity": "MEDIUM"
-,"version": "2.0","exploitabilityScore": "10.0","impactScore": "2.9"                    },
-                    "cvssv3": {
-                        "baseScore": 7.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "HIGH"
-,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-22"                    ],
-                "description": "OpenMRS is a patient-based medical record system focusing on giving providers a free customizable electronic medical record system. Affected versions are subject to arbitrary file exfiltration due to failure to sanitize request when satisfying GET requests for `\/images` & `\/initfilter\/scripts`. This can allow an attacker to access any file on a system running OpenMRS that is accessible to the user id OpenMRS is running under. Affected implementations should update to the latest patch version of OpenMRS Core for the minor version they use. These are: 2.1.5, 2.2.1, 2.3.5, 2.4.5 and 2.5.3. As a general rule, this vulnerability is already mitigated by Tomcat's URL normalization in Tomcat 7.0.28+. Users on older versions of Tomcat should consider upgrading their Tomcat instance as well as their OpenMRS instance.",
-                "notes": "",
-                "references": [
- {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/commit\/db8454bf19a092a78d53ee4dba2af628b730a6e7#diff-7c64d9f61d4d4e2ddba92920d7cf63ec96091b308d43904956b3846bc0c26d80R128","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/security\/advisories\/GHSA-8rgr-ww69-jv65","name": "EXPLOIT,PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/blob\/ee3373a7a775bfdfa263e2e912c72e64342fb4f0\/web\/src\/main\/java\/org\/openmrs\/web\/filter\/StartupFilter.java#L123","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/security\/advisories\/GHSA-8rgr-ww69-jv65","name": "EXPLOIT,PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/lgtm.com\/projects\/g\/openmrs\/openmrs-core\/snapshot\/fb1335c925ca4c94be5a546707b90d2c1efa4dcc\/files\/web\/src\/main\/java\/org\/openmrs\/web\/filter\/StartupFilter.java#L123","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/commit\/db8454bf19a092a78d53ee4dba2af628b730a6e7#diff-7c64d9f61d4d4e2ddba92920d7cf63ec96091b308d43904956b3846bc0c26d80R128","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/blob\/ee3373a7a775bfdfa263e2e912c72e64342fb4f0\/web\/src\/main\/java\/org\/openmrs\/web\/filter\/StartupFilter.java#L123","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/lgtm.com\/projects\/g\/openmrs\/openmrs-core\/snapshot\/fb1335c925ca4c94be5a546707b90d2c1efa4dcc\/files\/web\/src\/main\/java\/org\/openmrs\/web\/filter\/StartupFilter.java#L123","name": "PATCH,THIRD_PARTY_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"1.6","versionEndExcluding":"2.1.5"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.2.0","versionEndExcluding":"2.2.1"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"2.3.0","versionEndExcluding":"2.3.5"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.4.0","versionEndExcluding":"2.4.5"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.5.0","versionEndExcluding":"2.5.3"                        }
-                    }                ]
-                }            ]            ,"suppressedVulnerabilities": [
+            ,"suppressedVulnerabilities": [
  {
                 "source": "NVD",
                 "name": "CVE-2017-12796",
@@ -1103,6 +1030,75 @@
                     }                ]
                 }, {
                 "source": "NVD",
+                "name": "CVE-2022-23612",
+                    "cvssv2": {
+                        "score": 5.0
+                        ,"accessVector": "NETWORK"
+                        ,"accessComplexity": "LOW"
+                        ,"authenticationr": "NONE"
+                        ,"confidentialityImpact": "PARTIAL"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "NONE"
+                        ,"severity": "MEDIUM"
+,"version": "2.0","exploitabilityScore": "10.0","impactScore": "2.9"                    },
+                    "cvssv3": {
+                        "baseScore": 7.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "HIGH"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "NONE"
+                        ,"baseSeverity": "HIGH"
+,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-22"                    ],
+                "description": "OpenMRS is a patient-based medical record system focusing on giving providers a free customizable electronic medical record system. Affected versions are subject to arbitrary file exfiltration due to failure to sanitize request when satisfying GET requests for `\/images` & `\/initfilter\/scripts`. This can allow an attacker to access any file on a system running OpenMRS that is accessible to the user id OpenMRS is running under. Affected implementations should update to the latest patch version of OpenMRS Core for the minor version they use. These are: 2.1.5, 2.2.1, 2.3.5, 2.4.5 and 2.5.3. As a general rule, this vulnerability is already mitigated by Tomcat's URL normalization in Tomcat 7.0.28+. Users on older versions of Tomcat should consider upgrading their Tomcat instance as well as their OpenMRS instance.",
+                "notes": "CVE-2022-23612: Directory traversal in OpenMRS Core's StartupFilter when serving\n        requests under \/images and \/initfilter\/scripts, allowing arbitrary files readable\n        by the OpenMRS process to be exposed. This is a false positive for module JARs \u2014\n        the vulnerable request handling lives in openmrs-core's web layer, not in any module.\n        The scanner incorrectly matches module artifacts via the shared openmrs namespace.",
+                "references": [
+ {
+                    "source": "security-advisories@github.com"
+,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/commit\/db8454bf19a092a78d53ee4dba2af628b730a6e7#diff-7c64d9f61d4d4e2ddba92920d7cf63ec96091b308d43904956b3846bc0c26d80R128","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
+                    "source": "af854a3a-2127-422b-91ae-364da2661108"
+,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/security\/advisories\/GHSA-8rgr-ww69-jv65","name": "EXPLOIT,PATCH,THIRD_PARTY_ADVISORY"                    }, {
+                    "source": "security-advisories@github.com"
+,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/blob\/ee3373a7a775bfdfa263e2e912c72e64342fb4f0\/web\/src\/main\/java\/org\/openmrs\/web\/filter\/StartupFilter.java#L123","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
+                    "source": "security-advisories@github.com"
+,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/security\/advisories\/GHSA-8rgr-ww69-jv65","name": "EXPLOIT,PATCH,THIRD_PARTY_ADVISORY"                    }, {
+                    "source": "af854a3a-2127-422b-91ae-364da2661108"
+,"url": "https:\/\/lgtm.com\/projects\/g\/openmrs\/openmrs-core\/snapshot\/fb1335c925ca4c94be5a546707b90d2c1efa4dcc\/files\/web\/src\/main\/java\/org\/openmrs\/web\/filter\/StartupFilter.java#L123","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
+                    "source": "af854a3a-2127-422b-91ae-364da2661108"
+,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/commit\/db8454bf19a092a78d53ee4dba2af628b730a6e7#diff-7c64d9f61d4d4e2ddba92920d7cf63ec96091b308d43904956b3846bc0c26d80R128","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
+                    "source": "af854a3a-2127-422b-91ae-364da2661108"
+,"url": "https:\/\/github.com\/openmrs\/openmrs-core\/blob\/ee3373a7a775bfdfa263e2e912c72e64342fb4f0\/web\/src\/main\/java\/org\/openmrs\/web\/filter\/StartupFilter.java#L123","name": "PATCH,THIRD_PARTY_ADVISORY"                    }, {
+                    "source": "security-advisories@github.com"
+,"url": "https:\/\/lgtm.com\/projects\/g\/openmrs\/openmrs-core\/snapshot\/fb1335c925ca4c94be5a546707b90d2c1efa4dcc\/files\/web\/src\/main\/java\/org\/openmrs\/web\/filter\/StartupFilter.java#L123","name": "PATCH,THIRD_PARTY_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"1.6","versionEndExcluding":"2.1.5"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"2.2.0","versionEndExcluding":"2.2.1"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"2.3.0","versionEndExcluding":"2.3.5"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"2.4.0","versionEndExcluding":"2.4.5"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"2.5.0","versionEndExcluding":"2.5.3"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
                 "name": "CVE-2020-5728",
                     "cvssv2": {
                         "score": 4.3
@@ -1351,16 +1347,16 @@
             "isVirtual": false,
             "fileName": "ordertemplates-2.3.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/ordertemplates-2.3.0-SNAPSHOT.jar"
-,"md5": "61f65ef0712ef098cdb978b1f9123afb",
-            "sha1": "e5016cdb297d89539e2412ee708459652e629a04",
-            "sha256": "e8eeaec5cc6336f686fc00853696fb572f57592b7289058100b0038015a4ad2f"            ,"relatedDependencies": [
+,"md5": "964bde873cba22ca4dc4e3538a3ff425",
+            "sha1": "e91cc995c614bd4b594b03a5cfbe4c01f1eb5584",
+            "sha256": "e835c81d7b5a4233225991e8a7bce6b69a2003248164ba6bef831bdb0fe04ceb"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "ordertemplates-2.3.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/ordertemplates-2.3.0-SNAPSHOT\/lib\/ordertemplates-2.3.0-SNAPSHOT.jar"
-,"sha256": "e8eeaec5cc6336f686fc00853696fb572f57592b7289058100b0038015a4ad2f",
-                    "sha1": "e5016cdb297d89539e2412ee708459652e629a04",
-                    "md5": "61f65ef0712ef098cdb978b1f9123afb"
+,"sha256": "e835c81d7b5a4233225991e8a7bce6b69a2003248164ba6bef831bdb0fe04ceb",
+                    "sha1": "e91cc995c614bd4b594b03a5cfbe4c01f1eb5584",
+                    "md5": "964bde873cba22ca4dc4e3538a3ff425"
                 }
             ]
             ,"evidenceCollected": {
@@ -1467,9 +1463,9 @@
             "isVirtual": false,
             "fileName": "ordertemplates-2.3.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/ordertemplates-2.3.0-SNAPSHOT.jar"
-,"md5": "071ca36c6022526cf89603de879ffc65",
-            "sha1": "117b37aa3593b3d1f473a83ecdac9f691dbe70d2",
-            "sha256": "2640bbc07059d20db8ee5edec47bf65ad3d9bf0f58909669bc91f39d027130db"            ,"evidenceCollected": {
+,"md5": "5dd8069a8ca8df4dcc71395ca30a0518",
+            "sha1": "e48fa92dc05019d72ac8cce40598abe85ba71e65",
+            "sha256": "34827f77597de11b974a22268330f80fb7f7e83f61c639b58ba41d4322b47ee5"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
