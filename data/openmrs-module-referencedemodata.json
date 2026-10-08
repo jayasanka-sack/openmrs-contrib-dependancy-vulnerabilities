@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-09-07T16:35:27Z"
+                "timestamp": "2026-10-07T17:54:26Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-09-07T16:17:30Z"
+                "timestamp": "2026-10-07T17:33:53Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-09-07T16:35:27Z"
+                "timestamp": "2026-10-07T17:54:26Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-09-07T16:17:30Z"
+                "timestamp": "2026-10-07T17:33:53Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-referencedemodata",
-        "reportDate": "2026-09-08T11:00:14.389208985Z",
+        "reportDate": "2026-10-08T15:12:44.993997332Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -37,11 +37,192 @@
     "dependencies": [
 {
             "isVirtual": false,
-            "fileName": "referencedemodata-1.4.9-SNAPSHOT.jar (shaded: org.openmrs.module:referencedemodata-omod:1.4.9-SNAPSHOT)",
-            "filePath": "\/github\/workspace\/omod\/target\/referencedemodata-1.4.9-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/referencedemodata-omod\/pom.xml"
-,"md5": "f5e75c44d28301fe00e1719768be3cc2",
-            "sha1": "92f502e5b46c6443eb820311ff0f5b8b87e09f2c",
-            "sha256": "955fe4fa6f0f6e8abc4efdc3948a810995e3ef4a479b294750afbb26ec294654","description": "OMOD project for ReferenceDemoData"            ,"evidenceCollected": {
+            "fileName": "lombok-1.18.24.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/referencedemodata-2.8.0-SNAPSHOT\/lib\/lombok-1.18.24.jar"
+,"md5": "a1651eaa9c999c61131d32feab16fcde",
+            "sha1": "13a394eed5c4f9efb2a6d956e2086f1d81e857d9",
+            "sha256": "d3584bc2db03f059f984fb0a9c119aac1fa0da578a448e69fc3f68b36584c749"            ,"evidenceCollected": {
+                "vendorEvidence": [
+{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "central",
+                            "name": "artifactid",
+                            "value": "lombok"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "central",
+                            "name": "groupid",
+                            "value": "org.projectlombok"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "lombok"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "lombok"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "lombok"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "Manifest",
+                            "name": "automatic-module-name",
+                            "value": "lombok"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "can-redefine-classes",
+                            "value": "true"
+                        }
+                ],
+                "productEvidence": [
+{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "central",
+                            "name": "artifactid",
+                            "value": "lombok"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "lombok"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "lombok"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "Manifest",
+                            "name": "automatic-module-name",
+                            "value": "lombok"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "can-redefine-classes",
+                            "value": "true"
+                    }
+                ],
+                "versionEvidence": [
+                    {
+                        "type": "version",
+                        "confidence": "HIGHEST",
+                        "source": "central",
+                        "name": "version",
+                        "value": "1.18.24"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGH",
+                        "source": "file",
+                        "name": "version",
+                        "value": "1.18.24"
+                    }
+                ]
+            }
+                ,"packages": [
+                    {
+                        "id": "pkg:maven\/org.projectlombok\/lombok@1.18.24"
+,"confidence": "HIGHEST"                    }
+            ]
+        },{
+            "isVirtual": false,
+            "fileName": "lombok-1.18.24.jar: mavenEcjBootstrapAgent.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/referencedemodata-2.8.0-SNAPSHOT\/lib\/lombok-1.18.24.jar\/lombok\/launch\/mavenEcjBootstrapAgent.jar"
+,"md5": "7196a24381121bf3a7c93dcdd5575fff",
+            "sha1": "3cfed1579d718ac3dcf78bceba9ed668eb025bee",
+            "sha256": "d034830e1d8615a9d0e4afdaee693687c6e61e041cc905608bba60efb04744d6"            ,"evidenceCollected": {
+                "vendorEvidence": [
+{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "mavenEcjBootstrapAgent"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "launch"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "lombok"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "can-redefine-classes",
+                            "value": "true"
+                        }
+                ],
+                "productEvidence": [
+{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "mavenEcjBootstrapAgent"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "launch"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "can-redefine-classes",
+                            "value": "true"
+                    }
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "referencedemodata-2.8.0-SNAPSHOT.jar (shaded: org.openmrs.module:referencedemodata-omod:2.8.0-SNAPSHOT)",
+            "filePath": "\/github\/workspace\/omod\/target\/referencedemodata-2.8.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/referencedemodata-omod\/pom.xml"
+,"md5": "c3c188d90fc9683665c6b6aeecf91210",
+            "sha1": "48181e9481e4139042f39b31752ef2be6e684cf4",
+            "sha256": "e92afec6026082d1885d78611413c565a61085cdfa667fb22a2519c8106039c3","description": "OMOD project for ReferenceDemoData"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -108,123 +289,21 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "1.4.9-SNAPSHOT"
+                        "value": "2.8.0-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/referencedemodata-omod@1.4.9-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/referencedemodata-omod@2.8.0-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:1.4.9:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A1.4.9%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:2.8.0:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A2.8.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
             ,"suppressedVulnerabilities": [
  {
-                "source": "NVD",
-                "name": "CVE-2017-12796",
-                    "cvssv2": {
-                        "score": 10.0
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "LOW"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "COMPLETE"
-                        ,"integrityImpact": "COMPLETE"
-                        ,"availabilityImpact": "COMPLETE"
-                        ,"severity": "HIGH"
-,"version": "2.0","exploitabilityScore": "10.0","impactScore": "10.0"                    },
-                    "cvssv3": {
-                        "baseScore": 9.8
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "HIGH"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "CRITICAL"
-,"exploitabilityScore": "3.9","impactScore": "5.9","version": "3.0"                    },
-                    "cwes": [
-                        "CWE-502"                    ],
-                "description": "The Reporting Compatibility Add On before 2.0.4 for OpenMRS, as distributed in OpenMRS Reference Application before 2.6.1, does not authenticate users when deserializing XML input into ReportSchema objects. The result is that remote unauthenticated users are able to execute operating system commands by crafting malicious XML payloads, as demonstrated by a single admin\/reports\/reportSchemaXml.form request.",
-                "notes": "CVE-2017-12796: Unauthenticated XML deserialization RCE in the Reporting Compatibility Add On\n        (reportingcompatibility module) before 2.0.4, as shipped in OpenMRS Reference Application\n        before 2.6.1. This finding is a false positive if the scanned artifact is not the\n        reportingcompatibility module itself. The CVE scanner incorrectly matches on the shared\n        openmrs namespace rather than the specific affected artifact.",
-                "references": [
- {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/talk.openmrs.org\/t\/critical-security-advisory-2017-09-12\/13291","name": "VENDOR_ADVISORY"                    }, {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/wiki.openmrs.org\/display\/RES\/Release+Notes+2.6.1","name": "RELEASE_NOTES,VENDOR_ADVISORY"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/isears.github.io\/jekyll\/update\/2017\/10\/21\/openmrs-rce.html","name": "EXPLOIT"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/wiki.openmrs.org\/display\/RES\/Release+Notes+2.6.1","name": "RELEASE_NOTES,VENDOR_ADVISORY"                    }, {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/isears.github.io\/jekyll\/update\/2017\/10\/21\/openmrs-rce.html","name": "EXPLOIT"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/talk.openmrs.org\/t\/critical-security-advisory-2017-09-12\/13291","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndExcluding":"2.6.1"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2021-43094",
-                    "cvssv2": {
-                        "score": 7.5
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "LOW"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "PARTIAL"
-                        ,"integrityImpact": "PARTIAL"
-                        ,"availabilityImpact": "PARTIAL"
-                        ,"severity": "HIGH"
-,"version": "2.0","exploitabilityScore": "10.0","impactScore": "6.4"                    },
-                    "cvssv3": {
-                        "baseScore": 9.8
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "HIGH"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "CRITICAL"
-,"exploitabilityScore": "3.9","impactScore": "5.9","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-89"                    ],
-                "description": "An SQL Injection vulnerability exists in OpenMRS Reference Application Standalone Edition <=2.11 and Platform Standalone Edition <=2.4.0 via GET requests on arbitrary parameters in patient.page.",
-                "notes": "CVE-2021-43094: SQL injection via arbitrary GET parameters in patient.page, affecting\n        OpenMRS Reference Application Standalone Edition <=2.11 and Platform Standalone Edition\n        <=2.4.0. This is a false positive for individual module JARs \u2014 the vulnerability is in the\n        standalone distribution packaging, not in module code. The scanner matches on the shared\n        openmrs namespace.",
-                "references": [
- {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/openmrs.org\/demo\/","name": "PRODUCT"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/wiki.openmrs.org\/display\/docs\/Reporting+Bugs","name": "VENDOR_ADVISORY"                    }, {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/issues.openmrs.org\/browse\/TRUNK-6043","name": "ISSUE_TRACKING,THIRD_PARTY_ADVISORY,VENDOR_ADVISORY"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/issues.openmrs.org\/browse\/TRUNK-6043","name": "ISSUE_TRACKING,THIRD_PARTY_ADVISORY,VENDOR_ADVISORY"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/openmrs.org\/demo\/","name": "PRODUCT"                    }, {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/wiki.openmrs.org\/display\/docs\/Reporting+Bugs","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.4.0"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:reference_application:*:*:*:*:*:*:*:*"
-,"versionEndIncluding":"2.11"                        }
-                    }                ]
-                }, {
                 "source": "NVD",
                 "name": "CVE-2026-40076",
                     "cvssv3": {
@@ -293,11 +372,11 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.7.8"                        }
+,"versionEndIncluding":"2.7.8"                        }
                     }, {
                         "software": { 
                             "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.8.0","versionEndIncluding":"2.8.5"                        }
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"2.8.0","versionEndIncluding":"2.8.5"                        }
                     }                ]
                 }, {
                 "source": "NVD",
@@ -368,11 +447,11 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.7.8"                        }
+,"versionEndIncluding":"2.7.8"                        }
                     }, {
                         "software": { 
                             "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.8.0","versionEndIncluding":"2.8.5"                        }
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"2.8.0","versionEndIncluding":"2.8.5"                        }
                     }                ]
                 }, {
                 "source": "NVD",
@@ -622,11 +701,11 @@
                     }                ]
                 }            ]        },{
             "isVirtual": false,
-            "fileName": "referencedemodata-1.4.9-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/referencedemodata-1.4.9-SNAPSHOT.jar"
-,"md5": "3341a24d77971dda35764ead9b9b01d3",
-            "sha1": "f855a661635800253cbcff94c71ab6d4634f9584",
-            "sha256": "c8f1f102006ecb105e9fc489a6ca83c74e33f5a992b853dd5383a5545e9069fb"            ,"evidenceCollected": {
+            "fileName": "referencedemodata-2.8.0-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/referencedemodata-2.8.0-SNAPSHOT.jar"
+,"md5": "1c5db4dab3f72af2dffed4e994d672ef",
+            "sha1": "76b5f45be716c0b5a55198eec1b498b676da9923",
+            "sha256": "0cdf5b36cd78b13c395e91c5a26ebe3290e31901442edd0df64116fbe9c839ac"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -707,7 +786,7 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "1.4.9.snapshot"
+                        "value": "2.8.0.snapshot"
                     }
 ,                    {
                         "type": "version",
@@ -728,60 +807,18 @@
 
         },{
             "isVirtual": false,
-            "fileName": "referencedemodata-api-1.4.9-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/api\/target\/referencedemodata-api-1.4.9-SNAPSHOT.jar"
-,"md5": "e213374f52d30e8359ccc6d4225c6d84",
-            "sha1": "81d77e64f005875added5318563cddf901086d40",
-            "sha256": "8f74d1c8778cd58a32ac329e47101199e21c7e987cf465fa679fb49fb12083bb","description": "API project for ReferenceDemoData"            ,"relatedDependencies": [
+            "fileName": "referencedemodata-api-2.8.0-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/api\/target\/referencedemodata-api-2.8.0-SNAPSHOT.jar"
+,"md5": "5f0ddb36f9834712d84c3d3cf056d3cc",
+            "sha1": "d28f72fa6b5134f643e150e58087f081a1ca8121",
+            "sha256": "54da9712beb66027f7433610b2431966f574b722b6e63526a3f238d0463984e4","description": "API project for ReferenceDemoData"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "referencedemodata-api-1.10-1.4.9-SNAPSHOT.jar",
-                    "filePath": "\/github\/workspace\/api-1.10\/target\/referencedemodata-api-1.10-1.4.9-SNAPSHOT.jar"
-,"sha256": "b2a907ac2de06a14324ac1ef7058b9229addc3a4905d9c0e43de056260e43d3c",
-                    "sha1": "f324654353404d06b30aaf61aa43827a519c6eec",
-                    "md5": "5a3d760879b7531681ffbf633e696da6",
-                    "packageIds": [
-                            {
-                                "id": "pkg:maven/org.openmrs.module/referencedemodata-api-1.10@1.4.9-SNAPSHOT"
-                            }
-                    ]
-                }
- , {
-                    "isVirtual": false,
-                    "fileName": "referencedemodata-api-1.10-1.4.9-SNAPSHOT.jar",
-                    "filePath": "\/github\/workspace\/omod\/target\/referencedemodata-1.4.9-SNAPSHOT\/lib\/referencedemodata-api-1.10-1.4.9-SNAPSHOT.jar"
-,"sha256": "b2a907ac2de06a14324ac1ef7058b9229addc3a4905d9c0e43de056260e43d3c",
-                    "sha1": "f324654353404d06b30aaf61aa43827a519c6eec",
-                    "md5": "5a3d760879b7531681ffbf633e696da6"
-                }
- , {
-                    "isVirtual": false,
-                    "fileName": "referencedemodata-api-1.4.9-SNAPSHOT.jar",
-                    "filePath": "\/github\/workspace\/omod\/target\/referencedemodata-1.4.9-SNAPSHOT\/lib\/referencedemodata-api-1.4.9-SNAPSHOT.jar"
-,"sha256": "8f74d1c8778cd58a32ac329e47101199e21c7e987cf465fa679fb49fb12083bb",
-                    "sha1": "81d77e64f005875added5318563cddf901086d40",
-                    "md5": "e213374f52d30e8359ccc6d4225c6d84"
-                }
- , {
-                    "isVirtual": false,
-                    "fileName": "referencedemodata-api-2.0-1.4.9-SNAPSHOT.jar",
-                    "filePath": "\/github\/workspace\/api-2.0\/target\/referencedemodata-api-2.0-1.4.9-SNAPSHOT.jar"
-,"sha256": "31445cd8e427034ad90c34f41c21b2e907da231aaed97a129d9f8f1be2004211",
-                    "sha1": "09fef6073a444d95dacf84a7c53761cc33a8ec5f",
-                    "md5": "c2f83dad4bbeb93b0b5d635914f8e096",
-                    "packageIds": [
-                            {
-                                "id": "pkg:maven/org.openmrs.module/referencedemodata-api-2.0@1.4.9-SNAPSHOT"
-                            }
-                    ]
-                }
- , {
-                    "isVirtual": false,
-                    "fileName": "referencedemodata-api-2.0-1.4.9-SNAPSHOT.jar",
-                    "filePath": "\/github\/workspace\/omod\/target\/referencedemodata-1.4.9-SNAPSHOT\/lib\/referencedemodata-api-2.0-1.4.9-SNAPSHOT.jar"
-,"sha256": "31445cd8e427034ad90c34f41c21b2e907da231aaed97a129d9f8f1be2004211",
-                    "sha1": "09fef6073a444d95dacf84a7c53761cc33a8ec5f",
-                    "md5": "c2f83dad4bbeb93b0b5d635914f8e096"
+                    "fileName": "referencedemodata-api-2.8.0-SNAPSHOT.jar",
+                    "filePath": "\/github\/workspace\/omod\/target\/referencedemodata-2.8.0-SNAPSHOT\/lib\/referencedemodata-api-2.8.0-SNAPSHOT.jar"
+,"sha256": "54da9712beb66027f7433610b2431966f574b722b6e63526a3f238d0463984e4",
+                    "sha1": "d28f72fa6b5134f643e150e58087f081a1ca8121",
+                    "md5": "5f0ddb36f9834712d84c3d3cf056d3cc"
                 }
             ]
             ,"evidenceCollected": {
@@ -921,123 +958,21 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "1.4.9-SNAPSHOT"
+                        "value": "2.8.0-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/referencedemodata-api@1.4.9-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/referencedemodata-api@2.8.0-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:1.4.9:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A1.4.9%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:2.8.0:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A2.8.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
             ,"suppressedVulnerabilities": [
  {
-                "source": "NVD",
-                "name": "CVE-2017-12796",
-                    "cvssv2": {
-                        "score": 10.0
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "LOW"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "COMPLETE"
-                        ,"integrityImpact": "COMPLETE"
-                        ,"availabilityImpact": "COMPLETE"
-                        ,"severity": "HIGH"
-,"version": "2.0","exploitabilityScore": "10.0","impactScore": "10.0"                    },
-                    "cvssv3": {
-                        "baseScore": 9.8
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "HIGH"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "CRITICAL"
-,"exploitabilityScore": "3.9","impactScore": "5.9","version": "3.0"                    },
-                    "cwes": [
-                        "CWE-502"                    ],
-                "description": "The Reporting Compatibility Add On before 2.0.4 for OpenMRS, as distributed in OpenMRS Reference Application before 2.6.1, does not authenticate users when deserializing XML input into ReportSchema objects. The result is that remote unauthenticated users are able to execute operating system commands by crafting malicious XML payloads, as demonstrated by a single admin\/reports\/reportSchemaXml.form request.",
-                "notes": "CVE-2017-12796: Unauthenticated XML deserialization RCE in the Reporting Compatibility Add On\n        (reportingcompatibility module) before 2.0.4, as shipped in OpenMRS Reference Application\n        before 2.6.1. This finding is a false positive if the scanned artifact is not the\n        reportingcompatibility module itself. The CVE scanner incorrectly matches on the shared\n        openmrs namespace rather than the specific affected artifact.",
-                "references": [
- {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/talk.openmrs.org\/t\/critical-security-advisory-2017-09-12\/13291","name": "VENDOR_ADVISORY"                    }, {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/wiki.openmrs.org\/display\/RES\/Release+Notes+2.6.1","name": "RELEASE_NOTES,VENDOR_ADVISORY"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/isears.github.io\/jekyll\/update\/2017\/10\/21\/openmrs-rce.html","name": "EXPLOIT"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/wiki.openmrs.org\/display\/RES\/Release+Notes+2.6.1","name": "RELEASE_NOTES,VENDOR_ADVISORY"                    }, {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/isears.github.io\/jekyll\/update\/2017\/10\/21\/openmrs-rce.html","name": "EXPLOIT"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/talk.openmrs.org\/t\/critical-security-advisory-2017-09-12\/13291","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndExcluding":"2.6.1"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2021-43094",
-                    "cvssv2": {
-                        "score": 7.5
-                        ,"accessVector": "NETWORK"
-                        ,"accessComplexity": "LOW"
-                        ,"authenticationr": "NONE"
-                        ,"confidentialityImpact": "PARTIAL"
-                        ,"integrityImpact": "PARTIAL"
-                        ,"availabilityImpact": "PARTIAL"
-                        ,"severity": "HIGH"
-,"version": "2.0","exploitabilityScore": "10.0","impactScore": "6.4"                    },
-                    "cvssv3": {
-                        "baseScore": 9.8
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "HIGH"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "CRITICAL"
-,"exploitabilityScore": "3.9","impactScore": "5.9","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-89"                    ],
-                "description": "An SQL Injection vulnerability exists in OpenMRS Reference Application Standalone Edition <=2.11 and Platform Standalone Edition <=2.4.0 via GET requests on arbitrary parameters in patient.page.",
-                "notes": "CVE-2021-43094: SQL injection via arbitrary GET parameters in patient.page, affecting\n        OpenMRS Reference Application Standalone Edition <=2.11 and Platform Standalone Edition\n        <=2.4.0. This is a false positive for individual module JARs \u2014 the vulnerability is in the\n        standalone distribution packaging, not in module code. The scanner matches on the shared\n        openmrs namespace.",
-                "references": [
- {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/openmrs.org\/demo\/","name": "PRODUCT"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/wiki.openmrs.org\/display\/docs\/Reporting+Bugs","name": "VENDOR_ADVISORY"                    }, {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/issues.openmrs.org\/browse\/TRUNK-6043","name": "ISSUE_TRACKING,THIRD_PARTY_ADVISORY,VENDOR_ADVISORY"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/issues.openmrs.org\/browse\/TRUNK-6043","name": "ISSUE_TRACKING,THIRD_PARTY_ADVISORY,VENDOR_ADVISORY"                    }, {
-                    "source": "af854a3a-2127-422b-91ae-364da2661108"
-,"url": "https:\/\/openmrs.org\/demo\/","name": "PRODUCT"                    }, {
-                    "source": "cve@mitre.org"
-,"url": "https:\/\/wiki.openmrs.org\/display\/docs\/Reporting+Bugs","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.4.0"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:openmrs:reference_application:*:*:*:*:*:*:*:*"
-,"versionEndIncluding":"2.11"                        }
-                    }                ]
-                }, {
                 "source": "NVD",
                 "name": "CVE-2026-40076",
                     "cvssv3": {
@@ -1106,11 +1041,11 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.7.8"                        }
+,"versionEndIncluding":"2.7.8"                        }
                     }, {
                         "software": { 
                             "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.8.0","versionEndIncluding":"2.8.5"                        }
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"2.8.0","versionEndIncluding":"2.8.5"                        }
                     }                ]
                 }, {
                 "source": "NVD",
@@ -1181,11 +1116,11 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"vulnerabilityIdMatched":"true","versionEndIncluding":"2.7.8"                        }
+,"versionEndIncluding":"2.7.8"                        }
                     }, {
                         "software": { 
                             "id":"cpe:2.3:a:openmrs:openmrs:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.8.0","versionEndIncluding":"2.8.5"                        }
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"2.8.0","versionEndIncluding":"2.8.5"                        }
                     }                ]
                 }, {
                 "source": "NVD",
