@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-09-03T15:05:29Z"
+                "timestamp": "2026-10-08T17:56:47Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-09-03T14:54:13Z"
+                "timestamp": "2026-10-08T17:46:19Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-09-03T15:05:29Z"
+                "timestamp": "2026-10-08T17:56:47Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-09-03T14:54:13Z"
+                "timestamp": "2026-10-08T17:46:19Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-spa",
-        "reportDate": "2026-09-03T15:36:34.875877314Z",
+        "reportDate": "2026-10-09T17:11:26.418139398Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -37,11 +37,137 @@
     "dependencies": [
 {
             "isVirtual": false,
-            "fileName": "spa-3.1.0-SNAPSHOT.jar (shaded: org.openmrs.module:spa-omod:3.1.0-SNAPSHOT)",
-            "filePath": "\/github\/workspace\/omod\/target\/spa-3.1.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/spa-omod\/pom.xml"
-,"md5": "721c504c112a77155a2c955e91534163",
-            "sha1": "b2819d3a5d31f9427a67b51c06ab61d0d53cb349",
-            "sha256": "6a62e578b784c3260d775de629400d700ac9e76bc7a247f36b7e79f2bc925563","description": "OMOD project for Single Page Application"            ,"evidenceCollected": {
+            "fileName": "spa-3.1.0-SNAPSHOT-javadoc.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/spa-3.1.0-SNAPSHOT-javadoc.jar"
+,"md5": "34aa5d48447cb2649c0fb2b06a075b79",
+            "sha1": "0aa351da67e56adc8cda64b10edbc1a712c73c3f",
+            "sha256": "7f8ad0874206a69490db0056be665e2ed88f17ff5539ceb2ffeddd95f103122a"            ,"evidenceCollected": {
+                "vendorEvidence": [
+{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "spa"
+                        }
+                ],
+                "productEvidence": [
+{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "spa"
+                    }
+                ],
+                "versionEvidence": [
+                    {
+                        "type": "version",
+                        "confidence": "MEDIUM",
+                        "source": "file",
+                        "name": "name",
+                        "value": "spa"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGH",
+                        "source": "file",
+                        "name": "version",
+                        "value": "3.1.0.snapshot"
+                    }
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "spa-3.1.0-SNAPSHOT-javadoc.jar: script.js",
+            "filePath": "\/github\/workspace\/omod\/target\/spa-3.1.0-SNAPSHOT-javadoc.jar\/script.js"
+,"md5": "4a010b8264c9873452f055748133bb29",
+            "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
+            "sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "script.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/script.js"
+,"sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7",
+                    "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
+                    "md5": "4a010b8264c9873452f055748133bb29"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "spa-3.1.0-SNAPSHOT-sources.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/spa-3.1.0-SNAPSHOT-sources.jar"
+,"md5": "7e8cce3e6b7c8e665829c1804807e9c2",
+            "sha1": "7ee42f7415d000a85d70b8f2f77da74f76e72998",
+            "sha256": "af19a052c11b4af82ec4a419206cd0914dd77918357f17e9869078992d674d9f"            ,"evidenceCollected": {
+                "vendorEvidence": [
+{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "spa"
+                        }
+                ],
+                "productEvidence": [
+{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "spa"
+                    }
+                ],
+                "versionEvidence": [
+                    {
+                        "type": "version",
+                        "confidence": "MEDIUM",
+                        "source": "file",
+                        "name": "name",
+                        "value": "spa"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGH",
+                        "source": "file",
+                        "name": "version",
+                        "value": "3.1.0.snapshot"
+                    }
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "spa-3.1.0-SNAPSHOT-tests.jar (shaded: org.openmrs.module:spa-omod:3.1.0-SNAPSHOT)",
+            "filePath": "\/github\/workspace\/omod\/target\/spa-3.1.0-SNAPSHOT-tests.jar\/META-INF\/maven\/org.openmrs.module\/spa-omod\/pom.xml"
+,"md5": "90c5e768aa83510b426549179b3c37fb",
+            "sha1": "64a98792e2b3eb7db4cdd16175bc15de58da5e83",
+            "sha256": "a71888352f74bbaecf3c89eab4e77d3e5bcbe9ff4e15e316ae1c861798d6e99d","description": "OMOD project for Single Page Application"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "spa-3.1.0-SNAPSHOT.jar (shaded: org.openmrs.module:spa-omod:3.1.0-SNAPSHOT)",
+                    "filePath": "\/github\/workspace\/omod\/target\/spa-3.1.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/spa-omod\/pom.xml"
+,"sha256": "a71888352f74bbaecf3c89eab4e77d3e5bcbe9ff4e15e316ae1c861798d6e99d",
+                    "sha1": "64a98792e2b3eb7db4cdd16175bc15de58da5e83",
+                    "md5": "90c5e768aa83510b426549179b3c37fb",
+                    "packageIds": [
+                            {
+                                "id": "pkg:maven/org.openmrs.module/spa-omod@3.1.0-SNAPSHOT"
+                            }
+                    ]
+                }
+            ]
+            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -123,11 +249,11 @@
             ]
         },{
             "isVirtual": false,
-            "fileName": "spa-3.1.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/spa-3.1.0-SNAPSHOT.jar"
-,"md5": "651311c0ece509ed66ddc42e82d7d06a",
-            "sha1": "90d47f33c73ddfd97c5dd71d60dcc2ea678f4315",
-            "sha256": "d777fb665910cce7d5bf6d9611b79003177d36c9dc108367a23a36d709cf0563"            ,"evidenceCollected": {
+            "fileName": "spa-3.1.0-SNAPSHOT-tests.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/spa-3.1.0-SNAPSHOT-tests.jar"
+,"md5": "d9deadb7535bb8803293c37d6d0b32ba",
+            "sha1": "6a06a82e3c9a790d817f25f646779afad6e094f9",
+            "sha256": "19f7bf949eeea317f3cab83f3a1994507b207f1f3d157791d1f638c0cfebc8ff"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -217,12 +343,104 @@
                         "name": "build-jdk-spec",
                         "value": "1.8"
                     }
-,                    {
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "spa-3.1.0-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/spa-3.1.0-SNAPSHOT.jar"
+,"md5": "2016d5f379a6f9d36ba065427899c379",
+            "sha1": "ed68f99ec29f6f456851d1c0175ea54621f30d66",
+            "sha256": "4992a6d0901ed3e98154ce8a1e6a206b2efb3bc83a6b70e7cce658014e27771b"            ,"evidenceCollected": {
+                "vendorEvidence": [
+{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "spa"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "module"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "openmrs"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "spa"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "build-jdk-spec",
+                            "value": "1.8"
+                        }
+                ],
+                "productEvidence": [
+{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "spa"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "module"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "spa"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "build-jdk-spec",
+                            "value": "1.8"
+                    }
+                ],
+                "versionEvidence": [
+                    {
                         "type": "version",
                         "confidence": "MEDIUM",
+                        "source": "file",
+                        "name": "name",
+                        "value": "spa"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGH",
+                        "source": "file",
+                        "name": "version",
+                        "value": "3.1.0.snapshot"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "LOW",
                         "source": "Manifest",
-                        "name": "java-version",
-                        "value": "8"
+                        "name": "build-jdk-spec",
+                        "value": "1.8"
                     }
                 ]
             }
