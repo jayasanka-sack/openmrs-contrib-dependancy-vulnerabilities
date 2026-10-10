@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-09-25T15:52:31Z"
+                "timestamp": "2026-10-10T16:18:42Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-09-25T15:35:43Z"
+                "timestamp": "2026-10-10T15:16:58Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-09-25T15:52:31Z"
+                "timestamp": "2026-10-10T16:18:42Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-09-25T15:35:43Z"
+                "timestamp": "2026-10-10T15:16:58Z"
             }
         ]
 
@@ -203,7 +203,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-openconceptlab",
-        "reportDate": "2026-09-25T16:20:59.989446815Z",
+        "reportDate": "2026-10-10T18:32:51.910765075Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -34731,8 +34731,8 @@
             "sha256": "7b3e11501afab77cd45c0adaa0c958df03df0b0163650d0ac0e90c994d8bac53"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "openconceptlab-owa-4.0.0-SNAPSHOT.zip: app.bundle.min.js",
-                    "filePath": "\/github\/workspace\/owa\/target\/openconceptlab-owa-4.0.0-SNAPSHOT.zip\/app.bundle.min.js"
+                    "fileName": "openconceptlab-owa-5.0.0-SNAPSHOT.zip: app.bundle.min.js",
+                    "filePath": "\/github\/workspace\/owa\/target\/openconceptlab-owa-5.0.0-SNAPSHOT.zip\/app.bundle.min.js"
 ,"sha256": "7b3e11501afab77cd45c0adaa0c958df03df0b0163650d0ac0e90c994d8bac53",
                     "sha1": "c11b459652bcdb7e50914abbe7f51a543dcfa4b6",
                     "md5": "653ff259bedba88afcb6df3222c69f7b"
@@ -59009,6 +59009,48 @@
                     }                ]
                 }, {
                 "source": "NPM",
+                "name": "GHSA-6j4f-fj2g-mc7p",
+"unscored": "true", "severity" : "high",
+                    "cvssv3": {
+                        "baseScore": 7.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "HIGH"
+,"version": "3.1"                    },
+                    "cwes": [
+                        "CWE-400",                        "CWE-674"                    ],
+                "description": "### Summary\n\n`parseCommaParts()` can exhaust the native stack and crash the process. There are two distinct ways to trigger it, both reachable from a single untrusted pattern string.\n\nThis is the parsing-side counterpart to CVE-2026-14257 \/ GHSA-mh99-v99m-4gvg. That fix made `expand_()` iterative and documented a constant-stack-depth guarantee, but `parseCommaParts()` was left recursive, so the guarantee only held for one of the two parsing paths.\n\n### Vector 1 - unbounded recursion on `post`\n\n`parseCommaParts()` recursed on the remainder of the string once per brace group:\n\n```js\nconst postParts = parseCommaParts(post)   \/\/ unbounded\n```\n\nA brace group containing many comma-separated groups drives one recursion level per group:\n\n```js\nexpand('{' + '{a},'.repeat(7000) + 'b}')\n\/\/ RangeError: Maximum call stack size exceeded\n```\n\nAbout 7,300 repetitions - roughly 29 KB of input - is enough on Node 24; roughly 6,300 (25 KB) on Node 18. The threshold is identical on every affected release line.\n\n### Vector 2 - `push.apply` with an unbounded array\n\nEven with the recursion removed, `parseCommaParts()` spread whole arrays into an argument list:\n\n```js\np.push.apply(p, postParts)\nparts.push.apply(parts, p)\n```\n\n`Function.prototype.apply` places one argument per element on the stack, so a single large array overflows it. This needs **no recursion depth at all** - the following reaches a recursion depth of exactly 1:\n\n```js\nexpand('{{x},' + 'a,'.repeat(125000) + 'b}')\n\/\/ RangeError: Maximum call stack size exceeded\n```\n\nThreshold is about 124,300 repetitions (~249 KB). This vector was not part of the original report; it was found while verifying the fix. A patch that only de-recurses but keeps `push.apply` leaves a working denial of service behind.\n\n### Why `max` and `maxLength` do not help\n\nBoth crashes happen during **parsing**, before any expansion. The payloads produce one result per group, so output size grows linearly with input and is never the limiter. `expand(payload, { max: 1, maxLength: 1 })` still overflows.\n\n### Impact\n\nAny application that passes an untrusted string to `expand()` - directly, or through `minimatch` \/ `glob` where it is a user-supplied glob pattern - can be crashed. In Node, a `RangeError` that the application does not catch terminates the process, so a server that globs user input is exposed to remote unauthenticated denial of service.\n\n`minimatch`'s own `MAX_PATTERN_LENGTH` cap (65,536) does not help against vector 1: the overflow threshold sits well below it. Confirmed on minimatch 10.2.6 - a 64,003-byte pattern passes the length check and overflows both `minimatch.braceExpand()` and `new minimatch.Minimatch()`.\n\nThis is an availability-only issue. No code execution and no data exposure.\n\n### Not a regression\n\n5.0.8 and 5.0.9 overflow at the same repetition count, so the gap predates the recent advisories; those fixes simply did not reach it. Verified affected on 1.1.18, 2.1.4, 3.0.6, 5.0.8 and 5.0.9, all at an identical threshold.\n\n### Patch\n\n`parseCommaParts()` is rewritten as a loop that carries the partial part across chunks, and every array append uses an element-by-element loop rather than `push.apply`. The redundant `if (!str) return ['']` guard is dropped - the loop returns `['']` for the empty string on its own.\n\nEquivalence of the old and new implementations was checked by differential testing: exhaustive over every string of `{`, `}`, `,`, `a` up to length 7 plus 300,000 random inputs - 322,000 cases, zero mismatches.\n\n### Severity note\n\nScored 7.5 High under CVSS 3.1 for consistency with the other availability advisories on this package (GHSA-mh99-v99m-4gvg, GHSA-rgw5-rvv9-x895), which use the same vector. The reporter self-assessed 6.9 Medium under CVSS 4.0 (`CVSS:4.0\/AV:N\/AC:L\/AT:N\/PR:N\/UI:N\/VC:N\/VI:N\/VA:L\/SC:N\/SI:N\/SA:N`).\n\n### Credit\n\nReported by baeseungwon1010, with a working proof of concept and a proposed patch. Vector 2 was identified during maintainer verification.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/advisories\/GHSA-6j4f-fj2g-mc7p","name": "https:\/\/github.com\/advisories\/GHSA-6j4f-fj2g-mc7p"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/6735c94873ca570bcdd6a0690033bdd3126379d3","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/6735c94873ca570bcdd6a0690033bdd3126379d3"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/0bcbfc0a5928c3073d48f42999d1ce4fc1c42fbc","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/0bcbfc0a5928c3073d48f42999d1ce4fc1c42fbc"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/316359e6019c39b3254c8ba8e25dc586a480652c","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/316359e6019c39b3254c8ba8e25dc586a480652c"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/5171e681c0922b7ae8bfaf9a331e309107be6edc","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/5171e681c0922b7ae8bfaf9a331e309107be6edc"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/security\/advisories\/GHSA-6j4f-fj2g-mc7p","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/security\/advisories\/GHSA-6j4f-fj2g-mc7p"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-102276","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-102276"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:brace-expansion:\\<1.1.19:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
                 "name": "GHSA-mh99-v99m-4gvg",
 "unscored": "true", "severity" : "high",
                     "cvssv3": {
@@ -59057,6 +59099,46 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:*:brace-expansion:\\<1.1.17:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-qhr7-859c-m2p7",
+"unscored": "true", "severity" : "high",
+                    "cvssv3": {
+                        "baseScore": 7.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "HIGH"
+,"version": "3.1"                    },
+                    "cwes": [
+                        "CWE-400",                        "CWE-674"                    ],
+                "description": "### Summary\n\n`expand_()` recurses once per level of brace *nesting*. Deeply nested input exhausts the native stack and crashes the process.\n\nThis is distinct from CVE-2026-14257 \/ GHSA-mh99-v99m-4gvg, which made the *tail* iterative (recursion on `m.post`, driven by how many groups are chained). Nesting depth drives a different recursion that the tail fix never touched, so the documented constant-stack-depth guarantee only ever covered chained input, not nested input.\n\nIt is also distinct from GHSA-6j4f-fj2g-mc7p, which fixed recursion in `parseCommaParts()`. Both payloads below still crash with that fix applied.\n\n### Two recursion sites\n\n**Comma members.** Each alternative of a brace set is expanded by a recursive call, so nesting a set inside every alternative recurses once per level:\n\n```js\nexpand('{a,'.repeat(4000) + 'z' + '}'.repeat(4000))\n\/\/ RangeError: Maximum call stack size exceeded\n```\n\nCrashes at depth 3,907 - about **15.6 KB** of input.\n\n**Single set.** A brace set whose body parses to a single part is expanded by a recursive call before being re-wrapped (`x{{a,b}}y` -> `x{a}y x{b}y`), which recurses once per nesting level:\n\n```js\nexpand('{'.repeat(3200) + 'a,b' + '}'.repeat(3200))\n\/\/ RangeError: Maximum call stack size exceeded\n```\n\nCrashes at depth 3,125 - about **6.25 KB** of input. This is the cheapest stack-exhaustion payload known against this package: roughly a quarter the input of GHSA-6j4f-fj2g-mc7p (29 KB), and about a tenth of minimatch's `MAX_PATTERN_LENGTH` (65,536).\n\n### Why `max` and `maxLength` do not help\n\nBoth crashes happen while recursing into sub-expansions, before the result set grows. The payloads produce almost no output - the single-set case yields 2 results - so neither bound is ever the limiter. `expand(payload, { max: 1, maxLength: 1 })` still overflows.\n\n### Impact\n\nAny application passing an untrusted string to `expand()`, directly or through `minimatch` \/ `glob` as a user-supplied glob pattern, can be crashed. In Node a `RangeError` the application does not catch terminates the process, so a server globbing user input is exposed to remote unauthenticated denial of service.\n\nAvailability only. No code execution, no data exposure.\n\n### Affected versions\n\nVerified affected on 1.1.18, 2.1.4, 3.0.6 and 5.0.9, at near-identical depths on every line (single set: 3,125 on all four; comma members: 3,907-4,102). Not a regression from any recent fix - the gap predates them.\n\n### Patch\n\nA `maxDepth` bound (default `EXPANSION_MAX_DEPTH`) is threaded through `expand_()`. Past the cap a group is treated as non-expanding and returned literally, which is how the parser already handles a group that cannot expand. This matches the existing `max` \/ `maxLength` caps, which truncate rather than throw, so `expand()` continues never to throw on any input.\n\nThe default sits far above any realistic nesting depth and well below the crash threshold.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/advisories\/GHSA-qhr7-859c-m2p7","name": "https:\/\/github.com\/advisories\/GHSA-qhr7-859c-m2p7"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/security\/advisories\/GHSA-qhr7-859c-m2p7","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/security\/advisories\/GHSA-qhr7-859c-m2p7"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-102278","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-102278"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/1efee7c397c191da6287a78ec19512476a966a7b","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/1efee7c397c191da6287a78ec19512476a966a7b"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/935d78f32f335b2ff76578e5c5e877d31ae9888c","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/935d78f32f335b2ff76578e5c5e877d31ae9888c"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/de84f144e9816f30e25fc8179e2e1249ab6df0db","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/de84f144e9816f30e25fc8179e2e1249ab6df0db"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:brace-expansion:\\<1.1.20:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }, {
@@ -59203,6 +59285,48 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:*:brace-expansion:\\<1.1.16:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-q2hr-2g5m-vwhr",
+"unscored": "true", "severity" : "moderate",
+                    "cvssv3": {
+                        "baseScore": 5.300000190734863
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "LOW"
+                        ,"baseSeverity": "MEDIUM"
+,"version": "3.1"                    },
+                    "cwes": [
+                        "CWE-400",                        "CWE-407"                    ],
+                "description": "### Summary\n\nExpanding `{a},b}`-shaped input takes time quadratic in the number of literal `}` characters, blocking the event loop.\n\nBash preserves a quirk where a brace group followed by a comma set still expands (`{a},b}`). The parser implements this by rewriting the string and restarting the scan. Each pass absorbs exactly one `}` and re-scans from the beginning, so `n` trailing braces cost `n` full passes.\n\n### Reproduction\n\n```js\nconst build = n => '{a}' + '}'.repeat(n) + ',z}'\n\nfor (const n of [8000, 16000, 32000, 64000, 128000]) {\n  const t = Date.now()\n  expand(build(n))\n  console.log(n, Date.now() - t + 'ms')\n}\n```\n\n| n | input | time | results |\n|---|---|---|---|\n| 8,000 | 8 KB | 110 ms | 2 |\n| 16,000 | 16 KB | 446 ms | 2 |\n| 32,000 | 32 KB | 1.7 s | 2 |\n| 64,000 | 64 KB | 6.9 s | 2 |\n| 128,000 | 128 KB | **27.7 s** | 2 |\n\n`ms\/n^2` is flat at ~1.7 and each doubling of `n` costs exactly 4.0x - quadratic. 128 KB of input blocks the event loop for nearly half a minute to produce two results.\n\n### Mechanism\n\nInstrumenting the rewrite branch confirms it runs exactly `n + 1` times, once per literal `}`, each re-scanning the whole string.\n\nThere is a second multiplier. The rewrite replaces the group's closing `}` with the internal `escClose` sentinel, which is `'\\0CLOSE' + Math.random() + '\\0'` - about 25 characters. The working string therefore *grows* by ~25 characters on every pass:\n\n| n | input length | final string length |\n|---|---|---|\n| 1,000 | 1,006 | 26,006 |\n| 8,000 | 8,006 | 208,006 |\n\nSo the input is inflated roughly 26x, and that factor multiplies both the quadratic constant and peak memory. This makes it partly a memory-pressure issue as well as a CPU one.\n\n### Why `max` and `maxLength` do not help\n\nThe cost is in parsing, before the result set exists. The payload yields 2 results regardless of size, so neither bound is ever reached.\n\n### Impact\n\nAn application passing an untrusted pattern to `expand()`, directly or through `minimatch` \/ `glob`, can have its event loop blocked for tens of seconds by a payload well under minimatch's 65,536-character cap. For a single-threaded Node server that is a full stall, not just a slow request.\n\nDegraded availability rather than a crash - the process recovers once the expansion completes.\n\n### Affected versions\n\nVerified affected on 1.1.18, 2.1.4, 3.0.6 and 5.0.9, all within a few percent of each other (~460-490 ms at n=16,000).\n\n### Patch\n\nThe rewrite loop gets an iteration bound. Past the cap the remaining string is treated as non-expanding and returned literally, consistent with the existing `max` \/ `maxLength` caps, which truncate rather than throw.\n\nNote this bounds the number of passes, not the cost of each: worst-case work remains proportional to `cap x input length`. The cap is set low enough that the residual is bounded in practice, and far above what any realistic `{a},b}` input needs.\n\n### Severity note\n\nScored 5.3 Medium (`A:L`) for consistency with GHSA-3jxr-9vmj-r5cp, the other algorithmic-complexity advisory on this package (CWE-407), which uses the same vector. The stack-exhaustion advisories on this package score `A:H` because they crash the process outright; this one stalls it.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-102277","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-102277"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/33a5ef17b8d800bbfa8c52b14c39043b6aac1a96","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/33a5ef17b8d800bbfa8c52b14c39043b6aac1a96"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/advisories\/GHSA-q2hr-2g5m-vwhr","name": "https:\/\/github.com\/advisories\/GHSA-q2hr-2g5m-vwhr"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/ffdfa3e3806bed17c0874b8f1439b084de354a7e","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/ffdfa3e3806bed17c0874b8f1439b084de354a7e"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/security\/advisories\/GHSA-q2hr-2g5m-vwhr","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/security\/advisories\/GHSA-q2hr-2g5m-vwhr"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/bdff773f98e5988616b7039cc9b508df5d640b22","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/bdff773f98e5988616b7039cc9b508df5d640b22"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/c55e67d8d8b1c56a2474afff15c2891166b2d364","name": "https:\/\/github.com\/juliangruber\/brace-expansion\/commit\/c55e67d8d8b1c56a2474afff15c2891166b2d364"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:brace-expansion:\\<1.1.21:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }, {
@@ -59516,6 +59640,48 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:*:braces:\\<3.0.3:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-vfj7-8cjw-p6xm",
+"unscored": "true", "severity" : "high",
+                    "cvssv3": {
+                        "baseScore": 7.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "HIGH"
+,"version": "3.1"                    },
+                    "cwes": [
+                        "CWE-674"                    ],
+                "description": "braces through 3.0.3 contains a stack overflow vulnerability in the recursive AST walkers that lack depth guards. Attackers can supply deeply nested brace patterns under the character limit to exhaust the call stack and terminate the Node.js process with an uncaught RangeError.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-93687","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-93687"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/advisories\/GHSA-vfj7-8cjw-p6xm","name": "https:\/\/github.com\/advisories\/GHSA-vfj7-8cjw-p6xm"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/micromatch\/braces\/blob\/3.0.3\/lib\/expand.js#L102-L105","name": "https:\/\/github.com\/micromatch\/braces\/blob\/3.0.3\/lib\/expand.js#L102-L105"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/micromatch\/braces\/issues\/70","name": "https:\/\/github.com\/micromatch\/braces\/issues\/70"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/micromatch\/braces\/blob\/3.0.3\/lib\/parse.js#L38-L40","name": "https:\/\/github.com\/micromatch\/braces\/blob\/3.0.3\/lib\/parse.js#L38-L40"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/micromatch\/braces\/blob\/3.0.3\/lib\/compile.js#L49-L53","name": "https:\/\/github.com\/micromatch\/braces\/blob\/3.0.3\/lib\/compile.js#L49-L53"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/www.vulncheck.com\/advisories\/braces-through-3.0.3-stack-overflow-via-deeply-nested-patterns","name": "https:\/\/www.vulncheck.com\/advisories\/braces-through-3.0.3-stack-overflow-via-deeply-nested-patterns"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:braces:\\<\\=3.0.3:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }            ]        },{
@@ -69531,7 +69697,7 @@
         },{
             "isVirtual": false,
             "fileName": "commons-compress-1.26.0.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-4.0.0-SNAPSHOT\/lib\/commons-compress-1.26.0.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-5.0.0-SNAPSHOT\/lib\/commons-compress-1.26.0.jar"
 ,"md5": "cbc0bb8eca12b747ca21bf998d736e60",
             "sha1": "659feffdd12280201c8aacb8f7be94f9a883c824",
             "sha256": "051aceb8bbcc62d0f5b2b8ac72c53767f9c59bfbd050151e65bef6f51c8ed9c9","description": "\nApache Commons Compress defines an API for working with\ncompression and archive formats. These include bzip2, gzip, pack200,\nLZMA, XZ, Snappy, traditional Unix Compress, DEFLATE, DEFLATE64, LZ4,\nBrotli, Zstandard and ar, cpio, jar, tar, zip, dump, 7z, arj.\n  ","license": "https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
@@ -70310,7 +70476,7 @@
         },{
             "isVirtual": false,
             "fileName": "commons-httpclient-3.1.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-4.0.0-SNAPSHOT\/lib\/commons-httpclient-3.1.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-5.0.0-SNAPSHOT\/lib\/commons-httpclient-3.1.jar"
 ,"md5": "8ad8c9229ef2d59ab9f59f7050e846a5",
             "sha1": "964cd74171f427720480efdec40a7c7f6e58426a",
             "sha256": "dbd4953d013e10e7c1cc3701a3e6ccd8c950c892f08d804fabfac21705930443","description": "The HttpClient  component supports the client-side of RFC 1945 (HTTP\/1.0)  and RFC 2616 (HTTP\/1.1) , several related specifications (RFC 2109 (Cookies) , RFC 2617 (HTTP Authentication) , etc.), and provides a framework by which new request types (methods) or HTTP extensions can be created easily.","license": "Apache License: http:\/\/www.apache.org\/licenses\/LICENSE-2.0"            ,"evidenceCollected": {
@@ -71124,7 +71290,7 @@
                         ,"baseSeverity": "MEDIUM"
 ,"exploitabilityScore": "3.9","impactScore": "1.4","version": "3.1"                    },
                     "cwes": [
-                        "NVD-CWE-noinfo"                    ],
+                        "CWE-20",                        "NVD-CWE-noinfo"                    ],
                 "description": "Apache HttpClient versions prior to version 4.5.13 and 5.0.3 can misinterpret malformed authority component in request URIs passed to the library as java.net.URI object and pick the wrong target host for request execution.",
                 "notes": "",
                 "references": [
@@ -78991,8 +79157,8 @@
             "sha256": "b39df0b43cc6c2a0c6df5d677581d808ad50240447aa4520e369cea3c68343d4"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "openconceptlab-owa-4.0.0-SNAPSHOT.zip: css.bundle.min.js",
-                    "filePath": "\/github\/workspace\/owa\/target\/openconceptlab-owa-4.0.0-SNAPSHOT.zip\/css.bundle.min.js"
+                    "fileName": "openconceptlab-owa-5.0.0-SNAPSHOT.zip: css.bundle.min.js",
+                    "filePath": "\/github\/workspace\/owa\/target\/openconceptlab-owa-5.0.0-SNAPSHOT.zip\/css.bundle.min.js"
 ,"sha256": "b39df0b43cc6c2a0c6df5d677581d808ad50240447aa4520e369cea3c68343d4",
                     "sha1": "f82486b9259e1c53dd7837bf873d35908be76196",
                     "md5": "74dc1154d66269536f09d54914e5980b"
@@ -159686,7 +159852,7 @@
                         ,"integrityImpact": "NONE"
                         ,"availabilityImpact": "HIGH"
                         ,"baseSeverity": "HIGH"
-,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.0"                    },
+,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
                     "cwes": [
                         "CWE-400"                    ],
                 "description": "The mime module < 1.4.1, 2.0.1, 2.0.2 is vulnerable to regular expression denial of service when a mime lookup is performed on untrusted user input.",
@@ -169128,11 +169294,11 @@
 
         },{
             "isVirtual": false,
-            "fileName": "openconceptlab-4.0.0-SNAPSHOT-javadoc.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-4.0.0-SNAPSHOT-javadoc.jar"
-,"md5": "c49cb7f8e6289d228ce478faf0eb252b",
-            "sha1": "47ff8f330bc0022174c379ffe6a2cd84c2df8738",
-            "sha256": "3f060d1ee1009796b7a3a63a71277eeca491b9834dcaa10d6975f06c494bda22"            ,"evidenceCollected": {
+            "fileName": "openconceptlab-5.0.0-SNAPSHOT-javadoc.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-5.0.0-SNAPSHOT-javadoc.jar"
+,"md5": "ccacea0758dd1949f73508d773dd5bf2",
+            "sha1": "776fa8ab5254ae398afb3fff402bf1d3eb05f7c4",
+            "sha256": "5f53a7768f7dceb6b0a7454251d6bf933ad85f0740de120d42e24e04bf09558d"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -169164,18 +169330,118 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "4.0.0.snapshot"
+                        "value": "5.0.0.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "openconceptlab-4.0.0-SNAPSHOT.jar (shaded: org.openmrs.module:openconceptlab-omod:4.0.0-SNAPSHOT)",
-            "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-4.0.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/openconceptlab-omod\/pom.xml"
-,"md5": "cdc07b74550d7d92750f4c11a6b52b99",
-            "sha1": "33161875e913883d182daf46ee830e733617543a",
-            "sha256": "56014a4ff3a568969176be39b52ab8b61ee4192cf66dd11246af0d713e8e0bf4","description": "OMOD project for OpenConceptLab"            ,"evidenceCollected": {
+            "fileName": "openconceptlab-5.0.0-SNAPSHOT-javadoc.jar: member-search-index.js",
+            "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-5.0.0-SNAPSHOT-javadoc.jar\/member-search-index.js"
+,"md5": "579b284e34e5efbcfbc39aa41fbc5bb6",
+            "sha1": "bc113ce2337ba04b13dc52da83c523c512920e2a",
+            "sha256": "f248200d266464f65cc6599eee036dcc6509de99f6b13268661dddb3aa1faba8"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "member-search-index.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/member-search-index.js"
+,"sha256": "f248200d266464f65cc6599eee036dcc6509de99f6b13268661dddb3aa1faba8",
+                    "sha1": "bc113ce2337ba04b13dc52da83c523c512920e2a",
+                    "md5": "579b284e34e5efbcfbc39aa41fbc5bb6"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "openconceptlab-5.0.0-SNAPSHOT-javadoc.jar: package-search-index.js",
+            "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-5.0.0-SNAPSHOT-javadoc.jar\/package-search-index.js"
+,"md5": "8fad379970eed614f45e68d7fbc3c5d9",
+            "sha1": "1ecd0bf40af93764361d4b0a822e59e45b3ea0b7",
+            "sha256": "feb9385480ac4af38a6a949d3ae27056f481e1e639657ebf629685532001323a"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "package-search-index.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/package-search-index.js"
+,"sha256": "feb9385480ac4af38a6a949d3ae27056f481e1e639657ebf629685532001323a",
+                    "sha1": "1ecd0bf40af93764361d4b0a822e59e45b3ea0b7",
+                    "md5": "8fad379970eed614f45e68d7fbc3c5d9"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "openconceptlab-5.0.0-SNAPSHOT-javadoc.jar: tag-search-index.js",
+            "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-5.0.0-SNAPSHOT-javadoc.jar\/tag-search-index.js"
+,"md5": "3236248138000d701400e0346999c1a8",
+            "sha1": "565146643a30712208f9299bd94a37566eab76b8",
+            "sha256": "72960c457566fe509fb1610d2612152b3f78b15485c891197f1053febdf8f8d1"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "tag-search-index.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/tag-search-index.js"
+,"sha256": "72960c457566fe509fb1610d2612152b3f78b15485c891197f1053febdf8f8d1",
+                    "sha1": "565146643a30712208f9299bd94a37566eab76b8",
+                    "md5": "3236248138000d701400e0346999c1a8"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "openconceptlab-5.0.0-SNAPSHOT-javadoc.jar: type-search-index.js",
+            "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-5.0.0-SNAPSHOT-javadoc.jar\/type-search-index.js"
+,"md5": "49b0dafb877fd78a0f3134bfa6453581",
+            "sha1": "e2fbc9c5128c066e57f83517b43ec6e98ecb336e",
+            "sha256": "cccec87fd0ec7424750e783cefbe36881cdb9a54e54827256d644e23d83c6238"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "type-search-index.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/type-search-index.js"
+,"sha256": "cccec87fd0ec7424750e783cefbe36881cdb9a54e54827256d644e23d83c6238",
+                    "sha1": "e2fbc9c5128c066e57f83517b43ec6e98ecb336e",
+                    "md5": "49b0dafb877fd78a0f3134bfa6453581"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "openconceptlab-5.0.0-SNAPSHOT.jar (shaded: org.openmrs.module:openconceptlab-omod:5.0.0-SNAPSHOT)",
+            "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-5.0.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/openconceptlab-omod\/pom.xml"
+,"md5": "0f45272ae597cf3e5806476b29d5164e",
+            "sha1": "7817e3c22b142cb80e9fb1e1453e13c4ac92b569",
+            "sha256": "7c7bea0eeade01694e7e68b8ac1f4e3f98588b31575bfeaf28e849b75578905f","description": "OMOD project for OpenConceptLab"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -169242,26 +169508,26 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "4.0.0-SNAPSHOT"
+                        "value": "5.0.0-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/openconceptlab-omod@4.0.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/openconceptlab-omod@5.0.0-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:4.0.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A4.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:5.0.0:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A5.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
-            "fileName": "openconceptlab-4.0.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-4.0.0-SNAPSHOT.jar"
-,"md5": "dff4d8b5985494f34318adefc5229d75",
-            "sha1": "a69e9b5928d4c6c3fb5dd6ff2d2bec2a6282c179",
-            "sha256": "f3abfff0b2706f7cefcd008f71af3f68729ff27fef1fc83c05ef0b1ec4660593"            ,"evidenceCollected": {
+            "fileName": "openconceptlab-5.0.0-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-5.0.0-SNAPSHOT.jar"
+,"md5": "79263d4aaaf36b312edd31b5fb8f1ece",
+            "sha1": "b24d4c6cc70e7ecac349941567d4a83451663bb7",
+            "sha256": "1f836593abc91e72e1d86069556ec26d89774aad89212021de05763a31cd8cb7"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -169296,7 +169562,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "1.8"
+                            "value": "21"
                         }
                 ],
                 "productEvidence": [
@@ -169326,7 +169592,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "1.8"
+                            "value": "21"
                     }
                 ],
                 "versionEvidence": [
@@ -169342,32 +169608,32 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "4.0.0.snapshot"
+                        "value": "5.0.0.snapshot"
                     }
 ,                    {
                         "type": "version",
                         "confidence": "LOW",
                         "source": "Manifest",
                         "name": "build-jdk-spec",
-                        "value": "1.8"
+                        "value": "21"
                     }
 ,                    {
                         "type": "version",
                         "confidence": "MEDIUM",
                         "source": "Manifest",
                         "name": "java-version",
-                        "value": "8"
+                        "value": "21"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "openconceptlab-api-4.0.0-SNAPSHOT-javadoc.jar",
-            "filePath": "\/github\/workspace\/api\/target\/openconceptlab-api-4.0.0-SNAPSHOT-javadoc.jar"
-,"md5": "e8b6e779f4d941c4fc924afc853fefbe",
-            "sha1": "f5944cfe46b9fa258d11b6a8196d328b477c6fc5",
-            "sha256": "3ab0d29066671bb98f8aa2e1998cf6466445ebfdec7906fb2402cf351e988aa3"            ,"evidenceCollected": {
+            "fileName": "openconceptlab-api-5.0.0-SNAPSHOT-javadoc.jar",
+            "filePath": "\/github\/workspace\/api\/target\/openconceptlab-api-5.0.0-SNAPSHOT-javadoc.jar"
+,"md5": "bb7c4754e223b9cbdcdacacb168c4be3",
+            "sha1": "5c57e1ac9ab093191e911cf5bbb612dbd248df1a",
+            "sha256": "57e2e2418817bf987b40f87c696831423e027649310520f52c0fca3c68992be4"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -169399,41 +169665,41 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "4.0.0.snapshot"
+                        "value": "5.0.0.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "openconceptlab-api-4.0.0-SNAPSHOT-javadoc.jar: script.js",
-            "filePath": "\/github\/workspace\/api\/target\/openconceptlab-api-4.0.0-SNAPSHOT-javadoc.jar\/script.js"
-,"md5": "4a010b8264c9873452f055748133bb29",
-            "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
-            "sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7"            ,"relatedDependencies": [
+            "fileName": "openconceptlab-api-5.0.0-SNAPSHOT-javadoc.jar: jquery-3.7.1.min.js",
+            "filePath": "\/github\/workspace\/api\/target\/openconceptlab-api-5.0.0-SNAPSHOT-javadoc.jar\/script-dir\/jquery-3.7.1.min.js"
+,"md5": "2c872dbe60f4ba70fb85356113d8b35e",
+            "sha1": "ee48592d1fff952fcf06ce0b666ed4785493afdc",
+            "sha256": "fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "openconceptlab-4.0.0-SNAPSHOT-javadoc.jar: script.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-4.0.0-SNAPSHOT-javadoc.jar\/script.js"
-,"sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7",
-                    "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
-                    "md5": "4a010b8264c9873452f055748133bb29"
+                    "fileName": "jquery-3.7.1.min.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/script-dir\/jquery-3.7.1.min.js"
+,"sha256": "fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a",
+                    "sha1": "ee48592d1fff952fcf06ce0b666ed4785493afdc",
+                    "md5": "2c872dbe60f4ba70fb85356113d8b35e"
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "script.js",
-                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/script.js"
-,"sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7",
-                    "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
-                    "md5": "4a010b8264c9873452f055748133bb29"
+                    "fileName": "jquery-3.7.1.min.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/script-dir\/jquery-3.7.1.min.js"
+,"sha256": "fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a",
+                    "sha1": "ee48592d1fff952fcf06ce0b666ed4785493afdc",
+                    "md5": "2c872dbe60f4ba70fb85356113d8b35e"
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "script.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/script.js"
-,"sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7",
-                    "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
-                    "md5": "4a010b8264c9873452f055748133bb29"
+                    "fileName": "openconceptlab-5.0.0-SNAPSHOT-javadoc.jar: jquery-3.7.1.min.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-5.0.0-SNAPSHOT-javadoc.jar\/script-dir\/jquery-3.7.1.min.js"
+,"sha256": "fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a",
+                    "sha1": "ee48592d1fff952fcf06ce0b666ed4785493afdc",
+                    "md5": "2c872dbe60f4ba70fb85356113d8b35e"
                 }
             ]
             ,"evidenceCollected": {
@@ -169447,18 +169713,323 @@
 
         },{
             "isVirtual": false,
-            "fileName": "openconceptlab-api-4.0.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/api\/target\/openconceptlab-api-4.0.0-SNAPSHOT.jar"
-,"md5": "f41807a82f5731ac47e30c958b927722",
-            "sha1": "4dfef7e8ab199b1f30ec6c0b60be437cae9c5c0f",
-            "sha256": "3ec2d37a027b5a9c453b09d5572c681ce1e062632d14fbf0a10f828d3ac75e7e","description": "API project for OpenConceptLab"            ,"relatedDependencies": [
+            "fileName": "openconceptlab-api-5.0.0-SNAPSHOT-javadoc.jar: jquery-ui.min.js",
+            "filePath": "\/github\/workspace\/api\/target\/openconceptlab-api-5.0.0-SNAPSHOT-javadoc.jar\/script-dir\/jquery-ui.min.js"
+,"md5": "ab481ee8cd3ebac4edfcbd2cae5b0dde",
+            "sha1": "a3df331b23b1dc7d01d219cf426ff3148da3ac33",
+            "sha256": "4c0b2b6513452adf188402da32faea446b326e0a3362eda6fa8603e73594a567"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "openconceptlab-api-4.0.0-SNAPSHOT.jar",
-                    "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-4.0.0-SNAPSHOT\/lib\/openconceptlab-api-4.0.0-SNAPSHOT.jar"
-,"sha256": "3ec2d37a027b5a9c453b09d5572c681ce1e062632d14fbf0a10f828d3ac75e7e",
-                    "sha1": "4dfef7e8ab199b1f30ec6c0b60be437cae9c5c0f",
-                    "md5": "f41807a82f5731ac47e30c958b927722"
+                    "fileName": "jquery-ui.min.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/script-dir\/jquery-ui.min.js"
+,"sha256": "4c0b2b6513452adf188402da32faea446b326e0a3362eda6fa8603e73594a567",
+                    "sha1": "a3df331b23b1dc7d01d219cf426ff3148da3ac33",
+                    "md5": "ab481ee8cd3ebac4edfcbd2cae5b0dde"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "jquery-ui.min.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/script-dir\/jquery-ui.min.js"
+,"sha256": "4c0b2b6513452adf188402da32faea446b326e0a3362eda6fa8603e73594a567",
+                    "sha1": "a3df331b23b1dc7d01d219cf426ff3148da3ac33",
+                    "md5": "ab481ee8cd3ebac4edfcbd2cae5b0dde"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "openconceptlab-5.0.0-SNAPSHOT-javadoc.jar: jquery-ui.min.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-5.0.0-SNAPSHOT-javadoc.jar\/script-dir\/jquery-ui.min.js"
+,"sha256": "4c0b2b6513452adf188402da32faea446b326e0a3362eda6fa8603e73594a567",
+                    "sha1": "a3df331b23b1dc7d01d219cf426ff3148da3ac33",
+                    "md5": "ab481ee8cd3ebac4edfcbd2cae5b0dde"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "openconceptlab-api-5.0.0-SNAPSHOT-javadoc.jar: member-search-index.js",
+            "filePath": "\/github\/workspace\/api\/target\/openconceptlab-api-5.0.0-SNAPSHOT-javadoc.jar\/member-search-index.js"
+,"md5": "34f216b0df436752c713448c472ca039",
+            "sha1": "87d425ee06227a603c4f0628ce2c121e0e9a3598",
+            "sha256": "2ef90cd54bbc5a7555b1a55edff9b9b2f6d23c2e62f63717d44ddc52e7b7f9da"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "member-search-index.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/member-search-index.js"
+,"sha256": "2ef90cd54bbc5a7555b1a55edff9b9b2f6d23c2e62f63717d44ddc52e7b7f9da",
+                    "sha1": "87d425ee06227a603c4f0628ce2c121e0e9a3598",
+                    "md5": "34f216b0df436752c713448c472ca039"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "openconceptlab-api-5.0.0-SNAPSHOT-javadoc.jar: module-search-index.js",
+            "filePath": "\/github\/workspace\/api\/target\/openconceptlab-api-5.0.0-SNAPSHOT-javadoc.jar\/module-search-index.js"
+,"md5": "a33da0f469acbd03f77bf407bac505f5",
+            "sha1": "1e996ce630c6e1ada3ea86d7b71dabca0180f8e8",
+            "sha256": "814a05983e3267d591c7e62b314eb8eb0504eee844c8a70d494f6edbaa0f4f18"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "module-search-index.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/module-search-index.js"
+,"sha256": "814a05983e3267d591c7e62b314eb8eb0504eee844c8a70d494f6edbaa0f4f18",
+                    "sha1": "1e996ce630c6e1ada3ea86d7b71dabca0180f8e8",
+                    "md5": "a33da0f469acbd03f77bf407bac505f5"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "module-search-index.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/module-search-index.js"
+,"sha256": "814a05983e3267d591c7e62b314eb8eb0504eee844c8a70d494f6edbaa0f4f18",
+                    "sha1": "1e996ce630c6e1ada3ea86d7b71dabca0180f8e8",
+                    "md5": "a33da0f469acbd03f77bf407bac505f5"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "openconceptlab-5.0.0-SNAPSHOT-javadoc.jar: module-search-index.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-5.0.0-SNAPSHOT-javadoc.jar\/module-search-index.js"
+,"sha256": "814a05983e3267d591c7e62b314eb8eb0504eee844c8a70d494f6edbaa0f4f18",
+                    "sha1": "1e996ce630c6e1ada3ea86d7b71dabca0180f8e8",
+                    "md5": "a33da0f469acbd03f77bf407bac505f5"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "openconceptlab-api-5.0.0-SNAPSHOT-javadoc.jar: package-search-index.js",
+            "filePath": "\/github\/workspace\/api\/target\/openconceptlab-api-5.0.0-SNAPSHOT-javadoc.jar\/package-search-index.js"
+,"md5": "43b8f65c4d74cf878df22454e7f44315",
+            "sha1": "14871e7aecda8bd5b5813ce01b1c51539174b394",
+            "sha256": "a17c2a4de00ea13cd00dcc32464a74e9ec300e3390cc6125a12628c50222a63d"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "package-search-index.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/package-search-index.js"
+,"sha256": "a17c2a4de00ea13cd00dcc32464a74e9ec300e3390cc6125a12628c50222a63d",
+                    "sha1": "14871e7aecda8bd5b5813ce01b1c51539174b394",
+                    "md5": "43b8f65c4d74cf878df22454e7f44315"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "openconceptlab-api-5.0.0-SNAPSHOT-javadoc.jar: script.js",
+            "filePath": "\/github\/workspace\/api\/target\/openconceptlab-api-5.0.0-SNAPSHOT-javadoc.jar\/script.js"
+,"md5": "fb0964d2ee5c2076ddbe79bafec7d76d",
+            "sha1": "ecd203eaed76edd0f3250781f992e69d077f844e",
+            "sha256": "48e5c04d5ae481e9417f76ce4b64532e2c1040ec0470552007846337be17110b"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "openconceptlab-5.0.0-SNAPSHOT-javadoc.jar: script.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-5.0.0-SNAPSHOT-javadoc.jar\/script.js"
+,"sha256": "48e5c04d5ae481e9417f76ce4b64532e2c1040ec0470552007846337be17110b",
+                    "sha1": "ecd203eaed76edd0f3250781f992e69d077f844e",
+                    "md5": "fb0964d2ee5c2076ddbe79bafec7d76d"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "script.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/script.js"
+,"sha256": "48e5c04d5ae481e9417f76ce4b64532e2c1040ec0470552007846337be17110b",
+                    "sha1": "ecd203eaed76edd0f3250781f992e69d077f844e",
+                    "md5": "fb0964d2ee5c2076ddbe79bafec7d76d"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "script.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/script.js"
+,"sha256": "48e5c04d5ae481e9417f76ce4b64532e2c1040ec0470552007846337be17110b",
+                    "sha1": "ecd203eaed76edd0f3250781f992e69d077f844e",
+                    "md5": "fb0964d2ee5c2076ddbe79bafec7d76d"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "openconceptlab-api-5.0.0-SNAPSHOT-javadoc.jar: search-page.js",
+            "filePath": "\/github\/workspace\/api\/target\/openconceptlab-api-5.0.0-SNAPSHOT-javadoc.jar\/search-page.js"
+,"md5": "b99594c9ff2808dc809d261be5629172",
+            "sha1": "571cb40d3a44b94d36b410bf4faa6c13e2c9362d",
+            "sha256": "c3fc7c974b816f6bf9bae605019906d71635477d776418ce1126392308d7ae0c"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "openconceptlab-5.0.0-SNAPSHOT-javadoc.jar: search-page.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-5.0.0-SNAPSHOT-javadoc.jar\/search-page.js"
+,"sha256": "c3fc7c974b816f6bf9bae605019906d71635477d776418ce1126392308d7ae0c",
+                    "sha1": "571cb40d3a44b94d36b410bf4faa6c13e2c9362d",
+                    "md5": "b99594c9ff2808dc809d261be5629172"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "search-page.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/search-page.js"
+,"sha256": "c3fc7c974b816f6bf9bae605019906d71635477d776418ce1126392308d7ae0c",
+                    "sha1": "571cb40d3a44b94d36b410bf4faa6c13e2c9362d",
+                    "md5": "b99594c9ff2808dc809d261be5629172"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "search-page.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/search-page.js"
+,"sha256": "c3fc7c974b816f6bf9bae605019906d71635477d776418ce1126392308d7ae0c",
+                    "sha1": "571cb40d3a44b94d36b410bf4faa6c13e2c9362d",
+                    "md5": "b99594c9ff2808dc809d261be5629172"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "openconceptlab-api-5.0.0-SNAPSHOT-javadoc.jar: search.js",
+            "filePath": "\/github\/workspace\/api\/target\/openconceptlab-api-5.0.0-SNAPSHOT-javadoc.jar\/search.js"
+,"md5": "25b37241068027556f585f9aebe51795",
+            "sha1": "858dcced0545676c93005e5bc50354718dd90ac2",
+            "sha256": "6e13e0f88217ee5dacac33fa57b0b835d71b894207f838712ee751363a828425"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "openconceptlab-5.0.0-SNAPSHOT-javadoc.jar: search.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-5.0.0-SNAPSHOT-javadoc.jar\/search.js"
+,"sha256": "6e13e0f88217ee5dacac33fa57b0b835d71b894207f838712ee751363a828425",
+                    "sha1": "858dcced0545676c93005e5bc50354718dd90ac2",
+                    "md5": "25b37241068027556f585f9aebe51795"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "search.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/search.js"
+,"sha256": "6e13e0f88217ee5dacac33fa57b0b835d71b894207f838712ee751363a828425",
+                    "sha1": "858dcced0545676c93005e5bc50354718dd90ac2",
+                    "md5": "25b37241068027556f585f9aebe51795"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "search.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/search.js"
+,"sha256": "6e13e0f88217ee5dacac33fa57b0b835d71b894207f838712ee751363a828425",
+                    "sha1": "858dcced0545676c93005e5bc50354718dd90ac2",
+                    "md5": "25b37241068027556f585f9aebe51795"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "openconceptlab-api-5.0.0-SNAPSHOT-javadoc.jar: tag-search-index.js",
+            "filePath": "\/github\/workspace\/api\/target\/openconceptlab-api-5.0.0-SNAPSHOT-javadoc.jar\/tag-search-index.js"
+,"md5": "95810a7878ddd3f49d938eb6b5c0f1b2",
+            "sha1": "4d0358e131242bfb1a29d1db368e9e24381ad979",
+            "sha256": "e31bd7c6847cd8b49a884fe01244f740ad184cdb7aa6449830be21985158f0d9"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "tag-search-index.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/tag-search-index.js"
+,"sha256": "e31bd7c6847cd8b49a884fe01244f740ad184cdb7aa6449830be21985158f0d9",
+                    "sha1": "4d0358e131242bfb1a29d1db368e9e24381ad979",
+                    "md5": "95810a7878ddd3f49d938eb6b5c0f1b2"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "openconceptlab-api-5.0.0-SNAPSHOT-javadoc.jar: type-search-index.js",
+            "filePath": "\/github\/workspace\/api\/target\/openconceptlab-api-5.0.0-SNAPSHOT-javadoc.jar\/type-search-index.js"
+,"md5": "823c1f3629612669e9642d380ad4cbcf",
+            "sha1": "93facc582c6f954e03ed7fc896c7a92a5a07ab32",
+            "sha256": "9d2c142241ec0be43b6376bf9865954854fc320088d2b102dc0d69e23b78e3d2"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "type-search-index.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/type-search-index.js"
+,"sha256": "9d2c142241ec0be43b6376bf9865954854fc320088d2b102dc0d69e23b78e3d2",
+                    "sha1": "93facc582c6f954e03ed7fc896c7a92a5a07ab32",
+                    "md5": "823c1f3629612669e9642d380ad4cbcf"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "openconceptlab-api-5.0.0-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/api\/target\/openconceptlab-api-5.0.0-SNAPSHOT.jar"
+,"md5": "af5d37a13e9fd8a9bd0e8c5c0c849688",
+            "sha1": "00f725b23ee31b9b221c0d0a397a1de3d5801230",
+            "sha256": "6da65f11bcb8f404d9808acbc61b70f7271f2fcfa31169632d695693954808d8","description": "API project for OpenConceptLab"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "openconceptlab-api-5.0.0-SNAPSHOT.jar",
+                    "filePath": "\/github\/workspace\/omod\/target\/openconceptlab-5.0.0-SNAPSHOT\/lib\/openconceptlab-api-5.0.0-SNAPSHOT.jar"
+,"sha256": "6da65f11bcb8f404d9808acbc61b70f7271f2fcfa31169632d695693954808d8",
+                    "sha1": "00f725b23ee31b9b221c0d0a397a1de3d5801230",
+                    "md5": "af5d37a13e9fd8a9bd0e8c5c0c849688"
                 }
             ]
             ,"evidenceCollected": {
@@ -169496,7 +170067,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "1.8"
+                            "value": "21"
                         }
 ,{
                             "type": "vendor",
@@ -169561,7 +170132,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "1.8"
+                            "value": "21"
                     }
 ,{
                             "type": "product",
@@ -169598,18 +170169,18 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "4.0.0-SNAPSHOT"
+                        "value": "5.0.0-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/openconceptlab-api@4.0.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/openconceptlab-api@5.0.0-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:4.0.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A4.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:5.0.0:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A5.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
@@ -182099,7 +182670,46 @@
                         "id": "pkg:npm\/postcss-selector-parser@2.2.3"
 ,"confidence": "HIGHEST"                    }
             ]
-        },{
+            ,"vulnerabilities": [
+ {
+                "source": "NPM",
+                "name": "GHSA-rj75-hqrm-r3gf",
+"unscored": "true", "severity" : "moderate",
+                    "cvssv3": {
+                        "baseScore": 5.900000095367432
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "HIGH"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"version": "3.1"                    },
+                    "cwes": [
+                        "CWE-400",                        "CWE-407"                    ],
+                "description": "### Impact\n\n`.` and `#` are not word delimiters in the tokenizer, so a flat selector such as\n`.a.a.a...` reaches `splitWord()` as a single word token carrying n class or id\nindexes. Three passes scanned those index arrays linearly for every index,\nmaking the parse O(n^2) in the number of indexes rather than in input length:\n`uniqs()`, the `indices.forEach` loop, and the Sass-interpolation filter.\nParsing a 400 KB flat selector took ~34 s on a modern laptop, fully occupying a\nsingle thread. A benign selector of identical byte size parses in tens of\nmilliseconds, so the cost is driven by the index count, not the input size.\nThe nesting depth of such a selector is 0, so the `maxNestingDepth` guard added\nin 7.1.3 offers no protection.\n\nReachability is deployment dependent. Only consumers that parse untrusted,\nattacker-supplied selectors synchronously in a request path are exposed, for\nexample CSS sanitizers, CSS-in-JS services and online playgrounds. Ordinary\nbuild-time use on trusted sources is not affected.\n\n### Patches\n\nFixed in 7.1.6. The three passes now use Set membership tests, making parsing\nlinear in the number of indexes. There is no behaviour change: parsing is\nbyte-identical on a differential corpus of 8413 selectors.\n\n### Workarounds\n\nCap the size of selectors accepted from untrusted sources before parsing.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/postcss\/postcss-selector-parser\/releases\/tag\/7.1.6","name": "https:\/\/github.com\/postcss\/postcss-selector-parser\/releases\/tag\/7.1.6"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/postcss\/postcss-selector-parser\/commit\/62b191792df0a0bc56062e5a875bc74aae2a51cd","name": "https:\/\/github.com\/postcss\/postcss-selector-parser\/commit\/62b191792df0a0bc56062e5a875bc74aae2a51cd"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/advisories\/GHSA-rj75-hqrm-r3gf","name": "https:\/\/github.com\/advisories\/GHSA-rj75-hqrm-r3gf"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-104844","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-104844"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/postcss\/postcss-selector-parser\/security\/advisories\/GHSA-rj75-hqrm-r3gf","name": "https:\/\/github.com\/postcss\/postcss-selector-parser\/security\/advisories\/GHSA-rj75-hqrm-r3gf"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:postcss-selector-parser:\\<7.1.6:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }            ]        },{
             "isVirtual": true,
             "fileName": "postcss-svgo:2.1.6",
             "filePath": "\/github\/workspace\/owa\/npm-shrinkwrap.json?\/postcss-svgo:2.1.6"
@@ -209541,7 +210151,48 @@
                         "id": "pkg:npm\/sprintf-js@1.0.3"
 ,"confidence": "HIGHEST"                    }
             ]
-        },{
+            ,"vulnerabilities": [
+ {
+                "source": "NPM",
+                "name": "GHSA-hp3w-g68c-fv3c",
+"unscored": "true", "severity" : "moderate",
+                    "cvssv3": {
+                        "baseScore": 5.300000190734863
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "NONE"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "LOW"
+                        ,"baseSeverity": "MEDIUM"
+,"version": "3.1"                    },
+                    "cwes": [
+                        "CWE-1284"                    ],
+                "description": "sprintf-js through 1.1.3 passes unbounded precision specifiers to toFixed, toExponential, and toPrecision methods without validation, causing uncaught RangeError exceptions. Attackers who control format strings can inject precision values exceeding ECMAScript limits to abort calling operations with minimal payload.",
+                "notes": "",
+                "references": [
+ {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-97058","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-97058"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/alexei\/sprintf.js\/blob\/3a0d8c26d291b5bd9f1974877ecc50739921d6f5\/src\/sprintf.js#L84-L90","name": "https:\/\/github.com\/alexei\/sprintf.js\/blob\/3a0d8c26d291b5bd9f1974877ecc50739921d6f5\/src\/sprintf.js#L84-L90"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/alexei\/sprintf.js\/issues\/237","name": "https:\/\/github.com\/alexei\/sprintf.js\/issues\/237"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/alexei\/sprintf.js\/blob\/3a0d8c26d291b5bd9f1974877ecc50739921d6f5\/src\/sprintf.js#L17","name": "https:\/\/github.com\/alexei\/sprintf.js\/blob\/3a0d8c26d291b5bd9f1974877ecc50739921d6f5\/src\/sprintf.js#L17"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/www.vulncheck.com\/advisories\/sprintf-js-through-1.1.3-denial-of-service-via-unbounded-precision","name": "https:\/\/www.vulncheck.com\/advisories\/sprintf-js-through-1.1.3-denial-of-service-via-unbounded-precision"                    }, {
+                        "source": "NPM Advisory reference: "
+,"url": "https:\/\/github.com\/advisories\/GHSA-hp3w-g68c-fv3c","name": "https:\/\/github.com\/advisories\/GHSA-hp3w-g68c-fv3c"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:sprintf-js:\\<\\=1.1.3:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }            ]        },{
             "isVirtual": false,
             "fileName": "sprintf.js",
             "filePath": "\/github\/workspace\/owa\/node_modules\/sprintf-js\/src\/sprintf.js"
@@ -231652,8 +232303,8 @@
             "sha256": "56f2603ac7f2a54c132c7bc13e611c4473eda5223ee326fdc576884da098d9bc"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "openconceptlab-owa-4.0.0-SNAPSHOT.zip: vendor.bundle.js",
-                    "filePath": "\/github\/workspace\/owa\/target\/openconceptlab-owa-4.0.0-SNAPSHOT.zip\/vendor.bundle.js"
+                    "fileName": "openconceptlab-owa-5.0.0-SNAPSHOT.zip: vendor.bundle.js",
+                    "filePath": "\/github\/workspace\/owa\/target\/openconceptlab-owa-5.0.0-SNAPSHOT.zip\/vendor.bundle.js"
 ,"sha256": "56f2603ac7f2a54c132c7bc13e611c4473eda5223ee326fdc576884da098d9bc",
                     "sha1": "d2746abdab9fd170376e7b68132c1503b2374957",
                     "md5": "75bfedffc5b03960dd4ce967a2cdd291",
