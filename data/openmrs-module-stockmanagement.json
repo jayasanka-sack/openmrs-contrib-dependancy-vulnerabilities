@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-stockmanagement",
-        "reportDate": "2026-10-10T18:28:05.103047164Z",
+        "reportDate": "2026-10-10T18:44:21.950205042Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -37,11 +37,334 @@
     "dependencies": [
 {
             "isVirtual": false,
-            "fileName": "stockmanagement-4.0.0-SNAPSHOT.jar (shaded: org.openmrs.module:stockmanagement-omod:4.0.0-SNAPSHOT)",
-            "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-4.0.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/stockmanagement-omod\/pom.xml"
-,"md5": "d67728fd15cb1d82eabb445dfeb64f86",
-            "sha1": "156f07ebb0aadaadd9b4e22c4a21196d6175aa53",
-            "sha256": "e3358840d563e061e255e08bdbc79ab8b3cf1a23c876f606ec3103ff41be084e","description": "Omod submodule for Stock Management"            ,"evidenceCollected": {
+            "fileName": "activation-1.1.1.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-3.1.0-SNAPSHOT\/lib\/activation-1.1.1.jar"
+,"md5": "46a37512971d8eca81c3fcf245bf07d2",
+            "sha1": "485de3a253e23f645037828c07f1d7f1af40763a",
+            "sha256": "ae475120e9fcd99b4b00b38329bd61cdc5eb754eee03fe66c01f50e137724f99","description": "The JavaBeans(TM) Activation Framework is used by the JavaMail(TM) API to manage MIME data","license": "COMMON DEVELOPMENT AND DISTRIBUTION LICENSE (CDDL) Version 1.0: https:\/\/glassfish.dev.java.net\/public\/CDDLv1.0.html"            ,"evidenceCollected": {
+                "vendorEvidence": [
+{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "central",
+                            "name": "artifactid",
+                            "value": "activation"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "central",
+                            "name": "groupid",
+                            "value": "javax.activation"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "central",
+                            "name": "groupid",
+                            "value": "one.gfw"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "activation"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "activation"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "activation"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "javax"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "javax"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "sun"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "jar (hint)",
+                            "name": "package name",
+                            "value": "oracle"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "Manifest",
+                            "name": "extension-name",
+                            "value": "javax.activation"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "Manifest",
+                            "name": "Implementation-Vendor",
+                            "value": "Sun Microsystems, Inc."
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "Manifest",
+                            "name": "Implementation-Vendor-Id",
+                            "value": "com.sun"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "specification-vendor",
+                            "value": "Sun Microsystems, Inc."
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "artifactid",
+                            "value": "activation"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "oneingfw@gfw.one"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "OneInGfw"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer org",
+                            "value": "OneInGfw"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "groupid",
+                            "value": "javax.activation"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "groupid",
+                            "value": "one.gfw"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "pom",
+                            "name": "name",
+                            "value": "JavaBeans(TM) Activation Framework"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "url",
+                            "value": "http:\/\/java.sun.com\/javase\/technologies\/desktop\/javabeans\/jaf\/index.jsp"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "url",
+                            "value": "oneingfw\/wtfbd"
+                        }
+                ],
+                "productEvidence": [
+{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "central",
+                            "name": "artifactid",
+                            "value": "activation"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "activation"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "activation"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "activation"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "javax"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "Manifest",
+                            "name": "extension-name",
+                            "value": "javax.activation"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "Manifest",
+                            "name": "specification-title",
+                            "value": "JavaBeans(TM) Activation Framework Specification"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "artifactid",
+                            "value": "activation"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "oneingfw@gfw.one"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "OneInGfw"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer org",
+                            "value": "OneInGfw"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "groupid",
+                            "value": "javax.activation"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "groupid",
+                            "value": "one.gfw"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "pom",
+                            "name": "name",
+                            "value": "JavaBeans(TM) Activation Framework"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "url",
+                            "value": "http:\/\/java.sun.com\/javase\/technologies\/desktop\/javabeans\/jaf\/index.jsp"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "pom",
+                            "name": "url",
+                            "value": "oneingfw\/wtfbd"
+                    }
+                ],
+                "versionEvidence": [
+                    {
+                        "type": "version",
+                        "confidence": "HIGH",
+                        "source": "central",
+                        "name": "version",
+                        "value": "1.1.1"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGH",
+                        "source": "file",
+                        "name": "version",
+                        "value": "1.1.1"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGH",
+                        "source": "Manifest",
+                        "name": "Implementation-Version",
+                        "value": "1.1.1"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGHEST",
+                        "source": "pom",
+                        "name": "version",
+                        "value": "1.1.1"
+                    }
+                ]
+            }
+                ,"packages": [
+                    {
+                        "id": "pkg:maven\/javax.activation\/activation@1.1.1"
+,"confidence": "HIGH"                    }
+,                    {
+                        "id": "pkg:maven\/one.gfw\/activation@1.1.1"
+,"confidence": "HIGH"                    }
+            ]
+        },{
+            "isVirtual": false,
+            "fileName": "stockmanagement-3.1.0-SNAPSHOT.jar (shaded: org.openmrs.module:stockmanagement-omod:3.1.0-SNAPSHOT)",
+            "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-3.1.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/stockmanagement-omod\/pom.xml"
+,"md5": "8a8cc18cdf93426cb6f18a9c99f2ecec",
+            "sha1": "3cb1ed1cbfb8865d05bd5a81081a30169215e57e",
+            "sha256": "fe11a2c46c400bdc9a7478a9cc69f41e1ad2e2bfc530f8a4d6f9c0d81d824595","description": "Omod submodule for Stock Management"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -108,26 +431,26 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "4.0.0-SNAPSHOT"
+                        "value": "3.1.0-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/stockmanagement-omod@4.0.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/stockmanagement-omod@3.1.0-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:4.0.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A4.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:3.1.0:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.1.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
-            "fileName": "stockmanagement-4.0.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-4.0.0-SNAPSHOT.jar"
-,"md5": "880bb2853f4f43ccbea4780589eebba8",
-            "sha1": "2b96efa5d3c650f09b4ac821a1e575eb81a2819b",
-            "sha256": "ac275fd7a9cc6703a2170eebe82b22d059cd6ab0e75ac28a9645b9cd373bc8ba"            ,"evidenceCollected": {
+            "fileName": "stockmanagement-3.1.0-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-3.1.0-SNAPSHOT.jar"
+,"md5": "4875848f8b7e1cbbca3a79fff3f377c3",
+            "sha1": "a02248d78dffc53a56633a82f37ea6dbcb43416c",
+            "sha256": "873e59474d2f01b10987ee632ce41d698733339af640203f08b999b94a7ae931"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -162,7 +485,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "21"
+                            "value": "1.8"
                         }
                 ],
                 "productEvidence": [
@@ -199,7 +522,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "21"
+                            "value": "1.8"
                     }
                 ],
                 "versionEvidence": [
@@ -215,39 +538,39 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "4.0.0.snapshot"
+                        "value": "3.1.0.snapshot"
                     }
 ,                    {
                         "type": "version",
                         "confidence": "LOW",
                         "source": "Manifest",
                         "name": "build-jdk-spec",
-                        "value": "21"
+                        "value": "1.8"
                     }
 ,                    {
                         "type": "version",
                         "confidence": "MEDIUM",
                         "source": "Manifest",
                         "name": "java-version",
-                        "value": "21"
+                        "value": "8"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "stockmanagement-api-4.0.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/api\/target\/stockmanagement-api-4.0.0-SNAPSHOT.jar"
-,"md5": "1634fac82001333009c438c7f8848d73",
-            "sha1": "b63ebc909d3fee3f03386d9ca4661ae8c8f8ea40",
-            "sha256": "93da7a0616f9c597196666f0349b0edece225bffefd2e564e8abf3924f991717","description": "API project for Stock Management"            ,"relatedDependencies": [
+            "fileName": "stockmanagement-api-3.1.0-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/api\/target\/stockmanagement-api-3.1.0-SNAPSHOT.jar"
+,"md5": "a964beacfbe29abbb760dc023f6cd378",
+            "sha1": "76f4e7e025df836797711c459f7df007540e9628",
+            "sha256": "f247118a6563a3835bbb47ffa5c5c4569decfb8022efb70d0f732ced10b46706","description": "API project for Stock Management"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "stockmanagement-api-4.0.0-SNAPSHOT.jar",
-                    "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-4.0.0-SNAPSHOT\/lib\/stockmanagement-api-4.0.0-SNAPSHOT.jar"
-,"sha256": "93da7a0616f9c597196666f0349b0edece225bffefd2e564e8abf3924f991717",
-                    "sha1": "b63ebc909d3fee3f03386d9ca4661ae8c8f8ea40",
-                    "md5": "1634fac82001333009c438c7f8848d73"
+                    "fileName": "stockmanagement-api-3.1.0-SNAPSHOT.jar",
+                    "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-3.1.0-SNAPSHOT\/lib\/stockmanagement-api-3.1.0-SNAPSHOT.jar"
+,"sha256": "f247118a6563a3835bbb47ffa5c5c4569decfb8022efb70d0f732ced10b46706",
+                    "sha1": "76f4e7e025df836797711c459f7df007540e9628",
+                    "md5": "a964beacfbe29abbb760dc023f6cd378"
                 }
             ]
             ,"evidenceCollected": {
@@ -292,7 +615,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "21"
+                            "value": "1.8"
                         }
 ,{
                             "type": "vendor",
@@ -364,7 +687,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "21"
+                            "value": "1.8"
                     }
 ,{
                             "type": "product",
@@ -401,18 +724,18 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "4.0.0-SNAPSHOT"
+                        "value": "3.1.0-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/stockmanagement-api@4.0.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/stockmanagement-api@3.1.0-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:4.0.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A4.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:3.1.0:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.1.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         }    ]
 }
