@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-attachments",
-        "reportDate": "2026-10-10T18:30:08.174236426Z",
+        "reportDate": "2026-10-10T18:47:05.986737878Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -37,11 +37,11 @@
     "dependencies": [
 {
             "isVirtual": false,
-            "fileName": "attachments-5.0.0-SNAPSHOT-javadoc.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/attachments-5.0.0-SNAPSHOT-javadoc.jar"
-,"md5": "ce203807c23fdfb699ea30c2cba67740",
-            "sha1": "9da44e61288f91621df1344bbeb97d29e380e0d0",
-            "sha256": "60e41f5b71ba3721f5f6a562c33064a8f57407c9b2471999b11bdcbb8b9685a9"            ,"evidenceCollected": {
+            "fileName": "attachments-4.1.1-SNAPSHOT-javadoc.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/attachments-4.1.1-SNAPSHOT-javadoc.jar"
+,"md5": "076aafc8c7e853d5e29ef7bfae35c9f0",
+            "sha1": "f089967407a5fa7400cd8b4c909325c221be41d9",
+            "sha256": "557850948077b91123a6b9201982be79cb3bcb39bb1e017389e6512a0a4f26d3"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -73,118 +73,18 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "5.0.0.snapshot"
+                        "value": "4.1.1.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "attachments-5.0.0-SNAPSHOT-javadoc.jar: member-search-index.js",
-            "filePath": "\/github\/workspace\/omod\/target\/attachments-5.0.0-SNAPSHOT-javadoc.jar\/member-search-index.js"
-,"md5": "061d9e99f9413294ed2aa7d6f5f5f2a8",
-            "sha1": "c52c137ed1a58c2ebdce0b4251981cab33c1690b",
-            "sha256": "d6f5d6b34b3c5fbd661c444750a683a05ca866393cc9db11a34c729490cf260a"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "member-search-index.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/member-search-index.js"
-,"sha256": "d6f5d6b34b3c5fbd661c444750a683a05ca866393cc9db11a34c729490cf260a",
-                    "sha1": "c52c137ed1a58c2ebdce0b4251981cab33c1690b",
-                    "md5": "061d9e99f9413294ed2aa7d6f5f5f2a8"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "attachments-5.0.0-SNAPSHOT-javadoc.jar: package-search-index.js",
-            "filePath": "\/github\/workspace\/omod\/target\/attachments-5.0.0-SNAPSHOT-javadoc.jar\/package-search-index.js"
-,"md5": "07de862e6222e5f7a68108b68dfbad62",
-            "sha1": "cf92eff9b5d0dec38bba0b0088fd208b0895a5f2",
-            "sha256": "a338b1fe7e151b64340bc32f8f7f4cdb077802c3d133e5132c5477f28c78ff29"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "package-search-index.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/package-search-index.js"
-,"sha256": "a338b1fe7e151b64340bc32f8f7f4cdb077802c3d133e5132c5477f28c78ff29",
-                    "sha1": "cf92eff9b5d0dec38bba0b0088fd208b0895a5f2",
-                    "md5": "07de862e6222e5f7a68108b68dfbad62"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "attachments-5.0.0-SNAPSHOT-javadoc.jar: tag-search-index.js",
-            "filePath": "\/github\/workspace\/omod\/target\/attachments-5.0.0-SNAPSHOT-javadoc.jar\/tag-search-index.js"
-,"md5": "3236248138000d701400e0346999c1a8",
-            "sha1": "565146643a30712208f9299bd94a37566eab76b8",
-            "sha256": "72960c457566fe509fb1610d2612152b3f78b15485c891197f1053febdf8f8d1"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "tag-search-index.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/tag-search-index.js"
-,"sha256": "72960c457566fe509fb1610d2612152b3f78b15485c891197f1053febdf8f8d1",
-                    "sha1": "565146643a30712208f9299bd94a37566eab76b8",
-                    "md5": "3236248138000d701400e0346999c1a8"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "attachments-5.0.0-SNAPSHOT-javadoc.jar: type-search-index.js",
-            "filePath": "\/github\/workspace\/omod\/target\/attachments-5.0.0-SNAPSHOT-javadoc.jar\/type-search-index.js"
-,"md5": "081ad4e6d6861087efdbc059b23a60a9",
-            "sha1": "99a018b916e6bcf48a003652d85f9e33e165740c",
-            "sha256": "cd99c2c1a7950fc0d47cd77a70d923d388d8652a0245ac0401a08e669bec8bea"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "type-search-index.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/type-search-index.js"
-,"sha256": "cd99c2c1a7950fc0d47cd77a70d923d388d8652a0245ac0401a08e669bec8bea",
-                    "sha1": "99a018b916e6bcf48a003652d85f9e33e165740c",
-                    "md5": "081ad4e6d6861087efdbc059b23a60a9"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "attachments-5.0.0-SNAPSHOT.jar (shaded: org.openmrs.module:attachments-omod:5.0.0-SNAPSHOT)",
-            "filePath": "\/github\/workspace\/omod\/target\/attachments-5.0.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/attachments-omod\/pom.xml"
-,"md5": "ecdbc7671530e1f7e9a3466f4e5d92d4",
-            "sha1": "5a016618731265782c4540e8f9e05408889d8d1d",
-            "sha256": "1c5dd1ba44ccbd3275082e932769c7475df0cbbbb07d42a1b2c550221b0e4f7d","description": "OMOD project for Attachments UI"            ,"evidenceCollected": {
+            "fileName": "attachments-4.1.1-SNAPSHOT.jar (shaded: org.openmrs.module:attachments-omod:4.1.1-SNAPSHOT)",
+            "filePath": "\/github\/workspace\/omod\/target\/attachments-4.1.1-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/attachments-omod\/pom.xml"
+,"md5": "ffafcbeac751d6a73b8ef33d8cc9e5cf",
+            "sha1": "31cde0572cfef1456040182b500427a4d0e698cf",
+            "sha256": "e15141c01ee207123b4fbb441e038bb38d3281078a10452ebdbb3c5d8101d32b","description": "OMOD project for Attachments UI"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -251,26 +151,26 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "5.0.0-SNAPSHOT"
+                        "value": "4.1.1-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/attachments-omod@5.0.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/attachments-omod@4.1.1-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:5.0.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A5.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:4.1.1:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A4.1.1%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
-            "fileName": "attachments-5.0.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/attachments-5.0.0-SNAPSHOT.jar"
-,"md5": "a542b102e7d652577c52b770d7c059ea",
-            "sha1": "a989863f01906ef75835b1053ef8bffb354bb8cf",
-            "sha256": "107639591bcfcde2d75ff09ffa04a71a1ef72b6737b6e09f90264698aba4a9b9"            ,"evidenceCollected": {
+            "fileName": "attachments-4.1.1-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/attachments-4.1.1-SNAPSHOT.jar"
+,"md5": "cec0a02bacc68ff8ac69761cffb67252",
+            "sha1": "3bda66582ed3e7b710b0f9334f9c3b3537db0966",
+            "sha256": "00530815515237c74907a214c0522703cba015b490dc6b2cdb698473728ed009"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -305,7 +205,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "21"
+                            "value": "1.8"
                         }
                 ],
                 "productEvidence": [
@@ -342,7 +242,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "21"
+                            "value": "1.8"
                     }
                 ],
                 "versionEvidence": [
@@ -358,32 +258,32 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "5.0.0.snapshot"
+                        "value": "4.1.1.snapshot"
                     }
 ,                    {
                         "type": "version",
                         "confidence": "LOW",
                         "source": "Manifest",
                         "name": "build-jdk-spec",
-                        "value": "21"
+                        "value": "1.8"
                     }
 ,                    {
                         "type": "version",
                         "confidence": "MEDIUM",
                         "source": "Manifest",
                         "name": "java-version",
-                        "value": "21"
+                        "value": "8"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "attachments-api-5.0.0-SNAPSHOT-javadoc.jar",
-            "filePath": "\/github\/workspace\/api\/target\/attachments-api-5.0.0-SNAPSHOT-javadoc.jar"
-,"md5": "6573bc7768e87fb10438d6e118fa4e63",
-            "sha1": "1c26bb47e4ba4489a3c7a5c90e4342ec00dd734b",
-            "sha256": "30273cf531a30150eb6dfe6eb267d4304524933594f109691272478cb42c1c56"            ,"evidenceCollected": {
+            "fileName": "attachments-api-4.1.1-SNAPSHOT-javadoc.jar",
+            "filePath": "\/github\/workspace\/api\/target\/attachments-api-4.1.1-SNAPSHOT-javadoc.jar"
+,"md5": "76783bf91478c92df57f3607ba5946d6",
+            "sha1": "f08aab4eb39abb3a5b1e4d4d06f78d8ed9553f93",
+            "sha256": "5d4a650e76027e70cefcbfb871e35fafdd5b6b00cd927c2995e93a84b9e7855c"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -415,214 +315,41 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "5.0.0.snapshot"
+                        "value": "4.1.1.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "attachments-api-5.0.0-SNAPSHOT-javadoc.jar: jquery-3.7.1.min.js",
-            "filePath": "\/github\/workspace\/api\/target\/attachments-api-5.0.0-SNAPSHOT-javadoc.jar\/script-dir\/jquery-3.7.1.min.js"
-,"md5": "2c872dbe60f4ba70fb85356113d8b35e",
-            "sha1": "ee48592d1fff952fcf06ce0b666ed4785493afdc",
-            "sha256": "fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a"            ,"relatedDependencies": [
+            "fileName": "attachments-api-4.1.1-SNAPSHOT-javadoc.jar: script.js",
+            "filePath": "\/github\/workspace\/api\/target\/attachments-api-4.1.1-SNAPSHOT-javadoc.jar\/script.js"
+,"md5": "4a010b8264c9873452f055748133bb29",
+            "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
+            "sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "attachments-5.0.0-SNAPSHOT-javadoc.jar: jquery-3.7.1.min.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/attachments-5.0.0-SNAPSHOT-javadoc.jar\/script-dir\/jquery-3.7.1.min.js"
-,"sha256": "fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a",
-                    "sha1": "ee48592d1fff952fcf06ce0b666ed4785493afdc",
-                    "md5": "2c872dbe60f4ba70fb85356113d8b35e"
-                }
- , {
-                    "isVirtual": false,
-                    "fileName": "jquery-3.7.1.min.js",
-                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/script-dir\/jquery-3.7.1.min.js"
-,"sha256": "fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a",
-                    "sha1": "ee48592d1fff952fcf06ce0b666ed4785493afdc",
-                    "md5": "2c872dbe60f4ba70fb85356113d8b35e"
-                }
- , {
-                    "isVirtual": false,
-                    "fileName": "jquery-3.7.1.min.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/script-dir\/jquery-3.7.1.min.js"
-,"sha256": "fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a",
-                    "sha1": "ee48592d1fff952fcf06ce0b666ed4785493afdc",
-                    "md5": "2c872dbe60f4ba70fb85356113d8b35e"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "attachments-api-5.0.0-SNAPSHOT-javadoc.jar: jquery-ui.min.js",
-            "filePath": "\/github\/workspace\/api\/target\/attachments-api-5.0.0-SNAPSHOT-javadoc.jar\/script-dir\/jquery-ui.min.js"
-,"md5": "ab481ee8cd3ebac4edfcbd2cae5b0dde",
-            "sha1": "a3df331b23b1dc7d01d219cf426ff3148da3ac33",
-            "sha256": "4c0b2b6513452adf188402da32faea446b326e0a3362eda6fa8603e73594a567"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "attachments-5.0.0-SNAPSHOT-javadoc.jar: jquery-ui.min.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/attachments-5.0.0-SNAPSHOT-javadoc.jar\/script-dir\/jquery-ui.min.js"
-,"sha256": "4c0b2b6513452adf188402da32faea446b326e0a3362eda6fa8603e73594a567",
-                    "sha1": "a3df331b23b1dc7d01d219cf426ff3148da3ac33",
-                    "md5": "ab481ee8cd3ebac4edfcbd2cae5b0dde"
-                }
- , {
-                    "isVirtual": false,
-                    "fileName": "jquery-ui.min.js",
-                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/script-dir\/jquery-ui.min.js"
-,"sha256": "4c0b2b6513452adf188402da32faea446b326e0a3362eda6fa8603e73594a567",
-                    "sha1": "a3df331b23b1dc7d01d219cf426ff3148da3ac33",
-                    "md5": "ab481ee8cd3ebac4edfcbd2cae5b0dde"
-                }
- , {
-                    "isVirtual": false,
-                    "fileName": "jquery-ui.min.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/script-dir\/jquery-ui.min.js"
-,"sha256": "4c0b2b6513452adf188402da32faea446b326e0a3362eda6fa8603e73594a567",
-                    "sha1": "a3df331b23b1dc7d01d219cf426ff3148da3ac33",
-                    "md5": "ab481ee8cd3ebac4edfcbd2cae5b0dde"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "attachments-api-5.0.0-SNAPSHOT-javadoc.jar: member-search-index.js",
-            "filePath": "\/github\/workspace\/api\/target\/attachments-api-5.0.0-SNAPSHOT-javadoc.jar\/member-search-index.js"
-,"md5": "0cb5adb2187036b6a326c4ede372fd6b",
-            "sha1": "a8a28a2492e44dc1897abf76f6a883d4c635bb43",
-            "sha256": "a184d9d4149a41c51502fc948edc2507c476e396c3ed3cab03da764523b56586"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "member-search-index.js",
-                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/member-search-index.js"
-,"sha256": "a184d9d4149a41c51502fc948edc2507c476e396c3ed3cab03da764523b56586",
-                    "sha1": "a8a28a2492e44dc1897abf76f6a883d4c635bb43",
-                    "md5": "0cb5adb2187036b6a326c4ede372fd6b"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "attachments-api-5.0.0-SNAPSHOT-javadoc.jar: module-search-index.js",
-            "filePath": "\/github\/workspace\/api\/target\/attachments-api-5.0.0-SNAPSHOT-javadoc.jar\/module-search-index.js"
-,"md5": "a33da0f469acbd03f77bf407bac505f5",
-            "sha1": "1e996ce630c6e1ada3ea86d7b71dabca0180f8e8",
-            "sha256": "814a05983e3267d591c7e62b314eb8eb0504eee844c8a70d494f6edbaa0f4f18"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "attachments-5.0.0-SNAPSHOT-javadoc.jar: module-search-index.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/attachments-5.0.0-SNAPSHOT-javadoc.jar\/module-search-index.js"
-,"sha256": "814a05983e3267d591c7e62b314eb8eb0504eee844c8a70d494f6edbaa0f4f18",
-                    "sha1": "1e996ce630c6e1ada3ea86d7b71dabca0180f8e8",
-                    "md5": "a33da0f469acbd03f77bf407bac505f5"
-                }
- , {
-                    "isVirtual": false,
-                    "fileName": "module-search-index.js",
-                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/module-search-index.js"
-,"sha256": "814a05983e3267d591c7e62b314eb8eb0504eee844c8a70d494f6edbaa0f4f18",
-                    "sha1": "1e996ce630c6e1ada3ea86d7b71dabca0180f8e8",
-                    "md5": "a33da0f469acbd03f77bf407bac505f5"
-                }
- , {
-                    "isVirtual": false,
-                    "fileName": "module-search-index.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/module-search-index.js"
-,"sha256": "814a05983e3267d591c7e62b314eb8eb0504eee844c8a70d494f6edbaa0f4f18",
-                    "sha1": "1e996ce630c6e1ada3ea86d7b71dabca0180f8e8",
-                    "md5": "a33da0f469acbd03f77bf407bac505f5"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "attachments-api-5.0.0-SNAPSHOT-javadoc.jar: package-search-index.js",
-            "filePath": "\/github\/workspace\/api\/target\/attachments-api-5.0.0-SNAPSHOT-javadoc.jar\/package-search-index.js"
-,"md5": "6316a84cfbf3332a3fecc0b1a8884545",
-            "sha1": "d9836bac4451bd42dd0f3a394d3d033c4378a844",
-            "sha256": "e6ce907bdc1c1f8d31dd585bf3cc5d0b0fda76d10576e8855a84fd64439a50ab"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "package-search-index.js",
-                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/package-search-index.js"
-,"sha256": "e6ce907bdc1c1f8d31dd585bf3cc5d0b0fda76d10576e8855a84fd64439a50ab",
-                    "sha1": "d9836bac4451bd42dd0f3a394d3d033c4378a844",
-                    "md5": "6316a84cfbf3332a3fecc0b1a8884545"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "attachments-api-5.0.0-SNAPSHOT-javadoc.jar: script.js",
-            "filePath": "\/github\/workspace\/api\/target\/attachments-api-5.0.0-SNAPSHOT-javadoc.jar\/script.js"
-,"md5": "fb0964d2ee5c2076ddbe79bafec7d76d",
-            "sha1": "ecd203eaed76edd0f3250781f992e69d077f844e",
-            "sha256": "48e5c04d5ae481e9417f76ce4b64532e2c1040ec0470552007846337be17110b"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "attachments-5.0.0-SNAPSHOT-javadoc.jar: script.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/attachments-5.0.0-SNAPSHOT-javadoc.jar\/script.js"
-,"sha256": "48e5c04d5ae481e9417f76ce4b64532e2c1040ec0470552007846337be17110b",
-                    "sha1": "ecd203eaed76edd0f3250781f992e69d077f844e",
-                    "md5": "fb0964d2ee5c2076ddbe79bafec7d76d"
+                    "fileName": "attachments-4.1.1-SNAPSHOT-javadoc.jar: script.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/attachments-4.1.1-SNAPSHOT-javadoc.jar\/script.js"
+,"sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7",
+                    "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
+                    "md5": "4a010b8264c9873452f055748133bb29"
                 }
  , {
                     "isVirtual": false,
                     "fileName": "script.js",
                     "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/script.js"
-,"sha256": "48e5c04d5ae481e9417f76ce4b64532e2c1040ec0470552007846337be17110b",
-                    "sha1": "ecd203eaed76edd0f3250781f992e69d077f844e",
-                    "md5": "fb0964d2ee5c2076ddbe79bafec7d76d"
+,"sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7",
+                    "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
+                    "md5": "4a010b8264c9873452f055748133bb29"
                 }
  , {
                     "isVirtual": false,
                     "fileName": "script.js",
                     "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/script.js"
-,"sha256": "48e5c04d5ae481e9417f76ce4b64532e2c1040ec0470552007846337be17110b",
-                    "sha1": "ecd203eaed76edd0f3250781f992e69d077f844e",
-                    "md5": "fb0964d2ee5c2076ddbe79bafec7d76d"
+,"sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7",
+                    "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
+                    "md5": "4a010b8264c9873452f055748133bb29"
                 }
             ]
             ,"evidenceCollected": {
@@ -636,163 +363,31 @@
 
         },{
             "isVirtual": false,
-            "fileName": "attachments-api-5.0.0-SNAPSHOT-javadoc.jar: search-page.js",
-            "filePath": "\/github\/workspace\/api\/target\/attachments-api-5.0.0-SNAPSHOT-javadoc.jar\/search-page.js"
-,"md5": "b99594c9ff2808dc809d261be5629172",
-            "sha1": "571cb40d3a44b94d36b410bf4faa6c13e2c9362d",
-            "sha256": "c3fc7c974b816f6bf9bae605019906d71635477d776418ce1126392308d7ae0c"            ,"relatedDependencies": [
+            "fileName": "attachments-api-4.1.1-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/api\/target\/attachments-api-4.1.1-SNAPSHOT.jar"
+,"md5": "fc286523ef92d168bdddc36c13ce7e0a",
+            "sha1": "ed1c323f50e4164a65fa8c82ac14edf9fe63f658",
+            "sha256": "1d970f5b3217cb6e0fe45b0bd0453ea3211968b29a26024ed33496eb36d273f8","description": "API project for Attachments"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "attachments-5.0.0-SNAPSHOT-javadoc.jar: search-page.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/attachments-5.0.0-SNAPSHOT-javadoc.jar\/search-page.js"
-,"sha256": "c3fc7c974b816f6bf9bae605019906d71635477d776418ce1126392308d7ae0c",
-                    "sha1": "571cb40d3a44b94d36b410bf4faa6c13e2c9362d",
-                    "md5": "b99594c9ff2808dc809d261be5629172"
-                }
- , {
-                    "isVirtual": false,
-                    "fileName": "search-page.js",
-                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/search-page.js"
-,"sha256": "c3fc7c974b816f6bf9bae605019906d71635477d776418ce1126392308d7ae0c",
-                    "sha1": "571cb40d3a44b94d36b410bf4faa6c13e2c9362d",
-                    "md5": "b99594c9ff2808dc809d261be5629172"
-                }
- , {
-                    "isVirtual": false,
-                    "fileName": "search-page.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/search-page.js"
-,"sha256": "c3fc7c974b816f6bf9bae605019906d71635477d776418ce1126392308d7ae0c",
-                    "sha1": "571cb40d3a44b94d36b410bf4faa6c13e2c9362d",
-                    "md5": "b99594c9ff2808dc809d261be5629172"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "attachments-api-5.0.0-SNAPSHOT-javadoc.jar: search.js",
-            "filePath": "\/github\/workspace\/api\/target\/attachments-api-5.0.0-SNAPSHOT-javadoc.jar\/search.js"
-,"md5": "25b37241068027556f585f9aebe51795",
-            "sha1": "858dcced0545676c93005e5bc50354718dd90ac2",
-            "sha256": "6e13e0f88217ee5dacac33fa57b0b835d71b894207f838712ee751363a828425"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "attachments-5.0.0-SNAPSHOT-javadoc.jar: search.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/attachments-5.0.0-SNAPSHOT-javadoc.jar\/search.js"
-,"sha256": "6e13e0f88217ee5dacac33fa57b0b835d71b894207f838712ee751363a828425",
-                    "sha1": "858dcced0545676c93005e5bc50354718dd90ac2",
-                    "md5": "25b37241068027556f585f9aebe51795"
-                }
- , {
-                    "isVirtual": false,
-                    "fileName": "search.js",
-                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/search.js"
-,"sha256": "6e13e0f88217ee5dacac33fa57b0b835d71b894207f838712ee751363a828425",
-                    "sha1": "858dcced0545676c93005e5bc50354718dd90ac2",
-                    "md5": "25b37241068027556f585f9aebe51795"
-                }
- , {
-                    "isVirtual": false,
-                    "fileName": "search.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/search.js"
-,"sha256": "6e13e0f88217ee5dacac33fa57b0b835d71b894207f838712ee751363a828425",
-                    "sha1": "858dcced0545676c93005e5bc50354718dd90ac2",
-                    "md5": "25b37241068027556f585f9aebe51795"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "attachments-api-5.0.0-SNAPSHOT-javadoc.jar: tag-search-index.js",
-            "filePath": "\/github\/workspace\/api\/target\/attachments-api-5.0.0-SNAPSHOT-javadoc.jar\/tag-search-index.js"
-,"md5": "95810a7878ddd3f49d938eb6b5c0f1b2",
-            "sha1": "4d0358e131242bfb1a29d1db368e9e24381ad979",
-            "sha256": "e31bd7c6847cd8b49a884fe01244f740ad184cdb7aa6449830be21985158f0d9"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "tag-search-index.js",
-                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/tag-search-index.js"
-,"sha256": "e31bd7c6847cd8b49a884fe01244f740ad184cdb7aa6449830be21985158f0d9",
-                    "sha1": "4d0358e131242bfb1a29d1db368e9e24381ad979",
-                    "md5": "95810a7878ddd3f49d938eb6b5c0f1b2"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "attachments-api-5.0.0-SNAPSHOT-javadoc.jar: type-search-index.js",
-            "filePath": "\/github\/workspace\/api\/target\/attachments-api-5.0.0-SNAPSHOT-javadoc.jar\/type-search-index.js"
-,"md5": "30e4e4e75fc84584186fc073c527ffef",
-            "sha1": "fef000f36f9b0eb0eeb26c0670628558cea47559",
-            "sha256": "28b66cb3da4f9da8a040c9a7f1cd34ec931a3b24e07ed2b767b9eb6005f60bda"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "type-search-index.js",
-                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/type-search-index.js"
-,"sha256": "28b66cb3da4f9da8a040c9a7f1cd34ec931a3b24e07ed2b767b9eb6005f60bda",
-                    "sha1": "fef000f36f9b0eb0eeb26c0670628558cea47559",
-                    "md5": "30e4e4e75fc84584186fc073c527ffef"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "attachments-api-5.0.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/api\/target\/attachments-api-5.0.0-SNAPSHOT.jar"
-,"md5": "d25810e0f30547364dab7d58300cb756",
-            "sha1": "b37900fc01d25f5efec8a14501a069e125f23ca7",
-            "sha256": "1013e3d1f961bce73111998bed59c8a61e0f4a23bb0e4378b6523e97d58c0159","description": "API project for Attachments"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "attachments-api-5.0.0-SNAPSHOT-tests.jar",
-                    "filePath": "\/github\/workspace\/api\/target\/attachments-api-5.0.0-SNAPSHOT-tests.jar"
-,"sha256": "847ef9421f17fc1076b4687a7e1a2333775e7dba4baeed03722e5a863c6be037",
-                    "sha1": "1426c5783e7a6189a23c7cd456396b96f95507b2",
-                    "md5": "6a3bdb263e8dd68cc6b747a78484825e",
+                    "fileName": "attachments-api-4.1.1-SNAPSHOT-tests.jar",
+                    "filePath": "\/github\/workspace\/api\/target\/attachments-api-4.1.1-SNAPSHOT-tests.jar"
+,"sha256": "f20c6bd2a5ba408347c786c300c6ace0d4c763994e209872a54fca841da99cef",
+                    "sha1": "d33ca737f1a173636883b40609c45e8ef4d6332a",
+                    "md5": "a267d56e5a7264e6b29490396a6432a2",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/attachments-api@5.0.0-SNAPSHOT"
+                                "id": "pkg:maven/org.openmrs.module/attachments-api@4.1.1-SNAPSHOT"
                             }
                     ]
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "attachments-api-5.0.0-SNAPSHOT.jar",
-                    "filePath": "\/github\/workspace\/omod\/target\/attachments-5.0.0-SNAPSHOT\/lib\/attachments-api-5.0.0-SNAPSHOT.jar"
-,"sha256": "1013e3d1f961bce73111998bed59c8a61e0f4a23bb0e4378b6523e97d58c0159",
-                    "sha1": "b37900fc01d25f5efec8a14501a069e125f23ca7",
-                    "md5": "d25810e0f30547364dab7d58300cb756"
+                    "fileName": "attachments-api-4.1.1-SNAPSHOT.jar",
+                    "filePath": "\/github\/workspace\/omod\/target\/attachments-4.1.1-SNAPSHOT\/lib\/attachments-api-4.1.1-SNAPSHOT.jar"
+,"sha256": "1d970f5b3217cb6e0fe45b0bd0453ea3211968b29a26024ed33496eb36d273f8",
+                    "sha1": "ed1c323f50e4164a65fa8c82ac14edf9fe63f658",
+                    "md5": "fc286523ef92d168bdddc36c13ce7e0a"
                 }
             ]
             ,"evidenceCollected": {
@@ -960,23 +555,23 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "5.0.0-SNAPSHOT"
+                        "value": "4.1.1-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/attachments-api@5.0.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/attachments-api@4.1.1-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:5.0.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A5.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:4.1.1:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A4.1.1%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
             "fileName": "thumbnailator-0.4.14.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/attachments-5.0.0-SNAPSHOT\/lib\/thumbnailator-0.4.14.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/attachments-4.1.1-SNAPSHOT\/lib\/thumbnailator-0.4.14.jar"
 ,"md5": "00cb4f7833246871e6138cd63d0ed5dc",
             "sha1": "d97099e4d7fbfac71962c4a258adb14183e043c3",
             "sha256": "c0099299bf8de33328a528ef05d235c1984c7ecc156b70dd5f052ceb2a7c254e","description": "Thumbnailator - a thumbnail generation library for Java","license": "The MIT License (MIT): http:\/\/www.opensource.org\/licenses\/mit-license.html"            ,"evidenceCollected": {
@@ -1184,7 +779,7 @@
         },{
             "isVirtual": false,
             "fileName": "tika-core-2.9.2.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/attachments-5.0.0-SNAPSHOT\/lib\/tika-core-2.9.2.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/attachments-4.1.1-SNAPSHOT\/lib\/tika-core-2.9.2.jar"
 ,"md5": "186f9dd1e15cb4fedf9ac65d5e44e8ac",
             "sha1": "796a21391780339e3d4862626339b49df170024e",
             "sha256": "8c43f48ab8a784f2cda8a386d5f425060d57e3232dc6b49f9915029ac1f0b783","description": "This is the core Apache Tika\u2122 toolkit library from which all other modules inherit functionality. It\n    also\n    includes the core facades for the Tika API.\n  ","license": "https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
