@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-09-03T15:05:29Z"
+                "timestamp": "2026-10-10T16:18:42Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-09-03T14:54:13Z"
+                "timestamp": "2026-10-10T15:16:58Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-09-03T15:05:29Z"
+                "timestamp": "2026-10-10T16:18:42Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-09-03T14:54:13Z"
+                "timestamp": "2026-10-10T15:16:58Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-cohort",
-        "reportDate": "2026-09-03T15:31:00.245277854Z",
+        "reportDate": "2026-10-10T20:59:03.762152112Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -125,9 +125,9 @@
             "isVirtual": false,
             "fileName": "cohort-4.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/cohort-4.0.0-SNAPSHOT.jar"
-,"md5": "9212502b66484128791222ad9f42e722",
-            "sha1": "4df68e00747f6460ec5d8fa0bead934ccdd9d990",
-            "sha256": "108e5eddc80574e2d9314b5cc8d603b2d17932e3bd945523d6b5c21201fcb611"            ,"evidenceCollected": {
+,"md5": "d9765da8be5456c3ef0a32c2057bfe2b",
+            "sha1": "969d67b8d345944d4339b7f416b65aee23424629",
+            "sha256": "962563eb70ae1136ac565cc88bb83ea57c8e959594690db6ccf6f53e870ede5d"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -238,16 +238,16 @@
             "isVirtual": false,
             "fileName": "cohort-api-4.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/cohort-api-4.0.0-SNAPSHOT.jar"
-,"md5": "7aae53b34c3c58580b2c0d247cf6a478",
-            "sha1": "cab7303045ae7229857a73285f8cbb3603473ca1",
-            "sha256": "19ccdf5b1b2688ab1262faaeb9efaf5d3d447957d8b44dd38c60c19cbbbdf436","description": "API project to support Cohort-level encounters and observations and to create these encounters via a\n        REST interface\n    "            ,"relatedDependencies": [
+,"md5": "6677c071e44efdfbd8fc2fb84761fd7c",
+            "sha1": "c6a884fb247df875d0c743e40c59f62d00898e09",
+            "sha256": "e5d83bcae3cfefef1aed12a15ddae48c8043b20f6dee30a548a2e1c63d218ea1","description": "API project to support Cohort-level encounters and observations and to create these encounters via a\n        REST interface\n    "            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "cohort-api-4.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/cohort-4.0.0-SNAPSHOT\/lib\/cohort-api-4.0.0-SNAPSHOT.jar"
-,"sha256": "19ccdf5b1b2688ab1262faaeb9efaf5d3d447957d8b44dd38c60c19cbbbdf436",
-                    "sha1": "cab7303045ae7229857a73285f8cbb3603473ca1",
-                    "md5": "7aae53b34c3c58580b2c0d247cf6a478"
+,"sha256": "e5d83bcae3cfefef1aed12a15ddae48c8043b20f6dee30a548a2e1c63d218ea1",
+                    "sha1": "c6a884fb247df875d0c743e40c59f62d00898e09",
+                    "md5": "6677c071e44efdfbd8fc2fb84761fd7c"
                 }
             ]
             ,"evidenceCollected": {
