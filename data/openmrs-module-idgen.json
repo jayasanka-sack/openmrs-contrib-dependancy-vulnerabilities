@@ -21,101 +21,11 @@
             }
         ]
 
-            ,"analysisExceptions":[
-{            
-            
-            
-            "exception":{"message":"org.owasp.dependencycheck.analyzer.exception.AnalysisException: Could not connect to Central search. Analysis failed; disabling Central analyzer - this could lead to both false positives and false negatives."
-                ,"stackTrace":[
-"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:332)"
-,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
-,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
-,"java.base\/java.lang.Thread.run(Thread.java:1474)"
-                ]
-                ,            
-            
-            
-            "cause":{"message":"java.io.IOException: Finally failed connecting to Central search. Giving up after 3 tries."
-                ,"stackTrace":[
-"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:380)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
-,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
-,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
-,"java.base\/java.lang.Thread.run(Thread.java:1474)"
-                ]
-                ,            
-            
-            
-            "cause":{"message":"java.net.SocketTimeoutException: Read timed out"
-                ,"stackTrace":[
-"java.base\/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:277)"
-,"java.base\/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:302)"
-,"java.base\/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:354)"
-,"java.base\/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:798)"
-,"java.base\/java.net.Socket$SocketInputStream.implRead(Socket.java:985)"
-,"java.base\/java.net.Socket$SocketInputStream.read(Socket.java:975)"
-,"java.base\/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489)"
-,"java.base\/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)"
-,"java.base\/sun.security.ssl.SSLSocketInputRecord.bytesInCompletePacket(SSLSocketInputRecord.java:70)"
-,"java.base\/sun.security.ssl.SSLSocketImpl.readApplicationRecord(SSLSocketImpl.java:1461)"
-,"java.base\/sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:1068)"
-,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.fillBuffer(SessionInputBufferImpl.java:149)"
-,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.readLine(SessionInputBufferImpl.java:280)"
-,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:250)"
-,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:56)"
-,"org.apache.hc.core5.http.impl.io.DefaultBHttpClientConnection.receiveResponseHeader(DefaultBHttpClientConnection.java:331)"
-,"org.apache.hc.core5.http.impl.io.HttpRequestExecutor.execute(HttpRequestExecutor.java:197)"
-,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.lambda$execute$0(InternalExecRuntime.java:236)"
-,"org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager$InternalConnectionEndpoint.execute(PoolingHttpClientConnectionManager.java:851)"
-,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.execute(InternalExecRuntime.java:233)"
-,"org.apache.hc.client5.http.impl.classic.MainClientExec.execute(MainClientExec.java:120)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:192)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:138)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:186)"
-,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:245)"
-,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:188)"
-,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:714)"
-,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:684)"
-,"org.owasp.dependencycheck.data.central.CentralSearch.searchSha1(CentralSearch.java:163)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:357)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
-,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
-,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
-,"java.base\/java.lang.Thread.run(Thread.java:1474)"
-                ]
-            }
-
-            }
-
-            }
-}
-            ]
 
     },
     "projectInfo": {
         "name": "openmrs-module-idgen",
-        "reportDate": "2026-10-10T18:29:45.781284234Z",
+        "reportDate": "2026-10-10T18:45:56.157039539Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -2535,6 +2445,774 @@
                         }
                     }                ]
                 }            ]        },{
+            "isVirtual": false,
+            "fileName": "commons-codec-1.14.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT\/lib\/commons-codec-1.14.jar"
+,"md5": "e9158e0983096d3df09236f7b53125aa",
+            "sha1": "3cb1181b2141a7e752f5bdc998b7ef1849f726cf",
+            "sha256": "a128e4f93fabe5381ded64cf2873019e06030b718eb43ceeae0b0e5d17ad33e9","description": "\n     The Apache Commons Codec package contains simple encoder and decoders for\n     various formats such as Base64 and Hexadecimal.  In addition to these\n     widely used encoders and decoders, the codec package also maintains a\n     collection of phonetic encoding utilities.\n  ","license": "https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
+                "vendorEvidence": [
+{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "commons-codec"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "apache"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "codec"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "commons"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "encoder"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "Manifest",
+                            "name": "automatic-module-name",
+                            "value": "org.apache.commons.codec"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "build-jdk-spec",
+                            "value": "1.8"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "bundle-docurl",
+                            "value": "https:\/\/commons.apache.org\/proper\/commons-codec\/"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "Manifest",
+                            "name": "bundle-symbolicname",
+                            "value": "org.apache.commons.commons-codec"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "Manifest",
+                            "name": "Implementation-Vendor",
+                            "value": "The Apache Software Foundation"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "specification-vendor",
+                            "value": "The Apache Software Foundation"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "artifactid",
+                            "value": "commons-codec"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "bayard@apache.org"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "chtompki@apache.org"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "dgraham@apache.org"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "dlr@finemaltcoding.com"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "ggregory@apache.org"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "jon@collab.net"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "julius@apache.org"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "rwaldhoff@apache.org"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "sanders@totalsync.com"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "tn@apache.org"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "tobrien@apache.org"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "bayard"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "chtompki"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "dgraham"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "dlr"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "ggregory"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "jon"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "julius"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "rwaldhoff"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "sanders"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "tn"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "tobrien"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Daniel Rall"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "David Graham"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Gary Gregory"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Henri Yandell"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Jon S. Stevens"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Julius Davies"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Rob Tompkins"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Rodney Waldhoff"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Scott Sanders"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Thomas Neidhart"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Tim OBrien"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer org URL",
+                            "value": "http:\/\/juliusdavies.ca\/"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "groupid",
+                            "value": "commons-codec"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "pom",
+                            "name": "name",
+                            "value": "Apache Commons Codec"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "parent-artifactid",
+                            "value": "commons-parent"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "parent-groupid",
+                            "value": "org.apache.commons"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "url",
+                            "value": "https:\/\/commons.apache.org\/proper\/commons-codec\/"
+                        }
+                ],
+                "productEvidence": [
+{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "commons-codec"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "apache"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "codec"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "commons"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "encoder"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "Manifest",
+                            "name": "automatic-module-name",
+                            "value": "org.apache.commons.codec"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "build-jdk-spec",
+                            "value": "1.8"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "bundle-docurl",
+                            "value": "https:\/\/commons.apache.org\/proper\/commons-codec\/"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "Manifest",
+                            "name": "Bundle-Name",
+                            "value": "Apache Commons Codec"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "Manifest",
+                            "name": "bundle-symbolicname",
+                            "value": "org.apache.commons.commons-codec"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "Manifest",
+                            "name": "Implementation-Title",
+                            "value": "Apache Commons Codec"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "Manifest",
+                            "name": "specification-title",
+                            "value": "Apache Commons Codec"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "artifactid",
+                            "value": "commons-codec"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "bayard@apache.org"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "chtompki@apache.org"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "dgraham@apache.org"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "dlr@finemaltcoding.com"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "ggregory@apache.org"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "jon@collab.net"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "julius@apache.org"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "rwaldhoff@apache.org"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "sanders@totalsync.com"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "tn@apache.org"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "tobrien@apache.org"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "bayard"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "chtompki"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "dgraham"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "dlr"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "ggregory"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "jon"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "julius"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "rwaldhoff"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "sanders"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "tn"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "tobrien"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Daniel Rall"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "David Graham"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Gary Gregory"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Henri Yandell"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Jon S. Stevens"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Julius Davies"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Rob Tompkins"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Rodney Waldhoff"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Scott Sanders"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Thomas Neidhart"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Tim OBrien"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer org URL",
+                            "value": "http:\/\/juliusdavies.ca\/"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "groupid",
+                            "value": "commons-codec"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "pom",
+                            "name": "name",
+                            "value": "Apache Commons Codec"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "parent-artifactid",
+                            "value": "commons-parent"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "parent-groupid",
+                            "value": "org.apache.commons"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "url",
+                            "value": "https:\/\/commons.apache.org\/proper\/commons-codec\/"
+                    }
+                ],
+                "versionEvidence": [
+                    {
+                        "type": "version",
+                        "confidence": "HIGH",
+                        "source": "file",
+                        "name": "version",
+                        "value": "1.14"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGH",
+                        "source": "Manifest",
+                        "name": "Implementation-Version",
+                        "value": "1.14"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "LOW",
+                        "source": "pom",
+                        "name": "parent-version",
+                        "value": "1.14"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGHEST",
+                        "source": "pom",
+                        "name": "version",
+                        "value": "1.14"
+                    }
+                ]
+            }
+                ,"packages": [
+                    {
+                        "id": "pkg:maven\/commons-codec\/commons-codec@1.14"
+,"confidence": "HIGH"                    }
+            ]
+        },{
             "isVirtual": true,
             "fileName": "connect:1.9.2",
             "filePath": "\/github\/workspace\/owa\/package-lock.json?connect"
@@ -5509,11 +6187,491 @@
                     }                ]
                 }            ]        },{
             "isVirtual": false,
-            "fileName": "idgen-7.0.0-SNAPSHOT-javadoc.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT-javadoc.jar"
-,"md5": "2a0f7f4caef2c75c794b314ce6b4558b",
-            "sha1": "906926aab0ff8fa3927e7fbef68a1a3ac0e086e0",
-            "sha256": "7956dd112ba39c0f09de5cb7ef9fab97c6ed2e01781c19814725913b3ec03ac1"            ,"evidenceCollected": {
+            "fileName": "httpclient-4.5.13.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT\/lib\/httpclient-4.5.13.jar"
+,"md5": "40d6b9075fbd28fa10292a45a0db9457",
+            "sha1": "e5f6cae5ca7ecaac1ec2827a9e2d65ae2869cada",
+            "sha256": "6fe9026a566c6a5001608cf3fc32196641f6c1e5e1986d1037ccdbd5f31ef743","description": "\n   Apache HttpComponents Client\n  "            ,"evidenceCollected": {
+                "vendorEvidence": [
+{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "httpclient"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "apache"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "client"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "httpclient"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "Manifest",
+                            "name": "automatic-module-name",
+                            "value": "org.apache.httpcomponents.httpclient"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "implementation-url",
+                            "value": "http:\/\/hc.apache.org\/httpcomponents-client"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "Manifest",
+                            "name": "Implementation-Vendor",
+                            "value": "The Apache Software Foundation"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "Manifest",
+                            "name": "Implementation-Vendor-Id",
+                            "value": "org.apache.httpcomponents"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "specification-vendor",
+                            "value": "The Apache Software Foundation"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "artifactid",
+                            "value": "httpclient"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "groupid",
+                            "value": "org.apache.httpcomponents"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "pom",
+                            "name": "name",
+                            "value": "Apache HttpClient"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "parent-artifactid",
+                            "value": "httpcomponents-client"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "url",
+                            "value": "http:\/\/hc.apache.org\/httpcomponents-client"
+                        }
+                ],
+                "productEvidence": [
+{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "httpclient"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "apache"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "client"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "http"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "httpclient"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "Manifest",
+                            "name": "automatic-module-name",
+                            "value": "org.apache.httpcomponents.httpclient"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "Manifest",
+                            "name": "Implementation-Title",
+                            "value": "Apache HttpClient"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "implementation-url",
+                            "value": "http:\/\/hc.apache.org\/httpcomponents-client"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "Manifest",
+                            "name": "specification-title",
+                            "value": "Apache HttpClient"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "artifactid",
+                            "value": "httpclient"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "groupid",
+                            "value": "org.apache.httpcomponents"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "pom",
+                            "name": "name",
+                            "value": "Apache HttpClient"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "parent-artifactid",
+                            "value": "httpcomponents-client"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "url",
+                            "value": "http:\/\/hc.apache.org\/httpcomponents-client"
+                    }
+                ],
+                "versionEvidence": [
+                    {
+                        "type": "version",
+                        "confidence": "HIGH",
+                        "source": "file",
+                        "name": "version",
+                        "value": "4.5.13"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGH",
+                        "source": "Manifest",
+                        "name": "Implementation-Version",
+                        "value": "4.5.13"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGHEST",
+                        "source": "pom",
+                        "name": "version",
+                        "value": "4.5.13"
+                    }
+                ]
+            }
+                ,"packages": [
+                    {
+                        "id": "pkg:maven\/org.apache.httpcomponents\/httpclient@4.5.13"
+,"confidence": "HIGH"                    }
+            ]                ,"vulnerabilityIds": [
+                {
+                    "id": "cpe:2.3:a:apache:httpclient:4.5.13:*:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aapache%3Ahttpclient%3A4.5.13%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+            ]
+        },{
+            "isVirtual": false,
+            "fileName": "httpcore-4.4.13.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT\/lib\/httpcore-4.4.13.jar"
+,"md5": "e07a248f61c52776a2366c075dcd4963",
+            "sha1": "853b96d3afbb7bf8cc303fe27ee96836a10c1834",
+            "sha256": "e06e89d40943245fcfa39ec537cdbfce3762aecde8f9c597780d2b00c2b43424","description": "\n   Apache HttpComponents Core (blocking I\/O)\n  "            ,"evidenceCollected": {
+                "vendorEvidence": [
+{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "httpcore"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "apache"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "Manifest",
+                            "name": "automatic-module-name",
+                            "value": "org.apache.httpcomponents.httpcore"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "implementation-build",
+                            "value": "${scmBranch}@r${buildNumber}; 2020-01-09 12:56:55+0000"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "implementation-url",
+                            "value": "http:\/\/hc.apache.org\/httpcomponents-core-ga"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "Manifest",
+                            "name": "Implementation-Vendor",
+                            "value": "The Apache Software Foundation"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "Manifest",
+                            "name": "Implementation-Vendor-Id",
+                            "value": "org.apache"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "specification-vendor",
+                            "value": "The Apache Software Foundation"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "url",
+                            "value": "http:\/\/hc.apache.org\/httpcomponents-core-ga"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "artifactid",
+                            "value": "httpcore"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "groupid",
+                            "value": "org.apache.httpcomponents"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "pom",
+                            "name": "name",
+                            "value": "Apache HttpCore"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "parent-artifactid",
+                            "value": "httpcomponents-core"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "url",
+                            "value": "http:\/\/hc.apache.org\/httpcomponents-core-ga"
+                        }
+                ],
+                "productEvidence": [
+{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "httpcore"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "apache"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "http"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "Manifest",
+                            "name": "automatic-module-name",
+                            "value": "org.apache.httpcomponents.httpcore"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "implementation-build",
+                            "value": "${scmBranch}@r${buildNumber}; 2020-01-09 12:56:55+0000"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "Manifest",
+                            "name": "Implementation-Title",
+                            "value": "HttpComponents Apache HttpCore"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "implementation-url",
+                            "value": "http:\/\/hc.apache.org\/httpcomponents-core-ga"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "Manifest",
+                            "name": "specification-title",
+                            "value": "HttpComponents Apache HttpCore"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "url",
+                            "value": "http:\/\/hc.apache.org\/httpcomponents-core-ga"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "artifactid",
+                            "value": "httpcore"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "groupid",
+                            "value": "org.apache.httpcomponents"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "pom",
+                            "name": "name",
+                            "value": "Apache HttpCore"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "parent-artifactid",
+                            "value": "httpcomponents-core"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "url",
+                            "value": "http:\/\/hc.apache.org\/httpcomponents-core-ga"
+                    }
+                ],
+                "versionEvidence": [
+                    {
+                        "type": "version",
+                        "confidence": "HIGH",
+                        "source": "file",
+                        "name": "version",
+                        "value": "4.4.13"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGH",
+                        "source": "Manifest",
+                        "name": "Implementation-Version",
+                        "value": "4.4.13"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGHEST",
+                        "source": "pom",
+                        "name": "version",
+                        "value": "4.4.13"
+                    }
+                ]
+            }
+                ,"packages": [
+                    {
+                        "id": "pkg:maven\/org.apache.httpcomponents\/httpcore@4.4.13"
+,"confidence": "HIGH"                    }
+            ]                ,"vulnerabilityIds": [
+                {
+                    "id": "cpe:2.3:a:apache:httpcomponents_core:4.4.13:*:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aapache%3Ahttpcomponents_core%3A4.4.13%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+            ]
+        },{
+            "isVirtual": false,
+            "fileName": "idgen-6.0.0-SNAPSHOT-javadoc.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-javadoc.jar"
+,"md5": "16cce463207923479428158061f14990",
+            "sha1": "3a852ef8359640531e8d2cde3ce06c587bb95a84",
+            "sha256": "2e6700d042f330bc26b478c5939b8b7ec2ff048eef85f7756f92fda04cad222d"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -5545,118 +6703,18 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "7.0.0.snapshot"
+                        "value": "6.0.0.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "idgen-7.0.0-SNAPSHOT-javadoc.jar: member-search-index.js",
-            "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT-javadoc.jar\/member-search-index.js"
-,"md5": "961b89c8c109b70c06819dcf72bfc5e2",
-            "sha1": "0858c06d0541e401bdd3bc52b13699967736cec6",
-            "sha256": "d956e14df0ccd296d48f560e6b058685ea977a8e3b98692c4ced7e7cc461648f"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "member-search-index.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/member-search-index.js"
-,"sha256": "d956e14df0ccd296d48f560e6b058685ea977a8e3b98692c4ced7e7cc461648f",
-                    "sha1": "0858c06d0541e401bdd3bc52b13699967736cec6",
-                    "md5": "961b89c8c109b70c06819dcf72bfc5e2"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "idgen-7.0.0-SNAPSHOT-javadoc.jar: package-search-index.js",
-            "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT-javadoc.jar\/package-search-index.js"
-,"md5": "367357ac6d3182755f23261ce5769f60",
-            "sha1": "0606bfcfe3613852a829129dd9fba80b891e60ed",
-            "sha256": "61d5a69bd4676fb9c28d7b3a699567b64ee5a445698f5e01dd231b6821b7802a"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "package-search-index.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/package-search-index.js"
-,"sha256": "61d5a69bd4676fb9c28d7b3a699567b64ee5a445698f5e01dd231b6821b7802a",
-                    "sha1": "0606bfcfe3613852a829129dd9fba80b891e60ed",
-                    "md5": "367357ac6d3182755f23261ce5769f60"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "idgen-7.0.0-SNAPSHOT-javadoc.jar: tag-search-index.js",
-            "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT-javadoc.jar\/tag-search-index.js"
-,"md5": "3236248138000d701400e0346999c1a8",
-            "sha1": "565146643a30712208f9299bd94a37566eab76b8",
-            "sha256": "72960c457566fe509fb1610d2612152b3f78b15485c891197f1053febdf8f8d1"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "tag-search-index.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/tag-search-index.js"
-,"sha256": "72960c457566fe509fb1610d2612152b3f78b15485c891197f1053febdf8f8d1",
-                    "sha1": "565146643a30712208f9299bd94a37566eab76b8",
-                    "md5": "3236248138000d701400e0346999c1a8"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "idgen-7.0.0-SNAPSHOT-javadoc.jar: type-search-index.js",
-            "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT-javadoc.jar\/type-search-index.js"
-,"md5": "d9c98323e7ef52388bb3f44529b74be9",
-            "sha1": "d1f731aae1708fe73050583de1fa46d9d1c8f6ce",
-            "sha256": "c96676f0403f02709d875d295c4eae58a004485d6c7458fb3a6f579bf85f64b6"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "type-search-index.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/type-search-index.js"
-,"sha256": "c96676f0403f02709d875d295c4eae58a004485d6c7458fb3a6f579bf85f64b6",
-                    "sha1": "d1f731aae1708fe73050583de1fa46d9d1c8f6ce",
-                    "md5": "d9c98323e7ef52388bb3f44529b74be9"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "idgen-7.0.0-SNAPSHOT-sources.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT-sources.jar"
-,"md5": "ebfe40239791e2d9426615ccb12e3b5c",
-            "sha1": "d81f69f67d3598a2056a4c2966db33d21ca74834",
-            "sha256": "bf1096d02d12fddb137aad4c0dd4cc53ecd8655c82a3478c29501b9a198e5a88"            ,"evidenceCollected": {
+            "fileName": "idgen-6.0.0-SNAPSHOT-sources.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-sources.jar"
+,"md5": "2650713f0a55a751a7550e067550e73b",
+            "sha1": "78e5b61ba72f4e1411f9959acaf9b8ee09fa5e22",
+            "sha256": "bc7dcdd8d63e2ea0b80f41003eba75d6e4616c583808f215691a689a1bc002cb"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -5688,28 +6746,28 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "7.0.0.snapshot"
+                        "value": "6.0.0.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "idgen-7.0.0-SNAPSHOT-tests.jar (shaded: org.openmrs.module:idgen-omod:7.0.0-SNAPSHOT)",
-            "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT-tests.jar\/META-INF\/maven\/org.openmrs.module\/idgen-omod\/pom.xml"
-,"md5": "c82a086d229221c560f6f9473ac0b695",
-            "sha1": "4f65c6ddfcf9ee71b10a979a582df2cdbfca0d0a",
-            "sha256": "2538f5c9cc354cc2b4bda7333f62d6a4d2b49aa4fd61379a8c87d6ddbcdcb924","description": "OpenMRS module project for ID Generation"            ,"relatedDependencies": [
+            "fileName": "idgen-6.0.0-SNAPSHOT-tests.jar (shaded: org.openmrs.module:idgen-omod:6.0.0-SNAPSHOT)",
+            "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-tests.jar\/META-INF\/maven\/org.openmrs.module\/idgen-omod\/pom.xml"
+,"md5": "814e050cafc48b8e7e2164ed7645f19f",
+            "sha1": "b77d93f55beee6a455592f7127fba6779b10a668",
+            "sha256": "54e293d6ed3e80b01194294ed6f929219cee90418b8126e0f21bf8d2572a25e5","description": "OpenMRS module project for ID Generation"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "idgen-7.0.0-SNAPSHOT.jar (shaded: org.openmrs.module:idgen-omod:7.0.0-SNAPSHOT)",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/idgen-omod\/pom.xml"
-,"sha256": "2538f5c9cc354cc2b4bda7333f62d6a4d2b49aa4fd61379a8c87d6ddbcdcb924",
-                    "sha1": "4f65c6ddfcf9ee71b10a979a582df2cdbfca0d0a",
-                    "md5": "c82a086d229221c560f6f9473ac0b695",
+                    "fileName": "idgen-6.0.0-SNAPSHOT.jar (shaded: org.openmrs.module:idgen-omod:6.0.0-SNAPSHOT)",
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/idgen-omod\/pom.xml"
+,"sha256": "54e293d6ed3e80b01194294ed6f929219cee90418b8126e0f21bf8d2572a25e5",
+                    "sha1": "b77d93f55beee6a455592f7127fba6779b10a668",
+                    "md5": "814e050cafc48b8e7e2164ed7645f19f",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/idgen-omod@7.0.0-SNAPSHOT"
+                                "id": "pkg:maven/org.openmrs.module/idgen-omod@6.0.0-SNAPSHOT"
                             }
                     ]
                 }
@@ -5781,26 +6839,26 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "7.0.0-SNAPSHOT"
+                        "value": "6.0.0-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/idgen-omod@7.0.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/idgen-omod@6.0.0-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:7.0.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A7.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:6.0.0:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A6.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
-            "fileName": "idgen-7.0.0-SNAPSHOT-tests.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT-tests.jar"
-,"md5": "e19c83e1c77dbd0e6b9653469d1905f1",
-            "sha1": "2056abaaecc4dbaf917ce191d71ec834d3ea8f2f",
-            "sha256": "9d8fff2986c2ffe275f0386ca4b58188d338e6b08ee5fb5c4f817a5f66656827"            ,"evidenceCollected": {
+            "fileName": "idgen-6.0.0-SNAPSHOT-tests.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-tests.jar"
+,"md5": "97ce049bc9f25cd31b7b728f897d79e8",
+            "sha1": "23a76e9985eb97768b9582aaf2f3b64fdd6b2642",
+            "sha256": "82769f3d99c3ccb9c010a7a704ef911a167d35c440f8a3cc388bbc6c5d745096"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -5835,7 +6893,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "21"
+                            "value": "1.8"
                         }
                 ],
                 "productEvidence": [
@@ -5872,7 +6930,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "21"
+                            "value": "1.8"
                     }
                 ],
                 "versionEvidence": [
@@ -5888,32 +6946,32 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "7.0.0.snapshot"
+                        "value": "6.0.0.snapshot"
                     }
 ,                    {
                         "type": "version",
                         "confidence": "LOW",
                         "source": "Manifest",
                         "name": "build-jdk-spec",
-                        "value": "21"
+                        "value": "1.8"
                     }
 ,                    {
                         "type": "version",
                         "confidence": "MEDIUM",
                         "source": "Manifest",
                         "name": "java-version",
-                        "value": "21"
+                        "value": "8"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "idgen-7.0.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT.jar"
-,"md5": "a9591a7f80132104d5f0a6957d704d26",
-            "sha1": "c7dd1daa0b74e90d7eb46df8577d820b46d640b4",
-            "sha256": "b35ae3ea0a7735401481b4315c95345fab2779d580b64b1df8b8331110b16d92"            ,"evidenceCollected": {
+            "fileName": "idgen-6.0.0-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT.jar"
+,"md5": "ecc5a5b8b9d8bc189dbab6c3366f9e2b",
+            "sha1": "562b6b50f008d7ff164e10c74112b55e6e63b453",
+            "sha256": "064e8702efb090cd98dc6bd95b175d1ca4cc49ddd458ddb39b00daf2e81206f0"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -5948,7 +7006,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "21"
+                            "value": "1.8"
                         }
                 ],
                 "productEvidence": [
@@ -5985,7 +7043,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "21"
+                            "value": "1.8"
                     }
                 ],
                 "versionEvidence": [
@@ -6001,32 +7059,32 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "7.0.0.snapshot"
+                        "value": "6.0.0.snapshot"
                     }
 ,                    {
                         "type": "version",
                         "confidence": "LOW",
                         "source": "Manifest",
                         "name": "build-jdk-spec",
-                        "value": "21"
+                        "value": "1.8"
                     }
 ,                    {
                         "type": "version",
                         "confidence": "MEDIUM",
                         "source": "Manifest",
                         "name": "java-version",
-                        "value": "21"
+                        "value": "8"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "idgen-api-7.0.0-SNAPSHOT-javadoc.jar",
-            "filePath": "\/github\/workspace\/api\/target\/idgen-api-7.0.0-SNAPSHOT-javadoc.jar"
-,"md5": "fc39554563908c38516576f0d1b1476d",
-            "sha1": "0e4f2e2e1bc4463b367df2368a92d1709a37d38f",
-            "sha256": "d4d86e46c748895f5bb4d2876e3fd0c3abc2b1f71cf1230d76227a791842cf06"            ,"evidenceCollected": {
+            "fileName": "idgen-api-6.0.0-SNAPSHOT-javadoc.jar",
+            "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-SNAPSHOT-javadoc.jar"
+,"md5": "7916bd0e3bb4a44d21727f989c3a2837",
+            "sha1": "02826f346cc7e72819737549da0b5c88a3222fab",
+            "sha256": "8b36e7ecdb65e83dbcab68fa8c646fc522e1eac29b343dca95e879e6e11249a1"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -6058,214 +7116,41 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "7.0.0.snapshot"
+                        "value": "6.0.0.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "idgen-api-7.0.0-SNAPSHOT-javadoc.jar: jquery-3.7.1.min.js",
-            "filePath": "\/github\/workspace\/api\/target\/idgen-api-7.0.0-SNAPSHOT-javadoc.jar\/script-dir\/jquery-3.7.1.min.js"
-,"md5": "2c872dbe60f4ba70fb85356113d8b35e",
-            "sha1": "ee48592d1fff952fcf06ce0b666ed4785493afdc",
-            "sha256": "fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a"            ,"relatedDependencies": [
+            "fileName": "idgen-api-6.0.0-SNAPSHOT-javadoc.jar: script.js",
+            "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-SNAPSHOT-javadoc.jar\/script.js"
+,"md5": "4a010b8264c9873452f055748133bb29",
+            "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
+            "sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "idgen-7.0.0-SNAPSHOT-javadoc.jar: jquery-3.7.1.min.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT-javadoc.jar\/script-dir\/jquery-3.7.1.min.js"
-,"sha256": "fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a",
-                    "sha1": "ee48592d1fff952fcf06ce0b666ed4785493afdc",
-                    "md5": "2c872dbe60f4ba70fb85356113d8b35e"
-                }
- , {
-                    "isVirtual": false,
-                    "fileName": "jquery-3.7.1.min.js",
-                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/script-dir\/jquery-3.7.1.min.js"
-,"sha256": "fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a",
-                    "sha1": "ee48592d1fff952fcf06ce0b666ed4785493afdc",
-                    "md5": "2c872dbe60f4ba70fb85356113d8b35e"
-                }
- , {
-                    "isVirtual": false,
-                    "fileName": "jquery-3.7.1.min.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/script-dir\/jquery-3.7.1.min.js"
-,"sha256": "fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a",
-                    "sha1": "ee48592d1fff952fcf06ce0b666ed4785493afdc",
-                    "md5": "2c872dbe60f4ba70fb85356113d8b35e"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "idgen-api-7.0.0-SNAPSHOT-javadoc.jar: jquery-ui.min.js",
-            "filePath": "\/github\/workspace\/api\/target\/idgen-api-7.0.0-SNAPSHOT-javadoc.jar\/script-dir\/jquery-ui.min.js"
-,"md5": "ab481ee8cd3ebac4edfcbd2cae5b0dde",
-            "sha1": "a3df331b23b1dc7d01d219cf426ff3148da3ac33",
-            "sha256": "4c0b2b6513452adf188402da32faea446b326e0a3362eda6fa8603e73594a567"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "idgen-7.0.0-SNAPSHOT-javadoc.jar: jquery-ui.min.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT-javadoc.jar\/script-dir\/jquery-ui.min.js"
-,"sha256": "4c0b2b6513452adf188402da32faea446b326e0a3362eda6fa8603e73594a567",
-                    "sha1": "a3df331b23b1dc7d01d219cf426ff3148da3ac33",
-                    "md5": "ab481ee8cd3ebac4edfcbd2cae5b0dde"
-                }
- , {
-                    "isVirtual": false,
-                    "fileName": "jquery-ui.min.js",
-                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/script-dir\/jquery-ui.min.js"
-,"sha256": "4c0b2b6513452adf188402da32faea446b326e0a3362eda6fa8603e73594a567",
-                    "sha1": "a3df331b23b1dc7d01d219cf426ff3148da3ac33",
-                    "md5": "ab481ee8cd3ebac4edfcbd2cae5b0dde"
-                }
- , {
-                    "isVirtual": false,
-                    "fileName": "jquery-ui.min.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/script-dir\/jquery-ui.min.js"
-,"sha256": "4c0b2b6513452adf188402da32faea446b326e0a3362eda6fa8603e73594a567",
-                    "sha1": "a3df331b23b1dc7d01d219cf426ff3148da3ac33",
-                    "md5": "ab481ee8cd3ebac4edfcbd2cae5b0dde"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "idgen-api-7.0.0-SNAPSHOT-javadoc.jar: member-search-index.js",
-            "filePath": "\/github\/workspace\/api\/target\/idgen-api-7.0.0-SNAPSHOT-javadoc.jar\/member-search-index.js"
-,"md5": "8ae6f49692d5ec13faaed929121c2ee9",
-            "sha1": "ae929dcf3e78cf9825a2d3dd654da64b8121cab7",
-            "sha256": "6d3793b483fae1b4465df508c0366e57eac7c4da4b2130fffd4015816327eea3"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "member-search-index.js",
-                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/member-search-index.js"
-,"sha256": "6d3793b483fae1b4465df508c0366e57eac7c4da4b2130fffd4015816327eea3",
-                    "sha1": "ae929dcf3e78cf9825a2d3dd654da64b8121cab7",
-                    "md5": "8ae6f49692d5ec13faaed929121c2ee9"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "idgen-api-7.0.0-SNAPSHOT-javadoc.jar: module-search-index.js",
-            "filePath": "\/github\/workspace\/api\/target\/idgen-api-7.0.0-SNAPSHOT-javadoc.jar\/module-search-index.js"
-,"md5": "a33da0f469acbd03f77bf407bac505f5",
-            "sha1": "1e996ce630c6e1ada3ea86d7b71dabca0180f8e8",
-            "sha256": "814a05983e3267d591c7e62b314eb8eb0504eee844c8a70d494f6edbaa0f4f18"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "idgen-7.0.0-SNAPSHOT-javadoc.jar: module-search-index.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT-javadoc.jar\/module-search-index.js"
-,"sha256": "814a05983e3267d591c7e62b314eb8eb0504eee844c8a70d494f6edbaa0f4f18",
-                    "sha1": "1e996ce630c6e1ada3ea86d7b71dabca0180f8e8",
-                    "md5": "a33da0f469acbd03f77bf407bac505f5"
-                }
- , {
-                    "isVirtual": false,
-                    "fileName": "module-search-index.js",
-                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/module-search-index.js"
-,"sha256": "814a05983e3267d591c7e62b314eb8eb0504eee844c8a70d494f6edbaa0f4f18",
-                    "sha1": "1e996ce630c6e1ada3ea86d7b71dabca0180f8e8",
-                    "md5": "a33da0f469acbd03f77bf407bac505f5"
-                }
- , {
-                    "isVirtual": false,
-                    "fileName": "module-search-index.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/module-search-index.js"
-,"sha256": "814a05983e3267d591c7e62b314eb8eb0504eee844c8a70d494f6edbaa0f4f18",
-                    "sha1": "1e996ce630c6e1ada3ea86d7b71dabca0180f8e8",
-                    "md5": "a33da0f469acbd03f77bf407bac505f5"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "idgen-api-7.0.0-SNAPSHOT-javadoc.jar: package-search-index.js",
-            "filePath": "\/github\/workspace\/api\/target\/idgen-api-7.0.0-SNAPSHOT-javadoc.jar\/package-search-index.js"
-,"md5": "0722dcd3c3c5faa25ca0fd7c7b542cf8",
-            "sha1": "d88da3d80a52a253e9bd95121267ac117a332fb3",
-            "sha256": "f69ba5727284993cd5b8183dc9e40bc1198e04a364b0963c1d7415eda66893a6"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "package-search-index.js",
-                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/package-search-index.js"
-,"sha256": "f69ba5727284993cd5b8183dc9e40bc1198e04a364b0963c1d7415eda66893a6",
-                    "sha1": "d88da3d80a52a253e9bd95121267ac117a332fb3",
-                    "md5": "0722dcd3c3c5faa25ca0fd7c7b542cf8"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "idgen-api-7.0.0-SNAPSHOT-javadoc.jar: script.js",
-            "filePath": "\/github\/workspace\/api\/target\/idgen-api-7.0.0-SNAPSHOT-javadoc.jar\/script.js"
-,"md5": "fb0964d2ee5c2076ddbe79bafec7d76d",
-            "sha1": "ecd203eaed76edd0f3250781f992e69d077f844e",
-            "sha256": "48e5c04d5ae481e9417f76ce4b64532e2c1040ec0470552007846337be17110b"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "idgen-7.0.0-SNAPSHOT-javadoc.jar: script.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT-javadoc.jar\/script.js"
-,"sha256": "48e5c04d5ae481e9417f76ce4b64532e2c1040ec0470552007846337be17110b",
-                    "sha1": "ecd203eaed76edd0f3250781f992e69d077f844e",
-                    "md5": "fb0964d2ee5c2076ddbe79bafec7d76d"
+                    "fileName": "idgen-6.0.0-SNAPSHOT-javadoc.jar: script.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-javadoc.jar\/script.js"
+,"sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7",
+                    "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
+                    "md5": "4a010b8264c9873452f055748133bb29"
                 }
  , {
                     "isVirtual": false,
                     "fileName": "script.js",
                     "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/script.js"
-,"sha256": "48e5c04d5ae481e9417f76ce4b64532e2c1040ec0470552007846337be17110b",
-                    "sha1": "ecd203eaed76edd0f3250781f992e69d077f844e",
-                    "md5": "fb0964d2ee5c2076ddbe79bafec7d76d"
+,"sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7",
+                    "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
+                    "md5": "4a010b8264c9873452f055748133bb29"
                 }
  , {
                     "isVirtual": false,
                     "fileName": "script.js",
                     "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/script.js"
-,"sha256": "48e5c04d5ae481e9417f76ce4b64532e2c1040ec0470552007846337be17110b",
-                    "sha1": "ecd203eaed76edd0f3250781f992e69d077f844e",
-                    "md5": "fb0964d2ee5c2076ddbe79bafec7d76d"
+,"sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7",
+                    "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
+                    "md5": "4a010b8264c9873452f055748133bb29"
                 }
             ]
             ,"evidenceCollected": {
@@ -6279,143 +7164,11 @@
 
         },{
             "isVirtual": false,
-            "fileName": "idgen-api-7.0.0-SNAPSHOT-javadoc.jar: search-page.js",
-            "filePath": "\/github\/workspace\/api\/target\/idgen-api-7.0.0-SNAPSHOT-javadoc.jar\/search-page.js"
-,"md5": "b99594c9ff2808dc809d261be5629172",
-            "sha1": "571cb40d3a44b94d36b410bf4faa6c13e2c9362d",
-            "sha256": "c3fc7c974b816f6bf9bae605019906d71635477d776418ce1126392308d7ae0c"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "idgen-7.0.0-SNAPSHOT-javadoc.jar: search-page.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT-javadoc.jar\/search-page.js"
-,"sha256": "c3fc7c974b816f6bf9bae605019906d71635477d776418ce1126392308d7ae0c",
-                    "sha1": "571cb40d3a44b94d36b410bf4faa6c13e2c9362d",
-                    "md5": "b99594c9ff2808dc809d261be5629172"
-                }
- , {
-                    "isVirtual": false,
-                    "fileName": "search-page.js",
-                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/search-page.js"
-,"sha256": "c3fc7c974b816f6bf9bae605019906d71635477d776418ce1126392308d7ae0c",
-                    "sha1": "571cb40d3a44b94d36b410bf4faa6c13e2c9362d",
-                    "md5": "b99594c9ff2808dc809d261be5629172"
-                }
- , {
-                    "isVirtual": false,
-                    "fileName": "search-page.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/search-page.js"
-,"sha256": "c3fc7c974b816f6bf9bae605019906d71635477d776418ce1126392308d7ae0c",
-                    "sha1": "571cb40d3a44b94d36b410bf4faa6c13e2c9362d",
-                    "md5": "b99594c9ff2808dc809d261be5629172"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "idgen-api-7.0.0-SNAPSHOT-javadoc.jar: search.js",
-            "filePath": "\/github\/workspace\/api\/target\/idgen-api-7.0.0-SNAPSHOT-javadoc.jar\/search.js"
-,"md5": "25b37241068027556f585f9aebe51795",
-            "sha1": "858dcced0545676c93005e5bc50354718dd90ac2",
-            "sha256": "6e13e0f88217ee5dacac33fa57b0b835d71b894207f838712ee751363a828425"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "idgen-7.0.0-SNAPSHOT-javadoc.jar: search.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT-javadoc.jar\/search.js"
-,"sha256": "6e13e0f88217ee5dacac33fa57b0b835d71b894207f838712ee751363a828425",
-                    "sha1": "858dcced0545676c93005e5bc50354718dd90ac2",
-                    "md5": "25b37241068027556f585f9aebe51795"
-                }
- , {
-                    "isVirtual": false,
-                    "fileName": "search.js",
-                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/search.js"
-,"sha256": "6e13e0f88217ee5dacac33fa57b0b835d71b894207f838712ee751363a828425",
-                    "sha1": "858dcced0545676c93005e5bc50354718dd90ac2",
-                    "md5": "25b37241068027556f585f9aebe51795"
-                }
- , {
-                    "isVirtual": false,
-                    "fileName": "search.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/search.js"
-,"sha256": "6e13e0f88217ee5dacac33fa57b0b835d71b894207f838712ee751363a828425",
-                    "sha1": "858dcced0545676c93005e5bc50354718dd90ac2",
-                    "md5": "25b37241068027556f585f9aebe51795"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "idgen-api-7.0.0-SNAPSHOT-javadoc.jar: tag-search-index.js",
-            "filePath": "\/github\/workspace\/api\/target\/idgen-api-7.0.0-SNAPSHOT-javadoc.jar\/tag-search-index.js"
-,"md5": "95810a7878ddd3f49d938eb6b5c0f1b2",
-            "sha1": "4d0358e131242bfb1a29d1db368e9e24381ad979",
-            "sha256": "e31bd7c6847cd8b49a884fe01244f740ad184cdb7aa6449830be21985158f0d9"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "tag-search-index.js",
-                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/tag-search-index.js"
-,"sha256": "e31bd7c6847cd8b49a884fe01244f740ad184cdb7aa6449830be21985158f0d9",
-                    "sha1": "4d0358e131242bfb1a29d1db368e9e24381ad979",
-                    "md5": "95810a7878ddd3f49d938eb6b5c0f1b2"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "idgen-api-7.0.0-SNAPSHOT-javadoc.jar: type-search-index.js",
-            "filePath": "\/github\/workspace\/api\/target\/idgen-api-7.0.0-SNAPSHOT-javadoc.jar\/type-search-index.js"
-,"md5": "094ea101d2c4ffc7fa3ee077718525de",
-            "sha1": "bda0c98752efe3353f407375df61a38a75de1eb8",
-            "sha256": "7887f41f13bfa0ea2e6cec9b9d3f6c22b5554d33016e3d47c84d8b4eda77b13f"            ,"relatedDependencies": [
-  {
-                    "isVirtual": false,
-                    "fileName": "type-search-index.js",
-                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/type-search-index.js"
-,"sha256": "7887f41f13bfa0ea2e6cec9b9d3f6c22b5554d33016e3d47c84d8b4eda77b13f",
-                    "sha1": "bda0c98752efe3353f407375df61a38a75de1eb8",
-                    "md5": "094ea101d2c4ffc7fa3ee077718525de"
-                }
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-                ],
-                "productEvidence": [
-                ],
-                "versionEvidence": [
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "idgen-api-7.0.0-SNAPSHOT-sources.jar",
-            "filePath": "\/github\/workspace\/api\/target\/idgen-api-7.0.0-SNAPSHOT-sources.jar"
-,"md5": "ba3d782d2a5743ca47f8e9070be8667e",
-            "sha1": "81d79887c5988bd0b858702e714c589c5b515adb",
-            "sha256": "4835ba4b7f8091abe26b2dc6836737812cb98b86b5a9e52b7a29ef4351cdf2e6"            ,"evidenceCollected": {
+            "fileName": "idgen-api-6.0.0-SNAPSHOT-sources.jar",
+            "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-SNAPSHOT-sources.jar"
+,"md5": "3397dd03be15c387be2e5fc7cbd1d9a3",
+            "sha1": "0aaa768cca0a437fcecd07989d0383f9f2397960",
+            "sha256": "de057a2bae44ba9387aca82dee1b3f77f702e359197603f34381c6683fe4216b"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -6447,38 +7200,38 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "7.0.0.snapshot"
+                        "value": "6.0.0.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "idgen-api-7.0.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/api\/target\/idgen-api-7.0.0-SNAPSHOT.jar"
-,"md5": "99fc67ccca2c37c134d6d2c484a73c77",
-            "sha1": "38347c44b5d2cac9a588cc98ca7c4de25fca20d5",
-            "sha256": "315212aa6ff512d42b03b7fab082dee143de6260dde62bc24c9401fe560ceefe","description": "API project for ID Generation"            ,"relatedDependencies": [
+            "fileName": "idgen-api-6.0.0-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-SNAPSHOT.jar"
+,"md5": "5dc081f04fc3af9da360baedfd4f1763",
+            "sha1": "acdff519891388e4e5275bd4409ad6c4029348dd",
+            "sha256": "2ba0ae2c0bee3269dadbc11a2ea0b4c002882c7b037b253a1cb1e56a522b21ed","description": "API project for ID Generation"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "idgen-api-7.0.0-SNAPSHOT-tests.jar",
-                    "filePath": "\/github\/workspace\/api\/target\/idgen-api-7.0.0-SNAPSHOT-tests.jar"
-,"sha256": "7916acb4881e2bec5fa6e95eed29db257b0d61f6131613a76318efc1bdde84d3",
-                    "sha1": "7326ddfbc51e5442c7b9603c9c0f1f527f7ab1b0",
-                    "md5": "3649d7065cf47acc4010977880a30da2",
+                    "fileName": "idgen-api-6.0.0-SNAPSHOT-tests.jar",
+                    "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-SNAPSHOT-tests.jar"
+,"sha256": "3fc71d8fdfd32adad1ce05359540d05abf978c2e1d97c2f93af36e1786224d15",
+                    "sha1": "75eb78d7ada3860086f5e1597d7c7ba69efd8a60",
+                    "md5": "3a5865420c7750bcb07fbdf6e0aef195",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/idgen-api@7.0.0-SNAPSHOT"
+                                "id": "pkg:maven/org.openmrs.module/idgen-api@6.0.0-SNAPSHOT"
                             }
                     ]
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "idgen-api-7.0.0-SNAPSHOT.jar",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT\/lib\/idgen-api-7.0.0-SNAPSHOT.jar"
-,"sha256": "315212aa6ff512d42b03b7fab082dee143de6260dde62bc24c9401fe560ceefe",
-                    "sha1": "38347c44b5d2cac9a588cc98ca7c4de25fca20d5",
-                    "md5": "99fc67ccca2c37c134d6d2c484a73c77"
+                    "fileName": "idgen-api-6.0.0-SNAPSHOT.jar",
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT\/lib\/idgen-api-6.0.0-SNAPSHOT.jar"
+,"sha256": "2ba0ae2c0bee3269dadbc11a2ea0b4c002882c7b037b253a1cb1e56a522b21ed",
+                    "sha1": "acdff519891388e4e5275bd4409ad6c4029348dd",
+                    "md5": "5dc081f04fc3af9da360baedfd4f1763"
                 }
             ]
             ,"evidenceCollected": {
@@ -6516,7 +7269,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "21"
+                            "value": "1.8"
                         }
 ,{
                             "type": "vendor",
@@ -6581,7 +7334,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "21"
+                            "value": "1.8"
                     }
 ,{
                             "type": "product",
@@ -6618,18 +7371,18 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "7.0.0-SNAPSHOT"
+                        "value": "6.0.0-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/idgen-api@7.0.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/idgen-api@6.0.0-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:7.0.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A7.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:6.0.0:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A6.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": true,
@@ -7014,8 +7767,8 @@
             "sha256": "c8370a2d050359e9d505acc411e6f457a49b21360a21e6cbc9229bad3a767899"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "idgen-7.0.0-SNAPSHOT-sources.jar: jquery-1.3.2.min.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT-sources.jar\/web\/module\/resources\/jquery-1.3.2.min.js"
+                    "fileName": "idgen-6.0.0-SNAPSHOT-sources.jar: jquery-1.3.2.min.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-sources.jar\/web\/module\/resources\/jquery-1.3.2.min.js"
 ,"sha256": "c8370a2d050359e9d505acc411e6f457a49b21360a21e6cbc9229bad3a767899",
                     "sha1": "3dc9f7c2642efff4482e68c9d9df874bf98f5bcb",
                     "md5": "bb381e2d19d8eace86b34d20759491a5",
@@ -7027,8 +7780,8 @@
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "idgen-7.0.0-SNAPSHOT.jar: jquery-1.3.2.min.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT.jar\/web\/module\/resources\/jquery-1.3.2.min.js"
+                    "fileName": "idgen-6.0.0-SNAPSHOT.jar: jquery-1.3.2.min.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT.jar\/web\/module\/resources\/jquery-1.3.2.min.js"
 ,"sha256": "c8370a2d050359e9d505acc411e6f457a49b21360a21e6cbc9229bad3a767899",
                     "sha1": "3dc9f7c2642efff4482e68c9d9df874bf98f5bcb",
                     "md5": "bb381e2d19d8eace86b34d20759491a5",
@@ -7049,7 +7802,7 @@
  , {
                     "isVirtual": false,
                     "fileName": "jquery-1.3.2.min.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT\/web\/module\/resources\/jquery-1.3.2.min.js"
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT\/web\/module\/resources\/jquery-1.3.2.min.js"
 ,"sha256": "c8370a2d050359e9d505acc411e6f457a49b21360a21e6cbc9229bad3a767899",
                     "sha1": "3dc9f7c2642efff4482e68c9d9df874bf98f5bcb",
                     "md5": "bb381e2d19d8eace86b34d20759491a5"
@@ -9143,16 +9896,16 @@
             "sha256": "90a2e2f086cebb9000534bd8c6fdcb5912fe94ce48129d405238c25b8ef87264"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "idgen-7.0.0-SNAPSHOT-sources.jar: jquery.dataTables.min.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT-sources.jar\/web\/module\/resources\/jquery.dataTables.min.js"
+                    "fileName": "idgen-6.0.0-SNAPSHOT-sources.jar: jquery.dataTables.min.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-sources.jar\/web\/module\/resources\/jquery.dataTables.min.js"
 ,"sha256": "90a2e2f086cebb9000534bd8c6fdcb5912fe94ce48129d405238c25b8ef87264",
                     "sha1": "f5f379da6e2be2ff629462f45396790bad6a2e98",
                     "md5": "848a27d505e648814fe842589bf7eb2a"
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "idgen-7.0.0-SNAPSHOT.jar: jquery.dataTables.min.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT.jar\/web\/module\/resources\/jquery.dataTables.min.js"
+                    "fileName": "idgen-6.0.0-SNAPSHOT.jar: jquery.dataTables.min.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT.jar\/web\/module\/resources\/jquery.dataTables.min.js"
 ,"sha256": "90a2e2f086cebb9000534bd8c6fdcb5912fe94ce48129d405238c25b8ef87264",
                     "sha1": "f5f379da6e2be2ff629462f45396790bad6a2e98",
                     "md5": "848a27d505e648814fe842589bf7eb2a"
@@ -9168,7 +9921,7 @@
  , {
                     "isVirtual": false,
                     "fileName": "jquery.dataTables.min.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT\/web\/module\/resources\/jquery.dataTables.min.js"
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT\/web\/module\/resources\/jquery.dataTables.min.js"
 ,"sha256": "90a2e2f086cebb9000534bd8c6fdcb5912fe94ce48129d405238c25b8ef87264",
                     "sha1": "f5f379da6e2be2ff629462f45396790bad6a2e98",
                     "md5": "848a27d505e648814fe842589bf7eb2a"
@@ -12384,16 +13137,16 @@
             "sha256": "8068be2f8d76abb673d484aad7f4d0d0fe79139268124b8458e4faeec75057e0"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "idgen-7.0.0-SNAPSHOT-sources.jar: newPatientFormExtensions.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT-sources.jar\/web\/module\/resources\/newPatientFormExtensions.js"
+                    "fileName": "idgen-6.0.0-SNAPSHOT-sources.jar: newPatientFormExtensions.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-sources.jar\/web\/module\/resources\/newPatientFormExtensions.js"
 ,"sha256": "8068be2f8d76abb673d484aad7f4d0d0fe79139268124b8458e4faeec75057e0",
                     "sha1": "169089749ab88ea14275a27a7bd1e5d339546f03",
                     "md5": "f2a6bcd976376a4e3c1c32958b968d1b"
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "idgen-7.0.0-SNAPSHOT.jar: newPatientFormExtensions.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT.jar\/web\/module\/resources\/newPatientFormExtensions.js"
+                    "fileName": "idgen-6.0.0-SNAPSHOT.jar: newPatientFormExtensions.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT.jar\/web\/module\/resources\/newPatientFormExtensions.js"
 ,"sha256": "8068be2f8d76abb673d484aad7f4d0d0fe79139268124b8458e4faeec75057e0",
                     "sha1": "169089749ab88ea14275a27a7bd1e5d339546f03",
                     "md5": "f2a6bcd976376a4e3c1c32958b968d1b"
@@ -12409,7 +13162,7 @@
  , {
                     "isVirtual": false,
                     "fileName": "newPatientFormExtensions.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT\/web\/module\/resources\/newPatientFormExtensions.js"
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT\/web\/module\/resources\/newPatientFormExtensions.js"
 ,"sha256": "8068be2f8d76abb673d484aad7f4d0d0fe79139268124b8458e4faeec75057e0",
                     "sha1": "169089749ab88ea14275a27a7bd1e5d339546f03",
                     "md5": "f2a6bcd976376a4e3c1c32958b968d1b"
@@ -14319,16 +15072,16 @@
             "sha256": "0a88e132a2d35c3c6bc294ca2a38505484ddec76655a4c2546d050c667c0b506"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "idgen-7.0.0-SNAPSHOT-sources.jar: shortPatientFormExtensions.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT-sources.jar\/web\/module\/resources\/shortPatientFormExtensions.js"
+                    "fileName": "idgen-6.0.0-SNAPSHOT-sources.jar: shortPatientFormExtensions.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-sources.jar\/web\/module\/resources\/shortPatientFormExtensions.js"
 ,"sha256": "0a88e132a2d35c3c6bc294ca2a38505484ddec76655a4c2546d050c667c0b506",
                     "sha1": "d12a49adecb051afcd13b916b77c25e4ee68fb29",
                     "md5": "943715c695c0124a86ce1e75b23e6f12"
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "idgen-7.0.0-SNAPSHOT.jar: shortPatientFormExtensions.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT.jar\/web\/module\/resources\/shortPatientFormExtensions.js"
+                    "fileName": "idgen-6.0.0-SNAPSHOT.jar: shortPatientFormExtensions.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT.jar\/web\/module\/resources\/shortPatientFormExtensions.js"
 ,"sha256": "0a88e132a2d35c3c6bc294ca2a38505484ddec76655a4c2546d050c667c0b506",
                     "sha1": "d12a49adecb051afcd13b916b77c25e4ee68fb29",
                     "md5": "943715c695c0124a86ce1e75b23e6f12"
@@ -14344,7 +15097,7 @@
  , {
                     "isVirtual": false,
                     "fileName": "shortPatientFormExtensions.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-7.0.0-SNAPSHOT\/web\/module\/resources\/shortPatientFormExtensions.js"
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT\/web\/module\/resources\/shortPatientFormExtensions.js"
 ,"sha256": "0a88e132a2d35c3c6bc294ca2a38505484ddec76655a4c2546d050c667c0b506",
                     "sha1": "d12a49adecb051afcd13b916b77c25e4ee68fb29",
                     "md5": "943715c695c0124a86ce1e75b23e6f12"
