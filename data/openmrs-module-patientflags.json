@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-patientflags",
-        "reportDate": "2026-10-10T18:26:49.867230299Z",
+        "reportDate": "2026-10-10T18:44:14.788857331Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -8079,11 +8079,11 @@
                     }                ]
                 }            ]        },{
             "isVirtual": false,
-            "fileName": "patientflags-4.0.0-SNAPSHOT.jar (shaded: org.openmrs.module:patientflags-omod:4.0.0-SNAPSHOT)",
-            "filePath": "\/github\/workspace\/omod\/target\/patientflags-4.0.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/patientflags-omod\/pom.xml"
-,"md5": "6ee105b0ce60853e3d6667fb8040fa33",
-            "sha1": "2e9dfb9244e593727b3334d6c6b81c85f7a599b5",
-            "sha256": "a1f8df3992f7171dd95f3b9027b6a2a3f5d3deaea48326869e4e0edd95877db8","description": "OpenMRS module project for Patient Flags Module"            ,"evidenceCollected": {
+            "fileName": "patientflags-3.0.11-SNAPSHOT.jar (shaded: org.openmrs.module:patientflags-omod:3.0.11-SNAPSHOT)",
+            "filePath": "\/github\/workspace\/omod\/target\/patientflags-3.0.11-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/patientflags-omod\/pom.xml"
+,"md5": "3988c94e9f3d87fe575e3211faef435b",
+            "sha1": "5f6bad896185917164321eb6f4511e9f4cea12f9",
+            "sha256": "63d1cea24d3468ac090262098a19245ffc66148bb4327be67a06833c62bcdbe3","description": "OpenMRS module project for Patient Flags Module"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -8150,26 +8150,26 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "4.0.0-SNAPSHOT"
+                        "value": "3.0.11-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/patientflags-omod@4.0.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/patientflags-omod@3.0.11-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:4.0.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A4.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:3.0.11:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.0.11%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
-            "fileName": "patientflags-4.0.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/patientflags-4.0.0-SNAPSHOT.jar"
-,"md5": "ae46353e599cf4efc352361faefdc251",
-            "sha1": "729707f47f2d06b85009c43d4b9291111b1df422",
-            "sha256": "b0398a3559532ff7c5b7896c0ff9b55d466f5169969265a37e640909b140cba3"            ,"evidenceCollected": {
+            "fileName": "patientflags-3.0.11-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/patientflags-3.0.11-SNAPSHOT.jar"
+,"md5": "6ba6e27d9eba8ed4e683e2c62e23d9b7",
+            "sha1": "f1aadd9763e36df5bb9347e8586c0eabdf35c16b",
+            "sha256": "b391040faa6d248007ff20fd8a52c39f86db98734cee782207086536e5328946"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -8204,7 +8204,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "21"
+                            "value": "1.8"
                         }
                 ],
                 "productEvidence": [
@@ -8234,7 +8234,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "21"
+                            "value": "1.8"
                     }
                 ],
                 "versionEvidence": [
@@ -8250,81 +8250,81 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "4.0.0.snapshot"
+                        "value": "3.0.11.snapshot"
                     }
 ,                    {
                         "type": "version",
                         "confidence": "LOW",
                         "source": "Manifest",
                         "name": "build-jdk-spec",
-                        "value": "21"
+                        "value": "1.8"
                     }
 ,                    {
                         "type": "version",
                         "confidence": "MEDIUM",
                         "source": "Manifest",
                         "name": "java-version",
-                        "value": "21"
+                        "value": "8"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "patientflags-api-4.0.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/api\/target\/patientflags-api-4.0.0-SNAPSHOT.jar"
-,"md5": "898086b9facb5d0fb55cab38cf372f42",
-            "sha1": "ad6d330ed6a391967880d5fe55427df433810b41",
-            "sha256": "552fa05be9665ab527033777ebb0f15acbb5533bfc0de13500561a7ac29ae38e","description": "API project for Patient Flags Module"            ,"relatedDependencies": [
+            "fileName": "patientflags-api-3.0.11-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/api\/target\/patientflags-api-3.0.11-SNAPSHOT.jar"
+,"md5": "0576114f8f50ab1abc25dec05e2dab2b",
+            "sha1": "3c20f67526b83bb13905b85cf71a24655f1e282d",
+            "sha256": "b2e5c318ecdcf547372c2f95152f34d156cd223e713eff1a6a9f6c8c111af8ab","description": "API project for Patient Flags Module"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "patientflags-api-4.0.0-SNAPSHOT.jar",
-                    "filePath": "\/github\/workspace\/omod\/target\/patientflags-4.0.0-SNAPSHOT\/lib\/patientflags-api-4.0.0-SNAPSHOT.jar"
-,"sha256": "552fa05be9665ab527033777ebb0f15acbb5533bfc0de13500561a7ac29ae38e",
-                    "sha1": "ad6d330ed6a391967880d5fe55427df433810b41",
-                    "md5": "898086b9facb5d0fb55cab38cf372f42"
+                    "fileName": "patientflags-api-3.0.11-SNAPSHOT.jar",
+                    "filePath": "\/github\/workspace\/omod\/target\/patientflags-3.0.11-SNAPSHOT\/lib\/patientflags-api-3.0.11-SNAPSHOT.jar"
+,"sha256": "b2e5c318ecdcf547372c2f95152f34d156cd223e713eff1a6a9f6c8c111af8ab",
+                    "sha1": "3c20f67526b83bb13905b85cf71a24655f1e282d",
+                    "md5": "0576114f8f50ab1abc25dec05e2dab2b"
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "patientflags-api-metadata-4.0.0-SNAPSHOT.jar",
-                    "filePath": "\/github\/workspace\/api-metadata\/target\/patientflags-api-metadata-4.0.0-SNAPSHOT.jar"
-,"sha256": "f3837548a2ee28f6d6245f4de446922024643487651e4a7fb09ffa6091bf1415",
-                    "sha1": "3e1d8fcbf19b1aa9320b5ade118425bc1eebc317",
-                    "md5": "4af33d910c1f410a0393f41db9afa23f",
+                    "fileName": "patientflags-api-metadata-3.0.11-SNAPSHOT.jar",
+                    "filePath": "\/github\/workspace\/api-metadata\/target\/patientflags-api-metadata-3.0.11-SNAPSHOT.jar"
+,"sha256": "ca02af5bf9cb42b3c1ad748259c492e281ae071cfeef2664c964612be763fcb9",
+                    "sha1": "a72ec7565b0efc954d55649dc2ac4a67eb922395",
+                    "md5": "9c71b0ef724a96dad35bf2dfeb0aac88",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/patientflags-api-metadata@4.0.0-SNAPSHOT"
+                                "id": "pkg:maven/org.openmrs.module/patientflags-api-metadata@3.0.11-SNAPSHOT"
                             }
                     ]
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "patientflags-api-metadata-4.0.0-SNAPSHOT.jar",
-                    "filePath": "\/github\/workspace\/omod\/target\/patientflags-4.0.0-SNAPSHOT\/lib\/patientflags-api-metadata-4.0.0-SNAPSHOT.jar"
-,"sha256": "f3837548a2ee28f6d6245f4de446922024643487651e4a7fb09ffa6091bf1415",
-                    "sha1": "3e1d8fcbf19b1aa9320b5ade118425bc1eebc317",
-                    "md5": "4af33d910c1f410a0393f41db9afa23f"
+                    "fileName": "patientflags-api-metadata-3.0.11-SNAPSHOT.jar",
+                    "filePath": "\/github\/workspace\/omod\/target\/patientflags-3.0.11-SNAPSHOT\/lib\/patientflags-api-metadata-3.0.11-SNAPSHOT.jar"
+,"sha256": "ca02af5bf9cb42b3c1ad748259c492e281ae071cfeef2664c964612be763fcb9",
+                    "sha1": "a72ec7565b0efc954d55649dc2ac4a67eb922395",
+                    "md5": "9c71b0ef724a96dad35bf2dfeb0aac88"
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "patientflags-fhir-4.0.0-SNAPSHOT.jar",
-                    "filePath": "\/github\/workspace\/fhir\/target\/patientflags-fhir-4.0.0-SNAPSHOT.jar"
-,"sha256": "f03cc2b717f2e294e6efb3210aa1bca4016c308e489bbe71fc9cbd91e7f84e9d",
-                    "sha1": "9ac9c2ef7610bf271e537ba601613b8793d14a95",
-                    "md5": "2cc8e06e2ecaed09bd3f4a017860fdc8",
+                    "fileName": "patientflags-fhir-3.0.11-SNAPSHOT.jar",
+                    "filePath": "\/github\/workspace\/fhir\/target\/patientflags-fhir-3.0.11-SNAPSHOT.jar"
+,"sha256": "63413e3cfb29dbbef3d97880f6bddf3c7d6574f3c8d70bfd7273dc3ce7ad689d",
+                    "sha1": "54ad778a3a4350944250dfa0128e747e93f53a18",
+                    "md5": "240c72b1403eb76cdbb4d30b45520395",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/patientflags-fhir@4.0.0-SNAPSHOT"
+                                "id": "pkg:maven/org.openmrs.module/patientflags-fhir@3.0.11-SNAPSHOT"
                             }
                     ]
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "patientflags-fhir-4.0.0-SNAPSHOT.jar",
-                    "filePath": "\/github\/workspace\/omod\/target\/patientflags-4.0.0-SNAPSHOT\/lib\/patientflags-fhir-4.0.0-SNAPSHOT.jar"
-,"sha256": "f03cc2b717f2e294e6efb3210aa1bca4016c308e489bbe71fc9cbd91e7f84e9d",
-                    "sha1": "9ac9c2ef7610bf271e537ba601613b8793d14a95",
-                    "md5": "2cc8e06e2ecaed09bd3f4a017860fdc8"
+                    "fileName": "patientflags-fhir-3.0.11-SNAPSHOT.jar",
+                    "filePath": "\/github\/workspace\/omod\/target\/patientflags-3.0.11-SNAPSHOT\/lib\/patientflags-fhir-3.0.11-SNAPSHOT.jar"
+,"sha256": "63413e3cfb29dbbef3d97880f6bddf3c7d6574f3c8d70bfd7273dc3ce7ad689d",
+                    "sha1": "54ad778a3a4350944250dfa0128e747e93f53a18",
+                    "md5": "240c72b1403eb76cdbb4d30b45520395"
                 }
             ]
             ,"evidenceCollected": {
@@ -8369,7 +8369,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "21"
+                            "value": "1.8"
                         }
 ,{
                             "type": "vendor",
@@ -8441,7 +8441,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "21"
+                            "value": "1.8"
                     }
 ,{
                             "type": "product",
@@ -8478,18 +8478,18 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "4.0.0-SNAPSHOT"
+                        "value": "3.0.11-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/patientflags-api@4.0.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/patientflags-api@3.0.11-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:4.0.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A4.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:3.0.11:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.0.11%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
