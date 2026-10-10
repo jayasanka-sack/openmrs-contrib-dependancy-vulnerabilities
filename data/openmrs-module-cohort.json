@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-10-10T16:18:42Z"
+                "timestamp": "2026-09-03T15:05:29Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-10-10T15:16:58Z"
+                "timestamp": "2026-09-03T14:54:13Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-10-10T16:18:42Z"
+                "timestamp": "2026-09-03T15:05:29Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-10-10T15:16:58Z"
+                "timestamp": "2026-09-03T14:54:13Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-cohort",
-        "reportDate": "2026-10-10T18:26:57.054710523Z",
+        "reportDate": "2026-09-03T15:31:00.245277854Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -39,9 +39,9 @@
             "isVirtual": false,
             "fileName": "cohort-4.0.0-SNAPSHOT.jar (shaded: org.openmrs.module:cohort-omod:4.0.0-SNAPSHOT)",
             "filePath": "\/github\/workspace\/omod\/target\/cohort-4.0.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/cohort-omod\/pom.xml"
-,"md5": "fec34e2f136dbc3f707709c2820ec1a0",
-            "sha1": "eef5fbfdeabb7a316bcddd6d62fcd5f0d14dfd75",
-            "sha256": "ef0c2899c11ee398b14454cee58d48b606ea3d33ccf26c3ebcfdef3cd6ba7447","description": "OMOD project to support Cohort-level encounters and observations and to create these encounters via a\n        REST interface\n    "            ,"evidenceCollected": {
+,"md5": "410bf6c8312417d7d78dc50b04abc438",
+            "sha1": "4e4fd7871e3c80e1a646bab2ad5aa6f9ce8461a7",
+            "sha256": "74c46a8a1b98ec900caca1fe6b13b303fc43287d5143ee7b6ec6a31c8e8c2831","description": "OMOD project to support Cohort-level encounters and observations and to create these encounters via a\n        REST interface\n    "            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -125,9 +125,9 @@
             "isVirtual": false,
             "fileName": "cohort-4.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/cohort-4.0.0-SNAPSHOT.jar"
-,"md5": "93100b4b2711006655c1acb5a9af9031",
-            "sha1": "4e268dd6f154322cd01de0f5779825944c6c5470",
-            "sha256": "efebea57bb314c6d3cfcab85a26193a393c7079932803b9521f8e34a386cc32f"            ,"evidenceCollected": {
+,"md5": "9212502b66484128791222ad9f42e722",
+            "sha1": "4df68e00747f6460ec5d8fa0bead934ccdd9d990",
+            "sha256": "108e5eddc80574e2d9314b5cc8d603b2d17932e3bd945523d6b5c21201fcb611"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -162,7 +162,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "21"
+                            "value": "1.8"
                         }
                 ],
                 "productEvidence": [
@@ -199,7 +199,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "21"
+                            "value": "1.8"
                     }
                 ],
                 "versionEvidence": [
@@ -222,14 +222,14 @@
                         "confidence": "LOW",
                         "source": "Manifest",
                         "name": "build-jdk-spec",
-                        "value": "21"
+                        "value": "1.8"
                     }
 ,                    {
                         "type": "version",
                         "confidence": "MEDIUM",
                         "source": "Manifest",
                         "name": "java-version",
-                        "value": "21"
+                        "value": "8"
                     }
                 ]
             }
@@ -238,16 +238,16 @@
             "isVirtual": false,
             "fileName": "cohort-api-4.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/cohort-api-4.0.0-SNAPSHOT.jar"
-,"md5": "08f7ec271b27ed7b750789bacbe3fd43",
-            "sha1": "fc0f29ed5b5b0d7dd72f60787dcb93fc93009008",
-            "sha256": "aff6bec9c5701a5a0099a14f249deb056635186700be01c65e2f578a11bfd719","description": "API project to support Cohort-level encounters and observations and to create these encounters via a\n        REST interface\n    "            ,"relatedDependencies": [
+,"md5": "7aae53b34c3c58580b2c0d247cf6a478",
+            "sha1": "cab7303045ae7229857a73285f8cbb3603473ca1",
+            "sha256": "19ccdf5b1b2688ab1262faaeb9efaf5d3d447957d8b44dd38c60c19cbbbdf436","description": "API project to support Cohort-level encounters and observations and to create these encounters via a\n        REST interface\n    "            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "cohort-api-4.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/cohort-4.0.0-SNAPSHOT\/lib\/cohort-api-4.0.0-SNAPSHOT.jar"
-,"sha256": "aff6bec9c5701a5a0099a14f249deb056635186700be01c65e2f578a11bfd719",
-                    "sha1": "fc0f29ed5b5b0d7dd72f60787dcb93fc93009008",
-                    "md5": "08f7ec271b27ed7b750789bacbe3fd43"
+,"sha256": "19ccdf5b1b2688ab1262faaeb9efaf5d3d447957d8b44dd38c60c19cbbbdf436",
+                    "sha1": "cab7303045ae7229857a73285f8cbb3603473ca1",
+                    "md5": "7aae53b34c3c58580b2c0d247cf6a478"
                 }
             ]
             ,"evidenceCollected": {
@@ -292,7 +292,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "21"
+                            "value": "1.8"
                         }
 ,{
                             "type": "vendor",
@@ -364,7 +364,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "21"
+                            "value": "1.8"
                     }
 ,{
                             "type": "product",
