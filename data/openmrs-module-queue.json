@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-10-04T15:54:37Z"
+                "timestamp": "2026-10-10T16:18:42Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-10-04T15:16:33Z"
+                "timestamp": "2026-10-10T15:16:58Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-10-04T15:54:37Z"
+                "timestamp": "2026-10-10T16:18:42Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-10-04T15:16:33Z"
+                "timestamp": "2026-10-10T15:16:58Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-queue",
-        "reportDate": "2026-10-05T10:57:33.066396621Z",
+        "reportDate": "2026-10-10T18:29:26.616549021Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -37,11 +37,11 @@
     "dependencies": [
 {
             "isVirtual": false,
-            "fileName": "queue-3.1.0-SNAPSHOT-javadoc.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/queue-3.1.0-SNAPSHOT-javadoc.jar"
-,"md5": "822f054bcb469b26b32a4cef3301f242",
-            "sha1": "8229dd0443bbed45f448c3ad0d65bdf6e5210b64",
-            "sha256": "e1d3f8b7d21d67f5d36fe1b7ae0adb7a5575483d681456b78247809ba6f43db7"            ,"evidenceCollected": {
+            "fileName": "queue-4.0.0-SNAPSHOT-javadoc.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/queue-4.0.0-SNAPSHOT-javadoc.jar"
+,"md5": "e906619047d35060fd69d9ac16967714",
+            "sha1": "acf4e99d05a74365720f101eeee1d52150a9560e",
+            "sha256": "ee8a9072d826a420fcd20b16f636f5266ef983e95cf3710e2870916d9d703fd2"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -73,71 +73,146 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "3.1.0.snapshot"
+                        "value": "4.0.0.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "queue-3.1.0-SNAPSHOT-sources.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/queue-3.1.0-SNAPSHOT-sources.jar"
-,"md5": "566616268556d038c69760c394e6290e",
-            "sha1": "0d4a7040291bd05cb5bd8c7a6126fae36ee431f8",
-            "sha256": "e8ec4b4ad9024e56351d9723516ab875de2d08945e0d3805dc9db70c26ca4a3b"            ,"evidenceCollected": {
-                "vendorEvidence": [
-{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "file",
-                            "name": "name",
-                            "value": "queue"
-                        }
-                ],
-                "productEvidence": [
-{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "file",
-                            "name": "name",
-                            "value": "queue"
-                    }
-                ],
-                "versionEvidence": [
-                    {
-                        "type": "version",
-                        "confidence": "MEDIUM",
-                        "source": "file",
-                        "name": "name",
-                        "value": "queue"
-                    }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGH",
-                        "source": "file",
-                        "name": "version",
-                        "value": "3.1.0.snapshot"
-                    }
-                ]
-            }
-
-        },{
-            "isVirtual": false,
-            "fileName": "queue-3.1.0-SNAPSHOT-tests.jar (shaded: org.openmrs.module:queue-omod:3.1.0-SNAPSHOT)",
-            "filePath": "\/github\/workspace\/omod\/target\/queue-3.1.0-SNAPSHOT-tests.jar\/META-INF\/maven\/org.openmrs.module\/queue-omod\/pom.xml"
-,"md5": "48b304eda2941ec26819a6063f08f339",
-            "sha1": "a046cc654e38941b8a709329279bd802940638d0",
-            "sha256": "24b88f5d095b52dfc4571e29fd892853cae264305a75e33fb17045dbcc592917","description": "Omod submodule for Queue"            ,"relatedDependencies": [
+            "fileName": "queue-4.0.0-SNAPSHOT-javadoc.jar: member-search-index.js",
+            "filePath": "\/github\/workspace\/omod\/target\/queue-4.0.0-SNAPSHOT-javadoc.jar\/member-search-index.js"
+,"md5": "7988c5d22e7b19fb96091a8f91a5b554",
+            "sha1": "408b6c77f5eaf15d54f52992ba412fc3b94a2bed",
+            "sha256": "965d3dbfab4b39b6584b6a7929983b01a456557a1d4d8c6ee03ee50b49acb4f2"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "queue-3.1.0-SNAPSHOT.jar (shaded: org.openmrs.module:queue-omod:3.1.0-SNAPSHOT)",
-                    "filePath": "\/github\/workspace\/omod\/target\/queue-3.1.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/queue-omod\/pom.xml"
-,"sha256": "24b88f5d095b52dfc4571e29fd892853cae264305a75e33fb17045dbcc592917",
-                    "sha1": "a046cc654e38941b8a709329279bd802940638d0",
-                    "md5": "48b304eda2941ec26819a6063f08f339",
+                    "fileName": "member-search-index.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/member-search-index.js"
+,"sha256": "965d3dbfab4b39b6584b6a7929983b01a456557a1d4d8c6ee03ee50b49acb4f2",
+                    "sha1": "408b6c77f5eaf15d54f52992ba412fc3b94a2bed",
+                    "md5": "7988c5d22e7b19fb96091a8f91a5b554"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "queue-4.0.0-SNAPSHOT-javadoc.jar: package-search-index.js",
+            "filePath": "\/github\/workspace\/omod\/target\/queue-4.0.0-SNAPSHOT-javadoc.jar\/package-search-index.js"
+,"md5": "61eec0f20e292a4f62c5dc1ecb2a3618",
+            "sha1": "480c803af5bd72f9f6633b9ea5225ed2afecbebe",
+            "sha256": "24a9e6f242699641181c399634086293177acf47db50d7e7afc422955333f602"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "package-search-index.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/package-search-index.js"
+,"sha256": "24a9e6f242699641181c399634086293177acf47db50d7e7afc422955333f602",
+                    "sha1": "480c803af5bd72f9f6633b9ea5225ed2afecbebe",
+                    "md5": "61eec0f20e292a4f62c5dc1ecb2a3618"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "queue-4.0.0-SNAPSHOT-javadoc.jar: type-search-index.js",
+            "filePath": "\/github\/workspace\/omod\/target\/queue-4.0.0-SNAPSHOT-javadoc.jar\/type-search-index.js"
+,"md5": "ebecc696a6680d824ad780415740f962",
+            "sha1": "140689bd3a707c245f69eb5e818d61c088dc67a9",
+            "sha256": "38284670a44ed571a9024fb9a4e62fb68b4b27996247e4b434e666e296ff1f19"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "type-search-index.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/type-search-index.js"
+,"sha256": "38284670a44ed571a9024fb9a4e62fb68b4b27996247e4b434e666e296ff1f19",
+                    "sha1": "140689bd3a707c245f69eb5e818d61c088dc67a9",
+                    "md5": "ebecc696a6680d824ad780415740f962"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "queue-4.0.0-SNAPSHOT-sources.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/queue-4.0.0-SNAPSHOT-sources.jar"
+,"md5": "76653705aa5528efb7eb18f00c24fbce",
+            "sha1": "f22f95b4b62c864743ccfcf55bb5f6c33cb02b9c",
+            "sha256": "07a43d43c9d8c62ffd3bf17c93471efa160b935e3c31e0ee4a7c9bb742959412"            ,"evidenceCollected": {
+                "vendorEvidence": [
+{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "queue"
+                        }
+                ],
+                "productEvidence": [
+{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "queue"
+                    }
+                ],
+                "versionEvidence": [
+                    {
+                        "type": "version",
+                        "confidence": "MEDIUM",
+                        "source": "file",
+                        "name": "name",
+                        "value": "queue"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGH",
+                        "source": "file",
+                        "name": "version",
+                        "value": "4.0.0.snapshot"
+                    }
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "queue-4.0.0-SNAPSHOT-tests.jar (shaded: org.openmrs.module:queue-omod:4.0.0-SNAPSHOT)",
+            "filePath": "\/github\/workspace\/omod\/target\/queue-4.0.0-SNAPSHOT-tests.jar\/META-INF\/maven\/org.openmrs.module\/queue-omod\/pom.xml"
+,"md5": "0890b38e7bddb54fb7dd5adbf06e4589",
+            "sha1": "f7c27dab4742e0a75d1f27a5b8bf37db432e7dc5",
+            "sha256": "aa7241682849174a4738c3d082698681ca7492ba03a4f036f34c1f501561dcca","description": "Omod submodule for Queue"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "queue-4.0.0-SNAPSHOT.jar (shaded: org.openmrs.module:queue-omod:4.0.0-SNAPSHOT)",
+                    "filePath": "\/github\/workspace\/omod\/target\/queue-4.0.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/queue-omod\/pom.xml"
+,"sha256": "aa7241682849174a4738c3d082698681ca7492ba03a4f036f34c1f501561dcca",
+                    "sha1": "f7c27dab4742e0a75d1f27a5b8bf37db432e7dc5",
+                    "md5": "0890b38e7bddb54fb7dd5adbf06e4589",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/queue-omod@3.1.0-SNAPSHOT"
+                                "id": "pkg:maven/org.openmrs.module/queue-omod@4.0.0-SNAPSHOT"
                             }
                     ]
                 }
@@ -209,26 +284,26 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "3.1.0-SNAPSHOT"
+                        "value": "4.0.0-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/queue-omod@3.1.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/queue-omod@4.0.0-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:3.1.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.1.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:4.0.0:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A4.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
-            "fileName": "queue-3.1.0-SNAPSHOT-tests.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/queue-3.1.0-SNAPSHOT-tests.jar"
-,"md5": "047a4711b3ae0212f5d6f7bece8abfc1",
-            "sha1": "7ecf4e61a55c43107a3c7eda3a648660ff6dafd5",
-            "sha256": "9767ffee16da79c7f624094a66d4fb2b191ee7bd17de1aa186082c553dc3ca9c"            ,"evidenceCollected": {
+            "fileName": "queue-4.0.0-SNAPSHOT-tests.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/queue-4.0.0-SNAPSHOT-tests.jar"
+,"md5": "2ba4e4dd7d39cd5189454f6151a7355d",
+            "sha1": "f57d70c052ac3fc6dd91b53316b96a2c980d6dd9",
+            "sha256": "aa5f1ca549eb8b879eae4187094da4a6694f3ed9a1866dc6b5661026179cc809"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -263,7 +338,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "1.8"
+                            "value": "21"
                         }
                 ],
                 "productEvidence": [
@@ -300,7 +375,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "1.8"
+                            "value": "21"
                     }
                 ],
                 "versionEvidence": [
@@ -316,32 +391,32 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "3.1.0.snapshot"
+                        "value": "4.0.0.snapshot"
                     }
 ,                    {
                         "type": "version",
                         "confidence": "LOW",
                         "source": "Manifest",
                         "name": "build-jdk-spec",
-                        "value": "1.8"
+                        "value": "21"
                     }
 ,                    {
                         "type": "version",
                         "confidence": "MEDIUM",
                         "source": "Manifest",
                         "name": "java-version",
-                        "value": "8"
+                        "value": "21"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "queue-3.1.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/queue-3.1.0-SNAPSHOT.jar"
-,"md5": "9d68f90ff2c19934abf7e86c924c31a4",
-            "sha1": "140e99cd16d0dd8b337b72680d218bda78cc5786",
-            "sha256": "713d591178633b8d6abe59e9d1677125583eea707037d3227f11507bdb67213e"            ,"evidenceCollected": {
+            "fileName": "queue-4.0.0-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/queue-4.0.0-SNAPSHOT.jar"
+,"md5": "73997e1df2554e94559b6c9dac7af097",
+            "sha1": "0ee254f765e704f085c810aafaf56922fc937c0e",
+            "sha256": "f6fef178a9c44337d28fe3533413eda6bb2adc5a5f408cae0e8f8647428420ce"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -376,7 +451,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "1.8"
+                            "value": "21"
                         }
                 ],
                 "productEvidence": [
@@ -413,7 +488,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "1.8"
+                            "value": "21"
                     }
                 ],
                 "versionEvidence": [
@@ -429,32 +504,32 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "3.1.0.snapshot"
+                        "value": "4.0.0.snapshot"
                     }
 ,                    {
                         "type": "version",
                         "confidence": "LOW",
                         "source": "Manifest",
                         "name": "build-jdk-spec",
-                        "value": "1.8"
+                        "value": "21"
                     }
 ,                    {
                         "type": "version",
                         "confidence": "MEDIUM",
                         "source": "Manifest",
                         "name": "java-version",
-                        "value": "8"
+                        "value": "21"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "queue-api-3.1.0-SNAPSHOT-javadoc.jar",
-            "filePath": "\/github\/workspace\/api\/target\/queue-api-3.1.0-SNAPSHOT-javadoc.jar"
-,"md5": "33511b8086be4a8b9ea37511c2b847cf",
-            "sha1": "2a7783ee63047d9c6beace23eda6290f9fd40f63",
-            "sha256": "b972ed748e721e8299480c49e2126135a5b51ddcdc0aae637188852d9abe49f6"            ,"evidenceCollected": {
+            "fileName": "queue-api-4.0.0-SNAPSHOT-javadoc.jar",
+            "filePath": "\/github\/workspace\/api\/target\/queue-api-4.0.0-SNAPSHOT-javadoc.jar"
+,"md5": "78001d89c98afed311f2a5188a54b274",
+            "sha1": "5c1d355f848eb567f14e682a38893788588746c3",
+            "sha256": "d84101d6c567342922e0714fbaa8f39fbd37ce7a21a309361bd6d4f7bdc7fe42"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -486,41 +561,214 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "3.1.0.snapshot"
+                        "value": "4.0.0.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "queue-api-3.1.0-SNAPSHOT-javadoc.jar: script.js",
-            "filePath": "\/github\/workspace\/api\/target\/queue-api-3.1.0-SNAPSHOT-javadoc.jar\/script.js"
-,"md5": "4a010b8264c9873452f055748133bb29",
-            "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
-            "sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7"            ,"relatedDependencies": [
+            "fileName": "queue-api-4.0.0-SNAPSHOT-javadoc.jar: jquery-3.7.1.min.js",
+            "filePath": "\/github\/workspace\/api\/target\/queue-api-4.0.0-SNAPSHOT-javadoc.jar\/script-dir\/jquery-3.7.1.min.js"
+,"md5": "2c872dbe60f4ba70fb85356113d8b35e",
+            "sha1": "ee48592d1fff952fcf06ce0b666ed4785493afdc",
+            "sha256": "fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "queue-3.1.0-SNAPSHOT-javadoc.jar: script.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/queue-3.1.0-SNAPSHOT-javadoc.jar\/script.js"
-,"sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7",
-                    "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
-                    "md5": "4a010b8264c9873452f055748133bb29"
+                    "fileName": "jquery-3.7.1.min.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/script-dir\/jquery-3.7.1.min.js"
+,"sha256": "fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a",
+                    "sha1": "ee48592d1fff952fcf06ce0b666ed4785493afdc",
+                    "md5": "2c872dbe60f4ba70fb85356113d8b35e"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "jquery-3.7.1.min.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/script-dir\/jquery-3.7.1.min.js"
+,"sha256": "fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a",
+                    "sha1": "ee48592d1fff952fcf06ce0b666ed4785493afdc",
+                    "md5": "2c872dbe60f4ba70fb85356113d8b35e"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "queue-4.0.0-SNAPSHOT-javadoc.jar: jquery-3.7.1.min.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/queue-4.0.0-SNAPSHOT-javadoc.jar\/script-dir\/jquery-3.7.1.min.js"
+,"sha256": "fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a",
+                    "sha1": "ee48592d1fff952fcf06ce0b666ed4785493afdc",
+                    "md5": "2c872dbe60f4ba70fb85356113d8b35e"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "queue-api-4.0.0-SNAPSHOT-javadoc.jar: jquery-ui.min.js",
+            "filePath": "\/github\/workspace\/api\/target\/queue-api-4.0.0-SNAPSHOT-javadoc.jar\/script-dir\/jquery-ui.min.js"
+,"md5": "ab481ee8cd3ebac4edfcbd2cae5b0dde",
+            "sha1": "a3df331b23b1dc7d01d219cf426ff3148da3ac33",
+            "sha256": "4c0b2b6513452adf188402da32faea446b326e0a3362eda6fa8603e73594a567"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "jquery-ui.min.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/script-dir\/jquery-ui.min.js"
+,"sha256": "4c0b2b6513452adf188402da32faea446b326e0a3362eda6fa8603e73594a567",
+                    "sha1": "a3df331b23b1dc7d01d219cf426ff3148da3ac33",
+                    "md5": "ab481ee8cd3ebac4edfcbd2cae5b0dde"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "jquery-ui.min.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/script-dir\/jquery-ui.min.js"
+,"sha256": "4c0b2b6513452adf188402da32faea446b326e0a3362eda6fa8603e73594a567",
+                    "sha1": "a3df331b23b1dc7d01d219cf426ff3148da3ac33",
+                    "md5": "ab481ee8cd3ebac4edfcbd2cae5b0dde"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "queue-4.0.0-SNAPSHOT-javadoc.jar: jquery-ui.min.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/queue-4.0.0-SNAPSHOT-javadoc.jar\/script-dir\/jquery-ui.min.js"
+,"sha256": "4c0b2b6513452adf188402da32faea446b326e0a3362eda6fa8603e73594a567",
+                    "sha1": "a3df331b23b1dc7d01d219cf426ff3148da3ac33",
+                    "md5": "ab481ee8cd3ebac4edfcbd2cae5b0dde"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "queue-api-4.0.0-SNAPSHOT-javadoc.jar: member-search-index.js",
+            "filePath": "\/github\/workspace\/api\/target\/queue-api-4.0.0-SNAPSHOT-javadoc.jar\/member-search-index.js"
+,"md5": "ed5c76fabac988421d103bd079678f17",
+            "sha1": "09a7d1915784af1d66e34fbe754dbed82c10b18f",
+            "sha256": "f6dacb16da1dcb96aea94d602f540f2519418b1ed7bb9a3fbe6f210718668e35"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "member-search-index.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/member-search-index.js"
+,"sha256": "f6dacb16da1dcb96aea94d602f540f2519418b1ed7bb9a3fbe6f210718668e35",
+                    "sha1": "09a7d1915784af1d66e34fbe754dbed82c10b18f",
+                    "md5": "ed5c76fabac988421d103bd079678f17"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "queue-api-4.0.0-SNAPSHOT-javadoc.jar: module-search-index.js",
+            "filePath": "\/github\/workspace\/api\/target\/queue-api-4.0.0-SNAPSHOT-javadoc.jar\/module-search-index.js"
+,"md5": "a33da0f469acbd03f77bf407bac505f5",
+            "sha1": "1e996ce630c6e1ada3ea86d7b71dabca0180f8e8",
+            "sha256": "814a05983e3267d591c7e62b314eb8eb0504eee844c8a70d494f6edbaa0f4f18"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "module-search-index.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/module-search-index.js"
+,"sha256": "814a05983e3267d591c7e62b314eb8eb0504eee844c8a70d494f6edbaa0f4f18",
+                    "sha1": "1e996ce630c6e1ada3ea86d7b71dabca0180f8e8",
+                    "md5": "a33da0f469acbd03f77bf407bac505f5"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "module-search-index.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/module-search-index.js"
+,"sha256": "814a05983e3267d591c7e62b314eb8eb0504eee844c8a70d494f6edbaa0f4f18",
+                    "sha1": "1e996ce630c6e1ada3ea86d7b71dabca0180f8e8",
+                    "md5": "a33da0f469acbd03f77bf407bac505f5"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "queue-4.0.0-SNAPSHOT-javadoc.jar: module-search-index.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/queue-4.0.0-SNAPSHOT-javadoc.jar\/module-search-index.js"
+,"sha256": "814a05983e3267d591c7e62b314eb8eb0504eee844c8a70d494f6edbaa0f4f18",
+                    "sha1": "1e996ce630c6e1ada3ea86d7b71dabca0180f8e8",
+                    "md5": "a33da0f469acbd03f77bf407bac505f5"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "queue-api-4.0.0-SNAPSHOT-javadoc.jar: package-search-index.js",
+            "filePath": "\/github\/workspace\/api\/target\/queue-api-4.0.0-SNAPSHOT-javadoc.jar\/package-search-index.js"
+,"md5": "b3905ac6e4e94c575843c56d8606715f",
+            "sha1": "2c1fc032797607626623797fa9483fc714a09b62",
+            "sha256": "229bb2beacf19ed72c5ec46c1752dbf70dc58b6d09218c81c59389144ed45d53"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "package-search-index.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/package-search-index.js"
+,"sha256": "229bb2beacf19ed72c5ec46c1752dbf70dc58b6d09218c81c59389144ed45d53",
+                    "sha1": "2c1fc032797607626623797fa9483fc714a09b62",
+                    "md5": "b3905ac6e4e94c575843c56d8606715f"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "queue-api-4.0.0-SNAPSHOT-javadoc.jar: script.js",
+            "filePath": "\/github\/workspace\/api\/target\/queue-api-4.0.0-SNAPSHOT-javadoc.jar\/script.js"
+,"md5": "fb0964d2ee5c2076ddbe79bafec7d76d",
+            "sha1": "ecd203eaed76edd0f3250781f992e69d077f844e",
+            "sha256": "48e5c04d5ae481e9417f76ce4b64532e2c1040ec0470552007846337be17110b"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "queue-4.0.0-SNAPSHOT-javadoc.jar: script.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/queue-4.0.0-SNAPSHOT-javadoc.jar\/script.js"
+,"sha256": "48e5c04d5ae481e9417f76ce4b64532e2c1040ec0470552007846337be17110b",
+                    "sha1": "ecd203eaed76edd0f3250781f992e69d077f844e",
+                    "md5": "fb0964d2ee5c2076ddbe79bafec7d76d"
                 }
  , {
                     "isVirtual": false,
                     "fileName": "script.js",
                     "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/script.js"
-,"sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7",
-                    "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
-                    "md5": "4a010b8264c9873452f055748133bb29"
+,"sha256": "48e5c04d5ae481e9417f76ce4b64532e2c1040ec0470552007846337be17110b",
+                    "sha1": "ecd203eaed76edd0f3250781f992e69d077f844e",
+                    "md5": "fb0964d2ee5c2076ddbe79bafec7d76d"
                 }
  , {
                     "isVirtual": false,
                     "fileName": "script.js",
                     "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/script.js"
-,"sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7",
-                    "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
-                    "md5": "4a010b8264c9873452f055748133bb29"
+,"sha256": "48e5c04d5ae481e9417f76ce4b64532e2c1040ec0470552007846337be17110b",
+                    "sha1": "ecd203eaed76edd0f3250781f992e69d077f844e",
+                    "md5": "fb0964d2ee5c2076ddbe79bafec7d76d"
                 }
             ]
             ,"evidenceCollected": {
@@ -534,11 +782,159 @@
 
         },{
             "isVirtual": false,
-            "fileName": "queue-api-3.1.0-SNAPSHOT-sources.jar",
-            "filePath": "\/github\/workspace\/api\/target\/queue-api-3.1.0-SNAPSHOT-sources.jar"
-,"md5": "3fce743d480281e726d68d1ba67f4f92",
-            "sha1": "52a106847b64c75f3d788f37c383ba17f89b0e6c",
-            "sha256": "0ac8d787bcbedb4f2a44be07444889f6b54b68c24810ac9d1a2377f509bcf2e1"            ,"evidenceCollected": {
+            "fileName": "queue-api-4.0.0-SNAPSHOT-javadoc.jar: search-page.js",
+            "filePath": "\/github\/workspace\/api\/target\/queue-api-4.0.0-SNAPSHOT-javadoc.jar\/search-page.js"
+,"md5": "b99594c9ff2808dc809d261be5629172",
+            "sha1": "571cb40d3a44b94d36b410bf4faa6c13e2c9362d",
+            "sha256": "c3fc7c974b816f6bf9bae605019906d71635477d776418ce1126392308d7ae0c"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "queue-4.0.0-SNAPSHOT-javadoc.jar: search-page.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/queue-4.0.0-SNAPSHOT-javadoc.jar\/search-page.js"
+,"sha256": "c3fc7c974b816f6bf9bae605019906d71635477d776418ce1126392308d7ae0c",
+                    "sha1": "571cb40d3a44b94d36b410bf4faa6c13e2c9362d",
+                    "md5": "b99594c9ff2808dc809d261be5629172"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "search-page.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/search-page.js"
+,"sha256": "c3fc7c974b816f6bf9bae605019906d71635477d776418ce1126392308d7ae0c",
+                    "sha1": "571cb40d3a44b94d36b410bf4faa6c13e2c9362d",
+                    "md5": "b99594c9ff2808dc809d261be5629172"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "search-page.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/search-page.js"
+,"sha256": "c3fc7c974b816f6bf9bae605019906d71635477d776418ce1126392308d7ae0c",
+                    "sha1": "571cb40d3a44b94d36b410bf4faa6c13e2c9362d",
+                    "md5": "b99594c9ff2808dc809d261be5629172"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "queue-api-4.0.0-SNAPSHOT-javadoc.jar: search.js",
+            "filePath": "\/github\/workspace\/api\/target\/queue-api-4.0.0-SNAPSHOT-javadoc.jar\/search.js"
+,"md5": "25b37241068027556f585f9aebe51795",
+            "sha1": "858dcced0545676c93005e5bc50354718dd90ac2",
+            "sha256": "6e13e0f88217ee5dacac33fa57b0b835d71b894207f838712ee751363a828425"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "queue-4.0.0-SNAPSHOT-javadoc.jar: search.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/queue-4.0.0-SNAPSHOT-javadoc.jar\/search.js"
+,"sha256": "6e13e0f88217ee5dacac33fa57b0b835d71b894207f838712ee751363a828425",
+                    "sha1": "858dcced0545676c93005e5bc50354718dd90ac2",
+                    "md5": "25b37241068027556f585f9aebe51795"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "search.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/search.js"
+,"sha256": "6e13e0f88217ee5dacac33fa57b0b835d71b894207f838712ee751363a828425",
+                    "sha1": "858dcced0545676c93005e5bc50354718dd90ac2",
+                    "md5": "25b37241068027556f585f9aebe51795"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "search.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/search.js"
+,"sha256": "6e13e0f88217ee5dacac33fa57b0b835d71b894207f838712ee751363a828425",
+                    "sha1": "858dcced0545676c93005e5bc50354718dd90ac2",
+                    "md5": "25b37241068027556f585f9aebe51795"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "queue-api-4.0.0-SNAPSHOT-javadoc.jar: tag-search-index.js",
+            "filePath": "\/github\/workspace\/api\/target\/queue-api-4.0.0-SNAPSHOT-javadoc.jar\/tag-search-index.js"
+,"md5": "95810a7878ddd3f49d938eb6b5c0f1b2",
+            "sha1": "4d0358e131242bfb1a29d1db368e9e24381ad979",
+            "sha256": "e31bd7c6847cd8b49a884fe01244f740ad184cdb7aa6449830be21985158f0d9"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "queue-4.0.0-SNAPSHOT-javadoc.jar: tag-search-index.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/queue-4.0.0-SNAPSHOT-javadoc.jar\/tag-search-index.js"
+,"sha256": "e31bd7c6847cd8b49a884fe01244f740ad184cdb7aa6449830be21985158f0d9",
+                    "sha1": "4d0358e131242bfb1a29d1db368e9e24381ad979",
+                    "md5": "95810a7878ddd3f49d938eb6b5c0f1b2"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "tag-search-index.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/tag-search-index.js"
+,"sha256": "e31bd7c6847cd8b49a884fe01244f740ad184cdb7aa6449830be21985158f0d9",
+                    "sha1": "4d0358e131242bfb1a29d1db368e9e24381ad979",
+                    "md5": "95810a7878ddd3f49d938eb6b5c0f1b2"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "tag-search-index.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/tag-search-index.js"
+,"sha256": "e31bd7c6847cd8b49a884fe01244f740ad184cdb7aa6449830be21985158f0d9",
+                    "sha1": "4d0358e131242bfb1a29d1db368e9e24381ad979",
+                    "md5": "95810a7878ddd3f49d938eb6b5c0f1b2"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "queue-api-4.0.0-SNAPSHOT-javadoc.jar: type-search-index.js",
+            "filePath": "\/github\/workspace\/api\/target\/queue-api-4.0.0-SNAPSHOT-javadoc.jar\/type-search-index.js"
+,"md5": "5bd2dc7a964c58ffdcb49cf78fa1e5f7",
+            "sha1": "6c4ed92cda2b7360b3c3ec802f8c0b5d8f7e4d73",
+            "sha256": "a5d5da04aac63febd806c20cbf9dbfcc5d4d96b0ecf49aec82461171482eb034"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "type-search-index.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/type-search-index.js"
+,"sha256": "a5d5da04aac63febd806c20cbf9dbfcc5d4d96b0ecf49aec82461171482eb034",
+                    "sha1": "6c4ed92cda2b7360b3c3ec802f8c0b5d8f7e4d73",
+                    "md5": "5bd2dc7a964c58ffdcb49cf78fa1e5f7"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "queue-api-4.0.0-SNAPSHOT-sources.jar",
+            "filePath": "\/github\/workspace\/api\/target\/queue-api-4.0.0-SNAPSHOT-sources.jar"
+,"md5": "7c7a252a0b63996806ce676413c83312",
+            "sha1": "deb9954d5b10248d421b644c93a5a06a4d6a993b",
+            "sha256": "ec79bbd6ca960581ef747354d18cd7bb19e1377f7131100fdf770734fde1547f"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -570,38 +966,38 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "3.1.0.snapshot"
+                        "value": "4.0.0.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "queue-api-3.1.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/api\/target\/queue-api-3.1.0-SNAPSHOT.jar"
-,"md5": "4e4920ae0484c4a5df460ef7bc0ad313",
-            "sha1": "c2d01ca72abee1d2348c2e32f53aeed64b0c824c",
-            "sha256": "8bcf87addb60963a6fd42b1f1f36324bb30d12e41fb69d7014d00628b3980e85","description": "API project for Queue"            ,"relatedDependencies": [
+            "fileName": "queue-api-4.0.0-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/api\/target\/queue-api-4.0.0-SNAPSHOT.jar"
+,"md5": "c059864b7c22e525ea8f9aab676dd98f",
+            "sha1": "41653e4faa0fa4236eab0a31066879a7a51157e5",
+            "sha256": "f04da650210c90eae1a95f8f2e4c2b73a5333b6e434f08223bd03e4f88e4053a","description": "API project for Queue"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "queue-api-3.1.0-SNAPSHOT-tests.jar",
-                    "filePath": "\/github\/workspace\/api\/target\/queue-api-3.1.0-SNAPSHOT-tests.jar"
-,"sha256": "65cbee69aad81604120659d5fde978406f634d1de0761f0aa82543e5d29ab2ba",
-                    "sha1": "91d34edd434b3b0ff48906688c352e5cf4f6e002",
-                    "md5": "9db7f90a8e5f40baee4b2a45be9de117",
+                    "fileName": "queue-api-4.0.0-SNAPSHOT-tests.jar",
+                    "filePath": "\/github\/workspace\/api\/target\/queue-api-4.0.0-SNAPSHOT-tests.jar"
+,"sha256": "25c6c2fd5639b8ca2e99d92cac3fa81514da698c5c05fc5af7374f1609ea89b4",
+                    "sha1": "247cb175374175259ff8c5d562730c3c4c19a7e9",
+                    "md5": "9637418b69f4a0d787c520640ac4dec5",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/queue-api@3.1.0-SNAPSHOT"
+                                "id": "pkg:maven/org.openmrs.module/queue-api@4.0.0-SNAPSHOT"
                             }
                     ]
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "queue-api-3.1.0-SNAPSHOT.jar",
-                    "filePath": "\/github\/workspace\/omod\/target\/queue-3.1.0-SNAPSHOT\/lib\/queue-api-3.1.0-SNAPSHOT.jar"
-,"sha256": "8bcf87addb60963a6fd42b1f1f36324bb30d12e41fb69d7014d00628b3980e85",
-                    "sha1": "c2d01ca72abee1d2348c2e32f53aeed64b0c824c",
-                    "md5": "4e4920ae0484c4a5df460ef7bc0ad313"
+                    "fileName": "queue-api-4.0.0-SNAPSHOT.jar",
+                    "filePath": "\/github\/workspace\/omod\/target\/queue-4.0.0-SNAPSHOT\/lib\/queue-api-4.0.0-SNAPSHOT.jar"
+,"sha256": "f04da650210c90eae1a95f8f2e4c2b73a5333b6e434f08223bd03e4f88e4053a",
+                    "sha1": "41653e4faa0fa4236eab0a31066879a7a51157e5",
+                    "md5": "c059864b7c22e525ea8f9aab676dd98f"
                 }
             ]
             ,"evidenceCollected": {
@@ -646,7 +1042,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "1.8"
+                            "value": "21"
                         }
 ,{
                             "type": "vendor",
@@ -718,7 +1114,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "1.8"
+                            "value": "21"
                     }
 ,{
                             "type": "product",
@@ -755,36 +1151,36 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "3.1.0-SNAPSHOT"
+                        "value": "4.0.0-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/queue-api@3.1.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/queue-api@4.0.0-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:3.1.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.1.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:4.0.0:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A4.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
-            "fileName": "queue-integration-tests-3.1.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/integration-tests\/target\/queue-integration-tests-3.1.0-SNAPSHOT.jar"
-,"md5": "2f4c0e66e665d3d5929879d3d3d19568",
-            "sha1": "3a79ba1ae17a413df415c9c75fc21614894552c8",
-            "sha256": "7a9c23280ae356d9d2edcab6e61e895e73245a8f1105c1db343944270f65076f","description": "Integration Tests project for Queue"            ,"relatedDependencies": [
+            "fileName": "queue-integration-tests-4.0.0-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/integration-tests\/target\/queue-integration-tests-4.0.0-SNAPSHOT.jar"
+,"md5": "ce9fa0467a93df2fb87a55cd49b9863f",
+            "sha1": "15ba07bde9dc5afe47187569013a1b6f5d1b259a",
+            "sha256": "daefb724f9ad9d1662ca4f6055ac62c32c2ca42dad368aeb440daa4b34588835","description": "Integration Tests project for Queue"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "queue-integration-tests-3.1.0-SNAPSHOT-tests.jar",
-                    "filePath": "\/github\/workspace\/integration-tests\/target\/queue-integration-tests-3.1.0-SNAPSHOT-tests.jar"
-,"sha256": "c453fc7c85aa9c428ab2e77d6add8c4ff27652c72b311298c2de0794a7c4df9d",
-                    "sha1": "c0cbfdd4d1ccd91ab209e726d245db737d79a6bd",
-                    "md5": "3857ba47c437fbbe66c8ca5fcaf52f4d",
+                    "fileName": "queue-integration-tests-4.0.0-SNAPSHOT-tests.jar",
+                    "filePath": "\/github\/workspace\/integration-tests\/target\/queue-integration-tests-4.0.0-SNAPSHOT-tests.jar"
+,"sha256": "f49ab11d019f4efd0f0063867c41015f47f85ed9811e1d2b21b0fcb8b8510b89",
+                    "sha1": "9fd0a26086a7b4db3b59c45722492cecc3803cb1",
+                    "md5": "18d6a57cd7592df86a5c3be3ee172269",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/queue-integration-tests@3.1.0-SNAPSHOT"
+                                "id": "pkg:maven/org.openmrs.module/queue-integration-tests@4.0.0-SNAPSHOT"
                             }
                     ]
                 }
@@ -803,7 +1199,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "1.8"
+                            "value": "21"
                         }
 ,{
                             "type": "vendor",
@@ -847,7 +1243,7 @@
                             "confidence": "LOW",
                             "source": "Manifest",
                             "name": "build-jdk-spec",
-                            "value": "1.8"
+                            "value": "21"
                     }
 ,{
                             "type": "product",
@@ -884,18 +1280,18 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "3.1.0-SNAPSHOT"
+                        "value": "4.0.0-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/queue-integration-tests@3.1.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/queue-integration-tests@4.0.0-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:3.1.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.1.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:4.0.0:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A4.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         }    ]
 }
