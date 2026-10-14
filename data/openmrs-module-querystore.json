@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-10-06T17:20:25Z"
+                "timestamp": "2026-10-13T18:25:56Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-10-06T17:00:55Z"
+                "timestamp": "2026-10-13T18:00:56Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-10-06T17:20:25Z"
+                "timestamp": "2026-10-13T18:25:56Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-10-06T17:00:55Z"
+                "timestamp": "2026-10-13T18:00:56Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-querystore",
-        "reportDate": "2026-10-07T17:50:36.519544866Z",
+        "reportDate": "2026-10-14T02:06:45.918542416Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -2150,6 +2150,43 @@
                     }                ]
                 }, {
                 "source": "NVD",
+                "name": "CVE-2026-103009",
+                    "cvssv3": {
+                        "baseScore": 7.1
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "HIGH"
+                        ,"integrityImpact": "LOW"
+                        ,"availabilityImpact": "NONE"
+                        ,"baseSeverity": "HIGH"
+,"exploitabilityScore": "2.8","impactScore": "4.2","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-639"                    ],
+                "description": "Authorization Bypass Through User-Controlled Key (CWE-639) in Elasticsearch can lead to Information Disclosure via a specially crafted cross-cluster search request that references an unauthorized shard identifier. Elasticsearch contains an authorization bypass weakness in its handling of cross-cluster search requests made through the Remote Cluster Security (RCS) 2.0 model. An authorization check validates a request against one identifying attribute of the target shard, while a separate, independently-supplied identifying attribute in the same request determines which shard is actually accessed. A holder of a cross-cluster API key authorized for one index can craft a request whose two identifying attributes refer to different indices, causing the request to be authorized against an index they can access while actually operating against a different, unauthorized index. This can expose that index's document contents, field mappings, and other metadata, and in limited cases allows modification of retention-lease state on the unauthorized index.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-23-9-4-8-9-5-5-security-update-esa-2026-199\/390874","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.13.0","versionEndExcluding":"8.19.23"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.8"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.5.0","versionEndExcluding":"9.5.5"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
                 "name": "CVE-2026-78607",
                     "cvssv3": {
                         "baseScore": 7.1
@@ -2289,6 +2326,158 @@
                         "software": { 
                             "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
 ,"versionStartIncluding":"9.2.0","versionEndExcluding":"9.2.3"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-102411",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-770"                    ],
+                "description": "Allocation of Resources Without Limits or Throttling (CWE-770) in Elasticsearch can lead to Denial of Service via Excessive Allocation (CAPEC-130). Elasticsearch enforces a size limit on the user-supplied metadata field for each individual template resource, but does not limit the total memory used when multiple such resources are retrieved together. A user holding the *manage_index_templates* cluster privilege can register multiple resources each within the individual limit. Retrieving them together materializes all of their metadata values in memory at once, exhausting available heap and causing the affected node to fail with an out-of-memory error, resulting in a denial of service.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-9-4-7-9-5-3-8-19-23-security-update-esa-2026-192\/390865","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.23"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.7"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.5.0","versionEndExcluding":"9.5.3"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-103005",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-789"                    ],
+                "description": "Memory Allocation with Excessive Size Value (CWE-789) in Elasticsearch can lead to denial of service via Excessive Allocation (CAPEC-130). An authenticated user with connector management privileges could cause the cluster to allocate an uncontrolled amount of memory when connector resources with an excessively large `description` field are created and subsequently accessed, exhausting available heap memory and crashing the affected node.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-23-9-4-8-9-5-5-security-update-esa-2026-195\/390869","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.12.0","versionEndExcluding":"8.19.23"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndIncluding":"9.3.8"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.4.0","versionEndExcluding":"9.4.8"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.5.0","versionEndExcluding":"9.5.5"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-103006",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-674"                    ],
+                "description": "Uncontrolled Recursion (CWE-674) in Elasticsearch can lead to Denial of Service via a specially crafted, deeply nested request submitted to the aggregation feature of the search API. Elasticsearch contains an uncontrolled recursion weakness in its search aggregation processing. An authenticated user with read access to a single index can submit a specially crafted request containing deeply nested aggregation definitions. Processing this request triggers unbounded recursive execution that exhausts the server process's available resources, causing the affected node to terminate. The node does not recover automatically and requires manual intervention to restore service.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-21-9-4-6-9-5-2-security-update-esa-2026-196\/390870","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.21"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.6"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.5.0","versionEndExcluding":"9.5.2"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-103008",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-674"                    ],
+                "description": "Uncontrolled Recursion (CWE-674) in Elasticsearch can lead to Denial of Service via a specially crafted request that causes the server to construct and process a deeply nested data structure with no bound on recursion depth. Elasticsearch contains an uncontrolled recursion weakness in how it builds and serializes geometry values produced by scripted runtime fields. Unlike geometry supplied as text, which is subject to a nesting-depth limit, geometry constructed from a script's output is not bounded. An authenticated user with read access to a single index can submit a request defining such a field with a script that produces a deeply nested structure. Processing this request recurses past the available stack space, causing the affected node to terminate. The node does not recover automatically on all deployments and may require manual intervention to restore service.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-23-9-4-8-9-5-5-security-update-esa-2026-198\/390872","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.12.0","versionEndExcluding":"8.19.23"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.8"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.5.0","versionEndExcluding":"9.5.5"                        }
                     }                ]
                 }, {
                 "source": "NVD",
@@ -3765,6 +3954,43 @@
                     }                ]
                 }, {
                 "source": "NVD",
+                "name": "CVE-2026-103009",
+                    "cvssv3": {
+                        "baseScore": 7.1
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "HIGH"
+                        ,"integrityImpact": "LOW"
+                        ,"availabilityImpact": "NONE"
+                        ,"baseSeverity": "HIGH"
+,"exploitabilityScore": "2.8","impactScore": "4.2","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-639"                    ],
+                "description": "Authorization Bypass Through User-Controlled Key (CWE-639) in Elasticsearch can lead to Information Disclosure via a specially crafted cross-cluster search request that references an unauthorized shard identifier. Elasticsearch contains an authorization bypass weakness in its handling of cross-cluster search requests made through the Remote Cluster Security (RCS) 2.0 model. An authorization check validates a request against one identifying attribute of the target shard, while a separate, independently-supplied identifying attribute in the same request determines which shard is actually accessed. A holder of a cross-cluster API key authorized for one index can craft a request whose two identifying attributes refer to different indices, causing the request to be authorized against an index they can access while actually operating against a different, unauthorized index. This can expose that index's document contents, field mappings, and other metadata, and in limited cases allows modification of retention-lease state on the unauthorized index.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-23-9-4-8-9-5-5-security-update-esa-2026-199\/390874","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.13.0","versionEndExcluding":"8.19.23"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.8"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.5.0","versionEndExcluding":"9.5.5"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
                 "name": "CVE-2026-78607",
                     "cvssv3": {
                         "baseScore": 7.1
@@ -3904,6 +4130,158 @@
                         "software": { 
                             "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
 ,"versionStartIncluding":"9.2.0","versionEndExcluding":"9.2.3"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-102411",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-770"                    ],
+                "description": "Allocation of Resources Without Limits or Throttling (CWE-770) in Elasticsearch can lead to Denial of Service via Excessive Allocation (CAPEC-130). Elasticsearch enforces a size limit on the user-supplied metadata field for each individual template resource, but does not limit the total memory used when multiple such resources are retrieved together. A user holding the *manage_index_templates* cluster privilege can register multiple resources each within the individual limit. Retrieving them together materializes all of their metadata values in memory at once, exhausting available heap and causing the affected node to fail with an out-of-memory error, resulting in a denial of service.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-9-4-7-9-5-3-8-19-23-security-update-esa-2026-192\/390865","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.23"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.7"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.5.0","versionEndExcluding":"9.5.3"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-103005",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-789"                    ],
+                "description": "Memory Allocation with Excessive Size Value (CWE-789) in Elasticsearch can lead to denial of service via Excessive Allocation (CAPEC-130). An authenticated user with connector management privileges could cause the cluster to allocate an uncontrolled amount of memory when connector resources with an excessively large `description` field are created and subsequently accessed, exhausting available heap memory and crashing the affected node.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-23-9-4-8-9-5-5-security-update-esa-2026-195\/390869","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.12.0","versionEndExcluding":"8.19.23"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndIncluding":"9.3.8"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.4.0","versionEndExcluding":"9.4.8"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.5.0","versionEndExcluding":"9.5.5"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-103006",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-674"                    ],
+                "description": "Uncontrolled Recursion (CWE-674) in Elasticsearch can lead to Denial of Service via a specially crafted, deeply nested request submitted to the aggregation feature of the search API. Elasticsearch contains an uncontrolled recursion weakness in its search aggregation processing. An authenticated user with read access to a single index can submit a specially crafted request containing deeply nested aggregation definitions. Processing this request triggers unbounded recursive execution that exhausts the server process's available resources, causing the affected node to terminate. The node does not recover automatically and requires manual intervention to restore service.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-21-9-4-6-9-5-2-security-update-esa-2026-196\/390870","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.21"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.6"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.5.0","versionEndExcluding":"9.5.2"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-103008",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-674"                    ],
+                "description": "Uncontrolled Recursion (CWE-674) in Elasticsearch can lead to Denial of Service via a specially crafted request that causes the server to construct and process a deeply nested data structure with no bound on recursion depth. Elasticsearch contains an uncontrolled recursion weakness in how it builds and serializes geometry values produced by scripted runtime fields. Unlike geometry supplied as text, which is subject to a nesting-depth limit, geometry constructed from a script's output is not bounded. An authenticated user with read access to a single index can submit a request defining such a field with a script that produces a deeply nested structure. Processing this request recurses past the available stack space, causing the affected node to terminate. The node does not recover automatically on all deployments and may require manual intervention to restore service.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-23-9-4-8-9-5-5-security-update-esa-2026-198\/390872","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.12.0","versionEndExcluding":"8.19.23"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.8"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.5.0","versionEndExcluding":"9.5.5"                        }
                     }                ]
                 }, {
                 "source": "NVD",
@@ -7718,9 +8096,9 @@
             "isVirtual": false,
             "fileName": "querystore-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/querystore-1.0.0-SNAPSHOT.jar"
-,"md5": "43a5ffd15e3d74d8ecaf41fca38a7fd0",
-            "sha1": "b8a7151cf13f6f0c714b9dfa39e314c206496058",
-            "sha256": "a2e332b58ab753bc58ab0598264bafb98dc4f8c7c973d28e614862e99ef8cd84"            ,"evidenceCollected": {
+,"md5": "fcb63db8b1153d25464b952b9768cb8b",
+            "sha1": "626b7545166422787b2b27f561227a6df398f4a7",
+            "sha256": "26a3f3c33a667fc459f7835f890410ae6c7c4f670d7c987332f74e8472d07b6a"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -7824,16 +8202,16 @@
             "isVirtual": false,
             "fileName": "querystore-api-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/querystore-api-1.0.0-SNAPSHOT.jar"
-,"md5": "557eeae9e6f8e7e8b0699c5a75ed565a",
-            "sha1": "108cb2cc8ea9a602fdc8be37b06798a1d417f2f2",
-            "sha256": "f7267aa3419450bea6160e3bf52faee40862391c478c634caf5e575dc444db39","description": "API code for the OpenMRS Query Store Module."            ,"relatedDependencies": [
+,"md5": "e3fa0b3c921e0a5cb5e1c18972ed42e9",
+            "sha1": "047a349f2885ffae7360d5fe80ec6a6994b9aaab",
+            "sha256": "b4866232cf2fbbc9ec8d8cf53418a980daa7bf3de8f5952c7b7ad4bea6ff59cc","description": "API code for the OpenMRS Query Store Module."            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "querystore-api-1.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/querystore-1.0.0-SNAPSHOT\/lib\/querystore-api-1.0.0-SNAPSHOT.jar"
-,"sha256": "f7267aa3419450bea6160e3bf52faee40862391c478c634caf5e575dc444db39",
-                    "sha1": "108cb2cc8ea9a602fdc8be37b06798a1d417f2f2",
-                    "md5": "557eeae9e6f8e7e8b0699c5a75ed565a"
+,"sha256": "b4866232cf2fbbc9ec8d8cf53418a980daa7bf3de8f5952c7b7ad4bea6ff59cc",
+                    "sha1": "047a349f2885ffae7360d5fe80ec6a6994b9aaab",
+                    "md5": "e3fa0b3c921e0a5cb5e1c18972ed42e9"
                 }
             ]
             ,"evidenceCollected": {
