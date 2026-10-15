@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-10-01T17:26:38Z"
+                "timestamp": "2026-10-15T15:40:19Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-10-01T17:17:36Z"
+                "timestamp": "2026-10-14T15:41:49Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-10-01T17:26:38Z"
+                "timestamp": "2026-10-15T15:40:19Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-10-01T17:17:36Z"
+                "timestamp": "2026-10-14T15:41:49Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-emrapi",
-        "reportDate": "2026-10-02T13:46:08.462616339Z",
+        "reportDate": "2026-10-15T17:29:32.089772612Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -37,11 +37,11 @@
     "dependencies": [
 {
             "isVirtual": false,
-            "fileName": "emrapi-3.5.0-SNAPSHOT-javadoc.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.5.0-SNAPSHOT-javadoc.jar"
-,"md5": "e8f377dcf6e3c690a243b646a7d42e22",
-            "sha1": "13a534053ea4cc3edc7612f3735701e68f06b7d4",
-            "sha256": "fdf4e1270b317ec74fdd55ad240376824911473eb28457c6b5ddfaf13eb0ca31"            ,"evidenceCollected": {
+            "fileName": "emrapi-3.6.0-SNAPSHOT-javadoc.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.6.0-SNAPSHOT-javadoc.jar"
+,"md5": "daa40e9f1ebd65598d04b3882abb0230",
+            "sha1": "6a433900c82fee894c083f9826b01a539d40dda5",
+            "sha256": "e65e444f4cb154c62a9a7f0f373ea6d1b3cd6bf9f87946511c49b96778b02003"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -73,18 +73,18 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "3.5.0.snapshot"
+                        "value": "3.6.0.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "emrapi-3.5.0-SNAPSHOT-sources.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.5.0-SNAPSHOT-sources.jar"
-,"md5": "ca3c10fc20247465a9bf7e38e92f0465",
-            "sha1": "cf94e1ea1fb4bc1d688550481b0d2f62042bbdd1",
-            "sha256": "cd64c474f248ce32ea50e81cb3b8dce06b0444055429267c8447b4c09de3ce7d"            ,"evidenceCollected": {
+            "fileName": "emrapi-3.6.0-SNAPSHOT-sources.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.6.0-SNAPSHOT-sources.jar"
+,"md5": "64b8af69b945e83dda13558bdcc3a96e",
+            "sha1": "329ca7e469837b5a559e88ced48a33391644d2fb",
+            "sha256": "b818be7ea28e786aa9428e89720cf6f060978b078ebf5fc2938bc67503a302cf"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -116,28 +116,28 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "3.5.0.snapshot"
+                        "value": "3.6.0.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "emrapi-3.5.0-SNAPSHOT-tests.jar (shaded: org.openmrs.module:emrapi-omod:3.5.0-SNAPSHOT)",
-            "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.5.0-SNAPSHOT-tests.jar\/META-INF\/maven\/org.openmrs.module\/emrapi-omod\/pom.xml"
-,"md5": "13fc00e098da71efb11ad9472f3cb129",
-            "sha1": "43f5c594ac9d781f9312795f808e68627c626dc2",
-            "sha256": "e546b74a3db2b687aee17258dcc936868f086f9abec90cc64f48b573ab61e132","description": "OMOD project for EMRAPI"            ,"relatedDependencies": [
+            "fileName": "emrapi-3.6.0-SNAPSHOT-tests.jar (shaded: org.openmrs.module:emrapi-omod:3.6.0-SNAPSHOT)",
+            "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.6.0-SNAPSHOT-tests.jar\/META-INF\/maven\/org.openmrs.module\/emrapi-omod\/pom.xml"
+,"md5": "656ef82c00bd4313153ba24a06b3746b",
+            "sha1": "6e5373759dbcf8ec927fb5536c21e808b3ea683e",
+            "sha256": "64f271970cff71523dd516d79db333734128ded8cd52a5478f305e98c4352d85","description": "OMOD project for EMRAPI"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "emrapi-3.5.0-SNAPSHOT.jar (shaded: org.openmrs.module:emrapi-omod:3.5.0-SNAPSHOT)",
-                    "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.5.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/emrapi-omod\/pom.xml"
-,"sha256": "e546b74a3db2b687aee17258dcc936868f086f9abec90cc64f48b573ab61e132",
-                    "sha1": "43f5c594ac9d781f9312795f808e68627c626dc2",
-                    "md5": "13fc00e098da71efb11ad9472f3cb129",
+                    "fileName": "emrapi-3.6.0-SNAPSHOT.jar (shaded: org.openmrs.module:emrapi-omod:3.6.0-SNAPSHOT)",
+                    "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.6.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/emrapi-omod\/pom.xml"
+,"sha256": "64f271970cff71523dd516d79db333734128ded8cd52a5478f305e98c4352d85",
+                    "sha1": "6e5373759dbcf8ec927fb5536c21e808b3ea683e",
+                    "md5": "656ef82c00bd4313153ba24a06b3746b",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/emrapi-omod@3.5.0-SNAPSHOT"
+                                "id": "pkg:maven/org.openmrs.module/emrapi-omod@3.6.0-SNAPSHOT"
                             }
                     ]
                 }
@@ -209,26 +209,26 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "3.5.0-SNAPSHOT"
+                        "value": "3.6.0-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/emrapi-omod@3.5.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/emrapi-omod@3.6.0-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:3.5.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.5.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:3.6.0:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.6.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
-            "fileName": "emrapi-3.5.0-SNAPSHOT-tests.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.5.0-SNAPSHOT-tests.jar"
-,"md5": "3bd48801e9b5bb55301e1bb3a788960d",
-            "sha1": "5175d05a107eb6d507bcc90e3a026566fdb26d34",
-            "sha256": "e92844a7b7a3c99162a621a3e37fc25acaf8f91db1fc41a230847e842cf1fe65"            ,"evidenceCollected": {
+            "fileName": "emrapi-3.6.0-SNAPSHOT-tests.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.6.0-SNAPSHOT-tests.jar"
+,"md5": "4e7f9b34ddef8d574372099dd2175a05",
+            "sha1": "8e69ac4d89942cf881818a73e89175b7065783da",
+            "sha256": "6afed74b3473c13512e84b2ad4416bcafc9abf61620cb4b2ee47dd948f5c16f9"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -316,7 +316,7 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "3.5.0.snapshot"
+                        "value": "3.6.0.snapshot"
                     }
 ,                    {
                         "type": "version",
@@ -337,11 +337,11 @@
 
         },{
             "isVirtual": false,
-            "fileName": "emrapi-3.5.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.5.0-SNAPSHOT.jar"
-,"md5": "5c16e4ce2715b26c0c6b8b33ac5c8597",
-            "sha1": "868f00a164c28aa260f3b871ef117f5e4fd7a1f4",
-            "sha256": "e36febf3c83c43fedca0d45d6a0fe47b96e4a16bbfbe8b9337e0fd243b4aba89"            ,"evidenceCollected": {
+            "fileName": "emrapi-3.6.0-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.6.0-SNAPSHOT.jar"
+,"md5": "f78b253fdf495846617fa86c8b943c69",
+            "sha1": "a86b03c9737da6521a947a04d4bf348ece2a2f91",
+            "sha256": "438c751de4f04b740fe269259d99af137e1c1171aa12f9653d236fcfc4fb3962"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -429,7 +429,7 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "3.5.0.snapshot"
+                        "value": "3.6.0.snapshot"
                     }
 ,                    {
                         "type": "version",
@@ -450,11 +450,11 @@
 
         },{
             "isVirtual": false,
-            "fileName": "emrapi-api-3.5.0-SNAPSHOT-javadoc.jar",
-            "filePath": "\/github\/workspace\/api\/target\/emrapi-api-3.5.0-SNAPSHOT-javadoc.jar"
-,"md5": "65657c5592e1d8620408565bf0528fe0",
-            "sha1": "2ffd5f33cbe197ab778d4702986190845067de23",
-            "sha256": "6f945c72c153310ba30e7a535f4d92f54ea5a58948bbf570bd78659b2e0981da"            ,"evidenceCollected": {
+            "fileName": "emrapi-api-3.6.0-SNAPSHOT-javadoc.jar",
+            "filePath": "\/github\/workspace\/api\/target\/emrapi-api-3.6.0-SNAPSHOT-javadoc.jar"
+,"md5": "6a55389679dab24573b3be4d9425e29b",
+            "sha1": "6c3923d02daf6f37c1e9f4e5aa0b38feb55a0489",
+            "sha256": "30261f17d8d89b42b4b6285d129dffdb55d5b9180f5d18a357142a0bc2c1b69b"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -486,18 +486,18 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "3.5.0.snapshot"
+                        "value": "3.6.0.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "emrapi-api-3.5.0-SNAPSHOT-sources.jar",
-            "filePath": "\/github\/workspace\/api\/target\/emrapi-api-3.5.0-SNAPSHOT-sources.jar"
-,"md5": "6e26b09ee15947c3d4625ca4f22c72bd",
-            "sha1": "56610480195cf253a43eb79c6b374e8706c6984c",
-            "sha256": "69e0f673824cc159aadad5572c2e65564199b2354730ee6a49735466d2f1ddd4"            ,"evidenceCollected": {
+            "fileName": "emrapi-api-3.6.0-SNAPSHOT-sources.jar",
+            "filePath": "\/github\/workspace\/api\/target\/emrapi-api-3.6.0-SNAPSHOT-sources.jar"
+,"md5": "6e8d455664c476f921c496f29a212f2a",
+            "sha1": "b195f8620058704ee22cac999cafd91e243a17c8",
+            "sha256": "33b0fa68f532780103245b2dd646a5a0ff4f7c6409de82b8ace8867ac36df2b3"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -529,38 +529,38 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "3.5.0.snapshot"
+                        "value": "3.6.0.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "emrapi-api-3.5.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/api\/target\/emrapi-api-3.5.0-SNAPSHOT.jar"
-,"md5": "38258766e33cc2f4c0e4ad4c79605709",
-            "sha1": "58ab6df4ecb3242bbb8c70e5773bb5decbbafd75",
-            "sha256": "43dc416015dcef6b0742c675ec72fe7ef2ed44e13a7e31d5ba82add9b3dc370b","description": "API project for EMRAPI"            ,"relatedDependencies": [
+            "fileName": "emrapi-api-3.6.0-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/api\/target\/emrapi-api-3.6.0-SNAPSHOT.jar"
+,"md5": "6f3b7971a0595b598a026c5bb5cdd4b6",
+            "sha1": "d82ca176639080ce1f1b32c31975eb0f41e37432",
+            "sha256": "532d6c5fc03bc4a65c4ce8f3e81a7fd917d91abe75532beab81337a80b05699e","description": "API project for EMRAPI"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "emrapi-api-3.5.0-SNAPSHOT-tests.jar",
-                    "filePath": "\/github\/workspace\/api\/target\/emrapi-api-3.5.0-SNAPSHOT-tests.jar"
-,"sha256": "840c13d38c997327fe69dccd2460748d400f87b14d657cffe7b406d0a0479b00",
-                    "sha1": "6142711f9ca8f91e1f2285d939e305693ed4e057",
-                    "md5": "960a05c9e44cc2420ef673257e38b7a3",
+                    "fileName": "emrapi-api-3.6.0-SNAPSHOT-tests.jar",
+                    "filePath": "\/github\/workspace\/api\/target\/emrapi-api-3.6.0-SNAPSHOT-tests.jar"
+,"sha256": "e089bd58ff12cf990631ad217b9027f34b1160d5b87fbbdf344ab0685c1014ba",
+                    "sha1": "93c2ad772d4d9bac32c435e3392e22910b9533b2",
+                    "md5": "221d8cc323893e9a5ee2a003e3f5af3b",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/emrapi-api@3.5.0-SNAPSHOT"
+                                "id": "pkg:maven/org.openmrs.module/emrapi-api@3.6.0-SNAPSHOT"
                             }
                     ]
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "emrapi-api-3.5.0-SNAPSHOT.jar",
-                    "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.5.0-SNAPSHOT\/lib\/emrapi-api-3.5.0-SNAPSHOT.jar"
-,"sha256": "43dc416015dcef6b0742c675ec72fe7ef2ed44e13a7e31d5ba82add9b3dc370b",
-                    "sha1": "58ab6df4ecb3242bbb8c70e5773bb5decbbafd75",
-                    "md5": "38258766e33cc2f4c0e4ad4c79605709"
+                    "fileName": "emrapi-api-3.6.0-SNAPSHOT.jar",
+                    "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.6.0-SNAPSHOT\/lib\/emrapi-api-3.6.0-SNAPSHOT.jar"
+,"sha256": "532d6c5fc03bc4a65c4ce8f3e81a7fd917d91abe75532beab81337a80b05699e",
+                    "sha1": "d82ca176639080ce1f1b32c31975eb0f41e37432",
+                    "md5": "6f3b7971a0595b598a026c5bb5cdd4b6"
                 }
             ]
             ,"evidenceCollected": {
@@ -700,26 +700,26 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "3.5.0-SNAPSHOT"
+                        "value": "3.6.0-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/emrapi-api@3.5.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/emrapi-api@3.6.0-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:3.5.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.5.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:3.6.0:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.6.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
-            "fileName": "emrapi-api-reporting-3.5.0-SNAPSHOT-javadoc.jar",
-            "filePath": "\/github\/workspace\/api-reporting\/target\/emrapi-api-reporting-3.5.0-SNAPSHOT-javadoc.jar"
-,"md5": "dd66fd9d6ec830dc77f572943bf23984",
-            "sha1": "39ca84b44b01a2ea202adede7285b848ea5520e9",
-            "sha256": "d9dce7715208d05be618c3264059f46a27fa42014b3576244ed9bde83e0067fb"            ,"evidenceCollected": {
+            "fileName": "emrapi-api-reporting-3.6.0-SNAPSHOT-javadoc.jar",
+            "filePath": "\/github\/workspace\/api-reporting\/target\/emrapi-api-reporting-3.6.0-SNAPSHOT-javadoc.jar"
+,"md5": "d90d230d706d2a40d821d3dd5c011c97",
+            "sha1": "c7852d637ac9f1bf2ac34c5072410c74abb1b4ff",
+            "sha256": "f85687e8a89e7b3b76bb8b03a3866893b433007ebb42eaff8454e7f4cdc0ca1d"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -751,30 +751,30 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "3.5.0.snapshot"
+                        "value": "3.6.0.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "emrapi-api-reporting-3.5.0-SNAPSHOT-javadoc.jar: script.js",
-            "filePath": "\/github\/workspace\/api-reporting\/target\/emrapi-api-reporting-3.5.0-SNAPSHOT-javadoc.jar\/script.js"
+            "fileName": "emrapi-api-reporting-3.6.0-SNAPSHOT-javadoc.jar: script.js",
+            "filePath": "\/github\/workspace\/api-reporting\/target\/emrapi-api-reporting-3.6.0-SNAPSHOT-javadoc.jar\/script.js"
 ,"md5": "4a010b8264c9873452f055748133bb29",
             "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
             "sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "emrapi-3.5.0-SNAPSHOT-javadoc.jar: script.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.5.0-SNAPSHOT-javadoc.jar\/script.js"
+                    "fileName": "emrapi-3.6.0-SNAPSHOT-javadoc.jar: script.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.6.0-SNAPSHOT-javadoc.jar\/script.js"
 ,"sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7",
                     "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
                     "md5": "4a010b8264c9873452f055748133bb29"
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "emrapi-api-3.5.0-SNAPSHOT-javadoc.jar: script.js",
-                    "filePath": "\/github\/workspace\/api\/target\/emrapi-api-3.5.0-SNAPSHOT-javadoc.jar\/script.js"
+                    "fileName": "emrapi-api-3.6.0-SNAPSHOT-javadoc.jar: script.js",
+                    "filePath": "\/github\/workspace\/api\/target\/emrapi-api-3.6.0-SNAPSHOT-javadoc.jar\/script.js"
 ,"sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7",
                     "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
                     "md5": "4a010b8264c9873452f055748133bb29"
@@ -815,11 +815,11 @@
 
         },{
             "isVirtual": false,
-            "fileName": "emrapi-api-reporting-3.5.0-SNAPSHOT-sources.jar",
-            "filePath": "\/github\/workspace\/api-reporting\/target\/emrapi-api-reporting-3.5.0-SNAPSHOT-sources.jar"
-,"md5": "57027d0debc96dad1bbdf78067a99980",
-            "sha1": "3f649ea3af8fb75281d40a2b9e339de1ece14265",
-            "sha256": "012052d5b8185b1b886829e490f8638a20156057153cda7549a5e633d11cce2b"            ,"evidenceCollected": {
+            "fileName": "emrapi-api-reporting-3.6.0-SNAPSHOT-sources.jar",
+            "filePath": "\/github\/workspace\/api-reporting\/target\/emrapi-api-reporting-3.6.0-SNAPSHOT-sources.jar"
+,"md5": "af83184364968fd17e90e6966c65ce25",
+            "sha1": "ec5a8aaeb57f5046ca16b4e14585b1c8c5e10175",
+            "sha256": "9aea917fc793d78cbacacfa9ffaffcd1357b66f5f8b61f1a889b6c0168aae24b"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -851,38 +851,38 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "3.5.0.snapshot"
+                        "value": "3.6.0.snapshot"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "emrapi-api-reporting-3.5.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/api-reporting\/target\/emrapi-api-reporting-3.5.0-SNAPSHOT.jar"
-,"md5": "98808d1191f865e8fe644becde5d2a0b",
-            "sha1": "339d432b3dfc408f7867d80930fdc4817a37fe1c",
-            "sha256": "67ae42a4178332329bd36e77f94366b88e3f59d0b5e9b6b85544d54d3c6c64eb"            ,"relatedDependencies": [
+            "fileName": "emrapi-api-reporting-3.6.0-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/api-reporting\/target\/emrapi-api-reporting-3.6.0-SNAPSHOT.jar"
+,"md5": "4df66d52a8b76f4f31b6c47159bc327f",
+            "sha1": "70061e8b3487c70cde4e010cebda0c2d42c18bf9",
+            "sha256": "477e962e898cc89379388c9a27a76633cdc130c0cb36ccac8ee9daa243b1266a"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "emrapi-api-reporting-3.5.0-SNAPSHOT-tests.jar",
-                    "filePath": "\/github\/workspace\/api-reporting\/target\/emrapi-api-reporting-3.5.0-SNAPSHOT-tests.jar"
-,"sha256": "87cf3328be490373ae1cc594ed0023ab8a21649b1810aac69fff61f3d7450126",
-                    "sha1": "94cc0c17ba67914ab49c172ef70cd07406408fde",
-                    "md5": "d585668ec6febb5183011cae2e1174f4",
+                    "fileName": "emrapi-api-reporting-3.6.0-SNAPSHOT-tests.jar",
+                    "filePath": "\/github\/workspace\/api-reporting\/target\/emrapi-api-reporting-3.6.0-SNAPSHOT-tests.jar"
+,"sha256": "606b4b4761175e52501e0fc4b1bb174b409d85209305d2cfcbef799ce6506e09",
+                    "sha1": "49076e0918c61bd3a436ed2c63a76c57e2717bf2",
+                    "md5": "72775814f460f63973339c2d400c8b18",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/emrapi-api-reporting@3.5.0-SNAPSHOT"
+                                "id": "pkg:maven/org.openmrs.module/emrapi-api-reporting@3.6.0-SNAPSHOT"
                             }
                     ]
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "emrapi-api-reporting-3.5.0-SNAPSHOT.jar",
-                    "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.5.0-SNAPSHOT\/lib\/emrapi-api-reporting-3.5.0-SNAPSHOT.jar"
-,"sha256": "67ae42a4178332329bd36e77f94366b88e3f59d0b5e9b6b85544d54d3c6c64eb",
-                    "sha1": "339d432b3dfc408f7867d80930fdc4817a37fe1c",
-                    "md5": "98808d1191f865e8fe644becde5d2a0b"
+                    "fileName": "emrapi-api-reporting-3.6.0-SNAPSHOT.jar",
+                    "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.6.0-SNAPSHOT\/lib\/emrapi-api-reporting-3.6.0-SNAPSHOT.jar"
+,"sha256": "477e962e898cc89379388c9a27a76633cdc130c0cb36ccac8ee9daa243b1266a",
+                    "sha1": "70061e8b3487c70cde4e010cebda0c2d42c18bf9",
+                    "md5": "4df66d52a8b76f4f31b6c47159bc327f"
                 }
             ]
             ,"evidenceCollected": {
@@ -1022,26 +1022,26 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "3.5.0-SNAPSHOT"
+                        "value": "3.6.0-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/emrapi-api-reporting@3.5.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/emrapi-api-reporting@3.6.0-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:3.5.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.5.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:3.6.0:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.6.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
 ,                {
-                    "id": "cpe:2.3:a:openmrs:openmrs_module_reporting:3.5.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs_module_reporting%3A3.5.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs_module_reporting:3.6.0:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs_module_reporting%3A3.6.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
             "fileName": "joda-time-2.12.5.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.5.0-SNAPSHOT\/lib\/joda-time-2.12.5.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.6.0-SNAPSHOT\/lib\/joda-time-2.12.5.jar"
 ,"md5": "a0f575850531c768542236ea245b7516",
             "sha1": "698ce67b5e58becfb4ef2cf0393422775e59dff4",
             "sha256": "10628411ecb40c4634196c544f34681abdeef826f377096357433d1f9a135bc6","description": "Date and time library to replace JDK date handling","license": "Apache License, Version 2.0: https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
