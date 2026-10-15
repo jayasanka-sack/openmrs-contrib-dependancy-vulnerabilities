@@ -21,11 +21,101 @@
             }
         ]
 
+            ,"analysisExceptions":[
+{            
+            
+            
+            "exception":{"message":"org.owasp.dependencycheck.analyzer.exception.AnalysisException: Could not connect to Central search. Analysis failed; disabling Central analyzer - this could lead to both false positives and false negatives."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:332)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"java.io.IOException: Finally failed connecting to Central search. Giving up after 3 tries."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:380)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"java.net.SocketTimeoutException: Read timed out"
+                ,"stackTrace":[
+"java.base\/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:277)"
+,"java.base\/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:302)"
+,"java.base\/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:354)"
+,"java.base\/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:798)"
+,"java.base\/java.net.Socket$SocketInputStream.implRead(Socket.java:985)"
+,"java.base\/java.net.Socket$SocketInputStream.read(Socket.java:975)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.bytesInCompletePacket(SSLSocketInputRecord.java:70)"
+,"java.base\/sun.security.ssl.SSLSocketImpl.readApplicationRecord(SSLSocketImpl.java:1461)"
+,"java.base\/sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:1068)"
+,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.fillBuffer(SessionInputBufferImpl.java:149)"
+,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.readLine(SessionInputBufferImpl.java:280)"
+,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:250)"
+,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:56)"
+,"org.apache.hc.core5.http.impl.io.DefaultBHttpClientConnection.receiveResponseHeader(DefaultBHttpClientConnection.java:331)"
+,"org.apache.hc.core5.http.impl.io.HttpRequestExecutor.execute(HttpRequestExecutor.java:197)"
+,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.lambda$execute$0(InternalExecRuntime.java:236)"
+,"org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager$InternalConnectionEndpoint.execute(PoolingHttpClientConnectionManager.java:851)"
+,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.execute(InternalExecRuntime.java:233)"
+,"org.apache.hc.client5.http.impl.classic.MainClientExec.execute(MainClientExec.java:120)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:192)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:138)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:186)"
+,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:245)"
+,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:188)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:714)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:684)"
+,"org.owasp.dependencycheck.data.central.CentralSearch.searchSha1(CentralSearch.java:163)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:357)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+            }
+
+            }
+
+            }
+}
+            ]
 
     },
     "projectInfo": {
         "name": "openmrs-module-chartsearchai",
-        "reportDate": "2026-10-15T06:22:41.139931226Z",
+        "reportDate": "2026-10-15T07:09:14.640234846Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -624,9 +714,9 @@
             "isVirtual": false,
             "fileName": "chartsearchai-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/chartsearchai-1.0.0-SNAPSHOT.jar"
-,"md5": "85a0264334addb94a6fb728d075e2c77",
-            "sha1": "1b4b7269f64942e64c8b76e17b4eb6e22fb5c8e9",
-            "sha256": "2726347d9fc5346731dace257cb2a11800770e7a033a2b254fd3fe66d9228108"            ,"evidenceCollected": {
+,"md5": "80760bb797e1a6bacbe41b855ef49157",
+            "sha1": "05c8ea2dba1be1e1ec0bd78ce38ba36c5952c61f",
+            "sha256": "7ed49895914cbff9f8a2ddc448130163f17a3ecc950857be364521d5c146866b"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -730,16 +820,16 @@
             "isVirtual": false,
             "fileName": "chartsearchai-api-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/chartsearchai-api-1.0.0-SNAPSHOT.jar"
-,"md5": "5a4d6bb5fce9a0e5b373c8039aceb8a8",
-            "sha1": "ffed83225701c5141fec2e200ee1849f911fcd74",
-            "sha256": "9b650ac8ae0b9cda171fd7402f33c1cf0c3cbcc6b622c4d79aee847552f4843c","description": "API project for the Chart Search AI Module"            ,"relatedDependencies": [
+,"md5": "75b79321caf5b02c3f82d60b22c65f89",
+            "sha1": "5e346f91750d330341f8ee80210b140ee38ebee9",
+            "sha256": "6949db1644e83c7e69ac33c3caae417f9d0501c98840cd729db8a7c2f344add5","description": "API project for the Chart Search AI Module"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "chartsearchai-api-1.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/chartsearchai-1.0.0-SNAPSHOT\/lib\/chartsearchai-api-1.0.0-SNAPSHOT.jar"
-,"sha256": "9b650ac8ae0b9cda171fd7402f33c1cf0c3cbcc6b622c4d79aee847552f4843c",
-                    "sha1": "ffed83225701c5141fec2e200ee1849f911fcd74",
-                    "md5": "5a4d6bb5fce9a0e5b373c8039aceb8a8"
+,"sha256": "6949db1644e83c7e69ac33c3caae417f9d0501c98840cd729db8a7c2f344add5",
+                    "sha1": "5e346f91750d330341f8ee80210b140ee38ebee9",
+                    "md5": "75b79321caf5b02c3f82d60b22c65f89"
                 }
             ]
             ,"evidenceCollected": {
