@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-10-13T18:25:56Z"
+                "timestamp": "2026-10-17T14:18:43Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-10-13T18:00:56Z"
+                "timestamp": "2026-10-17T12:16:28Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-10-13T18:25:56Z"
+                "timestamp": "2026-10-17T14:18:43Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-10-13T18:00:56Z"
+                "timestamp": "2026-10-17T12:16:28Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-querystore",
-        "reportDate": "2026-10-14T02:06:45.918542416Z",
+        "reportDate": "2026-10-17T20:56:26.805411961Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -2329,6 +2329,43 @@
                     }                ]
                 }, {
                 "source": "NVD",
+                "name": "CVE-2026-102404",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-400"                    ],
+                "description": "Uncontrolled Resource Consumption (CWE-400) in Elasticsearch can lead to denial of service via Excessive Allocation (CAPEC-130). A low-privileged authenticated user can submit a specially crafted query that causes uncontrolled memory growth in the query processing engine, resulting in an out-of-memory condition that terminates the Elasticsearch node. The condition can be triggered repeatedly, including by queries embedded in shared resources, causing persistent cluster unavailability.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-23-9-4-8-9-5-5-security-update-esa-2026-185\/390859","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.23"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.8"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.5.0","versionEndExcluding":"9.5.5"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
                 "name": "CVE-2026-102411",
                     "cvssv3": {
                         "baseScore": 6.5
@@ -3272,6 +3309,47 @@
                         "software": { 
                             "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
 ,"versionStartIncluding":"9.1.0","versionEndExcluding":"9.1.5"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-102407",
+                    "cvssv3": {
+                        "baseScore": 5.4
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "LOW"
+                        ,"availabilityImpact": "LOW"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "2.5","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-863"                    ],
+                "description": "Incorrect Authorization (CWE-863) in Elasticsearch can lead to unauthorized data stream modification via Accessing Functionality Not Properly Constrained by ACLs (CAPEC-1). An authenticated user with sufficient privileges over a single resource could use the Modify Data Streams API to modify a data stream to which they were not otherwise authorized, potentially injecting data into it or affecting its ability to be searched normally. This issue does not allow an attacker to read the contents of a data stream they do not otherwise have access to.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-19-9-3-8-9-4-4-security-update-esa-2026-188\/390861","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"7.17.5","versionEndIncluding":"7.17.29"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.2.2","versionEndExcluding":"8.19.19"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.3.8"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.4.0","versionEndExcluding":"9.4.4"                        }
                     }                ]
                 }, {
                 "source": "NVD",
@@ -4133,6 +4211,43 @@
                     }                ]
                 }, {
                 "source": "NVD",
+                "name": "CVE-2026-102404",
+                    "cvssv3": {
+                        "baseScore": 6.5
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "NONE"
+                        ,"availabilityImpact": "HIGH"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "3.6","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-400"                    ],
+                "description": "Uncontrolled Resource Consumption (CWE-400) in Elasticsearch can lead to denial of service via Excessive Allocation (CAPEC-130). A low-privileged authenticated user can submit a specially crafted query that causes uncontrolled memory growth in the query processing engine, resulting in an out-of-memory condition that terminates the Elasticsearch node. The condition can be triggered repeatedly, including by queries embedded in shared resources, causing persistent cluster unavailability.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-23-9-4-8-9-5-5-security-update-esa-2026-185\/390859","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.0.0","versionEndExcluding":"8.19.23"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.4.8"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.5.0","versionEndExcluding":"9.5.5"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
                 "name": "CVE-2026-102411",
                     "cvssv3": {
                         "baseScore": 6.5
@@ -5076,6 +5191,47 @@
                         "software": { 
                             "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
 ,"versionStartIncluding":"9.1.0","versionEndExcluding":"9.1.5"                        }
+                    }                ]
+                }, {
+                "source": "NVD",
+                "name": "CVE-2026-102407",
+                    "cvssv3": {
+                        "baseScore": 5.4
+                        ,"attackVector": "NETWORK"
+                        ,"attackComplexity": "LOW"
+                        ,"privilegesRequired": "LOW"
+                        ,"userInteraction": "NONE"
+                        ,"scope": "UNCHANGED"
+                        ,"confidentialityImpact": "NONE"
+                        ,"integrityImpact": "LOW"
+                        ,"availabilityImpact": "LOW"
+                        ,"baseSeverity": "MEDIUM"
+,"exploitabilityScore": "2.8","impactScore": "2.5","version": "3.1"                    },
+                    "cwes": [
+                        "CWE-863"                    ],
+                "description": "Incorrect Authorization (CWE-863) in Elasticsearch can lead to unauthorized data stream modification via Accessing Functionality Not Properly Constrained by ACLs (CAPEC-1). An authenticated user with sufficient privileges over a single resource could use the Modify Data Streams API to modify a data stream to which they were not otherwise authorized, potentially injecting data into it or affecting its ability to be searched normally. This issue does not allow an attacker to read the contents of a data stream they do not otherwise have access to.",
+                "notes": "",
+                "references": [
+ {
+                    "source": "security@elastic.co"
+,"url": "https:\/\/discuss.elastic.co\/t\/elasticsearch-8-19-19-9-3-8-9-4-4-security-update-esa-2026-188\/390861","name": "VENDOR_ADVISORY"                    }                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"7.17.5","versionEndIncluding":"7.17.29"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"vulnerabilityIdMatched":"true","versionStartIncluding":"8.2.2","versionEndExcluding":"8.19.19"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.0.0","versionEndExcluding":"9.3.8"                        }
+                    }, {
+                        "software": { 
+                            "id":"cpe:2.3:a:elastic:elasticsearch:*:*:*:*:*:*:*:*"
+,"versionStartIncluding":"9.4.0","versionEndExcluding":"9.4.4"                        }
                     }                ]
                 }, {
                 "source": "NVD",
