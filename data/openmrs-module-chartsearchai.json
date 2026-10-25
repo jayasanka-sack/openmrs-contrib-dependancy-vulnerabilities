@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-chartsearchai",
-        "reportDate": "2026-10-25T18:24:24.762980782Z",
+        "reportDate": "2026-10-25T23:13:28.181126944Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -624,9 +624,9 @@
             "isVirtual": false,
             "fileName": "chartsearchai-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/chartsearchai-1.0.0-SNAPSHOT.jar"
-,"md5": "baf32f321bfffb7f10dcf50242da06f4",
-            "sha1": "12be6e55dc7ae58de36e2e15cb792d43532912d5",
-            "sha256": "59dbac43fe792f0ba551c5c8cd513a4a3d5d538224efb37f348e2d56b89ad7de"            ,"evidenceCollected": {
+,"md5": "d1c91e2e06872763d99461c3eb57e863",
+            "sha1": "66cca1e3eae8f37452abb5e3081929a6d1ae9bbd",
+            "sha256": "e47c4c604271c49131be8e3da760b807e36d69cb970147ae0fa126ff80358d9b"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -671,6 +671,13 @@
                             "source": "file",
                             "name": "name",
                             "value": "chartsearchai"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "api"
                     }
 ,{
                             "type": "product",
@@ -730,16 +737,16 @@
             "isVirtual": false,
             "fileName": "chartsearchai-api-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/chartsearchai-api-1.0.0-SNAPSHOT.jar"
-,"md5": "910d4f2d002d1fa1fed7b869bd4fa880",
-            "sha1": "d703bd2db7ddbbe468a5f6c047afe4adfa033191",
-            "sha256": "4bf80459dbbcff4f0e12c7b18b64c0f5357712b38d574a9f0d3e576dc6aaf32b","description": "API project for the Chart Search AI Module"            ,"relatedDependencies": [
+,"md5": "5f508cef75307419af121da788651cfe",
+            "sha1": "a0d25046e382fbda8fa7cd4277a30259d727e8f6",
+            "sha256": "708f30f767f50f2de97e2709b23d9bf57a3ea5c1c94f7287442f7e5144ce1567","description": "API project for the Chart Search AI Module"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "chartsearchai-api-1.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/chartsearchai-1.0.0-SNAPSHOT\/lib\/chartsearchai-api-1.0.0-SNAPSHOT.jar"
-,"sha256": "4bf80459dbbcff4f0e12c7b18b64c0f5357712b38d574a9f0d3e576dc6aaf32b",
-                    "sha1": "d703bd2db7ddbbe468a5f6c047afe4adfa033191",
-                    "md5": "910d4f2d002d1fa1fed7b869bd4fa880"
+,"sha256": "708f30f767f50f2de97e2709b23d9bf57a3ea5c1c94f7287442f7e5144ce1567",
+                    "sha1": "a0d25046e382fbda8fa7cd4277a30259d727e8f6",
+                    "md5": "5f508cef75307419af121da788651cfe"
                 }
             ]
             ,"evidenceCollected": {
