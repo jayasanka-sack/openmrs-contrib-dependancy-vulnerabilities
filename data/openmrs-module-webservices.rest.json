@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-10-25T14:59:47Z"
+                "timestamp": "2026-10-27T16:46:35Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-10-25T14:17:02Z"
+                "timestamp": "2026-10-27T16:17:33Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-10-25T14:59:47Z"
+                "timestamp": "2026-10-27T16:46:35Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-10-25T14:17:02Z"
+                "timestamp": "2026-10-27T16:17:33Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-webservices.rest",
-        "reportDate": "2026-10-26T12:50:11.320490458Z",
+        "reportDate": "2026-10-28T15:33:40.968649139Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -2978,368 +2978,13 @@
             ]
         },{
             "isVirtual": false,
-            "fileName": "joda-time-2.12.5.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/webservices.rest-5.0.0-SNAPSHOT\/lib\/joda-time-2.12.5.jar"
-,"md5": "a0f575850531c768542236ea245b7516",
-            "sha1": "698ce67b5e58becfb4ef2cf0393422775e59dff4",
-            "sha256": "10628411ecb40c4634196c544f34681abdeef826f377096357433d1f9a135bc6","description": "Date and time library to replace JDK date handling","license": "Apache License, Version 2.0: https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
+            "fileName": "jspecify-1.0.1.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/webservices.rest-5.0.0-SNAPSHOT\/lib\/jspecify-1.0.1.jar"
+,"md5": "d4fe1ea4d953b66fcb1d6043c22bffcf",
+            "sha1": "3d60fd98eb8ade73004f4195c37b6317e02cf3d7",
+            "sha256": "070d75f261fe4c5b8202508366715f7f2d4660f88c8ef7e6d3575e48c9683b66","description": "An artifact of well-specified annotations to power static analysis checks and JVM language interop.","license": "https:\/\/www.apache.org\/licenses\/LICENSE-2.0"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "file",
-                            "name": "name",
-                            "value": "joda-time"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "jar",
-                            "name": "package name",
-                            "value": "joda"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "jar",
-                            "name": "package name",
-                            "value": "time"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "Manifest",
-                            "name": "automatic-module-name",
-                            "value": "org.joda.time"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "Manifest",
-                            "name": "build-jdk-spec",
-                            "value": "1.8"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "Manifest",
-                            "name": "bundle-docurl",
-                            "value": "https:\/\/www.joda.org\/joda-time\/"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "Manifest",
-                            "name": "bundle-symbolicname",
-                            "value": "joda-time"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "Manifest",
-                            "name": "extension-name",
-                            "value": "joda-time"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "Manifest",
-                            "name": "Implementation-Vendor",
-                            "value": "Joda.org"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "Manifest",
-                            "name": "Implementation-Vendor-Id",
-                            "value": "org.joda"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "Manifest",
-                            "name": "specification-vendor",
-                            "value": "Joda.org"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "joda-time"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "broneill"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "jodastephen"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Brian S O'Neill"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Stephen Colebourne"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "joda-time"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "Joda-Time"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "organization name",
-                            "value": "Joda.org"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "organization url",
-                            "value": "https:\/\/www.joda.org"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "https:\/\/www.joda.org\/joda-time\/"
-                        }
-                ],
-                "productEvidence": [
-{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "file",
-                            "name": "name",
-                            "value": "joda-time"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "jar",
-                            "name": "package name",
-                            "value": "joda"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "jar",
-                            "name": "package name",
-                            "value": "time"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "MEDIUM",
-                            "source": "Manifest",
-                            "name": "automatic-module-name",
-                            "value": "org.joda.time"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "Manifest",
-                            "name": "build-jdk-spec",
-                            "value": "1.8"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "Manifest",
-                            "name": "bundle-docurl",
-                            "value": "https:\/\/www.joda.org\/joda-time\/"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "MEDIUM",
-                            "source": "Manifest",
-                            "name": "Bundle-Name",
-                            "value": "Joda-Time"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "MEDIUM",
-                            "source": "Manifest",
-                            "name": "bundle-symbolicname",
-                            "value": "joda-time"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "MEDIUM",
-                            "source": "Manifest",
-                            "name": "extension-name",
-                            "value": "joda-time"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "Manifest",
-                            "name": "Implementation-Title",
-                            "value": "org.joda.time"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "MEDIUM",
-                            "source": "Manifest",
-                            "name": "specification-title",
-                            "value": "Joda-Time"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "joda-time"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "broneill"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "jodastephen"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Brian S O'Neill"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Stephen Colebourne"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "joda-time"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "Joda-Time"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "organization name",
-                            "value": "Joda.org"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "organization url",
-                            "value": "https:\/\/www.joda.org"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "https:\/\/www.joda.org\/joda-time\/"
-                    }
-                ],
-                "versionEvidence": [
-                    {
-                        "type": "version",
-                        "confidence": "HIGH",
-                        "source": "file",
-                        "name": "version",
-                        "value": "2.12.5"
-                    }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGH",
-                        "source": "Manifest",
-                        "name": "Bundle-Version",
-                        "value": "2.12.5"
-                    }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGH",
-                        "source": "Manifest",
-                        "name": "Implementation-Version",
-                        "value": "2.12.5"
-                    }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "pom",
-                        "name": "version",
-                        "value": "2.12.5"
-                    }
-                ]
-            }
-                ,"packages": [
-                    {
-                        "id": "pkg:maven\/joda-time\/joda-time@2.12.5"
-,"confidence": "HIGH"                    }
-            ]
-        },{
-            "isVirtual": false,
-            "fileName": "jspecify-1.0.0.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/webservices.rest-5.0.0-SNAPSHOT\/lib\/jspecify-1.0.0.jar"
-,"md5": "9133aba420d0ca3b001dbb6ae9992cf6",
-            "sha1": "7425a601c1c7ec76645a78d22b8c6a627edee507",
-            "sha256": "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab","description": "An artifact of well-named and well-specified annotations to power static analysis checks","license": "The Apache License, Version 2.0: http:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
-                "vendorEvidence": [
-{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "jspecify"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "groupid",
-                            "value": "org.jspecify"
-                        }
-,{
                             "type": "vendor",
                             "confidence": "HIGH",
                             "source": "file",
@@ -3381,72 +3026,9 @@
                             "name": "bundle-symbolicname",
                             "value": "org.jspecify.jspecify"
                         }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "Manifest",
-                            "name": "multi-release",
-                            "value": "true"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "jspecify"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "kevinb9n@gmail.com"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "kevinb9n"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Kevin Bourrillion"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.jspecify"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "JSpecify annotations"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "http:\/\/jspecify.org\/"
-                        }
                 ],
                 "productEvidence": [
 {
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "central",
-                            "name": "artifactid",
-                            "value": "jspecify"
-                    }
-,{
                             "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
@@ -3495,106 +3077,25 @@
                             "name": "bundle-symbolicname",
                             "value": "org.jspecify.jspecify"
                     }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "Manifest",
-                            "name": "multi-release",
-                            "value": "true"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "artifactid",
-                            "value": "jspecify"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer email",
-                            "value": "kevinb9n@gmail.com"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "kevinb9n"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Kevin Bourrillion"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "pom",
-                            "name": "groupid",
-                            "value": "org.jspecify"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "HIGH",
-                            "source": "pom",
-                            "name": "name",
-                            "value": "JSpecify annotations"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "url",
-                            "value": "http:\/\/jspecify.org\/"
-                    }
                 ],
                 "versionEvidence": [
                     {
                         "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "central",
-                        "name": "version",
-                        "value": "1.0.0"
-                    }
-,                    {
-                        "type": "version",
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "1.0.0"
-                    }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGH",
-                        "source": "Manifest",
-                        "name": "Bundle-Version",
-                        "value": "1.0.0"
+                        "value": "1.0.1"
                     }
 ,                    {
                         "type": "version",
                         "confidence": "HIGH",
                         "source": "Manifest",
                         "name": "Implementation-Version",
-                        "value": "1.0.0"
-                    }
-,                    {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "pom",
-                        "name": "version",
-                        "value": "1.0.0"
+                        "value": "1.0.1"
                     }
                 ]
             }
-                ,"packages": [
-                    {
-                        "id": "pkg:maven\/org.jspecify\/jspecify@1.0.0"
-,"confidence": "HIGH"                    }
-            ]
+
         },{
             "isVirtual": false,
             "fileName": "listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
@@ -4670,9 +4171,9 @@
             "isVirtual": false,
             "fileName": "webservices.rest-5.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/webservices.rest-5.0.0-SNAPSHOT.jar"
-,"md5": "47e5856c57f0e6ac2e40235cf355f504",
-            "sha1": "d2b7a6e0bc9fc85092b15131da1775ea2aef3487",
-            "sha256": "f2b4c98f0e0a27c5eee30b62814855fb763caea75eff44de134a9798a5482d79"            ,"evidenceCollected": {
+,"md5": "f4eddca4a8b1400a12d63316a0ac4430",
+            "sha1": "a8a13e66ca0ba44de96fd90b13c977d653a56d0c",
+            "sha256": "b642581bfa9d14106a23fbecac9da90a677125ae926b4aaf379929e054bd376e"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -4783,16 +4284,16 @@
             "isVirtual": false,
             "fileName": "webservices.rest-omod-common-5.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod-common\/target\/webservices.rest-omod-common-5.0.0-SNAPSHOT.jar"
-,"md5": "963855ac178005cb0d2446140f67f3fe",
-            "sha1": "b71f4ad9a5941404eeff6c0959945f34c91cd1f2",
-            "sha256": "56ac65c1c69b77fe7617dea89f7095e1dd067e9d51a0b1d376711d5430111630","description": "OpenMRS module project for Rest Web Services"            ,"relatedDependencies": [
+,"md5": "19b60c721d3b8574de53879a189ce145",
+            "sha1": "a45575cc9d750259056e4eb0b7a57ccfe71dd70d",
+            "sha256": "0655e99f762eefb3fab3fe62990921a4d68943f4eec0598f6cf6646788fdb11b","description": "OpenMRS module project for Rest Web Services"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "webservices.rest-omod-common-5.0.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/omod-common\/target\/webservices.rest-omod-common-5.0.0-SNAPSHOT-tests.jar"
-,"sha256": "d6a0f0ee92b0120cf93a6a9a0b2a574cf9d508622d53c8556f43a823485fc38e",
-                    "sha1": "eed60e9cbfa23d6de3e42fdc77d64d308f158877",
-                    "md5": "365dcc6bc74f333deae581da3d513894",
+,"sha256": "ff3d5af3947fb3dc2778b476d314b5809a25e64dacdbb29219f0b01ae4a7c889",
+                    "sha1": "9aa6d53d481d502624bc7c699bb4fbb24ee9333e",
+                    "md5": "b8b4275b2dfd1ac70580e93b6e3ddfe5",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/webservices.rest-omod-common@5.0.0-SNAPSHOT"
@@ -4803,9 +4304,9 @@
                     "isVirtual": false,
                     "fileName": "webservices.rest-omod-common-5.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/webservices.rest-5.0.0-SNAPSHOT\/lib\/webservices.rest-omod-common-5.0.0-SNAPSHOT.jar"
-,"sha256": "56ac65c1c69b77fe7617dea89f7095e1dd067e9d51a0b1d376711d5430111630",
-                    "sha1": "b71f4ad9a5941404eeff6c0959945f34c91cd1f2",
-                    "md5": "963855ac178005cb0d2446140f67f3fe"
+,"sha256": "0655e99f762eefb3fab3fe62990921a4d68943f4eec0598f6cf6646788fdb11b",
+                    "sha1": "a45575cc9d750259056e4eb0b7a57ccfe71dd70d",
+                    "md5": "19b60c721d3b8574de53879a189ce145"
                 }
             ]
             ,"evidenceCollected": {
