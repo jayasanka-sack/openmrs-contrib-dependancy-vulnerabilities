@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-10-27T16:46:35Z"
+                "timestamp": "2026-10-29T17:29:19Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-10-27T16:17:33Z"
+                "timestamp": "2026-10-29T17:20:30Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-10-27T16:46:35Z"
+                "timestamp": "2026-10-29T17:29:19Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-10-27T16:17:33Z"
+                "timestamp": "2026-10-29T17:20:30Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-esm-billing-app",
-        "reportDate": "2026-10-28T00:15:41.164779208Z",
+        "reportDate": "2026-10-29T20:11:46.446526005Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -1759,62 +1759,6 @@
                     }                ]
                 }            ]        },{
             "isVirtual": true,
-            "fileName": "http-cache-semantics:4.1.1",
-            "filePath": "\/github\/workspace\/yarn.lock?http-cache-semantics"
-            ,"projectReferences": [
-                "yarn.lock: transitive"
-            ]
-            ,"evidenceCollected": {
-                "vendorEvidence": [
-{
-                            "type": "vendor",
-                            "confidence": "HIGH",
-                            "source": "package.json",
-                            "name": "name",
-                            "value": "http-cache-semantics"
-                        }
-                ],
-                "productEvidence": [
-{
-                            "type": "product",
-                            "confidence": "HIGHEST",
-                            "source": "package.json",
-                            "name": "name",
-                            "value": "http-cache-semantics"
-                    }
-                ],
-                "versionEvidence": [
-                    {
-                        "type": "version",
-                        "confidence": "HIGHEST",
-                        "source": "package.json",
-                        "name": "version",
-                        "value": "4.1.1"
-                    }
-                ]
-            }
-                ,"packages": [
-                    {
-                        "id": "pkg:npm\/http-cache-semantics@4.1.1"
-,"confidence": "HIGHEST"                    }
-            ]
-            ,"vulnerabilities": [
- {
-                "source": "NPM",
-                "name": "GHSA-ch52-4w7c-c8xp",
-"unscored": "true", "severity" : "high",
-                "description": "URL:https:\/\/github.com\/advisories\/GHSA-ch52-4w7c-c8xpID: 1240991",
-                "notes": "",
-                "references": [
-                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:*:http-cache-semantics:\\<\\=4.2.0:*:*:*:*:*:*:*"
-                        }
-                    }                ]
-                }            ]        },{
-            "isVirtual": true,
             "fileName": "http-proxy-middleware:2.0.9",
             "filePath": "\/github\/workspace\/yarn.lock?http-proxy-middleware"
             ,"projectReferences": [
@@ -3165,7 +3109,7 @@
                 "source": "NPM",
                 "name": "GHSA-6pq8-jhm2-2vcw",
 "unscored": "true", "severity" : "moderate",
-                "description": "URL:https:\/\/github.com\/advisories\/GHSA-6pq8-jhm2-2vcwID: 1243452",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-6pq8-jhm2-2vcwID: 1243687",
                 "notes": "",
                 "references": [
                 ],
