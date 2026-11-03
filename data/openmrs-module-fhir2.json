@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-10-29T17:29:19Z"
+                "timestamp": "2026-11-03T18:33:17Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-10-29T17:20:30Z"
+                "timestamp": "2026-11-02T20:40:02Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-10-29T17:29:19Z"
+                "timestamp": "2026-11-03T18:33:17Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-10-29T17:20:30Z"
+                "timestamp": "2026-11-02T20:40:02Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-fhir2",
-        "reportDate": "2026-10-29T19:00:54.949581561Z",
+        "reportDate": "2026-11-03T21:37:29.054433707Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -5128,16 +5128,16 @@
             "isVirtual": false,
             "fileName": "fhir2-api-4.4.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/fhir2-api-4.4.0-SNAPSHOT.jar"
-,"md5": "4aebee9cfde0a2ee304b0cb0ba132731",
-            "sha1": "f91383ab0077fb9f86a0c09b92840b1e977cd54d",
-            "sha256": "0684b7e40adf0b1610e797a8da6d96a6ff8a98d89ebbf05d83a83753ff9c00ae","description": "API for FHIR2"            ,"relatedDependencies": [
+,"md5": "fe941d8beb08954c9efc887a310f74bb",
+            "sha1": "ae2b6c63123550ead649176236073240331dce6a",
+            "sha256": "6cd02c845b9a7eb9000291e71745deb0dc07c30c67f8dedf987230fb93ce20a4","description": "API for FHIR2"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "fhir2-api-4.4.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/fhir2-api-4.4.0-SNAPSHOT-tests.jar"
-,"sha256": "2c37e15aff995744f3f536dc27d4f6998a1cdbd4b5e79f69a581ff9597e98921",
-                    "sha1": "e74aa9db852fe9300f2dccc303cee98af9d2be0c",
-                    "md5": "001427c05e4f46f7914932c9e4e807f7",
+,"sha256": "7f16223b1ea96e80ef9f8fc3612f5d25b8470f2e3eff9f07746d822d2e2dc303",
+                    "sha1": "5b70f45e195a74c95c1284194744c6b524a981d2",
+                    "md5": "23af3535b28ad9a0f8f986df9ea8e5d8",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/fhir2-api@4.4.0-SNAPSHOT"
@@ -5148,9 +5148,9 @@
                     "isVirtual": false,
                     "fileName": "fhir2-api-4.4.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/fhir2-4.4.0-SNAPSHOT\/lib\/fhir2-api-4.4.0-SNAPSHOT.jar"
-,"sha256": "0684b7e40adf0b1610e797a8da6d96a6ff8a98d89ebbf05d83a83753ff9c00ae",
-                    "sha1": "f91383ab0077fb9f86a0c09b92840b1e977cd54d",
-                    "md5": "4aebee9cfde0a2ee304b0cb0ba132731"
+,"sha256": "6cd02c845b9a7eb9000291e71745deb0dc07c30c67f8dedf987230fb93ce20a4",
+                    "sha1": "ae2b6c63123550ead649176236073240331dce6a",
+                    "md5": "fe941d8beb08954c9efc887a310f74bb"
                 }
             ]
             ,"evidenceCollected": {
@@ -5321,9 +5321,9 @@
             "isVirtual": false,
             "fileName": "fhir2-integration-tests-4.4.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/integration-tests\/target\/fhir2-integration-tests-4.4.0-SNAPSHOT-tests.jar"
-,"md5": "468a202cacfd8d5800e54a1ed1a59a24",
-            "sha1": "715f955292a91d16d490cb0c6f48197b052b3fe9",
-            "sha256": "a36a93b5b7eaedac8baa076b0923478add7501472c9d5e6cbae404b8bc33ed82","description": "Integration Tests for the FHIR2 Module"            ,"evidenceCollected": {
+,"md5": "b935a78b8599901d3d092207d983b395",
+            "sha1": "1ffa9df6d9b4a2bf1d628ecae8d15ec699fa61f9",
+            "sha256": "2d91057d49041d9ecc5b963ad546500a449428d6fd2166bc16fb51967835e022","description": "Integration Tests for the FHIR2 Module"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -5477,9 +5477,9 @@
             "isVirtual": false,
             "fileName": "fhir2-test-data-4.4.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/test-data\/target\/fhir2-test-data-4.4.0-SNAPSHOT.jar"
-,"md5": "ac2fb38e88106dcf3e211e228dcee243",
-            "sha1": "248c0576ebc6ea008312e4224893ace3a623fe36",
-            "sha256": "1e26f93c465e1574fcc73f92669926a92123f1fd746887224796f6117f4ca7a1","description": "This submodule holds the various data file for FHIR2 unit and integration tests"            ,"relatedDependencies": [
+,"md5": "305ce9e355a2fd3441eed648be099346",
+            "sha1": "b0b1db6c8499dd3e5724ec38ab245e5217f4c095",
+            "sha256": "eacea2937daac62e85839604e6b22f851c6c1099e9fdcd936744c73e2aadcb10","description": "This submodule holds the various data file for FHIR2 unit and integration tests"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "fhir2-test-data-4.4.0-SNAPSHOT-tests.jar",
