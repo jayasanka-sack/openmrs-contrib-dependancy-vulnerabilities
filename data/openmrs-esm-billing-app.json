@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-esm-billing-app",
-        "reportDate": "2026-11-10T20:09:06.228809329Z",
+        "reportDate": "2026-11-11T00:15:46.431527902Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -2881,6 +2881,20 @@
                     }                ]
                 }, {
                 "source": "NPM",
+                "name": "GHSA-6cv4-p8m7-4r25",
+"unscored": "true", "severity" : "moderate",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-6cv4-p8m7-4r25ID: 1246033",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:node-forge:\\>\\=0.1.2\\<\\=1.4.2:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
                 "name": "GHSA-6wvx-3r32-xmcg",
 "unscored": "true", "severity" : "moderate",
                 "description": "URL:https:\/\/github.com\/advisories\/GHSA-6wvx-3r32-xmcgID: 1244015",
@@ -2905,6 +2919,34 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:*:node-forge:\\<\\=1.4.0:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-j8rw-jp99-435v",
+"unscored": "true", "severity" : "moderate",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-j8rw-jp99-435vID: 1246034",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:node-forge:\\<\\=1.4.2:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-w4xr-hqv8-ch44",
+"unscored": "true", "severity" : "moderate",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-w4xr-hqv8-ch44ID: 1246032",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:node-forge:\\<\\=1.4.2:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }, {
@@ -2947,6 +2989,20 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:*:node-forge:\\<\\=1.4.0:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-6889-vf6x-f3g5",
+"unscored": "true", "severity" : "low",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-6889-vf6x-f3g5ID: 1246031",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:node-forge:\\<\\=1.4.2:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }, {
