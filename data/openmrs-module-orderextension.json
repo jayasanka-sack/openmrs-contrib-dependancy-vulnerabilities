@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-08-04T13:14:51Z"
+                "timestamp": "2026-11-16T21:09:12Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-08-04T13:06:59Z"
+                "timestamp": "2026-11-16T20:52:01Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-08-04T13:14:51Z"
+                "timestamp": "2026-11-16T21:09:12Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-08-04T13:06:59Z"
+                "timestamp": "2026-11-16T20:52:01Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-orderextension",
-        "reportDate": "2026-08-04T14:20:16.620980337Z",
+        "reportDate": "2026-11-17T17:12:25.279928583Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -5111,7 +5111,7 @@
 ,"versionEndExcluding":"1.13.0"                        }
                     }, {
                         "software": { 
-                            "id":"cpe:2.3:a:oracle:agile_plm:9.3.6:*:*:*:*:*:*:*"
+                            "id":"cpe:2.3:a:oracle:agile_product_lifecycle_management:9.3.6:*:*:*:*:*:*:*"
                         }
                     }, {
                         "software": { 
@@ -5381,7 +5381,7 @@
 ,"versionEndExcluding":"1.13.0"                        }
                     }, {
                         "software": { 
-                            "id":"cpe:2.3:a:oracle:agile_plm:9.3.6:*:*:*:*:*:*:*"
+                            "id":"cpe:2.3:a:oracle:agile_product_lifecycle_management:9.3.6:*:*:*:*:*:*:*"
                         }
                     }, {
                         "software": { 
@@ -5609,7 +5609,7 @@
 ,"versionEndExcluding":"1.13.0"                        }
                     }, {
                         "software": { 
-                            "id":"cpe:2.3:a:oracle:agile_plm:9.3.6:*:*:*:*:*:*:*"
+                            "id":"cpe:2.3:a:oracle:agile_product_lifecycle_management:9.3.6:*:*:*:*:*:*:*"
                         }
                     }, {
                         "software": { 
@@ -6029,9 +6029,9 @@
             "isVirtual": false,
             "fileName": "orderextension-3.3.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/orderextension-3.3.0-SNAPSHOT.jar"
-,"md5": "b85c250df52b6bd66fd399f5d28216f3",
-            "sha1": "2bab09462b47b1766cd4b16ef48d9805344f222a",
-            "sha256": "9dc74b6b539479b5e69a5433c4b6c18e90493d7c7331cd781bc19a78f660ddea"            ,"evidenceCollected": {
+,"md5": "486c859558ed601d94955fb9f04cbf95",
+            "sha1": "029dfcb8cf31327594590f2846c930be641713bb",
+            "sha256": "b09d14acdb1d50f1b8388d8b900b850efda73118caf79c6ae13a9dda23c6c052"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -6142,16 +6142,16 @@
             "isVirtual": false,
             "fileName": "orderextension-api-3.3.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/orderextension-api-3.3.0-SNAPSHOT.jar"
-,"md5": "b57b14c593ea9e394b0b8d8b21bd290e",
-            "sha1": "e7c55af03869df8bf4ebc2fd5d01ec49d18c67dc",
-            "sha256": "6754d7172977e84c4ae717923197f577f6818a2120b8eadfa119628d11676829","description": "API project for orderextension"            ,"relatedDependencies": [
+,"md5": "4d97a395d97459d8767e6434f956829c",
+            "sha1": "f1299d572fba41f2cca967207a13ee46224d03f5",
+            "sha256": "3904086f4de4329560bd1b035328ddb4dd967cb0e428fdd34d782e08ffb95e09","description": "API project for orderextension"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "orderextension-api-3.3.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/orderextension-3.3.0-SNAPSHOT\/lib\/orderextension-api-3.3.0-SNAPSHOT.jar"
-,"sha256": "6754d7172977e84c4ae717923197f577f6818a2120b8eadfa119628d11676829",
-                    "sha1": "e7c55af03869df8bf4ebc2fd5d01ec49d18c67dc",
-                    "md5": "b57b14c593ea9e394b0b8d8b21bd290e"
+,"sha256": "3904086f4de4329560bd1b035328ddb4dd967cb0e428fdd34d782e08ffb95e09",
+                    "sha1": "f1299d572fba41f2cca967207a13ee46224d03f5",
+                    "md5": "4d97a395d97459d8767e6434f956829c"
                 }
             ]
             ,"evidenceCollected": {
