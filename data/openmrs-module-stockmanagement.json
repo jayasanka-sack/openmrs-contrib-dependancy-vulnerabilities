@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-stockmanagement",
-        "reportDate": "2026-11-18T08:57:28.898742164Z",
+        "reportDate": "2026-11-18T09:09:19.012653369Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -362,9 +362,9 @@
             "isVirtual": false,
             "fileName": "stockmanagement-3.1.0-SNAPSHOT.jar (shaded: org.openmrs.module:stockmanagement-omod:3.1.0-SNAPSHOT)",
             "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-3.1.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/stockmanagement-omod\/pom.xml"
-,"md5": "d9eea48db1f6b0b1637fcf19f376e0a4",
-            "sha1": "03a6a3801b63c98f75be2c6c2f147c92c65c648f",
-            "sha256": "346f0e34ade6acac88a6f4e80a84eddc76a57816a38de188210dbb6f4fcd2f6c","description": "Omod submodule for Stock Management"            ,"evidenceCollected": {
+,"md5": "50fff85abac3e6f9a8a85f1a5fcae000",
+            "sha1": "b2d546e4d5fcf9312990babff368f505880c586c",
+            "sha256": "6825bdbeac47df2425f938161723ffddd452a6a1dc7f07e5fa459af9e38abef4","description": "Omod submodule for Stock Management"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -448,9 +448,9 @@
             "isVirtual": false,
             "fileName": "stockmanagement-3.1.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-3.1.0-SNAPSHOT.jar"
-,"md5": "2895c5365e2125934f270e4aae56ef4b",
-            "sha1": "3acd4c6450b85c6595c06be3781323f71947cc7b",
-            "sha256": "acdf3007b509d090596aa4c42077527f85b18fa5c31908daf679c615d68eb6aa"            ,"evidenceCollected": {
+,"md5": "acb2cdd89601a8cbadd14a9b261d1de7",
+            "sha1": "fe744d4724ea9478fbd2307594e21d4c262a9859",
+            "sha256": "ccf5afcec3fbc7c0532b27724279c47e8b2f99be071aad75294b812bcd14c717"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -561,16 +561,29 @@
             "isVirtual": false,
             "fileName": "stockmanagement-api-3.1.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/stockmanagement-api-3.1.0-SNAPSHOT.jar"
-,"md5": "ca4bbda031fe70617cdf46e25f878d12",
-            "sha1": "cfc9adc9cd1cd5bea505e00cbd3b46cd613e28e5",
-            "sha256": "ff07bef0aa258e657ce2bbf17bd05343ae299415a581b3ece2edc7d3f058cd96","description": "API project for Stock Management"            ,"relatedDependencies": [
+,"md5": "7682ccbfd2db1247845ca1a7e4c6499b",
+            "sha1": "c34660bf56738beaa156fd64f62aa8457ed3a039",
+            "sha256": "82f70473470541e3da6e23098849d097134ec17455e52fbf07035464ce22fb8b","description": "API project for Stock Management"            ,"relatedDependencies": [
   {
+                    "isVirtual": false,
+                    "fileName": "stockmanagement-api-3.1.0-SNAPSHOT-tests.jar",
+                    "filePath": "\/github\/workspace\/api\/target\/stockmanagement-api-3.1.0-SNAPSHOT-tests.jar"
+,"sha256": "5a1ba97e397eb4744919c65e87332f2d6015afb6e5e5779f0e8afa9f1ec80795",
+                    "sha1": "7ccc20dcf5833877c2a8143621baf3e5c524aec8",
+                    "md5": "8ead85fc23c1ef4c1bf91dee03e2ba7b",
+                    "packageIds": [
+                            {
+                                "id": "pkg:maven/org.openmrs.module/stockmanagement-api@3.1.0-SNAPSHOT"
+                            }
+                    ]
+                }
+ , {
                     "isVirtual": false,
                     "fileName": "stockmanagement-api-3.1.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-3.1.0-SNAPSHOT\/lib\/stockmanagement-api-3.1.0-SNAPSHOT.jar"
-,"sha256": "ff07bef0aa258e657ce2bbf17bd05343ae299415a581b3ece2edc7d3f058cd96",
-                    "sha1": "cfc9adc9cd1cd5bea505e00cbd3b46cd613e28e5",
-                    "md5": "ca4bbda031fe70617cdf46e25f878d12"
+,"sha256": "82f70473470541e3da6e23098849d097134ec17455e52fbf07035464ce22fb8b",
+                    "sha1": "c34660bf56738beaa156fd64f62aa8457ed3a039",
+                    "md5": "7682ccbfd2db1247845ca1a7e4c6499b"
                 }
             ]
             ,"evidenceCollected": {
