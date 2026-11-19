@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-11-17T19:57:32Z"
+                "timestamp": "2026-11-18T19:28:49Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-11-17T19:40:45Z"
+                "timestamp": "2026-11-18T19:17:08Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-11-17T19:57:32Z"
+                "timestamp": "2026-11-18T19:28:49Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-11-17T19:40:45Z"
+                "timestamp": "2026-11-18T19:17:08Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-stockmanagement",
-        "reportDate": "2026-11-18T09:09:19.012653369Z",
+        "reportDate": "2026-11-19T18:54:25.442192264Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -38,7 +38,7 @@
 {
             "isVirtual": false,
             "fileName": "activation-1.1.1.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-3.1.0-SNAPSHOT\/lib\/activation-1.1.1.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-4.0.0-SNAPSHOT\/lib\/activation-1.1.1.jar"
 ,"md5": "46a37512971d8eca81c3fcf245bf07d2",
             "sha1": "485de3a253e23f645037828c07f1d7f1af40763a",
             "sha256": "ae475120e9fcd99b4b00b38329bd61cdc5eb754eee03fe66c01f50e137724f99","description": "The JavaBeans(TM) Activation Framework is used by the JavaMail(TM) API to manage MIME data","license": "COMMON DEVELOPMENT AND DISTRIBUTION LICENSE (CDDL) Version 1.0: https:\/\/glassfish.dev.java.net\/public\/CDDLv1.0.html"            ,"evidenceCollected": {
@@ -360,11 +360,11 @@
             ]
         },{
             "isVirtual": false,
-            "fileName": "stockmanagement-3.1.0-SNAPSHOT.jar (shaded: org.openmrs.module:stockmanagement-omod:3.1.0-SNAPSHOT)",
-            "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-3.1.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/stockmanagement-omod\/pom.xml"
-,"md5": "50fff85abac3e6f9a8a85f1a5fcae000",
-            "sha1": "b2d546e4d5fcf9312990babff368f505880c586c",
-            "sha256": "6825bdbeac47df2425f938161723ffddd452a6a1dc7f07e5fa459af9e38abef4","description": "Omod submodule for Stock Management"            ,"evidenceCollected": {
+            "fileName": "stockmanagement-4.0.0-SNAPSHOT.jar (shaded: org.openmrs.module:stockmanagement-omod:4.0.0-SNAPSHOT)",
+            "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-4.0.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/stockmanagement-omod\/pom.xml"
+,"md5": "75851a2323d47410f64f9e004b6f4273",
+            "sha1": "dfb7255faaadd89a97822eeb531d7ba0028c5aa4",
+            "sha256": "6bb43f4afa21e33fd7821fd70f93fab19f5956d5dc3cd01296ea3f401d3023bd","description": "Omod submodule for Stock Management"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -431,26 +431,26 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "3.1.0-SNAPSHOT"
+                        "value": "4.0.0-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/stockmanagement-omod@3.1.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/stockmanagement-omod@4.0.0-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:3.1.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.1.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:4.0.0:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A4.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
-            "fileName": "stockmanagement-3.1.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-3.1.0-SNAPSHOT.jar"
-,"md5": "acb2cdd89601a8cbadd14a9b261d1de7",
-            "sha1": "fe744d4724ea9478fbd2307594e21d4c262a9859",
-            "sha256": "ccf5afcec3fbc7c0532b27724279c47e8b2f99be071aad75294b812bcd14c717"            ,"evidenceCollected": {
+            "fileName": "stockmanagement-4.0.0-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-4.0.0-SNAPSHOT.jar"
+,"md5": "642b4ee67d3aa1ea94a5b5ed467ed9e9",
+            "sha1": "98fd76f23ba500cef3812c1b2131c3c2976521c1",
+            "sha256": "07addb928c90f73063a59f84bccec4685df45b30fe828df654dde3c0636c9271"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -538,7 +538,7 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "3.1.0.snapshot"
+                        "value": "4.0.0.snapshot"
                     }
 ,                    {
                         "type": "version",
@@ -559,31 +559,31 @@
 
         },{
             "isVirtual": false,
-            "fileName": "stockmanagement-api-3.1.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/api\/target\/stockmanagement-api-3.1.0-SNAPSHOT.jar"
-,"md5": "7682ccbfd2db1247845ca1a7e4c6499b",
-            "sha1": "c34660bf56738beaa156fd64f62aa8457ed3a039",
-            "sha256": "82f70473470541e3da6e23098849d097134ec17455e52fbf07035464ce22fb8b","description": "API project for Stock Management"            ,"relatedDependencies": [
+            "fileName": "stockmanagement-api-4.0.0-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/api\/target\/stockmanagement-api-4.0.0-SNAPSHOT.jar"
+,"md5": "d9b9ef749e54e3978406ba237a89ad99",
+            "sha1": "31c47e7d3b640ec16384806b46823b4721e7ba38",
+            "sha256": "299677f0af3c99d700f765b71e8be470c55fd75c90d127751a20843bd9c3adc2","description": "API project for Stock Management"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "stockmanagement-api-3.1.0-SNAPSHOT-tests.jar",
-                    "filePath": "\/github\/workspace\/api\/target\/stockmanagement-api-3.1.0-SNAPSHOT-tests.jar"
-,"sha256": "5a1ba97e397eb4744919c65e87332f2d6015afb6e5e5779f0e8afa9f1ec80795",
-                    "sha1": "7ccc20dcf5833877c2a8143621baf3e5c524aec8",
-                    "md5": "8ead85fc23c1ef4c1bf91dee03e2ba7b",
+                    "fileName": "stockmanagement-api-4.0.0-SNAPSHOT-tests.jar",
+                    "filePath": "\/github\/workspace\/api\/target\/stockmanagement-api-4.0.0-SNAPSHOT-tests.jar"
+,"sha256": "12cf0b71db17d94deaae2ded5eaac7e01adf0f7990162a439a2178a79954e158",
+                    "sha1": "e88f7b6100e3c647d57b44b9fd8557f09e2e43a6",
+                    "md5": "6f07b78e8a10f7462fe7776730d66158",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/stockmanagement-api@3.1.0-SNAPSHOT"
+                                "id": "pkg:maven/org.openmrs.module/stockmanagement-api@4.0.0-SNAPSHOT"
                             }
                     ]
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "stockmanagement-api-3.1.0-SNAPSHOT.jar",
-                    "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-3.1.0-SNAPSHOT\/lib\/stockmanagement-api-3.1.0-SNAPSHOT.jar"
-,"sha256": "82f70473470541e3da6e23098849d097134ec17455e52fbf07035464ce22fb8b",
-                    "sha1": "c34660bf56738beaa156fd64f62aa8457ed3a039",
-                    "md5": "7682ccbfd2db1247845ca1a7e4c6499b"
+                    "fileName": "stockmanagement-api-4.0.0-SNAPSHOT.jar",
+                    "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-4.0.0-SNAPSHOT\/lib\/stockmanagement-api-4.0.0-SNAPSHOT.jar"
+,"sha256": "299677f0af3c99d700f765b71e8be470c55fd75c90d127751a20843bd9c3adc2",
+                    "sha1": "31c47e7d3b640ec16384806b46823b4721e7ba38",
+                    "md5": "d9b9ef749e54e3978406ba237a89ad99"
                 }
             ]
             ,"evidenceCollected": {
@@ -737,18 +737,18 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "3.1.0-SNAPSHOT"
+                        "value": "4.0.0-SNAPSHOT"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/stockmanagement-api@3.1.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/stockmanagement-api@4.0.0-SNAPSHOT"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:3.1.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.1.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+                    "id": "cpe:2.3:a:openmrs:openmrs:4.0.0:snapshot:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A4.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         }    ]
 }
