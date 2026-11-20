@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-11-18T19:28:49Z"
+                "timestamp": "2026-11-19T19:33:29Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-11-18T19:17:08Z"
+                "timestamp": "2026-11-19T19:25:13Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-11-18T19:28:49Z"
+                "timestamp": "2026-11-19T19:33:29Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-11-18T19:17:08Z"
+                "timestamp": "2026-11-19T19:25:13Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-stockmanagement",
-        "reportDate": "2026-11-19T18:54:25.442192264Z",
+        "reportDate": "2026-11-20T10:45:18.009034584Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -448,9 +448,9 @@
             "isVirtual": false,
             "fileName": "stockmanagement-4.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-4.0.0-SNAPSHOT.jar"
-,"md5": "642b4ee67d3aa1ea94a5b5ed467ed9e9",
-            "sha1": "98fd76f23ba500cef3812c1b2131c3c2976521c1",
-            "sha256": "07addb928c90f73063a59f84bccec4685df45b30fe828df654dde3c0636c9271"            ,"evidenceCollected": {
+,"md5": "d422542df13f282a54fc615c27471c53",
+            "sha1": "56f62c4aa1a6f5ab24a1dcf850b47618a0d78be8",
+            "sha256": "241a927b86164bdb616f9b7511b24a12668f27730a182e943a12688cc5f6a8cb"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -561,16 +561,16 @@
             "isVirtual": false,
             "fileName": "stockmanagement-api-4.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/stockmanagement-api-4.0.0-SNAPSHOT.jar"
-,"md5": "d9b9ef749e54e3978406ba237a89ad99",
-            "sha1": "31c47e7d3b640ec16384806b46823b4721e7ba38",
-            "sha256": "299677f0af3c99d700f765b71e8be470c55fd75c90d127751a20843bd9c3adc2","description": "API project for Stock Management"            ,"relatedDependencies": [
+,"md5": "977ef06c10cfbbf736591c6062544020",
+            "sha1": "bf9ef9729e799d12b92134b938266f37349a3b02",
+            "sha256": "2b00223a08b6337d77d6120a793d564abddbccf14c84b6adce705200815b1002","description": "API project for Stock Management"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "stockmanagement-api-4.0.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/stockmanagement-api-4.0.0-SNAPSHOT-tests.jar"
-,"sha256": "12cf0b71db17d94deaae2ded5eaac7e01adf0f7990162a439a2178a79954e158",
-                    "sha1": "e88f7b6100e3c647d57b44b9fd8557f09e2e43a6",
-                    "md5": "6f07b78e8a10f7462fe7776730d66158",
+,"sha256": "2a5c69eca953c163cc544d108ac2702eccd469ab64342e25390472a373a5e3b9",
+                    "sha1": "1f18c1f5cb992a0dbb95a1c69d9e49c4b4f934b9",
+                    "md5": "ba4a048895eec15d1ceb307fa5f223cd",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/stockmanagement-api@4.0.0-SNAPSHOT"
@@ -581,9 +581,9 @@
                     "isVirtual": false,
                     "fileName": "stockmanagement-api-4.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-4.0.0-SNAPSHOT\/lib\/stockmanagement-api-4.0.0-SNAPSHOT.jar"
-,"sha256": "299677f0af3c99d700f765b71e8be470c55fd75c90d127751a20843bd9c3adc2",
-                    "sha1": "31c47e7d3b640ec16384806b46823b4721e7ba38",
-                    "md5": "d9b9ef749e54e3978406ba237a89ad99"
+,"sha256": "2b00223a08b6337d77d6120a793d564abddbccf14c84b6adce705200815b1002",
+                    "sha1": "bf9ef9729e799d12b92134b938266f37349a3b02",
+                    "md5": "977ef06c10cfbbf736591c6062544020"
                 }
             ]
             ,"evidenceCollected": {
