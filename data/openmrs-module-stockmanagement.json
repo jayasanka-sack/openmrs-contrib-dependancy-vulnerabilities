@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-stockmanagement",
-        "reportDate": "2026-11-20T10:45:18.009034584Z",
+        "reportDate": "2026-11-20T11:34:32.778837137Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -360,11 +360,112 @@
             ]
         },{
             "isVirtual": false,
-            "fileName": "stockmanagement-4.0.0-SNAPSHOT.jar (shaded: org.openmrs.module:stockmanagement-omod:4.0.0-SNAPSHOT)",
-            "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-4.0.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/stockmanagement-omod\/pom.xml"
-,"md5": "75851a2323d47410f64f9e004b6f4273",
-            "sha1": "dfb7255faaadd89a97822eeb531d7ba0028c5aa4",
-            "sha256": "6bb43f4afa21e33fd7821fd70f93fab19f5956d5dc3cd01296ea3f401d3023bd","description": "Omod submodule for Stock Management"            ,"evidenceCollected": {
+            "fileName": "stockmanagement-4.0.0-SNAPSHOT-javadoc.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-4.0.0-SNAPSHOT-javadoc.jar"
+,"md5": "8eb8bd8fc25639f9c1bda5a8acc5e912",
+            "sha1": "afb5ab055c45318e372f2c13b2f803a6e5b15df1",
+            "sha256": "3022a08089ea58212716c138c392eeb5bf565cea92a92a2d7db46aba3cd2f81e"            ,"evidenceCollected": {
+                "vendorEvidence": [
+{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "stockmanagement"
+                        }
+                ],
+                "productEvidence": [
+{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "stockmanagement"
+                    }
+                ],
+                "versionEvidence": [
+                    {
+                        "type": "version",
+                        "confidence": "MEDIUM",
+                        "source": "file",
+                        "name": "name",
+                        "value": "stockmanagement"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGH",
+                        "source": "file",
+                        "name": "version",
+                        "value": "4.0.0.snapshot"
+                    }
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "stockmanagement-4.0.0-SNAPSHOT-sources.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-4.0.0-SNAPSHOT-sources.jar"
+,"md5": "41965e428365ecc3f0bfd0d0afec0952",
+            "sha1": "170f7e7f46b341a415fbe53a74d00da24b4047d3",
+            "sha256": "cedda5386f8f3aeaaf9ba45e240426471f1d547249c73d0d82116c3fd1d7c110"            ,"evidenceCollected": {
+                "vendorEvidence": [
+{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "stockmanagement"
+                        }
+                ],
+                "productEvidence": [
+{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "stockmanagement"
+                    }
+                ],
+                "versionEvidence": [
+                    {
+                        "type": "version",
+                        "confidence": "MEDIUM",
+                        "source": "file",
+                        "name": "name",
+                        "value": "stockmanagement"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGH",
+                        "source": "file",
+                        "name": "version",
+                        "value": "4.0.0.snapshot"
+                    }
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "stockmanagement-4.0.0-SNAPSHOT-tests.jar (shaded: org.openmrs.module:stockmanagement-omod:4.0.0-SNAPSHOT)",
+            "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-4.0.0-SNAPSHOT-tests.jar\/META-INF\/maven\/org.openmrs.module\/stockmanagement-omod\/pom.xml"
+,"md5": "96003a3520d004cf56abbe7ab0171e15",
+            "sha1": "059abe5054f83cf184dfef75ed0e84949c55e239",
+            "sha256": "5bb2ab1e6112ba58840f119dfc4c38797f48dc8a6352d215e8dbc3f29f1c9582","description": "Omod submodule for Stock Management"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "stockmanagement-4.0.0-SNAPSHOT.jar (shaded: org.openmrs.module:stockmanagement-omod:4.0.0-SNAPSHOT)",
+                    "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-4.0.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/stockmanagement-omod\/pom.xml"
+,"sha256": "5bb2ab1e6112ba58840f119dfc4c38797f48dc8a6352d215e8dbc3f29f1c9582",
+                    "sha1": "059abe5054f83cf184dfef75ed0e84949c55e239",
+                    "md5": "96003a3520d004cf56abbe7ab0171e15",
+                    "packageIds": [
+                            {
+                                "id": "pkg:maven/org.openmrs.module/stockmanagement-omod@4.0.0-SNAPSHOT"
+                            }
+                    ]
+                }
+            ]
+            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -446,11 +547,11 @@
             ]
         },{
             "isVirtual": false,
-            "fileName": "stockmanagement-4.0.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-4.0.0-SNAPSHOT.jar"
-,"md5": "d422542df13f282a54fc615c27471c53",
-            "sha1": "56f62c4aa1a6f5ab24a1dcf850b47618a0d78be8",
-            "sha256": "241a927b86164bdb616f9b7511b24a12668f27730a182e943a12688cc5f6a8cb"            ,"evidenceCollected": {
+            "fileName": "stockmanagement-4.0.0-SNAPSHOT-tests.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-4.0.0-SNAPSHOT-tests.jar"
+,"md5": "591d896b817858ac3ce362cba5433f20",
+            "sha1": "059042e360c50d15be1ca3d84d96d5cdfb158ff1",
+            "sha256": "ab8e36e53dfa82644f53d42fa8ba1852300217049b239cf9678e30f2eb5b2415"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -559,18 +660,258 @@
 
         },{
             "isVirtual": false,
+            "fileName": "stockmanagement-4.0.0-SNAPSHOT.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-4.0.0-SNAPSHOT.jar"
+,"md5": "7c8b48b34b6c11787671f59ca9353b5b",
+            "sha1": "98b3101ff413dcd8fc7ab16b702f2b56771dcae3",
+            "sha256": "551e6742116b88964a0843f2b94d16552085900b768991a2a29bc68c63de5e01"            ,"evidenceCollected": {
+                "vendorEvidence": [
+{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "stockmanagement"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "module"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "openmrs"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "stockmanagement"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "build-jdk-spec",
+                            "value": "1.8"
+                        }
+                ],
+                "productEvidence": [
+{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "stockmanagement"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "module"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "stockmanagement"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "web"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "Manifest",
+                            "name": "build-jdk-spec",
+                            "value": "1.8"
+                    }
+                ],
+                "versionEvidence": [
+                    {
+                        "type": "version",
+                        "confidence": "MEDIUM",
+                        "source": "file",
+                        "name": "name",
+                        "value": "stockmanagement"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGH",
+                        "source": "file",
+                        "name": "version",
+                        "value": "4.0.0.snapshot"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "LOW",
+                        "source": "Manifest",
+                        "name": "build-jdk-spec",
+                        "value": "1.8"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "MEDIUM",
+                        "source": "Manifest",
+                        "name": "java-version",
+                        "value": "8"
+                    }
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "stockmanagement-api-4.0.0-SNAPSHOT-javadoc.jar",
+            "filePath": "\/github\/workspace\/api\/target\/stockmanagement-api-4.0.0-SNAPSHOT-javadoc.jar"
+,"md5": "b7c77836303ab4d72ac5b69a5dfd156d",
+            "sha1": "9699f0625117db640939dc18aa80a81a412697bc",
+            "sha256": "883e045e94cd783be9a59c7f98b7e86c1c54a1da911ffcc60b26e5cee98e9089"            ,"evidenceCollected": {
+                "vendorEvidence": [
+{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "stockmanagement-api"
+                        }
+                ],
+                "productEvidence": [
+{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "stockmanagement-api"
+                    }
+                ],
+                "versionEvidence": [
+                    {
+                        "type": "version",
+                        "confidence": "MEDIUM",
+                        "source": "file",
+                        "name": "name",
+                        "value": "stockmanagement-api"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGH",
+                        "source": "file",
+                        "name": "version",
+                        "value": "4.0.0.snapshot"
+                    }
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "stockmanagement-api-4.0.0-SNAPSHOT-javadoc.jar: script.js",
+            "filePath": "\/github\/workspace\/api\/target\/stockmanagement-api-4.0.0-SNAPSHOT-javadoc.jar\/script.js"
+,"md5": "a297dc9285d2ac598094f75459da6b8c",
+            "sha1": "7a6082f31d64947e1e63de9c7cab3029b0e3778a",
+            "sha256": "f495045522c1a8eb63ea0eca44c51cb7c9e928d55cc17d52de10913382161a07"            ,"relatedDependencies": [
+  {
+                    "isVirtual": false,
+                    "fileName": "script.js",
+                    "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/script.js"
+,"sha256": "f495045522c1a8eb63ea0eca44c51cb7c9e928d55cc17d52de10913382161a07",
+                    "sha1": "7a6082f31d64947e1e63de9c7cab3029b0e3778a",
+                    "md5": "a297dc9285d2ac598094f75459da6b8c"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "script.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/script.js"
+,"sha256": "f495045522c1a8eb63ea0eca44c51cb7c9e928d55cc17d52de10913382161a07",
+                    "sha1": "7a6082f31d64947e1e63de9c7cab3029b0e3778a",
+                    "md5": "a297dc9285d2ac598094f75459da6b8c"
+                }
+ , {
+                    "isVirtual": false,
+                    "fileName": "stockmanagement-4.0.0-SNAPSHOT-javadoc.jar: script.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-4.0.0-SNAPSHOT-javadoc.jar\/script.js"
+,"sha256": "f495045522c1a8eb63ea0eca44c51cb7c9e928d55cc17d52de10913382161a07",
+                    "sha1": "7a6082f31d64947e1e63de9c7cab3029b0e3778a",
+                    "md5": "a297dc9285d2ac598094f75459da6b8c"
+                }
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+                ],
+                "productEvidence": [
+                ],
+                "versionEvidence": [
+                ]
+            }
+
+        },{
+            "isVirtual": false,
+            "fileName": "stockmanagement-api-4.0.0-SNAPSHOT-sources.jar",
+            "filePath": "\/github\/workspace\/api\/target\/stockmanagement-api-4.0.0-SNAPSHOT-sources.jar"
+,"md5": "cb6d60276836cbfcfa50811aa447cf40",
+            "sha1": "4f88357dd0c08c43bb13782ce0625071b1056c0a",
+            "sha256": "a995835931b06a048d4d6826d7863ae8495fb03e422d9957ec7430d209cbd640"            ,"evidenceCollected": {
+                "vendorEvidence": [
+{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "stockmanagement-api"
+                        }
+                ],
+                "productEvidence": [
+{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "file",
+                            "name": "name",
+                            "value": "stockmanagement-api"
+                    }
+                ],
+                "versionEvidence": [
+                    {
+                        "type": "version",
+                        "confidence": "MEDIUM",
+                        "source": "file",
+                        "name": "name",
+                        "value": "stockmanagement-api"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGH",
+                        "source": "file",
+                        "name": "version",
+                        "value": "4.0.0.snapshot"
+                    }
+                ]
+            }
+
+        },{
+            "isVirtual": false,
             "fileName": "stockmanagement-api-4.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/stockmanagement-api-4.0.0-SNAPSHOT.jar"
-,"md5": "977ef06c10cfbbf736591c6062544020",
-            "sha1": "bf9ef9729e799d12b92134b938266f37349a3b02",
-            "sha256": "2b00223a08b6337d77d6120a793d564abddbccf14c84b6adce705200815b1002","description": "API project for Stock Management"            ,"relatedDependencies": [
+,"md5": "2827d926229ca605b688bf094c1cb3ab",
+            "sha1": "134f94aceee33ba46d88e9fd718d0646383e7b46",
+            "sha256": "bae7075b2be76c211a8ca2b6fccbc212e4af023f13c222d5a996c9714a71b4fb","description": "API project for Stock Management"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "stockmanagement-api-4.0.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/stockmanagement-api-4.0.0-SNAPSHOT-tests.jar"
-,"sha256": "2a5c69eca953c163cc544d108ac2702eccd469ab64342e25390472a373a5e3b9",
-                    "sha1": "1f18c1f5cb992a0dbb95a1c69d9e49c4b4f934b9",
-                    "md5": "ba4a048895eec15d1ceb307fa5f223cd",
+,"sha256": "99537fc25d423837d5effc8b4dfc03b98a3add606bd5d2b6197ef98318e9cfc2",
+                    "sha1": "aa8afec79eee4bc0b7abe283ab83ee1e37dce1e5",
+                    "md5": "7e3b28a32f065d0ab5f99cbe4de3642d",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/stockmanagement-api@4.0.0-SNAPSHOT"
@@ -581,9 +922,9 @@
                     "isVirtual": false,
                     "fileName": "stockmanagement-api-4.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-4.0.0-SNAPSHOT\/lib\/stockmanagement-api-4.0.0-SNAPSHOT.jar"
-,"sha256": "2b00223a08b6337d77d6120a793d564abddbccf14c84b6adce705200815b1002",
-                    "sha1": "bf9ef9729e799d12b92134b938266f37349a3b02",
-                    "md5": "977ef06c10cfbbf736591c6062544020"
+,"sha256": "bae7075b2be76c211a8ca2b6fccbc212e4af023f13c222d5a996c9714a71b4fb",
+                    "sha1": "134f94aceee33ba46d88e9fd718d0646383e7b46",
+                    "md5": "2827d926229ca605b688bf094c1cb3ab"
                 }
             ]
             ,"evidenceCollected": {
