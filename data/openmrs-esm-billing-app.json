@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-11-18T19:28:49Z"
+                "timestamp": "2026-11-23T22:48:40Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-11-18T19:17:08Z"
+                "timestamp": "2026-11-23T22:24:54Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-11-18T19:28:49Z"
+                "timestamp": "2026-11-23T22:48:40Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-11-18T19:17:08Z"
+                "timestamp": "2026-11-23T22:24:54Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-esm-billing-app",
-        "reportDate": "2026-11-18T20:11:09.099898061Z",
+        "reportDate": "2026-11-24T00:14:45.957538794Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -905,20 +905,6 @@
             ,"vulnerabilities": [
  {
                 "source": "NPM",
-                "name": "GHSA-mrv2-3pqr-j5jr",
-"unscored": "true", "severity" : "high",
-                "description": "URL:https:\/\/github.com\/advisories\/GHSA-mrv2-3pqr-j5jrID: 1242881",
-                "notes": "",
-                "references": [
-                ],
-                "vulnerableSoftware": [
- {
-                        "software": { 
-                            "id":"cpe:2.3:a:*:dompurify:\\<\\=3.4.16:*:*:*:*:*:*:*"
-                        }
-                    }                ]
-                }, {
-                "source": "NPM",
                 "name": "GHSA-39q2-94rc-95cp",
 "unscored": "true", "severity" : "moderate",
                 "description": "URL:https:\/\/github.com\/advisories\/GHSA-39q2-94rc-95cpID: 1124238",
@@ -1181,6 +1167,20 @@
  {
                         "software": { 
                             "id":"cpe:2.3:a:*:dompurify:\\>\\=3.0.0\\<\\=3.4.7:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }, {
+                "source": "NPM",
+                "name": "GHSA-mrv2-3pqr-j5jr",
+"unscored": "true", "severity" : "low",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-mrv2-3pqr-j5jrID: 1247850",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:dompurify:\\<\\=3.4.16:*:*:*:*:*:*:*"
                         }
                     }                ]
                 }, {
@@ -1633,6 +1633,62 @@
             }
 
         },{
+            "isVirtual": true,
+            "fileName": "i18next:25.6.0",
+            "filePath": "\/github\/workspace\/yarn.lock?i18next"
+            ,"projectReferences": [
+                "yarn.lock: transitive"
+            ]
+            ,"evidenceCollected": {
+                "vendorEvidence": [
+{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "package.json",
+                            "name": "name",
+                            "value": "i18next"
+                        }
+                ],
+                "productEvidence": [
+{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "package.json",
+                            "name": "name",
+                            "value": "i18next"
+                    }
+                ],
+                "versionEvidence": [
+                    {
+                        "type": "version",
+                        "confidence": "HIGHEST",
+                        "source": "package.json",
+                        "name": "version",
+                        "value": "25.6.0"
+                    }
+                ]
+            }
+                ,"packages": [
+                    {
+                        "id": "pkg:npm\/i18next@25.6.0"
+,"confidence": "HIGHEST"                    }
+            ]
+            ,"vulnerabilities": [
+ {
+                "source": "NPM",
+                "name": "GHSA-6jcc-5g8w-32mx",
+"unscored": "true", "severity" : "moderate",
+                "description": "URL:https:\/\/github.com\/advisories\/GHSA-6jcc-5g8w-32mxID: 1250194",
+                "notes": "",
+                "references": [
+                ],
+                "vulnerableSoftware": [
+ {
+                        "software": { 
+                            "id":"cpe:2.3:a:*:i18next:\\<26.3.4:*:*:*:*:*:*:*"
+                        }
+                    }                ]
+                }            ]        },{
             "isVirtual": true,
             "fileName": "ip-address:10.1.0",
             "filePath": "\/github\/workspace\/yarn.lock?ip-address"
