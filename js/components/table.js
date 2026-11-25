@@ -41,7 +41,7 @@ function renderDependencySection(dependencies) {
           <cds-table-cell class="dep-exploit">${escapeHtml(dep.exploit)}</cds-table-cell>
           <cds-table-cell class="dep-fix">${escapeHtml(dep.fixVersion)}</cds-table-cell>
         </cds-table-row>
-        <cds-table-expanded-row col-span="7">
+        <cds-table-expanded-row col-span="6">
           <div class="cve-details-wrapper">
             ${cveTableHtml}
           </div>
