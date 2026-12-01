@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-idgen",
-        "reportDate": "2026-12-01T17:02:03.629302710Z",
+        "reportDate": "2026-12-01T17:16:54.280159452Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -38,7 +38,7 @@
 {
             "isVirtual": false,
             "fileName": "commons-codec-1.14.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT\/lib\/commons-codec-1.14.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0\/lib\/commons-codec-1.14.jar"
 ,"md5": "e9158e0983096d3df09236f7b53125aa",
             "sha1": "3cb1181b2141a7e752f5bdc998b7ef1849f726cf",
             "sha256": "a128e4f93fabe5381ded64cf2873019e06030b718eb43ceeae0b0e5d17ad33e9","description": "\n     The Apache Commons Codec package contains simple encoder and decoders for\n     various formats such as Base64 and Hexadecimal.  In addition to these\n     widely used encoders and decoders, the codec package also maintains a\n     collection of phonetic encoding utilities.\n  ","license": "https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
@@ -806,7 +806,7 @@
         },{
             "isVirtual": false,
             "fileName": "httpclient-4.5.13.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT\/lib\/httpclient-4.5.13.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0\/lib\/httpclient-4.5.13.jar"
 ,"md5": "40d6b9075fbd28fa10292a45a0db9457",
             "sha1": "e5f6cae5ca7ecaac1ec2827a9e2d65ae2869cada",
             "sha256": "6fe9026a566c6a5001608cf3fc32196641f6c1e5e1986d1037ccdbd5f31ef743","description": "\n   Apache HttpComponents Client\n  "            ,"evidenceCollected": {
@@ -1046,7 +1046,7 @@
         },{
             "isVirtual": false,
             "fileName": "httpcore-4.4.13.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT\/lib\/httpcore-4.4.13.jar"
+            "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0\/lib\/httpcore-4.4.13.jar"
 ,"md5": "e07a248f61c52776a2366c075dcd4963",
             "sha1": "853b96d3afbb7bf8cc303fe27ee96836a10c1834",
             "sha256": "e06e89d40943245fcfa39ec537cdbfce3762aecde8f9c597780d2b00c2b43424","description": "\n   Apache HttpComponents Core (blocking I\/O)\n  "            ,"evidenceCollected": {
@@ -1285,11 +1285,11 @@
             ]
         },{
             "isVirtual": false,
-            "fileName": "idgen-6.0.0-SNAPSHOT-javadoc.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-javadoc.jar"
-,"md5": "e6dc2815035cfcad81f72bcba1d5d77e",
-            "sha1": "93ee806fd83dbac6ed0c530713a2d95a9d10b882",
-            "sha256": "bc6b3cb19dfd2a510e36e10976dc9d473c321fc73489450821196f1920c82918"            ,"evidenceCollected": {
+            "fileName": "idgen-6.0.0-javadoc.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-javadoc.jar"
+,"md5": "9c7faddd17b08b1473d7f0b479ae09a5",
+            "sha1": "4fe9a1e8b932345c50620cf1eb874c1f2bf5eec5",
+            "sha256": "f5bc93cbc77966c541bc76b990b3444556f570f9232b41cfe964375e45e08f17"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1321,18 +1321,18 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "6.0.0.snapshot"
+                        "value": "6.0.0"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "idgen-6.0.0-SNAPSHOT-sources.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-sources.jar"
-,"md5": "157b31073fc307bdb25734efc1d6ecb9",
-            "sha1": "fed64f6b060c308f9e8cb71b0a67b3003efc41b9",
-            "sha256": "a8425134e96aad6f87c0458f58055ade32d0ac1831cc7aa078271b0eb163b9c4"            ,"evidenceCollected": {
+            "fileName": "idgen-6.0.0-sources.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-sources.jar"
+,"md5": "54198cb9d26ffc88ea4491777357e4bb",
+            "sha1": "a244dfcdb9218249308e089bd1283f0f342cced4",
+            "sha256": "6de3813767319f6b0ba3a68f4608f731f69ddc11c8126060e9b5b713b1e29ac0"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1364,28 +1364,28 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "6.0.0.snapshot"
+                        "value": "6.0.0"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "idgen-6.0.0-SNAPSHOT-tests.jar (shaded: org.openmrs.module:idgen-omod:6.0.0-SNAPSHOT)",
-            "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-tests.jar\/META-INF\/maven\/org.openmrs.module\/idgen-omod\/pom.xml"
-,"md5": "814e050cafc48b8e7e2164ed7645f19f",
-            "sha1": "b77d93f55beee6a455592f7127fba6779b10a668",
-            "sha256": "54e293d6ed3e80b01194294ed6f929219cee90418b8126e0f21bf8d2572a25e5","description": "OpenMRS module project for ID Generation"            ,"relatedDependencies": [
+            "fileName": "idgen-6.0.0-tests.jar (shaded: org.openmrs.module:idgen-omod:6.0.0)",
+            "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-tests.jar\/META-INF\/maven\/org.openmrs.module\/idgen-omod\/pom.xml"
+,"md5": "c2454910cd0d641bf6113e92daacd04d",
+            "sha1": "5f7266302fb957568309549e16329369f27d8e9e",
+            "sha256": "9e626ae57084fe27bcf78218d509b13c9e74dd1bdf28041708a56a6dadc8f03f","description": "OpenMRS module project for ID Generation"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "idgen-6.0.0-SNAPSHOT.jar (shaded: org.openmrs.module:idgen-omod:6.0.0-SNAPSHOT)",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/idgen-omod\/pom.xml"
-,"sha256": "54e293d6ed3e80b01194294ed6f929219cee90418b8126e0f21bf8d2572a25e5",
-                    "sha1": "b77d93f55beee6a455592f7127fba6779b10a668",
-                    "md5": "814e050cafc48b8e7e2164ed7645f19f",
+                    "fileName": "idgen-6.0.0.jar (shaded: org.openmrs.module:idgen-omod:6.0.0)",
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0.jar\/META-INF\/maven\/org.openmrs.module\/idgen-omod\/pom.xml"
+,"sha256": "9e626ae57084fe27bcf78218d509b13c9e74dd1bdf28041708a56a6dadc8f03f",
+                    "sha1": "5f7266302fb957568309549e16329369f27d8e9e",
+                    "md5": "c2454910cd0d641bf6113e92daacd04d",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/idgen-omod@6.0.0-SNAPSHOT"
+                                "id": "pkg:maven/org.openmrs.module/idgen-omod@6.0.0"
                             }
                     ]
                 }
@@ -1457,26 +1457,26 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "6.0.0-SNAPSHOT"
+                        "value": "6.0.0"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/idgen-omod@6.0.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/idgen-omod@6.0.0"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:6.0.0:snapshot:*:*:*:*:*:*"
+                    "id": "cpe:2.3:a:openmrs:openmrs:6.0.0:*:*:*:*:*:*:*"
 ,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A6.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
-            "fileName": "idgen-6.0.0-SNAPSHOT-tests.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-tests.jar"
-,"md5": "58e9151536d21dbf1f5a5b51b08563ae",
-            "sha1": "fa057152d6fb850a8319dd2c6703c922aa249cd9",
-            "sha256": "c969610d06c4a709bd92e93ed0fd666265902e8b73a516a46a378f0ee66ff95c"            ,"evidenceCollected": {
+            "fileName": "idgen-6.0.0-tests.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-tests.jar"
+,"md5": "e676ded5a603873567af13e5fd18915f",
+            "sha1": "d3caa485a632f1b8bb235416380a75328da30d25",
+            "sha256": "e5e505596a7a5678ea7cb4874ef253915f5b9e659c42b86cff21a4e35476215e"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1564,7 +1564,7 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "6.0.0.snapshot"
+                        "value": "6.0.0"
                     }
 ,                    {
                         "type": "version",
@@ -1585,11 +1585,11 @@
 
         },{
             "isVirtual": false,
-            "fileName": "idgen-6.0.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT.jar"
-,"md5": "a573a948ed2ee4cd4e51c79fb42e7477",
-            "sha1": "ac7585538097b7513d58e207b8bcde07fbad2c9a",
-            "sha256": "da65e0cc5bbcae10bdacf3889824c8d1dc76291c473ec719c6be7c14348f5f14"            ,"evidenceCollected": {
+            "fileName": "idgen-6.0.0.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0.jar"
+,"md5": "5dad626dea9ab746f80585fe0546abd0",
+            "sha1": "e69a01fa2c756e8e4274a1d6406394bade84edc8",
+            "sha256": "6d8e536c91d8ab2d34baf72ac701aa3aa55ced3f024f042a96b65e384c4e32fe"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1677,7 +1677,7 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "6.0.0.snapshot"
+                        "value": "6.0.0"
                     }
 ,                    {
                         "type": "version",
@@ -1698,11 +1698,11 @@
 
         },{
             "isVirtual": false,
-            "fileName": "idgen-api-6.0.0-SNAPSHOT-javadoc.jar",
-            "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-SNAPSHOT-javadoc.jar"
-,"md5": "0c9a7c5637592d4869f4f4d4fc070241",
-            "sha1": "dde6c0798d77520c00fea7dac5a41db4b8793fe8",
-            "sha256": "0764c586420e7fd1241a7221db4606d66afa0475730ee703a4e2e2f0d9dffd11"            ,"evidenceCollected": {
+            "fileName": "idgen-api-6.0.0-javadoc.jar",
+            "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-javadoc.jar"
+,"md5": "c90c3a9cd13062e55f446432adf5bd3d",
+            "sha1": "ecf9ec8615938ac0bf7fc80c3f29766804cf1625",
+            "sha256": "ac4f57581800b610cd313211eb2960a81ee4b771a94e925a7805b5346d638fb8"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1734,22 +1734,22 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "6.0.0.snapshot"
+                        "value": "6.0.0"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "idgen-api-6.0.0-SNAPSHOT-javadoc.jar: script.js",
-            "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-SNAPSHOT-javadoc.jar\/script.js"
+            "fileName": "idgen-api-6.0.0-javadoc.jar: script.js",
+            "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-javadoc.jar\/script.js"
 ,"md5": "a297dc9285d2ac598094f75459da6b8c",
             "sha1": "7a6082f31d64947e1e63de9c7cab3029b0e3778a",
             "sha256": "f495045522c1a8eb63ea0eca44c51cb7c9e928d55cc17d52de10913382161a07"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "idgen-6.0.0-SNAPSHOT-javadoc.jar: script.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-javadoc.jar\/script.js"
+                    "fileName": "idgen-6.0.0-javadoc.jar: script.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-javadoc.jar\/script.js"
 ,"sha256": "f495045522c1a8eb63ea0eca44c51cb7c9e928d55cc17d52de10913382161a07",
                     "sha1": "7a6082f31d64947e1e63de9c7cab3029b0e3778a",
                     "md5": "a297dc9285d2ac598094f75459da6b8c"
@@ -1782,11 +1782,11 @@
 
         },{
             "isVirtual": false,
-            "fileName": "idgen-api-6.0.0-SNAPSHOT-sources.jar",
-            "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-SNAPSHOT-sources.jar"
-,"md5": "3efbb6c9f25cfd0921e35d296c638b1f",
-            "sha1": "d50584752d16a1305703089296ec56428c80dfaf",
-            "sha256": "34768a523034f5241d9cc6096f4d07dc570aff5d10c5c51cd1d6a0f6dbf9b1aa"            ,"evidenceCollected": {
+            "fileName": "idgen-api-6.0.0-sources.jar",
+            "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-sources.jar"
+,"md5": "dfa2d61df88cf9335a914fcd6ce7dafe",
+            "sha1": "412714784ea42039ebef803c46edf8833f9b90af",
+            "sha256": "b1a78b5036211da58c61f14a22c290e71ce9e60d61878d04597f5bdc5b57c179"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1818,38 +1818,38 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "6.0.0.snapshot"
+                        "value": "6.0.0"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "idgen-api-6.0.0-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-SNAPSHOT.jar"
-,"md5": "8e58e6e4bca75adb24e76c22e700d940",
-            "sha1": "2844d81cca4bf1247a5bddb2bb95978ac0d39de4",
-            "sha256": "fdfe60713648f821bc382e8e5b6cc9a46c00455c4fe00fe1b7e73c85e2cb18e3","description": "API project for ID Generation"            ,"relatedDependencies": [
+            "fileName": "idgen-api-6.0.0.jar",
+            "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0.jar"
+,"md5": "1d38268792058f3d6379dc1e3194a165",
+            "sha1": "662c7093b7b32c9ad035d21655eae664daa5a658",
+            "sha256": "c5613000e98357599d3225e3eeebf2e5448b4b41a97d7eaf2e1714e6fc70e590","description": "API project for ID Generation"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "idgen-api-6.0.0-SNAPSHOT-tests.jar",
-                    "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-SNAPSHOT-tests.jar"
-,"sha256": "e396d7e08a9722dd2f10db36d38abcc75ed16e686cf777f69ae0307d06c968ab",
-                    "sha1": "1fe840d24df67ff71c36a6be47d95ce4a37fcdb4",
-                    "md5": "1cd01b0a35e8824b53e4d507e31071d2",
+                    "fileName": "idgen-api-6.0.0-tests.jar",
+                    "filePath": "\/github\/workspace\/api\/target\/idgen-api-6.0.0-tests.jar"
+,"sha256": "6b04a92cf03e0d074f12120793664aad7dd96f9ec4c47a0321dac3b01b267ef1",
+                    "sha1": "0353aca4a03030b17f6c595cca09170dfbdecb79",
+                    "md5": "3246a0d43ac04130039110684ff3d4fb",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/idgen-api@6.0.0-SNAPSHOT"
+                                "id": "pkg:maven/org.openmrs.module/idgen-api@6.0.0"
                             }
                     ]
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "idgen-api-6.0.0-SNAPSHOT.jar",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT\/lib\/idgen-api-6.0.0-SNAPSHOT.jar"
-,"sha256": "fdfe60713648f821bc382e8e5b6cc9a46c00455c4fe00fe1b7e73c85e2cb18e3",
-                    "sha1": "2844d81cca4bf1247a5bddb2bb95978ac0d39de4",
-                    "md5": "8e58e6e4bca75adb24e76c22e700d940"
+                    "fileName": "idgen-api-6.0.0.jar",
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0\/lib\/idgen-api-6.0.0.jar"
+,"sha256": "c5613000e98357599d3225e3eeebf2e5448b4b41a97d7eaf2e1714e6fc70e590",
+                    "sha1": "662c7093b7b32c9ad035d21655eae664daa5a658",
+                    "md5": "1d38268792058f3d6379dc1e3194a165"
                 }
             ]
             ,"evidenceCollected": {
@@ -1986,20 +1986,27 @@
                 "versionEvidence": [
                     {
                         "type": "version",
+                        "confidence": "HIGH",
+                        "source": "file",
+                        "name": "version",
+                        "value": "6.0.0"
+                    }
+,                    {
+                        "type": "version",
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "6.0.0-SNAPSHOT"
+                        "value": "6.0.0"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/idgen-api@6.0.0-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/idgen-api@6.0.0"
 ,"confidence": "HIGH"                    }
             ]                ,"vulnerabilityIds": [
                 {
-                    "id": "cpe:2.3:a:openmrs:openmrs:6.0.0:snapshot:*:*:*:*:*:*"
+                    "id": "cpe:2.3:a:openmrs:openmrs:6.0.0:*:*:*:*:*:*:*"
 ,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A6.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
@@ -2011,8 +2018,8 @@
             "sha256": "c8370a2d050359e9d505acc411e6f457a49b21360a21e6cbc9229bad3a767899"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "idgen-6.0.0-SNAPSHOT-sources.jar: jquery-1.3.2.min.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-sources.jar\/web\/module\/resources\/jquery-1.3.2.min.js"
+                    "fileName": "idgen-6.0.0-sources.jar: jquery-1.3.2.min.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-sources.jar\/web\/module\/resources\/jquery-1.3.2.min.js"
 ,"sha256": "c8370a2d050359e9d505acc411e6f457a49b21360a21e6cbc9229bad3a767899",
                     "sha1": "3dc9f7c2642efff4482e68c9d9df874bf98f5bcb",
                     "md5": "bb381e2d19d8eace86b34d20759491a5",
@@ -2024,8 +2031,8 @@
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "idgen-6.0.0-SNAPSHOT.jar: jquery-1.3.2.min.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT.jar\/web\/module\/resources\/jquery-1.3.2.min.js"
+                    "fileName": "idgen-6.0.0.jar: jquery-1.3.2.min.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0.jar\/web\/module\/resources\/jquery-1.3.2.min.js"
 ,"sha256": "c8370a2d050359e9d505acc411e6f457a49b21360a21e6cbc9229bad3a767899",
                     "sha1": "3dc9f7c2642efff4482e68c9d9df874bf98f5bcb",
                     "md5": "bb381e2d19d8eace86b34d20759491a5",
@@ -2046,7 +2053,7 @@
  , {
                     "isVirtual": false,
                     "fileName": "jquery-1.3.2.min.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT\/web\/module\/resources\/jquery-1.3.2.min.js"
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0\/web\/module\/resources\/jquery-1.3.2.min.js"
 ,"sha256": "c8370a2d050359e9d505acc411e6f457a49b21360a21e6cbc9229bad3a767899",
                     "sha1": "3dc9f7c2642efff4482e68c9d9df874bf98f5bcb",
                     "md5": "bb381e2d19d8eace86b34d20759491a5"
@@ -4140,16 +4147,16 @@
             "sha256": "90a2e2f086cebb9000534bd8c6fdcb5912fe94ce48129d405238c25b8ef87264"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "idgen-6.0.0-SNAPSHOT-sources.jar: jquery.dataTables.min.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-sources.jar\/web\/module\/resources\/jquery.dataTables.min.js"
+                    "fileName": "idgen-6.0.0-sources.jar: jquery.dataTables.min.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-sources.jar\/web\/module\/resources\/jquery.dataTables.min.js"
 ,"sha256": "90a2e2f086cebb9000534bd8c6fdcb5912fe94ce48129d405238c25b8ef87264",
                     "sha1": "f5f379da6e2be2ff629462f45396790bad6a2e98",
                     "md5": "848a27d505e648814fe842589bf7eb2a"
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "idgen-6.0.0-SNAPSHOT.jar: jquery.dataTables.min.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT.jar\/web\/module\/resources\/jquery.dataTables.min.js"
+                    "fileName": "idgen-6.0.0.jar: jquery.dataTables.min.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0.jar\/web\/module\/resources\/jquery.dataTables.min.js"
 ,"sha256": "90a2e2f086cebb9000534bd8c6fdcb5912fe94ce48129d405238c25b8ef87264",
                     "sha1": "f5f379da6e2be2ff629462f45396790bad6a2e98",
                     "md5": "848a27d505e648814fe842589bf7eb2a"
@@ -4165,7 +4172,7 @@
  , {
                     "isVirtual": false,
                     "fileName": "jquery.dataTables.min.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT\/web\/module\/resources\/jquery.dataTables.min.js"
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0\/web\/module\/resources\/jquery.dataTables.min.js"
 ,"sha256": "90a2e2f086cebb9000534bd8c6fdcb5912fe94ce48129d405238c25b8ef87264",
                     "sha1": "f5f379da6e2be2ff629462f45396790bad6a2e98",
                     "md5": "848a27d505e648814fe842589bf7eb2a"
@@ -4189,16 +4196,16 @@
             "sha256": "8068be2f8d76abb673d484aad7f4d0d0fe79139268124b8458e4faeec75057e0"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "idgen-6.0.0-SNAPSHOT-sources.jar: newPatientFormExtensions.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-sources.jar\/web\/module\/resources\/newPatientFormExtensions.js"
+                    "fileName": "idgen-6.0.0-sources.jar: newPatientFormExtensions.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-sources.jar\/web\/module\/resources\/newPatientFormExtensions.js"
 ,"sha256": "8068be2f8d76abb673d484aad7f4d0d0fe79139268124b8458e4faeec75057e0",
                     "sha1": "169089749ab88ea14275a27a7bd1e5d339546f03",
                     "md5": "f2a6bcd976376a4e3c1c32958b968d1b"
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "idgen-6.0.0-SNAPSHOT.jar: newPatientFormExtensions.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT.jar\/web\/module\/resources\/newPatientFormExtensions.js"
+                    "fileName": "idgen-6.0.0.jar: newPatientFormExtensions.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0.jar\/web\/module\/resources\/newPatientFormExtensions.js"
 ,"sha256": "8068be2f8d76abb673d484aad7f4d0d0fe79139268124b8458e4faeec75057e0",
                     "sha1": "169089749ab88ea14275a27a7bd1e5d339546f03",
                     "md5": "f2a6bcd976376a4e3c1c32958b968d1b"
@@ -4214,7 +4221,7 @@
  , {
                     "isVirtual": false,
                     "fileName": "newPatientFormExtensions.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT\/web\/module\/resources\/newPatientFormExtensions.js"
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0\/web\/module\/resources\/newPatientFormExtensions.js"
 ,"sha256": "8068be2f8d76abb673d484aad7f4d0d0fe79139268124b8458e4faeec75057e0",
                     "sha1": "169089749ab88ea14275a27a7bd1e5d339546f03",
                     "md5": "f2a6bcd976376a4e3c1c32958b968d1b"
@@ -4238,16 +4245,16 @@
             "sha256": "0a88e132a2d35c3c6bc294ca2a38505484ddec76655a4c2546d050c667c0b506"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "idgen-6.0.0-SNAPSHOT-sources.jar: shortPatientFormExtensions.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT-sources.jar\/web\/module\/resources\/shortPatientFormExtensions.js"
+                    "fileName": "idgen-6.0.0-sources.jar: shortPatientFormExtensions.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-sources.jar\/web\/module\/resources\/shortPatientFormExtensions.js"
 ,"sha256": "0a88e132a2d35c3c6bc294ca2a38505484ddec76655a4c2546d050c667c0b506",
                     "sha1": "d12a49adecb051afcd13b916b77c25e4ee68fb29",
                     "md5": "943715c695c0124a86ce1e75b23e6f12"
                 }
  , {
                     "isVirtual": false,
-                    "fileName": "idgen-6.0.0-SNAPSHOT.jar: shortPatientFormExtensions.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT.jar\/web\/module\/resources\/shortPatientFormExtensions.js"
+                    "fileName": "idgen-6.0.0.jar: shortPatientFormExtensions.js",
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0.jar\/web\/module\/resources\/shortPatientFormExtensions.js"
 ,"sha256": "0a88e132a2d35c3c6bc294ca2a38505484ddec76655a4c2546d050c667c0b506",
                     "sha1": "d12a49adecb051afcd13b916b77c25e4ee68fb29",
                     "md5": "943715c695c0124a86ce1e75b23e6f12"
@@ -4263,7 +4270,7 @@
  , {
                     "isVirtual": false,
                     "fileName": "shortPatientFormExtensions.js",
-                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0-SNAPSHOT\/web\/module\/resources\/shortPatientFormExtensions.js"
+                    "filePath": "\/github\/workspace\/omod\/target\/idgen-6.0.0\/web\/module\/resources\/shortPatientFormExtensions.js"
 ,"sha256": "0a88e132a2d35c3c6bc294ca2a38505484ddec76655a4c2546d050c667c0b506",
                     "sha1": "d12a49adecb051afcd13b916b77c25e4ee68fb29",
                     "md5": "943715c695c0124a86ce1e75b23e6f12"
