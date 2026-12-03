@@ -5,117 +5,27 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-10-15T15:40:19Z"
+                "timestamp": "2026-12-03T13:40:17Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-10-14T15:41:49Z"
+                "timestamp": "2026-12-03T13:05:03Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-10-15T15:40:19Z"
+                "timestamp": "2026-12-03T13:40:17Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-10-14T15:41:49Z"
+                "timestamp": "2026-12-03T13:05:03Z"
             }
         ]
 
-            ,"analysisExceptions":[
-{            
-            
-            
-            "exception":{"message":"org.owasp.dependencycheck.analyzer.exception.AnalysisException: Could not connect to Central search. Analysis failed; disabling Central analyzer - this could lead to both false positives and false negatives."
-                ,"stackTrace":[
-"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:332)"
-,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
-,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
-,"java.base\/java.lang.Thread.run(Thread.java:1474)"
-                ]
-                ,            
-            
-            
-            "cause":{"message":"java.io.IOException: Finally failed connecting to Central search. Giving up after 3 tries."
-                ,"stackTrace":[
-"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:380)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
-,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
-,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
-,"java.base\/java.lang.Thread.run(Thread.java:1474)"
-                ]
-                ,            
-            
-            
-            "cause":{"message":"java.net.SocketTimeoutException: Read timed out"
-                ,"stackTrace":[
-"java.base\/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:277)"
-,"java.base\/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:302)"
-,"java.base\/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:354)"
-,"java.base\/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:798)"
-,"java.base\/java.net.Socket$SocketInputStream.implRead(Socket.java:985)"
-,"java.base\/java.net.Socket$SocketInputStream.read(Socket.java:975)"
-,"java.base\/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489)"
-,"java.base\/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)"
-,"java.base\/sun.security.ssl.SSLSocketInputRecord.bytesInCompletePacket(SSLSocketInputRecord.java:70)"
-,"java.base\/sun.security.ssl.SSLSocketImpl.readApplicationRecord(SSLSocketImpl.java:1461)"
-,"java.base\/sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:1068)"
-,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.fillBuffer(SessionInputBufferImpl.java:149)"
-,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.readLine(SessionInputBufferImpl.java:280)"
-,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:250)"
-,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:56)"
-,"org.apache.hc.core5.http.impl.io.DefaultBHttpClientConnection.receiveResponseHeader(DefaultBHttpClientConnection.java:331)"
-,"org.apache.hc.core5.http.impl.io.HttpRequestExecutor.execute(HttpRequestExecutor.java:197)"
-,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.lambda$execute$0(InternalExecRuntime.java:236)"
-,"org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager$InternalConnectionEndpoint.execute(PoolingHttpClientConnectionManager.java:851)"
-,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.execute(InternalExecRuntime.java:233)"
-,"org.apache.hc.client5.http.impl.classic.MainClientExec.execute(MainClientExec.java:120)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:192)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:138)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:186)"
-,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:245)"
-,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:188)"
-,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:714)"
-,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:684)"
-,"org.owasp.dependencycheck.data.central.CentralSearch.searchSha1(CentralSearch.java:163)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:357)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
-,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
-,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
-,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
-,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
-,"java.base\/java.lang.Thread.run(Thread.java:1474)"
-                ]
-            }
-
-            }
-
-            }
-}
-            ]
 
     },
     "projectInfo": {
         "name": "openmrs-module-queue",
-        "reportDate": "2026-10-15T17:24:49.451097177Z",
+        "reportDate": "2026-12-03T18:19:04.727328465Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -129,9 +39,9 @@
             "isVirtual": false,
             "fileName": "queue-3.2.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/omod\/target\/queue-3.2.0-SNAPSHOT-javadoc.jar"
-,"md5": "211abfe815191cc132e26b32cf75cccd",
-            "sha1": "3ef1e2c96f8c85d0f05bbb3bba1da0d2a86cc908",
-            "sha256": "890b901f0cc35bc592116c6afe133083c875ceeea9f9c2e11dbfe927ef300a7f"            ,"evidenceCollected": {
+,"md5": "f9fe0413900c1a33b4bb2f31ed572a9c",
+            "sha1": "53fdc604dcf9be7ca7a14e0aca0cd1f5746505bc",
+            "sha256": "449756655965d21cac49ad6a0ac7fe35010d4be7325987866aa78caa2b363b54"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -172,9 +82,9 @@
             "isVirtual": false,
             "fileName": "queue-3.2.0-SNAPSHOT-sources.jar",
             "filePath": "\/github\/workspace\/omod\/target\/queue-3.2.0-SNAPSHOT-sources.jar"
-,"md5": "37d6ccf66a0b0701b1db26476c6ef187",
-            "sha1": "4ee21092927618c3b3b8f2e1a9859ab11a2301cc",
-            "sha256": "08854549c0b1c8eaff9c5df6270bd1a0a64254997349a9f749498ff00cce3bb9"            ,"evidenceCollected": {
+,"md5": "4cba602b88ee100f18c54c3abed55221",
+            "sha1": "82d2bc508c0b6b41177432c02fdbd895ed68b6e7",
+            "sha256": "696f61733c7d9d996404df757d776597531b2c3d60ca47b84a12cd672852a6ec"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -316,9 +226,9 @@
             "isVirtual": false,
             "fileName": "queue-3.2.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/omod\/target\/queue-3.2.0-SNAPSHOT-tests.jar"
-,"md5": "0a267cbee29dc5fcc96933f4377977e3",
-            "sha1": "371db4142dc0a3676f0fc7c83c4940cd0fad5bdb",
-            "sha256": "19b8b4049915ef5f698fd8ae75be12b023a9927386653e37cabe600c1eeda01a"            ,"evidenceCollected": {
+,"md5": "97c2099ff2082fbfa808004b645de8b4",
+            "sha1": "27d2d0a06cbfbe476c7d38e58e311c8b33017902",
+            "sha256": "c5b0dcf0652ebcef7ef1a2462b1b69299f7879bc821c635c5b12cbd146beaa3b"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -429,9 +339,9 @@
             "isVirtual": false,
             "fileName": "queue-3.2.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/queue-3.2.0-SNAPSHOT.jar"
-,"md5": "28e79c67d8665f5896b569441f5b7b7c",
-            "sha1": "a7fde146bea405034e134466f9c32daedb4ca84c",
-            "sha256": "89916307205e04701dffa3ab34d75c2fc98ad93c4cf56af1cd6611cc5b466348"            ,"evidenceCollected": {
+,"md5": "a93622daa0dc63f3174835b665d5e03e",
+            "sha1": "ad038a357970706012b7685c058ed1f864b00fe6",
+            "sha256": "38ffbc85741904f365f29b9daa6c03f608fa28574d9c1beb51bce6f9fdb71d9a"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -542,9 +452,9 @@
             "isVirtual": false,
             "fileName": "queue-api-3.2.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/api\/target\/queue-api-3.2.0-SNAPSHOT-javadoc.jar"
-,"md5": "efc21382a56ef7d5545feea4eac7228f",
-            "sha1": "b8ab070541aecc352789ef1ea7c5eb85f45d9d54",
-            "sha256": "aed335138cc5343a96bdb004fdf076ec9ea730c8d7691d922035f2683083d9d0"            ,"evidenceCollected": {
+,"md5": "0343cedfcd05b0b148b2a28a7c3a947f",
+            "sha1": "59ab12ac385cd70f9b3af5cec132c7449ca58e13",
+            "sha256": "0101550306e096de5299d933cf1d010f3d6679d963fa5557ff18bb0a87e3383f"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -585,32 +495,32 @@
             "isVirtual": false,
             "fileName": "queue-api-3.2.0-SNAPSHOT-javadoc.jar: script.js",
             "filePath": "\/github\/workspace\/api\/target\/queue-api-3.2.0-SNAPSHOT-javadoc.jar\/script.js"
-,"md5": "4a010b8264c9873452f055748133bb29",
-            "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
-            "sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7"            ,"relatedDependencies": [
+,"md5": "a297dc9285d2ac598094f75459da6b8c",
+            "sha1": "7a6082f31d64947e1e63de9c7cab3029b0e3778a",
+            "sha256": "f495045522c1a8eb63ea0eca44c51cb7c9e928d55cc17d52de10913382161a07"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "queue-3.2.0-SNAPSHOT-javadoc.jar: script.js",
                     "filePath": "\/github\/workspace\/omod\/target\/queue-3.2.0-SNAPSHOT-javadoc.jar\/script.js"
-,"sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7",
-                    "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
-                    "md5": "4a010b8264c9873452f055748133bb29"
+,"sha256": "f495045522c1a8eb63ea0eca44c51cb7c9e928d55cc17d52de10913382161a07",
+                    "sha1": "7a6082f31d64947e1e63de9c7cab3029b0e3778a",
+                    "md5": "a297dc9285d2ac598094f75459da6b8c"
                 }
  , {
                     "isVirtual": false,
                     "fileName": "script.js",
                     "filePath": "\/github\/workspace\/api\/target\/reports\/apidocs\/script.js"
-,"sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7",
-                    "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
-                    "md5": "4a010b8264c9873452f055748133bb29"
+,"sha256": "f495045522c1a8eb63ea0eca44c51cb7c9e928d55cc17d52de10913382161a07",
+                    "sha1": "7a6082f31d64947e1e63de9c7cab3029b0e3778a",
+                    "md5": "a297dc9285d2ac598094f75459da6b8c"
                 }
  , {
                     "isVirtual": false,
                     "fileName": "script.js",
                     "filePath": "\/github\/workspace\/omod\/target\/reports\/apidocs\/script.js"
-,"sha256": "506393161b692568f588d68beaecf9ad5d33f147abad909d9cde12918dbce7b7",
-                    "sha1": "58e5151d49209a2e12b988e84e9a74b781c68a2e",
-                    "md5": "4a010b8264c9873452f055748133bb29"
+,"sha256": "f495045522c1a8eb63ea0eca44c51cb7c9e928d55cc17d52de10913382161a07",
+                    "sha1": "7a6082f31d64947e1e63de9c7cab3029b0e3778a",
+                    "md5": "a297dc9285d2ac598094f75459da6b8c"
                 }
             ]
             ,"evidenceCollected": {
@@ -626,9 +536,9 @@
             "isVirtual": false,
             "fileName": "queue-api-3.2.0-SNAPSHOT-sources.jar",
             "filePath": "\/github\/workspace\/api\/target\/queue-api-3.2.0-SNAPSHOT-sources.jar"
-,"md5": "9674abe078ece3ab0bcae584ba187620",
-            "sha1": "019ae0de0e540f016782c44b957539d49b52aff5",
-            "sha256": "5bbcebc53684e67e9e26e7edf9433759774e56360073fd854bd596a782a81b56"            ,"evidenceCollected": {
+,"md5": "51793245fb4431e1192cda2f2c42873a",
+            "sha1": "f3b634248e5c5ea208017a2bcf8ce678684f87bf",
+            "sha256": "1b54f3ab3aeee25f4ecf3f3d5ae39b386316f4dac476970d19cf7e143869c39a"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -669,16 +579,16 @@
             "isVirtual": false,
             "fileName": "queue-api-3.2.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/queue-api-3.2.0-SNAPSHOT.jar"
-,"md5": "8caab25aef400b5e11da93c1481578ed",
-            "sha1": "b2015057a857bd38f807251c9b2466a0852594e5",
-            "sha256": "fe8beaf8e4a32a8711ee5124d4347b20c571e150954fbd798706eb9011d5cca1","description": "API project for Queue"            ,"relatedDependencies": [
+,"md5": "cce39d841c2f7ee0b9eabab8af1bd0ee",
+            "sha1": "4d43aef2fcd66f04c1d1fe1e4f394e3f677f5462",
+            "sha256": "eb696bb897aad4539ba3a3b6ed9e773431b1fd2b78c4849b644ad9aa6c511436","description": "API project for Queue"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "queue-api-3.2.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/queue-api-3.2.0-SNAPSHOT-tests.jar"
-,"sha256": "8bd6d88644e46fadc85d9bb4a7aa594440aa49441b9e5ba9ff7f0fd9c95f8c75",
-                    "sha1": "ae28a473d7cfbf4366c671dea9236f6d784c4c05",
-                    "md5": "78f42fdcb80fa071f8d7ad87e8661b34",
+,"sha256": "69dfde3714e692dc3d794f4dfd1804e5dd0044ca0c267e406bda1f49d6c846ae",
+                    "sha1": "b2fccedfae6d006d8226eaa48618719bb3c880fe",
+                    "md5": "ec960bf5102bdb9ae7c2f549e3bb10c3",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/queue-api@3.2.0-SNAPSHOT"
@@ -689,9 +599,9 @@
                     "isVirtual": false,
                     "fileName": "queue-api-3.2.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/queue-3.2.0-SNAPSHOT\/lib\/queue-api-3.2.0-SNAPSHOT.jar"
-,"sha256": "fe8beaf8e4a32a8711ee5124d4347b20c571e150954fbd798706eb9011d5cca1",
-                    "sha1": "b2015057a857bd38f807251c9b2466a0852594e5",
-                    "md5": "8caab25aef400b5e11da93c1481578ed"
+,"sha256": "eb696bb897aad4539ba3a3b6ed9e773431b1fd2b78c4849b644ad9aa6c511436",
+                    "sha1": "4d43aef2fcd66f04c1d1fe1e4f394e3f677f5462",
+                    "md5": "cce39d841c2f7ee0b9eabab8af1bd0ee"
                 }
             ]
             ,"evidenceCollected": {
@@ -862,16 +772,16 @@
             "isVirtual": false,
             "fileName": "queue-integration-tests-3.2.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/integration-tests\/target\/queue-integration-tests-3.2.0-SNAPSHOT.jar"
-,"md5": "ecb3031794428d725cc5bf7ed2645b5d",
-            "sha1": "2699c80a205a0ef19ddf0fe2fea10e84d77c1ba6",
-            "sha256": "3f9bdf56685ffd211cf47c3de2821dc1f31d540c6e3c40eceffc9d9c2e585d49","description": "Integration Tests project for Queue"            ,"relatedDependencies": [
+,"md5": "a1d9ea2e7dc54d8ec7aa25da6e0e99ea",
+            "sha1": "27219f9e82f97da3916e40347687e1c5501e77fc",
+            "sha256": "1c3a7ecca5afe32fd0486796a2ce7c4a7477f5e874a0b3aff7461a88a03154ba","description": "Integration Tests project for Queue"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "queue-integration-tests-3.2.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/integration-tests\/target\/queue-integration-tests-3.2.0-SNAPSHOT-tests.jar"
-,"sha256": "926b4ccb5868b8a4e2aae83e3072d0029339493a19145db39ffcc8d8d5ab4f8c",
-                    "sha1": "e62442c15115679226c4f8925bfb0a827b7ddd5d",
-                    "md5": "3f4d309c52c4fc1da7b92f50e0be73f5",
+,"sha256": "4b6db80619accc0d2bfca66821bcc22d6621428d533f8299e24af51cd0e6d10f",
+                    "sha1": "885e918da874b9885f24be161f3ff72f27e7d5fb",
+                    "md5": "7e0c2f1a33898f9d3656eb6f8632527c",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/queue-integration-tests@3.2.0-SNAPSHOT"
