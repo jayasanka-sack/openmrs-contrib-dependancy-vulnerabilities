@@ -5,19 +5,19 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-10-07T17:54:26Z"
+                "timestamp": "2026-12-03T13:40:17Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-10-07T17:33:53Z"
+                "timestamp": "2026-12-03T13:05:03Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-10-07T17:54:26Z"
+                "timestamp": "2026-12-03T13:40:17Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-10-07T17:33:53Z"
+                "timestamp": "2026-12-03T13:05:03Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-referencedemodata",
-        "reportDate": "2026-10-08T15:12:44.993997332Z",
+        "reportDate": "2026-12-03T18:19:20.773670141Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -41,7 +41,7 @@
             "filePath": "\/github\/workspace\/omod\/target\/referencedemodata-2.8.0-SNAPSHOT\/lib\/lombok-1.18.24.jar"
 ,"md5": "a1651eaa9c999c61131d32feab16fcde",
             "sha1": "13a394eed5c4f9efb2a6d956e2086f1d81e857d9",
-            "sha256": "d3584bc2db03f059f984fb0a9c119aac1fa0da578a448e69fc3f68b36584c749"            ,"evidenceCollected": {
+            "sha256": "d3584bc2db03f059f984fb0a9c119aac1fa0da578a448e69fc3f68b36584c749","description": "Spice up your java: Automatic Resource Management, automatic generation of getters, setters, equals, hashCode and toString, and more!","license": "The MIT License: https:\/\/projectlombok.org\/LICENSE"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -92,6 +92,76 @@
                             "name": "can-redefine-classes",
                             "value": "true"
                         }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "artifactid",
+                            "value": "lombok"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "reinier@projectlombok.org"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "roel@projectlombok.org"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "rspilker"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "rzwitserloot"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Reinier Zwitserloot"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Roel Spilker"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "groupid",
+                            "value": "org.projectlombok"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "pom",
+                            "name": "name",
+                            "value": "Project Lombok"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "url",
+                            "value": "https:\/\/projectlombok.org"
+                        }
                 ],
                 "productEvidence": [
 {
@@ -129,6 +199,76 @@
                             "name": "can-redefine-classes",
                             "value": "true"
                     }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "artifactid",
+                            "value": "lombok"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "reinier@projectlombok.org"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer email",
+                            "value": "roel@projectlombok.org"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "rspilker"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer id",
+                            "value": "rzwitserloot"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Reinier Zwitserloot"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "LOW",
+                            "source": "pom",
+                            "name": "developer name",
+                            "value": "Roel Spilker"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "pom",
+                            "name": "groupid",
+                            "value": "org.projectlombok"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "pom",
+                            "name": "name",
+                            "value": "Project Lombok"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "pom",
+                            "name": "url",
+                            "value": "https:\/\/projectlombok.org"
+                    }
                 ],
                 "versionEvidence": [
                     {
@@ -145,12 +285,26 @@
                         "name": "version",
                         "value": "1.18.24"
                     }
+,                    {
+                        "type": "version",
+                        "confidence": "MEDIUM",
+                        "source": "Manifest",
+                        "name": "lombok-version",
+                        "value": "1.18.24"
+                    }
+,                    {
+                        "type": "version",
+                        "confidence": "HIGHEST",
+                        "source": "pom",
+                        "name": "version",
+                        "value": "1.18.24"
+                    }
                 ]
             }
                 ,"packages": [
                     {
                         "id": "pkg:maven\/org.projectlombok\/lombok@1.18.24"
-,"confidence": "HIGHEST"                    }
+,"confidence": "HIGH"                    }
             ]
         },{
             "isVirtual": false,
@@ -703,9 +857,9 @@
             "isVirtual": false,
             "fileName": "referencedemodata-2.8.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/referencedemodata-2.8.0-SNAPSHOT.jar"
-,"md5": "1c5db4dab3f72af2dffed4e994d672ef",
-            "sha1": "76b5f45be716c0b5a55198eec1b498b676da9923",
-            "sha256": "0cdf5b36cd78b13c395e91c5a26ebe3290e31901442edd0df64116fbe9c839ac"            ,"evidenceCollected": {
+,"md5": "b8d4b7a4b8017ebff57f83e6c046ac48",
+            "sha1": "20cbd942a1154f584349070a7267c16f55879f1a",
+            "sha256": "8e5410c95d56864d465ffad7746ed9ca97135cc1e307c14ab236c7aac0fdc688"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -809,16 +963,16 @@
             "isVirtual": false,
             "fileName": "referencedemodata-api-2.8.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/referencedemodata-api-2.8.0-SNAPSHOT.jar"
-,"md5": "5f0ddb36f9834712d84c3d3cf056d3cc",
-            "sha1": "d28f72fa6b5134f643e150e58087f081a1ca8121",
-            "sha256": "54da9712beb66027f7433610b2431966f574b722b6e63526a3f238d0463984e4","description": "API project for ReferenceDemoData"            ,"relatedDependencies": [
+,"md5": "2c1951eb55c4af82667baa3df58b185b",
+            "sha1": "adbfa6d504f021a1b52a949a51803b3039fa70bf",
+            "sha256": "530754c96d9b955a4ea3e2e62b8020ae7a46ec9115eb9cc4e6c88fd170eea363","description": "API project for ReferenceDemoData"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "referencedemodata-api-2.8.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/referencedemodata-2.8.0-SNAPSHOT\/lib\/referencedemodata-api-2.8.0-SNAPSHOT.jar"
-,"sha256": "54da9712beb66027f7433610b2431966f574b722b6e63526a3f238d0463984e4",
-                    "sha1": "d28f72fa6b5134f643e150e58087f081a1ca8121",
-                    "md5": "5f0ddb36f9834712d84c3d3cf056d3cc"
+,"sha256": "530754c96d9b955a4ea3e2e62b8020ae7a46ec9115eb9cc4e6c88fd170eea363",
+                    "sha1": "adbfa6d504f021a1b52a949a51803b3039fa70bf",
+                    "md5": "2c1951eb55c4af82667baa3df58b185b"
                 }
             ]
             ,"evidenceCollected": {
