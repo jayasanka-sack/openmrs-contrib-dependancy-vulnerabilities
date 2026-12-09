@@ -21,11 +21,101 @@
             }
         ]
 
+            ,"analysisExceptions":[
+{            
+            
+            
+            "exception":{"message":"org.owasp.dependencycheck.analyzer.exception.AnalysisException: Could not connect to Central search. Analysis failed; disabling Central analyzer - this could lead to both false positives and false negatives."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:332)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"java.io.IOException: Finally failed connecting to Central search. Giving up after 3 tries."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:380)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"java.net.SocketTimeoutException: Read timed out"
+                ,"stackTrace":[
+"java.base\/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:277)"
+,"java.base\/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:302)"
+,"java.base\/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:354)"
+,"java.base\/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:798)"
+,"java.base\/java.net.Socket$SocketInputStream.implRead(Socket.java:985)"
+,"java.base\/java.net.Socket$SocketInputStream.read(Socket.java:975)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.bytesInCompletePacket(SSLSocketInputRecord.java:70)"
+,"java.base\/sun.security.ssl.SSLSocketImpl.readApplicationRecord(SSLSocketImpl.java:1461)"
+,"java.base\/sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:1068)"
+,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.fillBuffer(SessionInputBufferImpl.java:149)"
+,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.readLine(SessionInputBufferImpl.java:280)"
+,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:250)"
+,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:56)"
+,"org.apache.hc.core5.http.impl.io.DefaultBHttpClientConnection.receiveResponseHeader(DefaultBHttpClientConnection.java:331)"
+,"org.apache.hc.core5.http.impl.io.HttpRequestExecutor.execute(HttpRequestExecutor.java:197)"
+,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.lambda$execute$0(InternalExecRuntime.java:236)"
+,"org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager$InternalConnectionEndpoint.execute(PoolingHttpClientConnectionManager.java:851)"
+,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.execute(InternalExecRuntime.java:233)"
+,"org.apache.hc.client5.http.impl.classic.MainClientExec.execute(MainClientExec.java:120)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:192)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:138)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:186)"
+,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:245)"
+,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:188)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:714)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:684)"
+,"org.owasp.dependencycheck.data.central.CentralSearch.searchSha1(CentralSearch.java:163)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:357)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+            }
+
+            }
+
+            }
+}
+            ]
 
     },
     "projectInfo": {
         "name": "openmrs-module-smartonfhir",
-        "reportDate": "2026-12-09T15:25:10.555903620Z",
+        "reportDate": "2026-12-09T22:05:05.832495992Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -608,16 +698,16 @@
             "isVirtual": false,
             "fileName": "smartonfhir-2.0.0-SNAPSHOT-tests.jar (shaded: org.openmrs.module:smartonfhir-omod:2.0.0-SNAPSHOT)",
             "filePath": "\/github\/workspace\/omod\/target\/smartonfhir-2.0.0-SNAPSHOT-tests.jar\/META-INF\/maven\/org.openmrs.module\/smartonfhir-omod\/pom.xml"
-,"md5": "19e1db88c61d7ccb000c721dc40f3b35",
-            "sha1": "0731fff08332413d03f6634d2f1382a443392857",
-            "sha256": "9864a091d086bc3bf537574abb6d3297ca2692c4bfe0d84ed1c5f9fdd3b91c07","description": "OMOD submodule for SMART on FHIR"            ,"relatedDependencies": [
+,"md5": "1ce1caa8dcbdba7877ae1764c6cf78b4",
+            "sha1": "93fa65099c49cf21b1dda980976ccefd3d66f3a5",
+            "sha256": "204f3744520cdaf3f750fc9f8e4ab9d71f7fa80426ddfcc0ba3a5a312b9f0b0b","description": "OMOD submodule for SMART on FHIR"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "smartonfhir-2.0.0-SNAPSHOT.jar (shaded: org.openmrs.module:smartonfhir-omod:2.0.0-SNAPSHOT)",
                     "filePath": "\/github\/workspace\/omod\/target\/smartonfhir-2.0.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/smartonfhir-omod\/pom.xml"
-,"sha256": "9864a091d086bc3bf537574abb6d3297ca2692c4bfe0d84ed1c5f9fdd3b91c07",
-                    "sha1": "0731fff08332413d03f6634d2f1382a443392857",
-                    "md5": "19e1db88c61d7ccb000c721dc40f3b35",
+,"sha256": "204f3744520cdaf3f750fc9f8e4ab9d71f7fa80426ddfcc0ba3a5a312b9f0b0b",
+                    "sha1": "93fa65099c49cf21b1dda980976ccefd3d66f3a5",
+                    "md5": "1ce1caa8dcbdba7877ae1764c6cf78b4",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/smartonfhir-omod@2.0.0-SNAPSHOT"
@@ -1344,9 +1434,9 @@
             "isVirtual": false,
             "fileName": "smartonfhir-2.0.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/omod\/target\/smartonfhir-2.0.0-SNAPSHOT-tests.jar"
-,"md5": "33a668714fdb75442c9dd01d3af2f0f9",
-            "sha1": "4324b58cc1b7385a98910841aefa8f722e7e4ef1",
-            "sha256": "8cb602074c211518a79787796e588b947aa41d1f34ac834673a80e816a4a0c8f"            ,"evidenceCollected": {
+,"md5": "f15755c217a02c248638d6e3157fc080",
+            "sha1": "e943e36a149b829df637ad443d03e59466363409",
+            "sha256": "8f1cbed06e666e2247455b8931598ec95e1b6fd75ecdd6bb8ea06109973a798a"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1450,9 +1540,9 @@
             "isVirtual": false,
             "fileName": "smartonfhir-2.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/smartonfhir-2.0.0-SNAPSHOT.jar"
-,"md5": "d8798d43780cfc8a339933abaa6541d2",
-            "sha1": "acb30069d468d6dbd68a8201552da098b6bf6099",
-            "sha256": "2c8536e97fcac39cbb3de656314352bceefc2f680c7cf22a55dce5af6bd95368"            ,"evidenceCollected": {
+,"md5": "fd320a1191f3ddf97410c35a18c9b3bb",
+            "sha1": "f48151a9e260c315224db0211221c2359f5e409a",
+            "sha256": "987ad8f890c72285c215ccc448d905500f5705d763928c9d3aae441422516fbf"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1556,16 +1646,16 @@
             "isVirtual": false,
             "fileName": "smartonfhir-api-2.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/smartonfhir-api-2.0.0-SNAPSHOT.jar"
-,"md5": "72ae22d47fc370c00fe91f9e4d2ecada",
-            "sha1": "02ca6c654d5d6d5a1b430100e3997c133f8f03c4",
-            "sha256": "a0f8edf63d28aa9e8dd04489eb59677bc9256de505e4c551f772ec220f141a84","description": "API project for SMART on FHIR"            ,"relatedDependencies": [
+,"md5": "dcb2f1309ccdaab0e6d8bb5c9a1072db",
+            "sha1": "635ba645646152bb54e55d2498fb91af1909ea9d",
+            "sha256": "db224cc7b493fc9da3df7bdc8dd56e1dbdbe57e46cfb1a2ec0148a710601e25a","description": "API project for SMART on FHIR"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "smartonfhir-api-2.0.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/smartonfhir-api-2.0.0-SNAPSHOT-tests.jar"
-,"sha256": "52f23b4d457d165cc792aaa0669eb800d6c44c7ff8dc7b042187c20306d71846",
-                    "sha1": "37134ab3799bafd7f9568902c605654906d387f3",
-                    "md5": "555c0781f6612bf0d04a1e3cf7bea644",
+,"sha256": "ce31e0f6fa0aff21531aa8cbe0a96189f1dc004c5627b6a329e764ddb36f5805",
+                    "sha1": "3b9ea47ebc45a3d6eef711543e3e8356bea83d6d",
+                    "md5": "b281448cde16c810ee19fdc71a81f3f7",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/smartonfhir-api@2.0.0-SNAPSHOT"
@@ -1576,9 +1666,9 @@
                     "isVirtual": false,
                     "fileName": "smartonfhir-api-2.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/smartonfhir-2.0.0-SNAPSHOT\/lib\/smartonfhir-api-2.0.0-SNAPSHOT.jar"
-,"sha256": "a0f8edf63d28aa9e8dd04489eb59677bc9256de505e4c551f772ec220f141a84",
-                    "sha1": "02ca6c654d5d6d5a1b430100e3997c133f8f03c4",
-                    "md5": "72ae22d47fc370c00fe91f9e4d2ecada"
+,"sha256": "db224cc7b493fc9da3df7bdc8dd56e1dbdbe57e46cfb1a2ec0148a710601e25a",
+                    "sha1": "635ba645646152bb54e55d2498fb91af1909ea9d",
+                    "md5": "dcb2f1309ccdaab0e6d8bb5c9a1072db"
                 }
             ]
             ,"evidenceCollected": {
@@ -1589,6 +1679,13 @@
                             "source": "file",
                             "name": "name",
                             "value": "smartonfhir-api"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "api"
                         }
 ,{
                             "type": "vendor",
@@ -1654,6 +1751,13 @@
                             "source": "file",
                             "name": "name",
                             "value": "smartonfhir-api"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "api"
                     }
 ,{
                             "type": "product",
