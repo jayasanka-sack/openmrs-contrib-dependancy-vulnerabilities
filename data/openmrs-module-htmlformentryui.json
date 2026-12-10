@@ -5,27 +5,117 @@
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-12-03T13:40:17Z"
+                "timestamp": "2026-12-10T01:37:51Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-12-03T13:05:03Z"
+                "timestamp": "2026-12-10T01:17:39Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-12-03T13:40:17Z"
+                "timestamp": "2026-12-10T01:37:51Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-12-03T13:05:03Z"
+                "timestamp": "2026-12-10T01:17:39Z"
             }
         ]
 
+            ,"analysisExceptions":[
+{            
+            
+            
+            "exception":{"message":"org.owasp.dependencycheck.analyzer.exception.AnalysisException: Could not connect to Central search. Analysis failed; disabling Central analyzer - this could lead to both false positives and false negatives."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:332)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"java.io.IOException: Finally failed connecting to Central search. Giving up after 3 tries."
+                ,"stackTrace":[
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:380)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+                ,            
+            
+            
+            "cause":{"message":"java.net.SocketTimeoutException: Read timed out"
+                ,"stackTrace":[
+"java.base\/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:277)"
+,"java.base\/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:302)"
+,"java.base\/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:354)"
+,"java.base\/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:798)"
+,"java.base\/java.net.Socket$SocketInputStream.implRead(Socket.java:985)"
+,"java.base\/java.net.Socket$SocketInputStream.read(Socket.java:975)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)"
+,"java.base\/sun.security.ssl.SSLSocketInputRecord.bytesInCompletePacket(SSLSocketInputRecord.java:70)"
+,"java.base\/sun.security.ssl.SSLSocketImpl.readApplicationRecord(SSLSocketImpl.java:1461)"
+,"java.base\/sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:1068)"
+,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.fillBuffer(SessionInputBufferImpl.java:149)"
+,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.readLine(SessionInputBufferImpl.java:280)"
+,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:250)"
+,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:56)"
+,"org.apache.hc.core5.http.impl.io.DefaultBHttpClientConnection.receiveResponseHeader(DefaultBHttpClientConnection.java:331)"
+,"org.apache.hc.core5.http.impl.io.HttpRequestExecutor.execute(HttpRequestExecutor.java:197)"
+,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.lambda$execute$0(InternalExecRuntime.java:236)"
+,"org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager$InternalConnectionEndpoint.execute(PoolingHttpClientConnectionManager.java:851)"
+,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.execute(InternalExecRuntime.java:233)"
+,"org.apache.hc.client5.http.impl.classic.MainClientExec.execute(MainClientExec.java:120)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:192)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:138)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)"
+,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
+,"org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:186)"
+,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:245)"
+,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:188)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:714)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:684)"
+,"org.owasp.dependencycheck.data.central.CentralSearch.searchSha1(CentralSearch.java:163)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:357)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
+,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
+,"java.base\/java.util.concurrent.FutureTask.run(FutureTask.java:328)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)"
+,"java.base\/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)"
+,"java.base\/java.lang.Thread.run(Thread.java:1474)"
+                ]
+            }
+
+            }
+
+            }
+}
+            ]
 
     },
     "projectInfo": {
         "name": "openmrs-module-htmlformentryui",
-        "reportDate": "2026-12-03T20:09:47.201597839Z",
+        "reportDate": "2026-12-10T21:56:14.198732402Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -7486,9 +7576,9 @@
             "isVirtual": false,
             "fileName": "htmlformentryui-3.4.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/omod\/target\/htmlformentryui-3.4.0-SNAPSHOT-javadoc.jar"
-,"md5": "cd2410c62ebad8deb1991f87060bab61",
-            "sha1": "c9610e4c60401188600bc8cf41e9c454f21a4a54",
-            "sha256": "c07e4a8887f0a5fe86e9850c4532bf49fbb1250b148e92e734c1c5ed112a70be"            ,"evidenceCollected": {
+,"md5": "387c1aae47b24107479f73c0cc150791",
+            "sha1": "87c49d8b69056b2b1183622b1f93f15e9bca8634",
+            "sha256": "47d42b11662860f3df3107d9e1b0a1e1adc98b891b3c35efca77a83f35122e26"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -7636,16 +7726,16 @@
             "isVirtual": false,
             "fileName": "htmlformentryui-3.4.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/htmlformentryui-3.4.0-SNAPSHOT.jar"
-,"md5": "8d4bc2866555fae0729e9d98f84b8b8f",
-            "sha1": "a3011851178e921cf9ee613fb55c24172069aae7",
-            "sha256": "7af935e380e2b9111e23e2aa438806dbe5d5e920e88ee01e4ccb9423de41a63f"            ,"relatedDependencies": [
+,"md5": "33bd1bc0e1e0691507a7fef07c3e32a4",
+            "sha1": "53332575621d28892d2df7fd23234c8adab6f7ec",
+            "sha256": "1e123b93d31f1aa2b16a9d375515f8238733753b20005c4713367b0cac652146"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "htmlformentryui-3.4.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/htmlformentryui-3.4.0-SNAPSHOT-tests.jar"
-,"sha256": "5daf2e8cd7ba42dee7f9a4bf9cd2e8d4924c4784118cb76038445932b93d5586",
-                    "sha1": "d29ef5f206d8ce88035a0849ec82e99e2362c72b",
-                    "md5": "ac415247ee800106cadbdedf3b03c7bf"
+,"sha256": "1d803d3f84dafb705c355a177d8468d7c42ae609ff3cd7dc49418ce3f9c844b2",
+                    "sha1": "125cda84b2f3ebfc7a10b3b464f48338aab0707d",
+                    "md5": "6e055f003e01488ac26e0b6cf5024392"
                 }
             ]
             ,"evidenceCollected": {
@@ -7735,9 +7825,9 @@
             "isVirtual": false,
             "fileName": "htmlformentryui-api-3.4.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/api\/target\/htmlformentryui-api-3.4.0-SNAPSHOT-javadoc.jar"
-,"md5": "b7d3de28056be659b3e6207ddd62a28c",
-            "sha1": "f618ce9e0ca8aae4f0850ac0c7652189c510e8ef",
-            "sha256": "cd31de5ecc7965016ca9fdc47c8fa38756163ab87b3ff7f7d267a9049e7f619a"            ,"evidenceCollected": {
+,"md5": "13123944689dbcb3a3c27936d4bef3e6",
+            "sha1": "4ce2e3467f7160b50524ca7840b9724aa279ae0d",
+            "sha256": "b432498cc53d1e744d31a2228eb4d2dfe6b98d3a7a47586fefba194532df7495"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -7819,16 +7909,16 @@
             "isVirtual": false,
             "fileName": "htmlformentryui-api-3.4.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/htmlformentryui-api-3.4.0-SNAPSHOT.jar"
-,"md5": "68086ad99d32016f1a6ddb68de0fa6fc",
-            "sha1": "74c03e90ee8d6368d48134af70f385f59bb4924f",
-            "sha256": "0dfef736533baa15837ce7a689121557d485a528117d2e86b9a8a85881650f0b","description": "API project for HTMLFormEntryUIFrameworkIntegration"            ,"relatedDependencies": [
+,"md5": "ea2673e03089ee19b7fbfd386de98bc0",
+            "sha1": "1c6a67829252b09c9e39de5068d93fc42f7c1738",
+            "sha256": "9dd2c8bf162a9d136683704cbdd0d15e05a0b793625182d90f87d91155f62094","description": "API project for HTMLFormEntryUIFrameworkIntegration"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "htmlformentryui-api-3.4.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/htmlformentryui-api-3.4.0-SNAPSHOT-tests.jar"
-,"sha256": "a72441c8667e773de34fd3395e8b3d70932c364865cb8fe0daf7612be15b8fde",
-                    "sha1": "36e4c430bd721cd483368df45fb74a7731d30c2e",
-                    "md5": "a7dc08589435d04fcc8d566345fa302e",
+,"sha256": "e6722810d021632ac48e360ef50550b61856c3e981d8ab7507a2e623ff63b390",
+                    "sha1": "37bedea859758f4813aceae373a3b41eca30d91b",
+                    "md5": "3d0eebb1aa74fb5f5a925464a25a4eb2",
                     "packageIds": [
                             {
                                 "id": "pkg:maven/org.openmrs.module/htmlformentryui-api@3.4.0-SNAPSHOT"
@@ -7839,9 +7929,9 @@
                     "isVirtual": false,
                     "fileName": "htmlformentryui-api-3.4.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/htmlformentryui-3.4.0-SNAPSHOT\/lib\/htmlformentryui-api-3.4.0-SNAPSHOT.jar"
-,"sha256": "0dfef736533baa15837ce7a689121557d485a528117d2e86b9a8a85881650f0b",
-                    "sha1": "74c03e90ee8d6368d48134af70f385f59bb4924f",
-                    "md5": "68086ad99d32016f1a6ddb68de0fa6fc"
+,"sha256": "9dd2c8bf162a9d136683704cbdd0d15e05a0b793625182d90f87d91155f62094",
+                    "sha1": "1c6a67829252b09c9e39de5068d93fc42f7c1738",
+                    "md5": "ea2673e03089ee19b7fbfd386de98bc0"
                 }
             ]
             ,"evidenceCollected": {
