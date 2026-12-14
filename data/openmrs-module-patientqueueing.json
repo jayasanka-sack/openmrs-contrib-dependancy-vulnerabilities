@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-patientqueueing",
-        "reportDate": "2026-12-14T07:40:15.689751309Z",
+        "reportDate": "2026-12-14T07:42:43.761912533Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -37,21 +37,21 @@
     "dependencies": [
 {
             "isVirtual": false,
-            "fileName": "patientqueueing-3.0.1-SNAPSHOT-tests.jar (shaded: org.openmrs.module:patientqueueing-omod:3.0.1-SNAPSHOT)",
-            "filePath": "\/github\/workspace\/omod\/target\/patientqueueing-3.0.1-SNAPSHOT-tests.jar\/META-INF\/maven\/org.openmrs.module\/patientqueueing-omod\/pom.xml"
-,"md5": "936f2a3105f36fad984177c056f67968",
-            "sha1": "c9f84642b4927b07a657442423b142e8c1079d7d",
-            "sha256": "b13962eb0a16a5a635b562658ab5ec198d3084dbb182907715f64c157d13ca93"            ,"relatedDependencies": [
+            "fileName": "patientqueueing-3.0.0-tests.jar (shaded: org.openmrs.module:patientqueueing-omod:3.0.0)",
+            "filePath": "\/github\/workspace\/omod\/target\/patientqueueing-3.0.0-tests.jar\/META-INF\/maven\/org.openmrs.module\/patientqueueing-omod\/pom.xml"
+,"md5": "59ab59692eb880665bf6a03930fc1829",
+            "sha1": "41ebf6ad4ab551e802b6bfbc1f5deac98974e59f",
+            "sha256": "f496d0ff5cb8297d4f308f5ddbbe1544008b01bc9f4755d27d9342a96d2e946b"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "patientqueueing-3.0.1-SNAPSHOT.jar (shaded: org.openmrs.module:patientqueueing-omod:3.0.1-SNAPSHOT)",
-                    "filePath": "\/github\/workspace\/omod\/target\/patientqueueing-3.0.1-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/patientqueueing-omod\/pom.xml"
-,"sha256": "b13962eb0a16a5a635b562658ab5ec198d3084dbb182907715f64c157d13ca93",
-                    "sha1": "c9f84642b4927b07a657442423b142e8c1079d7d",
-                    "md5": "936f2a3105f36fad984177c056f67968",
+                    "fileName": "patientqueueing-3.0.0.jar (shaded: org.openmrs.module:patientqueueing-omod:3.0.0)",
+                    "filePath": "\/github\/workspace\/omod\/target\/patientqueueing-3.0.0.jar\/META-INF\/maven\/org.openmrs.module\/patientqueueing-omod\/pom.xml"
+,"sha256": "f496d0ff5cb8297d4f308f5ddbbe1544008b01bc9f4755d27d9342a96d2e946b",
+                    "sha1": "41ebf6ad4ab551e802b6bfbc1f5deac98974e59f",
+                    "md5": "59ab59692eb880665bf6a03930fc1829",
                     "packageIds": [
                             {
-                                "id": "pkg:maven\/org.openmrs.module\/patientqueueing-omod@3.0.1-SNAPSHOT"
+                                "id": "pkg:maven\/org.openmrs.module\/patientqueueing-omod@3.0.0"
                             }
                     ]
                 }
@@ -123,26 +123,26 @@
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "3.0.1-SNAPSHOT"
+                        "value": "3.0.0"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/patientqueueing-omod@3.0.1-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/patientqueueing-omod@3.0.0"
 ,"confidence": "HIGH"                    }
             ]                ,"suppressedVulnerabilityIds": [
                     {
-                        "id": "cpe:2.3:a:openmrs:openmrs:3.0.1:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.0.1%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A","notes": "False positive: OWASP dependency-check infers cpe:\/a:openmrs:openmrs from the\n\t\torg.openmrs.module groupId and flags OpenMRS core platform vulnerabilities\n\t\tagainst this module's own artifacts. This module is not OpenMRS core."                    }
+                        "id": "cpe:2.3:a:openmrs:openmrs:3.0.0:*:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A","notes": "False positive: OWASP dependency-check infers cpe:\/a:openmrs:openmrs from the\n\t\torg.openmrs.module groupId and flags OpenMRS core platform vulnerabilities\n\t\tagainst this module's own artifacts. This module is not OpenMRS core."                    }
             ]
         },{
             "isVirtual": false,
-            "fileName": "patientqueueing-3.0.1-SNAPSHOT-tests.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/patientqueueing-3.0.1-SNAPSHOT-tests.jar"
-,"md5": "79a9cbedf88eb43730402073e7b6150b",
-            "sha1": "f463b8a3272b5294fa87d24e7f923d6ba24bbef4",
-            "sha256": "125e3a01da3821794c68ea0600e963fb594b067ec34674b8bf971f7ae7b13724"            ,"evidenceCollected": {
+            "fileName": "patientqueueing-3.0.0-tests.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/patientqueueing-3.0.0-tests.jar"
+,"md5": "06aafd32083599f69480db7825e14e88",
+            "sha1": "4e5ca70c2c8d2afebeb5e7a5e7e1ffb9cebd8dc0",
+            "sha256": "91105bb4adb9bfb430415a58db99c90b91d3bce75f2ba784058e03dac665cc02"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -216,18 +216,18 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "3.0.1.snapshot"
+                        "value": "3.0.0"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "patientqueueing-3.0.1-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/omod\/target\/patientqueueing-3.0.1-SNAPSHOT.jar"
-,"md5": "61cf5caa6b6a3723cba7df01d4fa4ff4",
-            "sha1": "91ef1ad43e195b87a3200830b84e1a72adfeb869",
-            "sha256": "713c1315554b0777685801141f0b529732e3b6da9079ff2c589a466d6915ffba"            ,"evidenceCollected": {
+            "fileName": "patientqueueing-3.0.0.jar",
+            "filePath": "\/github\/workspace\/omod\/target\/patientqueueing-3.0.0.jar"
+,"md5": "c0fa9576923e2f464bc566a4938e4225",
+            "sha1": "71c6b142437177b025aeed4191bfa7041a38d55b",
+            "sha256": "6af71f21589921d2913c2a9f657b274fe1742851e42306bd6e7735b3e1d050a6"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -301,18 +301,18 @@
                         "confidence": "HIGH",
                         "source": "file",
                         "name": "version",
-                        "value": "3.0.1.snapshot"
+                        "value": "3.0.0"
                     }
                 ]
             }
 
         },{
             "isVirtual": false,
-            "fileName": "patientqueueing-api-3.0.1-SNAPSHOT-tests.jar",
-            "filePath": "\/github\/workspace\/api\/target\/patientqueueing-api-3.0.1-SNAPSHOT-tests.jar"
-,"md5": "269eb78766a600d8590dd25149a701a9",
-            "sha1": "364c7790867449610cb5bb6193007dbd660fd0bd",
-            "sha256": "4997123958bc666ecdcfbb3c9501d0837850d8bd2a95c0655c8bf5ebc6579754"            ,"evidenceCollected": {
+            "fileName": "patientqueueing-api-3.0.0-tests.jar",
+            "filePath": "\/github\/workspace\/api\/target\/patientqueueing-api-3.0.0-tests.jar"
+,"md5": "b8b6dccad82f4e1167fde34070fe2e0e",
+            "sha1": "7e939a1f8e26f701deda2e9c1dbc2c80ffceb2d2",
+            "sha256": "ce4420a7cccebe3e3490f36d6de9886a4197778c725493e825c4a09592fcabae"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -501,37 +501,44 @@
                 ],
                 "versionEvidence": [
                     {
+                        "type": "version",
+                        "confidence": "HIGH",
+                        "source": "file",
+                        "name": "version",
+                        "value": "3.0.0"
+                    }
+,                    {
                         "type": "version",
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "3.0.1-SNAPSHOT"
+                        "value": "3.0.0"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/patientqueueing-api@3.0.1-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/patientqueueing-api@3.0.0"
 ,"confidence": "HIGH"                    }
             ]                ,"suppressedVulnerabilityIds": [
                     {
-                        "id": "cpe:2.3:a:openmrs:openmrs:3.0.1:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.0.1%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A","notes": "False positive: OWASP dependency-check infers cpe:\/a:openmrs:openmrs from the\n\t\torg.openmrs.module groupId and flags OpenMRS core platform vulnerabilities\n\t\tagainst this module's own artifacts. This module is not OpenMRS core."                    }
+                        "id": "cpe:2.3:a:openmrs:openmrs:3.0.0:*:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A","notes": "False positive: OWASP dependency-check infers cpe:\/a:openmrs:openmrs from the\n\t\torg.openmrs.module groupId and flags OpenMRS core platform vulnerabilities\n\t\tagainst this module's own artifacts. This module is not OpenMRS core."                    }
             ]
         },{
             "isVirtual": false,
-            "fileName": "patientqueueing-api-3.0.1-SNAPSHOT.jar",
-            "filePath": "\/github\/workspace\/api\/target\/patientqueueing-api-3.0.1-SNAPSHOT.jar"
-,"md5": "5ee498e266118244a5b0b6c6d34ee501",
-            "sha1": "c6c6c1bd5ca1822ab7f82c351b7912f660b1019a",
-            "sha256": "9ee78ad48fb66e79e8444e9a13e333aa736f4ab54635b929cc31f37c5ceb9123"            ,"relatedDependencies": [
+            "fileName": "patientqueueing-api-3.0.0.jar",
+            "filePath": "\/github\/workspace\/api\/target\/patientqueueing-api-3.0.0.jar"
+,"md5": "1b9576daf1c01c3de740a5bcb39c612f",
+            "sha1": "160b22d37ed8a088dabe146c8fb7788ace1bd3e5",
+            "sha256": "4b5ea509ffc5f2744f366f7cb125a53263a812119f3b066d45d00a7c818aa5bf"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
-                    "fileName": "patientqueueing-api-3.0.1-SNAPSHOT.jar",
-                    "filePath": "\/github\/workspace\/omod\/target\/patientqueueing-3.0.1-SNAPSHOT\/lib\/patientqueueing-api-3.0.1-SNAPSHOT.jar"
-,"sha256": "9ee78ad48fb66e79e8444e9a13e333aa736f4ab54635b929cc31f37c5ceb9123",
-                    "sha1": "c6c6c1bd5ca1822ab7f82c351b7912f660b1019a",
-                    "md5": "5ee498e266118244a5b0b6c6d34ee501"
+                    "fileName": "patientqueueing-api-3.0.0.jar",
+                    "filePath": "\/github\/workspace\/omod\/target\/patientqueueing-3.0.0\/lib\/patientqueueing-api-3.0.0.jar"
+,"sha256": "4b5ea509ffc5f2744f366f7cb125a53263a812119f3b066d45d00a7c818aa5bf",
+                    "sha1": "160b22d37ed8a088dabe146c8fb7788ace1bd3e5",
+                    "md5": "1b9576daf1c01c3de740a5bcb39c612f"
                 }
             ]
             ,"evidenceCollected": {
@@ -724,21 +731,28 @@
                 "versionEvidence": [
                     {
                         "type": "version",
+                        "confidence": "HIGH",
+                        "source": "file",
+                        "name": "version",
+                        "value": "3.0.0"
+                    }
+,                    {
+                        "type": "version",
                         "confidence": "HIGHEST",
                         "source": "pom",
                         "name": "version",
-                        "value": "3.0.1-SNAPSHOT"
+                        "value": "3.0.0"
                     }
                 ]
             }
                 ,"packages": [
                     {
-                        "id": "pkg:maven\/org.openmrs.module\/patientqueueing-api@3.0.1-SNAPSHOT"
+                        "id": "pkg:maven\/org.openmrs.module\/patientqueueing-api@3.0.0"
 ,"confidence": "HIGH"                    }
             ]                ,"suppressedVulnerabilityIds": [
                     {
-                        "id": "cpe:2.3:a:openmrs:openmrs:3.0.1:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.0.1%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A","notes": "False positive: OWASP dependency-check infers cpe:\/a:openmrs:openmrs from the\n\t\torg.openmrs.module groupId and flags OpenMRS core platform vulnerabilities\n\t\tagainst this module's own artifacts. This module is not OpenMRS core."                    }
+                        "id": "cpe:2.3:a:openmrs:openmrs:3.0.0:*:*:*:*:*:*:*"
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A","notes": "False positive: OWASP dependency-check infers cpe:\/a:openmrs:openmrs from the\n\t\torg.openmrs.module groupId and flags OpenMRS core platform vulnerabilities\n\t\tagainst this module's own artifacts. This module is not OpenMRS core."                    }
             ]
         }    ]
 }
