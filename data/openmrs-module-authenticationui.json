@@ -1,23 +1,23 @@
 {
     "reportSchema": "1.1",
     "scanInfo": {
-        "engineVersion": "13.0.0",
+        "engineVersion": "13.1.0",
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-12-11T04:33:51Z"
+                "timestamp": "2026-12-14T02:34:47Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-12-11T03:20:29Z"
+                "timestamp": "2026-12-14T02:17:46Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-12-11T04:33:51Z"
+                "timestamp": "2026-12-14T02:34:47Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-12-11T03:20:29Z"
+                "timestamp": "2026-12-14T02:17:46Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-authenticationui",
-        "reportDate": "2026-12-11T21:47:26.192836611Z",
+        "reportDate": "2026-12-14T17:54:30.926258833Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -39,9 +39,9 @@
             "isVirtual": false,
             "fileName": "authenticationui-1.5.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/omod\/target\/authenticationui-1.5.0-SNAPSHOT-javadoc.jar"
-,"md5": "968f3e5165869b3d866fe31059bd6776",
-            "sha1": "779a803ea1cf4d56f923d53329f54206b149c6c5",
-            "sha256": "05bbae6b53e59db7189d0cdb3d5d24a88738576e5567d3a6f420245f39ba4088"            ,"evidenceCollected": {
+,"md5": "c0d32975dbb7b8bcea370a6490f2529f",
+            "sha1": "7ac98268169a0f6fcd9bc2179f497c3b8343fe02",
+            "sha256": "168b58b978bd7e479f6a879ee16228e146ee0c3e100a61b97d1d131fe88deb5d"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -84,7 +84,7 @@
             "filePath": "\/github\/workspace\/omod\/target\/authenticationui-1.5.0-SNAPSHOT-tests.jar\/META-INF\/maven\/org.openmrs.module\/authenticationui-omod\/pom.xml"
 ,"md5": "9fb5b03007daa2f5455f1e19a80df57d",
             "sha1": "d0880846c5441d0fe12b222babb3837b5e115ff5",
-            "sha256": "90f89caf3dcfba32a73021b04775515ce7eb896826df52dda483a23eaa8cc1b5","description": "OMOD for authenticationui module"            ,"relatedDependencies": [
+            "sha256": "90f89caf3dcfba32a73021b04775515ce7eb896826df52dda483a23eaa8cc1b5"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "authenticationui-1.5.0-SNAPSHOT.jar (shaded: org.openmrs.module:authenticationui-omod:1.5.0-SNAPSHOT)",
@@ -94,7 +94,7 @@
                     "md5": "9fb5b03007daa2f5455f1e19a80df57d",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/authenticationui-omod@1.5.0-SNAPSHOT"
+                                "id": "pkg:maven\/org.openmrs.module\/authenticationui-omod@1.5.0-SNAPSHOT"
                             }
                     ]
                 }
@@ -177,7 +177,7 @@
             ]                ,"vulnerabilityIds": [
                 {
                     "id": "cpe:2.3:a:openmrs:openmrs:1.5.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A1.5.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A1.5.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
             ,"suppressedVulnerabilities": [
  {
@@ -298,7 +298,8 @@
                         ,"baseSeverity": "HIGH"
 ,"exploitabilityScore": "2.8","impactScore": "5.9","version": "3.1"                    },
                     "cvssv4": {
-                        "vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:N\/PR:H\/UI:N\/VC:H\/VI:H\/VA:H\/SC:H\/SI:H\/SA:H\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
+                        "baseScore": 9.4
+                        ,"vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:N\/PR:H\/UI:N\/VC:H\/VI:H\/VA:H\/SC:H\/SI:H\/SA:H\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
                         ,"source": "security-advisories@github.com"
                         ,"type": "Secondary"
                         ,"version": "4.0"
@@ -334,7 +335,6 @@
                         ,"valueDensity": "NOT_DEFINED"
                         ,"vulnerabilityResponseEffort": "NOT_DEFINED"
                         ,"providerUrgency": "NOT_DEFINED"
-                        ,"baseScore": 9.4
                         ,"baseSeverity": "CRITICAL"
                     },
                     "cwes": [
@@ -373,7 +373,8 @@
                         ,"baseSeverity": "HIGH"
 ,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
                     "cvssv4": {
-                        "vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:P\/PR:N\/UI:N\/VC:H\/VI:N\/VA:N\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
+                        "baseScore": 8.2
+                        ,"vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:P\/PR:N\/UI:N\/VC:H\/VI:N\/VA:N\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
                         ,"source": "security-advisories@github.com"
                         ,"type": "Secondary"
                         ,"version": "4.0"
@@ -409,7 +410,6 @@
                         ,"valueDensity": "NOT_DEFINED"
                         ,"vulnerabilityResponseEffort": "NOT_DEFINED"
                         ,"providerUrgency": "NOT_DEFINED"
-                        ,"baseScore": 8.2
                         ,"baseSeverity": "HIGH"
                     },
                     "cwes": [
@@ -682,9 +682,9 @@
             "isVirtual": false,
             "fileName": "authenticationui-1.5.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/omod\/target\/authenticationui-1.5.0-SNAPSHOT-tests.jar"
-,"md5": "75cae668c75688cb0a9e0cb205512218",
-            "sha1": "09220c1df5b5a3bc065af7ec9cda250df473083c",
-            "sha256": "57513974de351345a965eef8b7abafda46d31b4a4f11731375162524f371a5d0"            ,"evidenceCollected": {
+,"md5": "6f1833588e62ef1bc495d337f75d3d31",
+            "sha1": "d61be7c1f27bdf74423c3d3f5b8cbb2865a43386",
+            "sha256": "ca35e8f9de2ba511d99d3b61d60040b5dfdeb1acb4f9981a4e1ea504e7c2699c"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -795,9 +795,9 @@
             "isVirtual": false,
             "fileName": "authenticationui-1.5.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/authenticationui-1.5.0-SNAPSHOT.jar"
-,"md5": "11a462630b29aabbe6afceafc0cfdf50",
-            "sha1": "286877b2e8e12ceb1f38683ded4d7194cd7b0844",
-            "sha256": "51ca0400429270c955ac82272d62841940aa0ee263c0259014842dd1bcb90fef"            ,"evidenceCollected": {
+,"md5": "77c499c085ee97c01c788a89f63f5f87",
+            "sha1": "f34792251171c885d110141ad3e9bb3716ceb854",
+            "sha256": "07164e4f5b59586a6d09df4ac8626f321eaa158940c0a4ef2fd5f8d74c05feef"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -908,9 +908,9 @@
             "isVirtual": false,
             "fileName": "authenticationui-api-1.5.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/api\/target\/authenticationui-api-1.5.0-SNAPSHOT-javadoc.jar"
-,"md5": "0267ffdc7b4182016c15273b537da360",
-            "sha1": "c8a4bce8ca8da32f6d33a53b09f6886fed357aa1",
-            "sha256": "ac86bd79a82f4c8ae71f24b7de7fe2b04240c97a6dc662f08d7b50320148224e"            ,"evidenceCollected": {
+,"md5": "a9c91c3e54eeae89a70fbf57e18f8dbc",
+            "sha1": "124c2e9641857e3dd9208a4e0932276d29d0e6e5",
+            "sha256": "d467ff1bd710e4afd5f5978ac2d660d9f3158871e241e1dd7f2133be883e977a"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -992,19 +992,19 @@
             "isVirtual": false,
             "fileName": "authenticationui-api-1.5.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/authenticationui-api-1.5.0-SNAPSHOT.jar"
-,"md5": "92ed074d6e0dccdb7c71ca4a31349802",
-            "sha1": "9a7d474e14fbf9bd8664642c632da852059cb959",
-            "sha256": "46f69005097be9d390b6e7cf85e143e5569d5373eb5d6964fe6d04b6170a83ba","description": "API for authenticationui module"            ,"relatedDependencies": [
+,"md5": "30b8a8bb72447bb5c2a2d7d04b613ba0",
+            "sha1": "fa6b3ba8d1efe7d8e783a72577a1fe5c47f9172c",
+            "sha256": "b75ebb4ea753c1a8d439def3ceadb3afc63878c3cbb3fe412322e85acc3abbcc"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "authenticationui-api-1.5.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/authenticationui-api-1.5.0-SNAPSHOT-tests.jar"
-,"sha256": "aa74415fb48c8851abf26524e45c156718947d78fd32a7a7a0c42bc8e1daf884",
-                    "sha1": "d344244f27be08b69d5436a27832a66923388b37",
-                    "md5": "dba3dd7eec10d2479f6822cd0fca585d",
+,"sha256": "83d60c1b82646ca8f6c5a42ac18012f77bfa10b32c67e77d41ad755beb9d7e1f",
+                    "sha1": "c3a5d9b6377670421e684e18f482b7b3db5b7bdd",
+                    "md5": "08970d717381402d4981f5788aed09aa",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/authenticationui-api@1.5.0-SNAPSHOT"
+                                "id": "pkg:maven\/org.openmrs.module\/authenticationui-api@1.5.0-SNAPSHOT"
                             }
                     ]
                 }
@@ -1012,9 +1012,9 @@
                     "isVirtual": false,
                     "fileName": "authenticationui-api-1.5.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/authenticationui-1.5.0-SNAPSHOT\/lib\/authenticationui-api-1.5.0-SNAPSHOT.jar"
-,"sha256": "46f69005097be9d390b6e7cf85e143e5569d5373eb5d6964fe6d04b6170a83ba",
-                    "sha1": "9a7d474e14fbf9bd8664642c632da852059cb959",
-                    "md5": "92ed074d6e0dccdb7c71ca4a31349802"
+,"sha256": "b75ebb4ea753c1a8d439def3ceadb3afc63878c3cbb3fe412322e85acc3abbcc",
+                    "sha1": "fa6b3ba8d1efe7d8e783a72577a1fe5c47f9172c",
+                    "md5": "30b8a8bb72447bb5c2a2d7d04b613ba0"
                 }
             ]
             ,"evidenceCollected": {
@@ -1028,7 +1028,7 @@
                         }
 ,{
                             "type": "vendor",
-                            "confidence": "HIGHEST",
+                            "confidence": "MEDIUM",
                             "source": "jar",
                             "name": "package name",
                             "value": "authenticationui"
@@ -1100,6 +1100,13 @@
                     }
 ,{
                             "type": "product",
+                            "confidence": "HIGH",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "authenticationui"
+                    }
+,{
+                            "type": "product",
                             "confidence": "HIGHEST",
                             "source": "jar",
                             "name": "package name",
@@ -1165,7 +1172,7 @@
             ]                ,"vulnerabilityIds": [
                 {
                     "id": "cpe:2.3:a:openmrs:openmrs:1.5.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A1.5.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A1.5.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
             ,"suppressedVulnerabilities": [
  {
@@ -1286,7 +1293,8 @@
                         ,"baseSeverity": "HIGH"
 ,"exploitabilityScore": "2.8","impactScore": "5.9","version": "3.1"                    },
                     "cvssv4": {
-                        "vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:N\/PR:H\/UI:N\/VC:H\/VI:H\/VA:H\/SC:H\/SI:H\/SA:H\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
+                        "baseScore": 9.4
+                        ,"vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:N\/PR:H\/UI:N\/VC:H\/VI:H\/VA:H\/SC:H\/SI:H\/SA:H\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
                         ,"source": "security-advisories@github.com"
                         ,"type": "Secondary"
                         ,"version": "4.0"
@@ -1322,7 +1330,6 @@
                         ,"valueDensity": "NOT_DEFINED"
                         ,"vulnerabilityResponseEffort": "NOT_DEFINED"
                         ,"providerUrgency": "NOT_DEFINED"
-                        ,"baseScore": 9.4
                         ,"baseSeverity": "CRITICAL"
                     },
                     "cwes": [
@@ -1361,7 +1368,8 @@
                         ,"baseSeverity": "HIGH"
 ,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
                     "cvssv4": {
-                        "vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:P\/PR:N\/UI:N\/VC:H\/VI:N\/VA:N\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
+                        "baseScore": 8.2
+                        ,"vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:P\/PR:N\/UI:N\/VC:H\/VI:N\/VA:N\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
                         ,"source": "security-advisories@github.com"
                         ,"type": "Secondary"
                         ,"version": "4.0"
@@ -1397,7 +1405,6 @@
                         ,"valueDensity": "NOT_DEFINED"
                         ,"vulnerabilityResponseEffort": "NOT_DEFINED"
                         ,"providerUrgency": "NOT_DEFINED"
-                        ,"baseScore": 8.2
                         ,"baseSeverity": "HIGH"
                     },
                     "cwes": [
