@@ -1,23 +1,23 @@
 {
     "reportSchema": "1.1",
     "scanInfo": {
-        "engineVersion": "13.0.0",
+        "engineVersion": "13.1.0",
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-12-13T03:05:22Z"
+                "timestamp": "2026-12-15T08:50:13Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-12-13T02:18:15Z"
+                "timestamp": "2026-12-15T07:17:57Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-12-13T03:05:22Z"
+                "timestamp": "2026-12-15T08:50:13Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-12-13T02:18:15Z"
+                "timestamp": "2026-12-15T07:17:57Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-chartsearchai",
-        "reportDate": "2026-12-13T10:59:39.682863912Z",
+        "reportDate": "2026-12-15T13:33:05.358925696Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -41,7 +41,7 @@
             "filePath": "\/github\/workspace\/omod\/target\/chartsearchai-1.0.0-SNAPSHOT.jar\/META-INF\/maven\/org.openmrs.module\/chartsearchai-omod\/pom.xml"
 ,"md5": "62b6f6c5d4b039745fa78313b732e446",
             "sha1": "71fcc7d36529e2510334f92978053a2d4fb3869d",
-            "sha256": "13f47ef96eef54bbc1a825d9b2044346268e5cc9404693a44a7c95ed209bf52e","description": "OMOD project for the Chart Search AI Module"            ,"evidenceCollected": {
+            "sha256": "13f47ef96eef54bbc1a825d9b2044346268e5cc9404693a44a7c95ed209bf52e"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -119,7 +119,7 @@
             ]                ,"vulnerabilityIds": [
                 {
                     "id": "cpe:2.3:a:openmrs:openmrs:1.0.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A1.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A1.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
             ,"suppressedVulnerabilities": [
  {
@@ -240,7 +240,8 @@
                         ,"baseSeverity": "HIGH"
 ,"exploitabilityScore": "2.8","impactScore": "5.9","version": "3.1"                    },
                     "cvssv4": {
-                        "vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:N\/PR:H\/UI:N\/VC:H\/VI:H\/VA:H\/SC:H\/SI:H\/SA:H\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
+                        "baseScore": 9.4
+                        ,"vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:N\/PR:H\/UI:N\/VC:H\/VI:H\/VA:H\/SC:H\/SI:H\/SA:H\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
                         ,"source": "security-advisories@github.com"
                         ,"type": "Secondary"
                         ,"version": "4.0"
@@ -276,7 +277,6 @@
                         ,"valueDensity": "NOT_DEFINED"
                         ,"vulnerabilityResponseEffort": "NOT_DEFINED"
                         ,"providerUrgency": "NOT_DEFINED"
-                        ,"baseScore": 9.4
                         ,"baseSeverity": "CRITICAL"
                     },
                     "cwes": [
@@ -315,7 +315,8 @@
                         ,"baseSeverity": "HIGH"
 ,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
                     "cvssv4": {
-                        "vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:P\/PR:N\/UI:N\/VC:H\/VI:N\/VA:N\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
+                        "baseScore": 8.2
+                        ,"vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:P\/PR:N\/UI:N\/VC:H\/VI:N\/VA:N\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
                         ,"source": "security-advisories@github.com"
                         ,"type": "Secondary"
                         ,"version": "4.0"
@@ -351,7 +352,6 @@
                         ,"valueDensity": "NOT_DEFINED"
                         ,"vulnerabilityResponseEffort": "NOT_DEFINED"
                         ,"providerUrgency": "NOT_DEFINED"
-                        ,"baseScore": 8.2
                         ,"baseSeverity": "HIGH"
                     },
                     "cwes": [
@@ -624,9 +624,9 @@
             "isVirtual": false,
             "fileName": "chartsearchai-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/chartsearchai-1.0.0-SNAPSHOT.jar"
-,"md5": "dc9a907fa221b2d0193a64d15c715529",
-            "sha1": "93e686e43b9a92c302ffa4ad4a2af269ffe87657",
-            "sha256": "6d6aeeb51680b0e629a24d861d4e076ad99e7a2a4343c786e477891fed2e1831"            ,"evidenceCollected": {
+,"md5": "efa30801c379b95478c22b2b10fb5cd3",
+            "sha1": "ba9f76fe98fa737332d0638f58b13ff0edae0f61",
+            "sha256": "3ada58e832d3c56d367e482b934b77b2d8e345c518beeecce5f805004c7aea3b"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -737,16 +737,16 @@
             "isVirtual": false,
             "fileName": "chartsearchai-api-1.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/chartsearchai-api-1.0.0-SNAPSHOT.jar"
-,"md5": "66f327ce09b2d8ac3160b5571375c35c",
-            "sha1": "83e6b1330ef956b5e8f892dbf2048c562585400e",
-            "sha256": "b4ec720f3b5223dced93a83519fa9f2f1133c707035066e30fff4a6ce741f810","description": "API project for the Chart Search AI Module"            ,"relatedDependencies": [
+,"md5": "9575ddf94ee36ad29aea8f6cb7a0c617",
+            "sha1": "19a5fcbccf82bd772efb9e68ec92ee98a78b0d63",
+            "sha256": "42d8ab0d02625b1762ebca9e3027037662cd1760c81e3ff2afc09c386debad2a"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "chartsearchai-api-1.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/chartsearchai-1.0.0-SNAPSHOT\/lib\/chartsearchai-api-1.0.0-SNAPSHOT.jar"
-,"sha256": "b4ec720f3b5223dced93a83519fa9f2f1133c707035066e30fff4a6ce741f810",
-                    "sha1": "83e6b1330ef956b5e8f892dbf2048c562585400e",
-                    "md5": "66f327ce09b2d8ac3160b5571375c35c"
+,"sha256": "42d8ab0d02625b1762ebca9e3027037662cd1760c81e3ff2afc09c386debad2a",
+                    "sha1": "19a5fcbccf82bd772efb9e68ec92ee98a78b0d63",
+                    "md5": "9575ddf94ee36ad29aea8f6cb7a0c617"
                 }
             ]
             ,"evidenceCollected": {
@@ -767,7 +767,14 @@
                         }
 ,{
                             "type": "vendor",
-                            "confidence": "HIGHEST",
+                            "confidence": "MEDIUM",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "api"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
                             "source": "jar",
                             "name": "package name",
                             "value": "chartsearchai"
@@ -846,6 +853,13 @@
                     }
 ,{
                             "type": "product",
+                            "confidence": "HIGH",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "chartsearchai"
+                    }
+,{
+                            "type": "product",
                             "confidence": "HIGHEST",
                             "source": "jar",
                             "name": "package name",
@@ -911,7 +925,7 @@
             ]                ,"vulnerabilityIds": [
                 {
                     "id": "cpe:2.3:a:openmrs:openmrs:1.0.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A1.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A1.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
             ,"suppressedVulnerabilities": [
  {
@@ -1032,7 +1046,8 @@
                         ,"baseSeverity": "HIGH"
 ,"exploitabilityScore": "2.8","impactScore": "5.9","version": "3.1"                    },
                     "cvssv4": {
-                        "vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:N\/PR:H\/UI:N\/VC:H\/VI:H\/VA:H\/SC:H\/SI:H\/SA:H\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
+                        "baseScore": 9.4
+                        ,"vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:N\/PR:H\/UI:N\/VC:H\/VI:H\/VA:H\/SC:H\/SI:H\/SA:H\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
                         ,"source": "security-advisories@github.com"
                         ,"type": "Secondary"
                         ,"version": "4.0"
@@ -1068,7 +1083,6 @@
                         ,"valueDensity": "NOT_DEFINED"
                         ,"vulnerabilityResponseEffort": "NOT_DEFINED"
                         ,"providerUrgency": "NOT_DEFINED"
-                        ,"baseScore": 9.4
                         ,"baseSeverity": "CRITICAL"
                     },
                     "cwes": [
@@ -1107,7 +1121,8 @@
                         ,"baseSeverity": "HIGH"
 ,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
                     "cvssv4": {
-                        "vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:P\/PR:N\/UI:N\/VC:H\/VI:N\/VA:N\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
+                        "baseScore": 8.2
+                        ,"vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:P\/PR:N\/UI:N\/VC:H\/VI:N\/VA:N\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
                         ,"source": "security-advisories@github.com"
                         ,"type": "Secondary"
                         ,"version": "4.0"
@@ -1143,7 +1158,6 @@
                         ,"valueDensity": "NOT_DEFINED"
                         ,"vulnerabilityResponseEffort": "NOT_DEFINED"
                         ,"providerUrgency": "NOT_DEFINED"
-                        ,"baseScore": 8.2
                         ,"baseSeverity": "HIGH"
                     },
                     "cwes": [
@@ -1418,7 +1432,7 @@
             "filePath": "\/github\/workspace\/omod\/target\/chartsearchai-1.0.0-SNAPSHOT\/lib\/llama-server-natives-1.0.0-SNAPSHOT.jar"
 ,"md5": "17bbb1d0531d3921ba7e4d48718e81c5",
             "sha1": "cf3a312b4d838f153c854966f04f2a4ffcd3923f",
-            "sha256": "b47fb741da25709f5a13cb9b7faa4f80e287f45311b6ea92ab0c1197825d48c9","description": "\n\t\tPre-built llama-server binaries from llama.cpp for each supported platform.\n\t\tThe binaries are extracted at runtime by LocalLlmEngine and managed as a\n\t\tsubprocess for LLM inference. To add a new platform, build llama-server\n\t\tfrom https:\/\/github.com\/ggml-org\/llama.cpp and place the binary under\n\t\tsrc\/main\/resources\/llama-server\/{OS}\/{arch}\/.\n\t"            ,"evidenceCollected": {
+            "sha256": "b47fb741da25709f5a13cb9b7faa4f80e287f45311b6ea92ab0c1197825d48c9"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1524,7 +1538,7 @@
             ]                ,"vulnerabilityIds": [
                 {
                     "id": "cpe:2.3:a:openmrs:openmrs:1.0.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A1.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A1.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
             ,"suppressedVulnerabilities": [
  {
@@ -1645,7 +1659,8 @@
                         ,"baseSeverity": "HIGH"
 ,"exploitabilityScore": "2.8","impactScore": "5.9","version": "3.1"                    },
                     "cvssv4": {
-                        "vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:N\/PR:H\/UI:N\/VC:H\/VI:H\/VA:H\/SC:H\/SI:H\/SA:H\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
+                        "baseScore": 9.4
+                        ,"vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:N\/PR:H\/UI:N\/VC:H\/VI:H\/VA:H\/SC:H\/SI:H\/SA:H\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
                         ,"source": "security-advisories@github.com"
                         ,"type": "Secondary"
                         ,"version": "4.0"
@@ -1681,7 +1696,6 @@
                         ,"valueDensity": "NOT_DEFINED"
                         ,"vulnerabilityResponseEffort": "NOT_DEFINED"
                         ,"providerUrgency": "NOT_DEFINED"
-                        ,"baseScore": 9.4
                         ,"baseSeverity": "CRITICAL"
                     },
                     "cwes": [
@@ -1720,7 +1734,8 @@
                         ,"baseSeverity": "HIGH"
 ,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
                     "cvssv4": {
-                        "vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:P\/PR:N\/UI:N\/VC:H\/VI:N\/VA:N\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
+                        "baseScore": 8.2
+                        ,"vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:P\/PR:N\/UI:N\/VC:H\/VI:N\/VA:N\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
                         ,"source": "security-advisories@github.com"
                         ,"type": "Secondary"
                         ,"version": "4.0"
@@ -1756,7 +1771,6 @@
                         ,"valueDensity": "NOT_DEFINED"
                         ,"vulnerabilityResponseEffort": "NOT_DEFINED"
                         ,"providerUrgency": "NOT_DEFINED"
-                        ,"baseScore": 8.2
                         ,"baseSeverity": "HIGH"
                     },
                     "cwes": [
