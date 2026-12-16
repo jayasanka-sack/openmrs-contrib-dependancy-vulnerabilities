@@ -1,23 +1,23 @@
 {
     "reportSchema": "1.1",
     "scanInfo": {
-        "engineVersion": "13.0.0",
+        "engineVersion": "13.1.0",
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-12-11T04:33:51Z"
+                "timestamp": "2026-12-16T05:08:20Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-12-11T03:20:29Z"
+                "timestamp": "2026-12-16T04:17:51Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-12-11T04:33:51Z"
+                "timestamp": "2026-12-16T05:08:20Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-12-11T03:20:29Z"
+                "timestamp": "2026-12-16T04:17:51Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-billing",
-        "reportDate": "2026-12-11T12:27:09.220224113Z",
+        "reportDate": "2026-12-16T09:24:24.690925754Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -53,6 +53,13 @@
 ,{
                             "type": "vendor",
                             "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "barcodes"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
                             "source": "jar",
                             "name": "package name",
                             "value": "barcodes"
@@ -210,15 +217,15 @@
             ]                ,"vulnerabilityIds": [
                 {
                     "id": "cpe:2.3:a:itextpdf:itext:8.0.5:*:*:*:*:*:*:*"
-,"confidence": "HIGH","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aitextpdf%3Aitext%3A8.0.5%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+,"confidence": "HIGH","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aitextpdf%3Aitext%3A8.0.5%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
             "fileName": "billing-2.5.1-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.1-SNAPSHOT-javadoc.jar"
-,"md5": "13c81cfcf5e3e80042472e8b6ce6f475",
-            "sha1": "bc52ce90856bd2674b456c51561c2cede79724df",
-            "sha256": "41300ec3453a802ccd9f0fe91e0155071eac4463284df82305fedf19ba4aa04c"            ,"evidenceCollected": {
+,"md5": "51f8b416d3c9c98b48e85abf234dd31a",
+            "sha1": "4e9d92b42e48a3609476fb523d4138aaaf469b6b",
+            "sha256": "2bf300faaf7ad60da1d20bbfcd074df0073eef3e682312b478d7ad8b4ffdc5e7"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -259,9 +266,9 @@
             "isVirtual": false,
             "fileName": "billing-2.5.1-SNAPSHOT-sources.jar",
             "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.1-SNAPSHOT-sources.jar"
-,"md5": "66f69a4982ac97008d404b74d729e31d",
-            "sha1": "85d5f29f939ceb241aafe2f452f3228d81ea3d80",
-            "sha256": "42626e50a06a3585efc181084c432d4e33f3b4e39866fd5ca0c2df73c4699e69"            ,"evidenceCollected": {
+,"md5": "8f8730fd4f7f0dadb085e9dde1d0d27f",
+            "sha1": "ade55e3aae78ea5c9079b93664f998beb44c5382",
+            "sha256": "29821ec9ba46711730f8bbb356ad0f03f3e8640fd311a2ce73015e2103e0dd42"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -304,7 +311,7 @@
             "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.1-SNAPSHOT-tests.jar\/META-INF\/maven\/org.openmrs.module\/billing-omod\/pom.xml"
 ,"md5": "553052d462bfc8ef02fe8a8b4c06058d",
             "sha1": "09c79f708a3bdf15492d08f9901107adbc945ce5",
-            "sha256": "a6eec598dd0ab0c5d01accedf9e9f54aedc87ee542a021ec4237ac67fe01a8d5","description": "OMOD project for the OpenMRS Billing module"            ,"relatedDependencies": [
+            "sha256": "a6eec598dd0ab0c5d01accedf9e9f54aedc87ee542a021ec4237ac67fe01a8d5"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "billing-2.5.1-SNAPSHOT.jar (shaded: org.openmrs.module:billing-omod:2.5.1-SNAPSHOT)",
@@ -314,7 +321,7 @@
                     "md5": "553052d462bfc8ef02fe8a8b4c06058d",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/billing-omod@2.5.1-SNAPSHOT"
+                                "id": "pkg:maven\/org.openmrs.module\/billing-omod@2.5.1-SNAPSHOT"
                             }
                     ]
                 }
@@ -397,7 +404,7 @@
             ]                ,"vulnerabilityIds": [
                 {
                     "id": "cpe:2.3:a:openmrs:openmrs:2.5.1:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A2.5.1%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A2.5.1%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
             ,"suppressedVulnerabilities": [
  {
@@ -465,7 +472,8 @@
                         ,"baseSeverity": "HIGH"
 ,"exploitabilityScore": "2.8","impactScore": "5.9","version": "3.1"                    },
                     "cvssv4": {
-                        "vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:N\/PR:H\/UI:N\/VC:H\/VI:H\/VA:H\/SC:H\/SI:H\/SA:H\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
+                        "baseScore": 9.4
+                        ,"vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:N\/PR:H\/UI:N\/VC:H\/VI:H\/VA:H\/SC:H\/SI:H\/SA:H\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
                         ,"source": "security-advisories@github.com"
                         ,"type": "Secondary"
                         ,"version": "4.0"
@@ -501,7 +509,6 @@
                         ,"valueDensity": "NOT_DEFINED"
                         ,"vulnerabilityResponseEffort": "NOT_DEFINED"
                         ,"providerUrgency": "NOT_DEFINED"
-                        ,"baseScore": 9.4
                         ,"baseSeverity": "CRITICAL"
                     },
                     "cwes": [
@@ -540,7 +547,8 @@
                         ,"baseSeverity": "HIGH"
 ,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
                     "cvssv4": {
-                        "vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:P\/PR:N\/UI:N\/VC:H\/VI:N\/VA:N\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
+                        "baseScore": 8.2
+                        ,"vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:P\/PR:N\/UI:N\/VC:H\/VI:N\/VA:N\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
                         ,"source": "security-advisories@github.com"
                         ,"type": "Secondary"
                         ,"version": "4.0"
@@ -576,7 +584,6 @@
                         ,"valueDensity": "NOT_DEFINED"
                         ,"vulnerabilityResponseEffort": "NOT_DEFINED"
                         ,"providerUrgency": "NOT_DEFINED"
-                        ,"baseScore": 8.2
                         ,"baseSeverity": "HIGH"
                     },
                     "cwes": [
@@ -918,9 +925,9 @@
             "isVirtual": false,
             "fileName": "billing-2.5.1-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.1-SNAPSHOT-tests.jar"
-,"md5": "dbcdcbb2b70a7c02ff91b92654c88a0f",
-            "sha1": "0c1f2acb5270d965d1832ef2f7715995d47f9e48",
-            "sha256": "3e47dbffd3523804e9ca4336b984cab2c1c1d695e14956d48a52c1f170d7bd32"            ,"evidenceCollected": {
+,"md5": "8535ecc494df2e7a1f37eb10620cbd1f",
+            "sha1": "9ed2664041d7c2b704eaf1edb3443dc79a8329e2",
+            "sha256": "bfdc482900eaf1c38a4e7e171a7e88b146a9780579cdfc22498560f200bf5ea4"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1031,9 +1038,9 @@
             "isVirtual": false,
             "fileName": "billing-2.5.1-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.1-SNAPSHOT.jar"
-,"md5": "be27207829c5843c94b1cb02a6694614",
-            "sha1": "5f4fb8c8ee43f56eadd79d326a9876af030fddeb",
-            "sha256": "187ed0d220839c3103ba500aa93da73c4ab6427e50ccc6e8f3f3efa8256e60d5"            ,"evidenceCollected": {
+,"md5": "87b3a23fde101734ae81d3bfa7df2b91",
+            "sha1": "bb204b205c0ceb1277d0059abcd09bd7c513bddd",
+            "sha256": "cd86a214425e37aaf4456fb4c136a85bf6b76b7457eb3d2c386ad4d2ab9dd1c0"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1144,9 +1151,9 @@
             "isVirtual": false,
             "fileName": "billing-api-2.5.1-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/api\/target\/billing-api-2.5.1-SNAPSHOT-javadoc.jar"
-,"md5": "4cc6ccb605850d679b178e510893abd1",
-            "sha1": "6953b8cdc24c4819aaca9ee27ce21d1a5ff25c33",
-            "sha256": "8fbb18d97c281e7df8ed31edda0af80a9f136f9bb7cf19dbf6a4d0cf438311f6"            ,"evidenceCollected": {
+,"md5": "03a7214343c220f15c943e864cf180f8",
+            "sha1": "1842cd5c38ac9de129a1dccd37372ae9b0693e96",
+            "sha256": "8557e2f0e5ca8430be74593446403ea0d55886f750fbe7a0ce57a2e182080dec"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1244,9 +1251,9 @@
             "isVirtual": false,
             "fileName": "billing-api-2.5.1-SNAPSHOT-sources.jar",
             "filePath": "\/github\/workspace\/api\/target\/billing-api-2.5.1-SNAPSHOT-sources.jar"
-,"md5": "93f89faadabf42c63945cb51fdf2741f",
-            "sha1": "ef0dcb7f73aa08fdc1fbafdecd49b36eadbbab3b",
-            "sha256": "b03f22cc5bd97dc4142debfb6871ae604afe4ec9762a02fcc95c1746c83de3ea"            ,"evidenceCollected": {
+,"md5": "a5d7b31310a7e1043a3725d5a85367b4",
+            "sha1": "4a4816d097146540070de4cc6b23b57559699ed1",
+            "sha256": "63f2dbb600b7004a0b41f86edcc440d2754f5e4383e7fe5b68b4fa849378db34"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1287,19 +1294,19 @@
             "isVirtual": false,
             "fileName": "billing-api-2.5.1-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/billing-api-2.5.1-SNAPSHOT.jar"
-,"md5": "2a8d4606bff903568048a792e94b62bf",
-            "sha1": "9ba68742f5e63a25ba0c5a921213dd35837951cc",
-            "sha256": "ac93d093f9e7db92b1dac942bf84cb315dea846ae92eb98eeed309f00de405cf","description": "API project for the OpenMRS Billing module"            ,"relatedDependencies": [
+,"md5": "04302a6f612795b36d2366204bbd78a2",
+            "sha1": "b20ea0d5c4048aecb0195749b6aa79cf20604098",
+            "sha256": "f52950540157965d3e0d2cdcd1d53f933562304e73c20756d12fc5754bf164c6"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "billing-api-2.5.1-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/billing-api-2.5.1-SNAPSHOT-tests.jar"
-,"sha256": "3321cd902d6960b258a5e7c02fe3a3b54a868a421ff69aecefbf24c683090a45",
-                    "sha1": "c27bdabc1e0d464809801fe762280a4d804890a9",
-                    "md5": "116f685290897622ed71e65aecb1fa86",
+,"sha256": "eb8d546f8796cbdb7d9cb8900406658fa3e517a78342b663c5b45320119c63d8",
+                    "sha1": "c22e9bbeccc686614fb5fd44583da91f4142c714",
+                    "md5": "817c46f2b728b2bc19ef3a613ff83b9f",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/billing-api@2.5.1-SNAPSHOT"
+                                "id": "pkg:maven\/org.openmrs.module\/billing-api@2.5.1-SNAPSHOT"
                             }
                     ]
                 }
@@ -1307,20 +1314,20 @@
                     "isVirtual": false,
                     "fileName": "billing-api-2.5.1-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.1-SNAPSHOT\/lib\/billing-api-2.5.1-SNAPSHOT.jar"
-,"sha256": "ac93d093f9e7db92b1dac942bf84cb315dea846ae92eb98eeed309f00de405cf",
-                    "sha1": "9ba68742f5e63a25ba0c5a921213dd35837951cc",
-                    "md5": "2a8d4606bff903568048a792e94b62bf"
+,"sha256": "f52950540157965d3e0d2cdcd1d53f933562304e73c20756d12fc5754bf164c6",
+                    "sha1": "b20ea0d5c4048aecb0195749b6aa79cf20604098",
+                    "md5": "04302a6f612795b36d2366204bbd78a2"
                 }
  , {
                     "isVirtual": false,
                     "fileName": "billing-fhir-2.5.1-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/fhir\/target\/billing-fhir-2.5.1-SNAPSHOT.jar"
-,"sha256": "94923e58350df5e6a0e0de5f334bb28060c302817376397dc197218521bc7f96",
-                    "sha1": "3b977939ea450d496fe9b3d896b5753a938c0ac1",
-                    "md5": "3b0c3b116a13f621d16a1cf78a24fe63",
+,"sha256": "fdbe59a1862654120b2e911430f00a275261536c744872da49a679790f0cca52",
+                    "sha1": "192425bc4e40995455c8dcf5a9846bd68e05b826",
+                    "md5": "f5c4ef4dd11dacea6c0b84dad0cc2be9",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/billing-fhir@2.5.1-SNAPSHOT"
+                                "id": "pkg:maven\/org.openmrs.module\/billing-fhir@2.5.1-SNAPSHOT"
                             }
                     ]
                 }
@@ -1328,9 +1335,9 @@
                     "isVirtual": false,
                     "fileName": "billing-fhir-2.5.1-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.1-SNAPSHOT\/lib\/billing-fhir-2.5.1-SNAPSHOT.jar"
-,"sha256": "94923e58350df5e6a0e0de5f334bb28060c302817376397dc197218521bc7f96",
-                    "sha1": "3b977939ea450d496fe9b3d896b5753a938c0ac1",
-                    "md5": "3b0c3b116a13f621d16a1cf78a24fe63"
+,"sha256": "fdbe59a1862654120b2e911430f00a275261536c744872da49a679790f0cca52",
+                    "sha1": "192425bc4e40995455c8dcf5a9846bd68e05b826",
+                    "md5": "f5c4ef4dd11dacea6c0b84dad0cc2be9"
                 }
             ]
             ,"evidenceCollected": {
@@ -1351,7 +1358,21 @@
                         }
 ,{
                             "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "api"
+                        }
+,{
+                            "type": "vendor",
                             "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "billing"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
                             "source": "jar",
                             "name": "package name",
                             "value": "billing"
@@ -1424,6 +1445,13 @@
 ,{
                             "type": "product",
                             "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "billing"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGH",
                             "source": "jar",
                             "name": "package name",
                             "value": "billing"
@@ -1495,7 +1523,7 @@
             ]                ,"vulnerabilityIds": [
                 {
                     "id": "cpe:2.3:a:openmrs:openmrs:2.5.1:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A2.5.1%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A2.5.1%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
             ,"suppressedVulnerabilities": [
  {
@@ -1563,7 +1591,8 @@
                         ,"baseSeverity": "HIGH"
 ,"exploitabilityScore": "2.8","impactScore": "5.9","version": "3.1"                    },
                     "cvssv4": {
-                        "vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:N\/PR:H\/UI:N\/VC:H\/VI:H\/VA:H\/SC:H\/SI:H\/SA:H\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
+                        "baseScore": 9.4
+                        ,"vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:N\/PR:H\/UI:N\/VC:H\/VI:H\/VA:H\/SC:H\/SI:H\/SA:H\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
                         ,"source": "security-advisories@github.com"
                         ,"type": "Secondary"
                         ,"version": "4.0"
@@ -1599,7 +1628,6 @@
                         ,"valueDensity": "NOT_DEFINED"
                         ,"vulnerabilityResponseEffort": "NOT_DEFINED"
                         ,"providerUrgency": "NOT_DEFINED"
-                        ,"baseScore": 9.4
                         ,"baseSeverity": "CRITICAL"
                     },
                     "cwes": [
@@ -1638,7 +1666,8 @@
                         ,"baseSeverity": "HIGH"
 ,"exploitabilityScore": "3.9","impactScore": "3.6","version": "3.1"                    },
                     "cvssv4": {
-                        "vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:P\/PR:N\/UI:N\/VC:H\/VI:N\/VA:N\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
+                        "baseScore": 8.2
+                        ,"vectorString": "CVSS:4.0\/AV:N\/AC:L\/AT:P\/PR:N\/UI:N\/VC:H\/VI:N\/VA:N\/SC:N\/SI:N\/SA:N\/E:X\/CR:X\/IR:X\/AR:X\/MAV:X\/MAC:X\/MAT:X\/MPR:X\/MUI:X\/MVC:X\/MVI:X\/MVA:X\/MSC:X\/MSI:X\/MSA:X\/S:X\/AU:X\/R:X\/V:X\/RE:X\/U:X"
                         ,"source": "security-advisories@github.com"
                         ,"type": "Secondary"
                         ,"version": "4.0"
@@ -1674,7 +1703,6 @@
                         ,"valueDensity": "NOT_DEFINED"
                         ,"vulnerabilityResponseEffort": "NOT_DEFINED"
                         ,"providerUrgency": "NOT_DEFINED"
-                        ,"baseScore": 8.2
                         ,"baseSeverity": "HIGH"
                     },
                     "cwes": [
@@ -2016,9 +2044,9 @@
             "isVirtual": false,
             "fileName": "billing-fhir-2.5.1-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/fhir\/target\/billing-fhir-2.5.1-SNAPSHOT-javadoc.jar"
-,"md5": "b4a2af8267a5f16362d0f435d633d694",
-            "sha1": "ea7ebda3e3eda80e3123ed28ff6ee64462e60491",
-            "sha256": "8f6e2aeb7a1864c94b138637305601d257465fc825868393628fba8c8dfc1808"            ,"evidenceCollected": {
+,"md5": "2eee6c497be378f418b59e9e8d9c25d1",
+            "sha1": "bf0282081c9d88735b43c9b8adfcf55c20e0f718",
+            "sha256": "bef7bb9afe2066e0340094b45c1b97b8ca2f6176573bd980041f6ba8507e3685"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -2059,9 +2087,9 @@
             "isVirtual": false,
             "fileName": "billing-fhir-2.5.1-SNAPSHOT-sources.jar",
             "filePath": "\/github\/workspace\/fhir\/target\/billing-fhir-2.5.1-SNAPSHOT-sources.jar"
-,"md5": "f526d9bda159bcdd261779783c75c4c9",
-            "sha1": "f9f47379450071421d772e150a96761d70726bcc",
-            "sha256": "3e2ce61b1d448701f804821a4f459de375d6fd631533a1147be7b2212008d6c2"            ,"evidenceCollected": {
+,"md5": "e85f56802d3d17b3bdce23bef8b506fe",
+            "sha1": "9ee2041d8a633746bda8a50f795127b255cafa2f",
+            "sha256": "75c897ae3f3530448c9008baea4983c4ad1388674726f6dfa11cb089351c4f6c"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -2252,7 +2280,7 @@
             ]                ,"vulnerabilityIds": [
                 {
                     "id": "cpe:2.3:a:itextpdf:itext:8.0.5:*:*:*:*:*:*:*"
-,"confidence": "HIGH","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aitextpdf%3Aitext%3A8.0.5%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+,"confidence": "HIGH","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aitextpdf%3Aitext%3A8.0.5%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
@@ -2279,6 +2307,13 @@
 ,{
                             "type": "vendor",
                             "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "commons"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
                             "source": "jar",
                             "name": "package name",
                             "value": "commons"
@@ -2436,7 +2471,7 @@
             ]                ,"vulnerabilityIds": [
                 {
                     "id": "cpe:2.3:a:itextpdf:itext:8.0.5:*:*:*:*:*:*:*"
-,"confidence": "HIGH","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aitextpdf%3Aitext%3A8.0.5%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+,"confidence": "HIGH","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aitextpdf%3Aitext%3A8.0.5%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
@@ -2444,7 +2479,7 @@
             "filePath": "\/github\/workspace\/omod\/target\/billing-2.5.1-SNAPSHOT\/lib\/font-asian-8.0.5.jar"
 ,"md5": "7ef4caab974f7643232ceba0a9104a6c",
             "sha1": "8bc8da66f094fa13ff7bc00d42b271fb85a75b7b",
-            "sha256": "b2e833ef3ce0904f66f15085702ea5310c913fdac91064971ff17149f44ba7b2","description": "iText Asian fonts for use in conjunction with iText, a free Java-PDF library","license": "Various licenses (see individual files)"            ,"evidenceCollected": {
+            "sha256": "b2e833ef3ce0904f66f15085702ea5310c913fdac91064971ff17149f44ba7b2","license": "Various licenses (see individual files)"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -2557,7 +2592,7 @@
             ]                ,"vulnerabilityIds": [
                 {
                     "id": "cpe:2.3:a:itextpdf:itext:8.0.5:*:*:*:*:*:*:*"
-,"confidence": "HIGH","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aitextpdf%3Aitext%3A8.0.5%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+,"confidence": "HIGH","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aitextpdf%3Aitext%3A8.0.5%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
@@ -2584,6 +2619,13 @@
 ,{
                             "type": "vendor",
                             "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "io"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
                             "source": "jar",
                             "name": "package name",
                             "value": "io"
@@ -2741,7 +2783,7 @@
             ]                ,"vulnerabilityIds": [
                 {
                     "id": "cpe:2.3:a:itextpdf:itext:8.0.5:*:*:*:*:*:*:*"
-,"confidence": "HIGH","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aitextpdf%3Aitext%3A8.0.5%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+,"confidence": "HIGH","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aitextpdf%3Aitext%3A8.0.5%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
@@ -2775,6 +2817,13 @@
 ,{
                             "type": "vendor",
                             "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "kernel"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
                             "source": "jar",
                             "name": "package name",
                             "value": "kernel"
@@ -2925,7 +2974,7 @@
             ]                ,"vulnerabilityIds": [
                 {
                     "id": "cpe:2.3:a:itextpdf:itext:8.0.5:*:*:*:*:*:*:*"
-,"confidence": "HIGH","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aitextpdf%3Aitext%3A8.0.5%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+,"confidence": "HIGH","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aitextpdf%3Aitext%3A8.0.5%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
@@ -2959,6 +3008,13 @@
 ,{
                             "type": "vendor",
                             "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "layout"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
                             "source": "jar",
                             "name": "package name",
                             "value": "layout"
@@ -3095,7 +3151,7 @@
             ]                ,"vulnerabilityIds": [
                 {
                     "id": "cpe:2.3:a:itextpdf:itext:8.0.5:*:*:*:*:*:*:*"
-,"confidence": "HIGH","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aitextpdf%3Aitext%3A8.0.5%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+,"confidence": "HIGH","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aitextpdf%3Aitext%3A8.0.5%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         }    ]
 }
