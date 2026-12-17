@@ -32,7 +32,6 @@ export async function fetchReports() {
     "openmrs-module-webservices.rest.json",
     "openmrs-esm-fast-data-entry-app.json",
     "openmrs-esm-patient-chart.json",
-    "openmrs-esm-patient-growth-chart-app.json",
     "openmrs-esm-patient-management.json",
     "openmrs-module-auditlogweb.json",
     "openmrs-module-authenticationui.json",
