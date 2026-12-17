@@ -1,23 +1,23 @@
 {
     "reportSchema": "1.1",
     "scanInfo": {
-        "engineVersion": "13.0.0",
+        "engineVersion": "13.1.0",
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-12-10T01:37:51Z"
+                "timestamp": "2026-12-16T20:23:00Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-12-10T01:17:39Z"
+                "timestamp": "2026-12-16T20:10:25Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-12-10T01:37:51Z"
+                "timestamp": "2026-12-16T20:23:00Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-12-10T01:17:39Z"
+                "timestamp": "2026-12-16T20:10:25Z"
             }
         ]
 
@@ -25,9 +25,9 @@
 {            
             
             
-            "exception":{"message":"org.owasp.dependencycheck.analyzer.exception.AnalysisException: Could not connect to Central search. Analysis failed; disabling Central analyzer - this could lead to both false positives and false negatives."
+            "exception":{"message":"org.owasp.dependencycheck.analyzer.exception.AnalysisException: Connections to Central search refused. Analysis failed. Disabling Central analyzer - this could lead to both false positives and false negatives."
                 ,"stackTrace":[
-"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:332)"
+"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:315)"
 ,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
 ,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
 ,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
@@ -39,10 +39,12 @@
                 ,            
             
             
-            "cause":{"message":"java.io.IOException: Finally failed connecting to Central search. Giving up after 3 tries."
+            "cause":{"message":"org.owasp.dependencycheck.utils.TooManyRequestsException: https:\/\/search.maven.org\/remotecontent?filepath=one\/gfw\/activation\/1.1.1\/activation-1.1.1.pom - Server status: 429 - Server reason: Too Many Requests"
                 ,"stackTrace":[
-"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:380)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+"org.owasp.dependencycheck.utils.Downloader.wrapAndThrowHttpResponseException(Downloader.java:470)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchFile(Downloader.java:447)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchFile(Downloader.java:416)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:262)"
 ,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
 ,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
 ,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
@@ -54,48 +56,14 @@
                 ,            
             
             
-            "cause":{"message":"java.net.SocketTimeoutException: Read timed out"
+            "cause":{"message":"org.apache.hc.client5.http.HttpResponseException: status code: 429, reason phrase: Too Many Requests"
                 ,"stackTrace":[
-"java.base\/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:277)"
-,"java.base\/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:302)"
-,"java.base\/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:354)"
-,"java.base\/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:798)"
-,"java.base\/java.net.Socket$SocketInputStream.implRead(Socket.java:985)"
-,"java.base\/java.net.Socket$SocketInputStream.read(Socket.java:975)"
-,"java.base\/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489)"
-,"java.base\/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)"
-,"java.base\/sun.security.ssl.SSLSocketInputRecord.bytesInCompletePacket(SSLSocketInputRecord.java:70)"
-,"java.base\/sun.security.ssl.SSLSocketImpl.readApplicationRecord(SSLSocketImpl.java:1461)"
-,"java.base\/sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:1068)"
-,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.fillBuffer(SessionInputBufferImpl.java:149)"
-,"org.apache.hc.core5.http.impl.io.SessionInputBufferImpl.readLine(SessionInputBufferImpl.java:280)"
-,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:250)"
-,"org.apache.hc.core5.http.impl.io.AbstractMessageParser.parse(AbstractMessageParser.java:56)"
-,"org.apache.hc.core5.http.impl.io.DefaultBHttpClientConnection.receiveResponseHeader(DefaultBHttpClientConnection.java:331)"
-,"org.apache.hc.core5.http.impl.io.HttpRequestExecutor.execute(HttpRequestExecutor.java:197)"
-,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.lambda$execute$0(InternalExecRuntime.java:236)"
-,"org.apache.hc.client5.http.impl.io.PoolingHttpClientConnectionManager$InternalConnectionEndpoint.execute(PoolingHttpClientConnectionManager.java:851)"
-,"org.apache.hc.client5.http.impl.classic.InternalExecRuntime.execute(InternalExecRuntime.java:233)"
-,"org.apache.hc.client5.http.impl.classic.MainClientExec.execute(MainClientExec.java:120)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.ConnectExec.execute(ConnectExec.java:192)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.ProtocolExec.execute(ProtocolExec.java:192)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.ContentCompressionExec.execute(ContentCompressionExec.java:138)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.HttpRequestRetryExec.execute(HttpRequestRetryExec.java:112)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.RedirectExec.execute(RedirectExec.java:110)"
-,"org.apache.hc.client5.http.impl.classic.ExecChainElement.execute(ExecChainElement.java:51)"
-,"org.apache.hc.client5.http.impl.classic.InternalHttpClient.doExecute(InternalHttpClient.java:186)"
-,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:245)"
+"org.apache.hc.client5.http.impl.classic.AbstractHttpClientResponseHandler.handleResponse(AbstractHttpClientResponseHandler.java:69)"
+,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:247)"
 ,"org.apache.hc.client5.http.impl.classic.CloseableHttpClient.execute(CloseableHttpClient.java:188)"
-,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:714)"
-,"org.owasp.dependencycheck.utils.Downloader.fetchAndHandle(Downloader.java:684)"
-,"org.owasp.dependencycheck.data.central.CentralSearch.searchSha1(CentralSearch.java:163)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.fetchMavenArtifacts(CentralAnalyzer.java:357)"
-,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:229)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchFile(Downloader.java:443)"
+,"org.owasp.dependencycheck.utils.Downloader.fetchFile(Downloader.java:416)"
+,"org.owasp.dependencycheck.analyzer.CentralAnalyzer.analyzeDependency(CentralAnalyzer.java:262)"
 ,"org.owasp.dependencycheck.analyzer.AbstractAnalyzer.analyze(AbstractAnalyzer.java:131)"
 ,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:88)"
 ,"org.owasp.dependencycheck.AnalysisTask.call(AnalysisTask.java:37)"
@@ -115,7 +83,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-stockmanagement",
-        "reportDate": "2026-12-10T12:53:37.532525582Z",
+        "reportDate": "2026-12-17T09:19:51.987937113Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -136,13 +104,27 @@
 {
                             "type": "vendor",
                             "confidence": "HIGH",
+                            "source": "central",
+                            "name": "artifactid",
+                            "value": "activation"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "central",
+                            "name": "groupid",
+                            "value": "one.gfw"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
                             "source": "file",
                             "name": "name",
                             "value": "activation"
                         }
 ,{
                             "type": "vendor",
-                            "confidence": "HIGHEST",
+                            "confidence": "HIGH",
                             "source": "jar",
                             "name": "package name",
                             "value": "activation"
@@ -156,7 +138,7 @@
                         }
 ,{
                             "type": "vendor",
-                            "confidence": "HIGHEST",
+                            "confidence": "HIGH",
                             "source": "jar",
                             "name": "package name",
                             "value": "javax"
@@ -177,7 +159,21 @@
                         }
 ,{
                             "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "sun"
+                        }
+,{
+                            "type": "vendor",
                             "confidence": "HIGHEST",
+                            "source": "jar (hint)",
+                            "name": "package name",
+                            "value": "oracle"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
                             "source": "jar (hint)",
                             "name": "package name",
                             "value": "oracle"
@@ -203,16 +199,16 @@
                             "name": "Implementation-Vendor-Id",
                             "value": "com.sun"
                         }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
-                            "source": "Manifest",
-                            "name": "specification-vendor",
-                            "value": "Sun Microsystems, Inc."
-                        }
                 ],
                 "productEvidence": [
 {
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "central",
+                            "name": "artifactid",
+                            "value": "activation"
+                    }
+,{
                             "type": "product",
                             "confidence": "HIGH",
                             "source": "file",
@@ -221,7 +217,7 @@
                     }
 ,{
                             "type": "product",
-                            "confidence": "HIGHEST",
+                            "confidence": "HIGH",
                             "source": "jar",
                             "name": "package name",
                             "value": "activation"
@@ -235,10 +231,17 @@
                     }
 ,{
                             "type": "product",
-                            "confidence": "HIGHEST",
+                            "confidence": "HIGH",
                             "source": "jar",
                             "name": "package name",
                             "value": "javax"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "sun"
                     }
 ,{
                             "type": "product",
@@ -249,14 +252,21 @@
                     }
 ,{
                             "type": "product",
-                            "confidence": "MEDIUM",
+                            "confidence": "HIGH",
                             "source": "Manifest",
-                            "name": "specification-title",
-                            "value": "JavaBeans(TM) Activation Framework Specification"
+                            "name": "Implementation-Title",
+                            "value": "Sun Java System Application Server"
                     }
                 ],
                 "versionEvidence": [
                     {
+                        "type": "version",
+                        "confidence": "HIGH",
+                        "source": "central",
+                        "name": "version",
+                        "value": "1.1.1"
+                    }
+,                    {
                         "type": "version",
                         "confidence": "HIGH",
                         "source": "file",
@@ -272,14 +282,18 @@
                     }
                 ]
             }
-
+                ,"packages": [
+                    {
+                        "id": "pkg:maven\/one.gfw\/activation@1.1.1"
+,"confidence": "HIGHEST"                    }
+            ]
         },{
             "isVirtual": false,
             "fileName": "stockmanagement-4.0.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-4.0.0-SNAPSHOT-javadoc.jar"
-,"md5": "2121ed672119816bf5d62809e895eb5b",
-            "sha1": "e10869b5ac6945fdc61a4cdcc421cc51cf5ba085",
-            "sha256": "074acf5b782649829a5bcdd8319b51630dfbefdca9f4fc9377319eeff2677d25"            ,"evidenceCollected": {
+,"md5": "0e6d3120a35c88cbefb7d8595f3e6880",
+            "sha1": "1c240d86c1fcd45cf673b547e3cb9b779cf32fbd",
+            "sha256": "8a9e13116d9b4a3a9dec5fbb4858e0e80633b37136a96cf08e8664ba223a7b19"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -320,9 +334,9 @@
             "isVirtual": false,
             "fileName": "stockmanagement-4.0.0-SNAPSHOT-sources.jar",
             "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-4.0.0-SNAPSHOT-sources.jar"
-,"md5": "3aef8e14a2117819bb847dafb1d51ce4",
-            "sha1": "a5ed4a5ceed409965bfaf057d554a2153dd97fc9",
-            "sha256": "05f9a4d1e08c1d00b8c59c46674f68cf76a8045fe687546ee32a8e78c852dd9d"            ,"evidenceCollected": {
+,"md5": "311d31b9836fb995660b3e409de1d365",
+            "sha1": "9f47dd8fcbc753b07f0fe094f94ddf33bdd9eba5",
+            "sha256": "457d3acd36df62428b20834db657dcb69dd2308860476463dfe9b07391a5ad29"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -365,7 +379,7 @@
             "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-4.0.0-SNAPSHOT-tests.jar\/META-INF\/maven\/org.openmrs.module\/stockmanagement-omod\/pom.xml"
 ,"md5": "96003a3520d004cf56abbe7ab0171e15",
             "sha1": "059abe5054f83cf184dfef75ed0e84949c55e239",
-            "sha256": "5bb2ab1e6112ba58840f119dfc4c38797f48dc8a6352d215e8dbc3f29f1c9582","description": "Omod submodule for Stock Management"            ,"relatedDependencies": [
+            "sha256": "5bb2ab1e6112ba58840f119dfc4c38797f48dc8a6352d215e8dbc3f29f1c9582"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "stockmanagement-4.0.0-SNAPSHOT.jar (shaded: org.openmrs.module:stockmanagement-omod:4.0.0-SNAPSHOT)",
@@ -375,7 +389,7 @@
                     "md5": "96003a3520d004cf56abbe7ab0171e15",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/stockmanagement-omod@4.0.0-SNAPSHOT"
+                                "id": "pkg:maven\/org.openmrs.module\/stockmanagement-omod@4.0.0-SNAPSHOT"
                             }
                     ]
                 }
@@ -458,15 +472,15 @@
             ]                ,"vulnerabilityIds": [
                 {
                     "id": "cpe:2.3:a:openmrs:openmrs:4.0.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A4.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A4.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
             "fileName": "stockmanagement-4.0.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-4.0.0-SNAPSHOT-tests.jar"
-,"md5": "1e5ec4133358489ec20f49ae6d60b821",
-            "sha1": "13733fe72e8aebd87397bf27ae10a2ca4b593951",
-            "sha256": "ead023dff727abfa966d4a1df495ed207fb69ba75d9e17ae48ce0861903c7787"            ,"evidenceCollected": {
+,"md5": "fd116a0983ba590ed4ed09bfbe9ee7dc",
+            "sha1": "e9bc3bc4e6b47e78a0200e8308fa04a95898bc41",
+            "sha256": "b5a9fec1b48c56252dc2263d7f9e977e9c60548537a8cf50575dc5d7a9fbe23b"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -577,9 +591,9 @@
             "isVirtual": false,
             "fileName": "stockmanagement-4.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-4.0.0-SNAPSHOT.jar"
-,"md5": "c6fb5c1da11495c86f3651c82f6bbbd3",
-            "sha1": "97485c8b427edd3b015ca1f5547764a9b4e7f8fc",
-            "sha256": "338742e38fb10873c6ebe34e47d9e95d492e16fc3a3a10d4d87245966472a3b7"            ,"evidenceCollected": {
+,"md5": "ec0b3c18fc04f9c97260cc6c1601002c",
+            "sha1": "e23c9863a876c9c0245b63dc6f3a821ff786593e",
+            "sha256": "e289ac7cbb85c3e0315c7b044ee7ba1fd980147c6c76a252c591cf94729f9f12"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -690,9 +704,9 @@
             "isVirtual": false,
             "fileName": "stockmanagement-api-4.0.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/api\/target\/stockmanagement-api-4.0.0-SNAPSHOT-javadoc.jar"
-,"md5": "859bcce47b9235cfabaa44be72de6f26",
-            "sha1": "56835f6d922094d88e5a5e11a81ecf28495d7070",
-            "sha256": "a83652a3b5ecffb372756975a33536491e2c34a15966d2bd6182c8be2065f7d8"            ,"evidenceCollected": {
+,"md5": "43ff4fa016114ae9e122a732653d2dc9",
+            "sha1": "0a09e8ad45405f8a7f953c29b4bf0c549c99b51d",
+            "sha256": "3444bd3da4e0e5d2963b8f39dedbdb103f4fa52bb001aac7b2a76b8823f8404c"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -774,9 +788,9 @@
             "isVirtual": false,
             "fileName": "stockmanagement-api-4.0.0-SNAPSHOT-sources.jar",
             "filePath": "\/github\/workspace\/api\/target\/stockmanagement-api-4.0.0-SNAPSHOT-sources.jar"
-,"md5": "1a9b55226c6a02fb9f7b0ecec76a0e23",
-            "sha1": "eb669b0cdd48e0fd5560fd1712c98eda34d424f8",
-            "sha256": "2c2eba48f7738476dd8bb0d47397b1f9f471b14b6911b69fddd65d117d88029b"            ,"evidenceCollected": {
+,"md5": "20dafe8b4ac6dfbedf9ca242fb15e49f",
+            "sha1": "7887bac45a897b60e91921e5cf814cde994ee92a",
+            "sha256": "7e42473551bc890642e10e2056c8120ae331947243d9b8a47ab7307bd42a17cc"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -817,19 +831,19 @@
             "isVirtual": false,
             "fileName": "stockmanagement-api-4.0.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/stockmanagement-api-4.0.0-SNAPSHOT.jar"
-,"md5": "4012b98d7d719ce297b6bc882f4fb443",
-            "sha1": "44807984f641257efacf45847e3fd3bf2e89e2a6",
-            "sha256": "9e1b2b63f432033a163e76ae1ffd54d5fe337970d5064412ae39f3aa9534cd49","description": "API project for Stock Management"            ,"relatedDependencies": [
+,"md5": "2db14b6f9386ffed0e5bef4ca56278fd",
+            "sha1": "1473d46afcc5e1ac6c3864f80bb65671a30c90e0",
+            "sha256": "5abd2ead8bca7df0e6a3e676479a943ac613dce8da727d31c51e840e13155b5a"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "stockmanagement-api-4.0.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/stockmanagement-api-4.0.0-SNAPSHOT-tests.jar"
-,"sha256": "de80d36edac47980d6f30479bad02c2a50b22faecc93ecd6630222226e14a8cf",
-                    "sha1": "0cd2391a920cb0173783096fc9ae0510d8365edb",
-                    "md5": "bd9e4e280896c8dbccd28ae720769a11",
+,"sha256": "ca28f50656e7a4ff921a332b8a7e885a68f4eaf5c0229406726bf2b7cd55e555",
+                    "sha1": "d722dcd9e1c3086cf97a44b408b4d501bf1c2da9",
+                    "md5": "83f289915ec9ea2c8d357d9d6d91e3e6",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/stockmanagement-api@4.0.0-SNAPSHOT"
+                                "id": "pkg:maven\/org.openmrs.module\/stockmanagement-api@4.0.0-SNAPSHOT"
                             }
                     ]
                 }
@@ -837,9 +851,9 @@
                     "isVirtual": false,
                     "fileName": "stockmanagement-api-4.0.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/stockmanagement-4.0.0-SNAPSHOT\/lib\/stockmanagement-api-4.0.0-SNAPSHOT.jar"
-,"sha256": "9e1b2b63f432033a163e76ae1ffd54d5fe337970d5064412ae39f3aa9534cd49",
-                    "sha1": "44807984f641257efacf45847e3fd3bf2e89e2a6",
-                    "md5": "4012b98d7d719ce297b6bc882f4fb443"
+,"sha256": "5abd2ead8bca7df0e6a3e676479a943ac613dce8da727d31c51e840e13155b5a",
+                    "sha1": "1473d46afcc5e1ac6c3864f80bb65671a30c90e0",
+                    "md5": "2db14b6f9386ffed0e5bef4ca56278fd"
                 }
             ]
             ,"evidenceCollected": {
@@ -860,6 +874,13 @@
                         }
 ,{
                             "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "api"
+                        }
+,{
+                            "type": "vendor",
                             "confidence": "HIGHEST",
                             "source": "jar",
                             "name": "package name",
@@ -874,7 +895,7 @@
                         }
 ,{
                             "type": "vendor",
-                            "confidence": "HIGHEST",
+                            "confidence": "MEDIUM",
                             "source": "jar",
                             "name": "package name",
                             "value": "stockmanagement"
@@ -947,6 +968,13 @@
 ,{
                             "type": "product",
                             "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "stockmanagement"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGH",
                             "source": "jar",
                             "name": "package name",
                             "value": "stockmanagement"
@@ -1004,7 +1032,7 @@
             ]                ,"vulnerabilityIds": [
                 {
                     "id": "cpe:2.3:a:openmrs:openmrs:4.0.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A4.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A4.0.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         }    ]
 }
