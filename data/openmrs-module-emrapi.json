@@ -1,23 +1,23 @@
 {
     "reportSchema": "1.1",
     "scanInfo": {
-        "engineVersion": "13.0.0",
+        "engineVersion": "13.1.0",
         "dataSource": [
 {
                 "name": "NVD API Last Checked",
-                "timestamp": "2026-12-03T13:40:17Z"
+                "timestamp": "2026-12-17T17:17:01Z"
             }
 ,{
                 "name": "NVD API Last Modified",
-                "timestamp": "2026-12-03T13:05:03Z"
+                "timestamp": "2026-12-17T17:00:20Z"
             }
 ,{
                 "name": "NVD Cache Last Checked",
-                "timestamp": "2026-12-03T13:40:17Z"
+                "timestamp": "2026-12-17T17:17:01Z"
             }
 ,{
                 "name": "NVD Cache Last Modified",
-                "timestamp": "2026-12-03T13:05:03Z"
+                "timestamp": "2026-12-17T17:00:20Z"
             }
         ]
 
@@ -25,7 +25,7 @@
     },
     "projectInfo": {
         "name": "openmrs-module-emrapi",
-        "reportDate": "2026-12-03T18:20:04.235875271Z",
+        "reportDate": "2026-12-18T16:09:01.106017166Z",
         "credits": {
             "NVD": "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
             "CISA": "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
@@ -39,9 +39,9 @@
             "isVirtual": false,
             "fileName": "emrapi-3.6.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.6.0-SNAPSHOT-javadoc.jar"
-,"md5": "8e27984b75d5ae092afcc43f3a18199a",
-            "sha1": "f44ac6a1541ef87de949ef3fed0fe8f5ca30664d",
-            "sha256": "36d0be3be6a4b68b66150d8b85d4a4b0332a085b422845ac17c4a09dddd286ac"            ,"evidenceCollected": {
+,"md5": "5ce0b570318aac943392a89a7ed5fe97",
+            "sha1": "7b7b57187adfcdcf7576ed0360412abe069a5275",
+            "sha256": "13220c1a4962204e51fd80cfd34c0ce6b73c97c38131cdd01f4dc45691329c1e"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -82,9 +82,9 @@
             "isVirtual": false,
             "fileName": "emrapi-3.6.0-SNAPSHOT-sources.jar",
             "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.6.0-SNAPSHOT-sources.jar"
-,"md5": "9c4eb305ba0cb5a1d2f77f97a99bc162",
-            "sha1": "9bbfd1816b9a311e6182c56f3f07d898d063987c",
-            "sha256": "f49dec6c6f64b2c0314b694780b51b1ae5c4ddde8890aa3a134c3bd9d7efdade"            ,"evidenceCollected": {
+,"md5": "f36e5766de6e11270e5dcf89d6c42533",
+            "sha1": "3433adc7165d754068bf9c5ce8efa5ce0042dcfc",
+            "sha256": "02b62edc2e7995d7b390cae76f3aa0c300daba4ba429dcf747c911c188deafc9"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -127,7 +127,7 @@
             "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.6.0-SNAPSHOT-tests.jar\/META-INF\/maven\/org.openmrs.module\/emrapi-omod\/pom.xml"
 ,"md5": "656ef82c00bd4313153ba24a06b3746b",
             "sha1": "6e5373759dbcf8ec927fb5536c21e808b3ea683e",
-            "sha256": "64f271970cff71523dd516d79db333734128ded8cd52a5478f305e98c4352d85","description": "OMOD project for EMRAPI"            ,"relatedDependencies": [
+            "sha256": "64f271970cff71523dd516d79db333734128ded8cd52a5478f305e98c4352d85"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "emrapi-3.6.0-SNAPSHOT.jar (shaded: org.openmrs.module:emrapi-omod:3.6.0-SNAPSHOT)",
@@ -137,7 +137,7 @@
                     "md5": "656ef82c00bd4313153ba24a06b3746b",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/emrapi-omod@3.6.0-SNAPSHOT"
+                                "id": "pkg:maven\/org.openmrs.module\/emrapi-omod@3.6.0-SNAPSHOT"
                             }
                     ]
                 }
@@ -220,15 +220,15 @@
             ]                ,"vulnerabilityIds": [
                 {
                     "id": "cpe:2.3:a:openmrs:openmrs:3.6.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.6.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.6.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
             "fileName": "emrapi-3.6.0-SNAPSHOT-tests.jar",
             "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.6.0-SNAPSHOT-tests.jar"
-,"md5": "9738b8575359d1eb8dd76388879fb36f",
-            "sha1": "6e0962485b7c1de538273db3ea548ad1fdda7e2c",
-            "sha256": "1ca7c21feff6e529835bf712339e60ca3f9a89e68a148aa680a84bda61d5cbe5"            ,"evidenceCollected": {
+,"md5": "8401efed87f0489dc5033d7035196770",
+            "sha1": "d67ea52cc35d0fc59fc0383f9a3863c095c16d9d",
+            "sha256": "7d8f1908db5bca371eff2520c6a439a24392dbe2d1cc33cf3af91bb23f5250b9"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -339,9 +339,9 @@
             "isVirtual": false,
             "fileName": "emrapi-3.6.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.6.0-SNAPSHOT.jar"
-,"md5": "62de6c155d9c2be2c2fefb6bf2404592",
-            "sha1": "4e23879259e570202793eb3ba228f97b6034f7d3",
-            "sha256": "6accb2f41767c286e7f9f1496e0e40fa72563ea2362a51982c04ddc54a4fb8c6"            ,"evidenceCollected": {
+,"md5": "00030628380424d7c7218f9e0bdaf525",
+            "sha1": "e990657a8e68f7245630b94f517a8d93ca33ba54",
+            "sha256": "0529e93ca0b262fcd1ca374002d923ffd8c7bc7c976609f95cb1582631d67d62"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -452,9 +452,9 @@
             "isVirtual": false,
             "fileName": "emrapi-api-3.6.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/api\/target\/emrapi-api-3.6.0-SNAPSHOT-javadoc.jar"
-,"md5": "45cd4ee9586bbf254c678f75e0c34c90",
-            "sha1": "d2404c6796306fdfb6719af36ea2993dd678cc78",
-            "sha256": "b569a1897dac27cf997926a740a974733344a9a51de86fe7b32ffd9f41effeed"            ,"evidenceCollected": {
+,"md5": "283775c32ffbb90f904cb177418c436a",
+            "sha1": "876e454977583aa9f9e2826d4e21672e23ebfd48",
+            "sha256": "31279a1087cab49a0adacd7a78c41773d42d7845aaf46485ff7a1fa659407760"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -495,9 +495,9 @@
             "isVirtual": false,
             "fileName": "emrapi-api-3.6.0-SNAPSHOT-sources.jar",
             "filePath": "\/github\/workspace\/api\/target\/emrapi-api-3.6.0-SNAPSHOT-sources.jar"
-,"md5": "22b93504815dcd8506bbc83aede1d7ae",
-            "sha1": "a659cce9cf7ef3b4a58ffe5fd89e82a11c738122",
-            "sha256": "787c34be9e423ee1b97c5501fb2a67f01dce2988ea329260fbcaeedef5c2ff53"            ,"evidenceCollected": {
+,"md5": "0d898a78ecfe94c0604f471e4a334e72",
+            "sha1": "dcb876e4438f4bf961ef61ede7e7add16fe96f40",
+            "sha256": "0dd89731c26312f598d1f30bd8af9dd16761af888aa838ae2f56161ca17f26e9"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -538,19 +538,19 @@
             "isVirtual": false,
             "fileName": "emrapi-api-3.6.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api\/target\/emrapi-api-3.6.0-SNAPSHOT.jar"
-,"md5": "d065e54472f4a0f24979d05163e3426a",
-            "sha1": "ef48cf18736d283c010633eb8531716177886573",
-            "sha256": "e3e291c9302f8fa497fde0a3b7a898d5c8b0486778b32ea4e99ccb9921b2301c","description": "API project for EMRAPI"            ,"relatedDependencies": [
+,"md5": "f9925729e264500062414cfd54c22657",
+            "sha1": "c5e803b2241a59beb0643cb960678348414dd88d",
+            "sha256": "1f3f88d7fd733ff94a8610eece14b7e924e6d78b4730b09197be4ce9d14f1e11"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "emrapi-api-3.6.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api\/target\/emrapi-api-3.6.0-SNAPSHOT-tests.jar"
-,"sha256": "2bcc112d85a9bcb97eef626c9df056e7575883ab3dc5104fb9780d54169af795",
-                    "sha1": "5525ed3b68f5d7ca60f41081f7b963ac3a3975c0",
-                    "md5": "6484a8beee0818847e3d68e551a3ff9c",
+,"sha256": "3575d78af7b0cb08e055b2f11e078187f347a9041b13c7cec78abff59b27ac2a",
+                    "sha1": "9f1f4e14169de35ac11e46ce7167315439eff384",
+                    "md5": "a262a003b2f729cf69e2678486c4cf79",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/emrapi-api@3.6.0-SNAPSHOT"
+                                "id": "pkg:maven\/org.openmrs.module\/emrapi-api@3.6.0-SNAPSHOT"
                             }
                     ]
                 }
@@ -558,9 +558,9 @@
                     "isVirtual": false,
                     "fileName": "emrapi-api-3.6.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.6.0-SNAPSHOT\/lib\/emrapi-api-3.6.0-SNAPSHOT.jar"
-,"sha256": "e3e291c9302f8fa497fde0a3b7a898d5c8b0486778b32ea4e99ccb9921b2301c",
-                    "sha1": "ef48cf18736d283c010633eb8531716177886573",
-                    "md5": "d065e54472f4a0f24979d05163e3426a"
+,"sha256": "1f3f88d7fd733ff94a8610eece14b7e924e6d78b4730b09197be4ce9d14f1e11",
+                    "sha1": "c5e803b2241a59beb0643cb960678348414dd88d",
+                    "md5": "f9925729e264500062414cfd54c22657"
                 }
             ]
             ,"evidenceCollected": {
@@ -574,7 +574,7 @@
                         }
 ,{
                             "type": "vendor",
-                            "confidence": "HIGHEST",
+                            "confidence": "MEDIUM",
                             "source": "jar",
                             "name": "package name",
                             "value": "emrapi"
@@ -640,6 +640,13 @@
 ,{
                             "type": "product",
                             "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "emrapi"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGH",
                             "source": "jar",
                             "name": "package name",
                             "value": "emrapi"
@@ -711,15 +718,15 @@
             ]                ,"vulnerabilityIds": [
                 {
                     "id": "cpe:2.3:a:openmrs:openmrs:3.6.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.6.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.6.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
             "fileName": "emrapi-api-reporting-3.6.0-SNAPSHOT-javadoc.jar",
             "filePath": "\/github\/workspace\/api-reporting\/target\/emrapi-api-reporting-3.6.0-SNAPSHOT-javadoc.jar"
-,"md5": "0d89974309e6fdea1d278ebc25002f98",
-            "sha1": "8ed7cea7908bcc7142ee78afb952cace73600047",
-            "sha256": "5f8a42492c13d1902c1c148a7b49c60085a36f604ae22de522d35c59a7aede94"            ,"evidenceCollected": {
+,"md5": "af2503ed4122f560d60939cf339eeebd",
+            "sha1": "b8ee77cb4dc90afe436b9b6e4e2c2e843b0a8a49",
+            "sha256": "8bbcecde5ebbe22e7c15f496a7c3c540d1d74c360203c73531eea67e5083eb02"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -817,9 +824,9 @@
             "isVirtual": false,
             "fileName": "emrapi-api-reporting-3.6.0-SNAPSHOT-sources.jar",
             "filePath": "\/github\/workspace\/api-reporting\/target\/emrapi-api-reporting-3.6.0-SNAPSHOT-sources.jar"
-,"md5": "ef4a57e83c1b3a99a03c79a57601e721",
-            "sha1": "ffe6723d900a98a39cf47a9c3d157a231cbc631e",
-            "sha256": "63caacd033d351433931efc052bd91f335cd9c7c103c5f7cf57ab12be7935db0"            ,"evidenceCollected": {
+,"md5": "71c108ad3c93035337fc5d957bd178b1",
+            "sha1": "e5e2dddf6eba9e8a9c5f38878dcb0205606733b3",
+            "sha256": "c507188af9f2163df5e1455ee08225a4d523aaaedaf214a8aed590cd8c8c5bb8"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -860,19 +867,19 @@
             "isVirtual": false,
             "fileName": "emrapi-api-reporting-3.6.0-SNAPSHOT.jar",
             "filePath": "\/github\/workspace\/api-reporting\/target\/emrapi-api-reporting-3.6.0-SNAPSHOT.jar"
-,"md5": "ce914e2d2f2c53964c74044f48271736",
-            "sha1": "7dc4717cc5f6c8b6943bead97d88ece95c7171b5",
-            "sha256": "ea8e68cfe9e8a149a1e83ccd95f65ec93cb404c851e4ce624668c129c41aeb93"            ,"relatedDependencies": [
+,"md5": "90a8f52622e2ad052408ce3298917c06",
+            "sha1": "1c70a5bac132e950dd64c37c6f72fd8668901377",
+            "sha256": "7ee8ef0f60fdfaadbe23f9863dacc01d1e9487d5df03e3626e7c8e3c6f3fb7d1"            ,"relatedDependencies": [
   {
                     "isVirtual": false,
                     "fileName": "emrapi-api-reporting-3.6.0-SNAPSHOT-tests.jar",
                     "filePath": "\/github\/workspace\/api-reporting\/target\/emrapi-api-reporting-3.6.0-SNAPSHOT-tests.jar"
-,"sha256": "fd9afd420fa1da4e9b5837e473b9a7486ea795aa7c657ecb1c7893821b85a72b",
-                    "sha1": "49ccc3ff05fd8ae2a58339badeda9b8dec20fd57",
-                    "md5": "f9c2226660651925a79b05e6b6fecf55",
+,"sha256": "d70b99086be8cc70ddede91bafe0d54085b63d11742c33cd1ffd139607a3b93c",
+                    "sha1": "6c763da85cafef25c7d2c5bf0aecfd9099452c66",
+                    "md5": "3f5d208695f656e4d5ccb2774f31e795",
                     "packageIds": [
                             {
-                                "id": "pkg:maven/org.openmrs.module/emrapi-api-reporting@3.6.0-SNAPSHOT"
+                                "id": "pkg:maven\/org.openmrs.module\/emrapi-api-reporting@3.6.0-SNAPSHOT"
                             }
                     ]
                 }
@@ -880,9 +887,9 @@
                     "isVirtual": false,
                     "fileName": "emrapi-api-reporting-3.6.0-SNAPSHOT.jar",
                     "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.6.0-SNAPSHOT\/lib\/emrapi-api-reporting-3.6.0-SNAPSHOT.jar"
-,"sha256": "ea8e68cfe9e8a149a1e83ccd95f65ec93cb404c851e4ce624668c129c41aeb93",
-                    "sha1": "7dc4717cc5f6c8b6943bead97d88ece95c7171b5",
-                    "md5": "ce914e2d2f2c53964c74044f48271736"
+,"sha256": "7ee8ef0f60fdfaadbe23f9863dacc01d1e9487d5df03e3626e7c8e3c6f3fb7d1",
+                    "sha1": "1c70a5bac132e950dd64c37c6f72fd8668901377",
+                    "md5": "90a8f52622e2ad052408ce3298917c06"
                 }
             ]
             ,"evidenceCollected": {
@@ -896,7 +903,7 @@
                         }
 ,{
                             "type": "vendor",
-                            "confidence": "HIGHEST",
+                            "confidence": "MEDIUM",
                             "source": "jar",
                             "name": "package name",
                             "value": "emrapi"
@@ -962,6 +969,13 @@
 ,{
                             "type": "product",
                             "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "emrapi"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGH",
                             "source": "jar",
                             "name": "package name",
                             "value": "emrapi"
@@ -1033,10 +1047,10 @@
             ]                ,"vulnerabilityIds": [
                 {
                     "id": "cpe:2.3:a:openmrs:openmrs:3.6.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.6.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs%3A3.6.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
 ,                {
                     "id": "cpe:2.3:a:openmrs:openmrs_module_reporting:3.6.0:snapshot:*:*:*:*:*:*"
-,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search#\/nvd\/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs_module_reporting%3A3.6.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
+,"confidence": "HIGHEST","url": "https:\/\/nvd.nist.gov\/vuln\/search?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Aopenmrs%3Aopenmrs_module_reporting%3A3.6.0%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"                }
             ]
         },{
             "isVirtual": false,
@@ -1044,7 +1058,7 @@
             "filePath": "\/github\/workspace\/omod\/target\/emrapi-3.6.0-SNAPSHOT\/lib\/joda-time-2.12.5.jar"
 ,"md5": "a0f575850531c768542236ea245b7516",
             "sha1": "698ce67b5e58becfb4ef2cf0393422775e59dff4",
-            "sha256": "10628411ecb40c4634196c544f34681abdeef826f377096357433d1f9a135bc6","description": "Date and time library to replace JDK date handling","license": "Apache License, Version 2.0: https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
+            "sha256": "10628411ecb40c4634196c544f34681abdeef826f377096357433d1f9a135bc6","license": "Apache License, Version 2.0: https:\/\/www.apache.org\/licenses\/LICENSE-2.0.txt"            ,"evidenceCollected": {
                 "vendorEvidence": [
 {
                             "type": "vendor",
@@ -1062,7 +1076,35 @@
                         }
 ,{
                             "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "joda"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "joda"
+                        }
+,{
+                            "type": "vendor",
                             "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "time"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "HIGH",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "time"
+                        }
+,{
+                            "type": "vendor",
+                            "confidence": "MEDIUM",
                             "source": "jar",
                             "name": "package name",
                             "value": "time"
@@ -1119,44 +1161,9 @@
 ,{
                             "type": "vendor",
                             "confidence": "LOW",
-                            "source": "Manifest",
-                            "name": "specification-vendor",
-                            "value": "Joda.org"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "LOW",
                             "source": "pom",
                             "name": "artifactid",
                             "value": "joda-time"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "broneill"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "jodastephen"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Brian S O'Neill"
-                        }
-,{
-                            "type": "vendor",
-                            "confidence": "MEDIUM",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Stephen Colebourne"
                         }
 ,{
                             "type": "vendor",
@@ -1211,7 +1218,35 @@
                     }
 ,{
                             "type": "product",
+                            "confidence": "HIGH",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "joda"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "joda"
+                    }
+,{
+                            "type": "product",
                             "confidence": "HIGHEST",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "time"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "HIGH",
+                            "source": "jar",
+                            "name": "package name",
+                            "value": "time"
+                    }
+,{
+                            "type": "product",
+                            "confidence": "MEDIUM",
                             "source": "jar",
                             "name": "package name",
                             "value": "time"
@@ -1267,45 +1302,10 @@
                     }
 ,{
                             "type": "product",
-                            "confidence": "MEDIUM",
-                            "source": "Manifest",
-                            "name": "specification-title",
-                            "value": "Joda-Time"
-                    }
-,{
-                            "type": "product",
                             "confidence": "HIGHEST",
                             "source": "pom",
                             "name": "artifactid",
                             "value": "joda-time"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "broneill"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer id",
-                            "value": "jodastephen"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Brian S O'Neill"
-                    }
-,{
-                            "type": "product",
-                            "confidence": "LOW",
-                            "source": "pom",
-                            "name": "developer name",
-                            "value": "Stephen Colebourne"
                     }
 ,{
                             "type": "product",
