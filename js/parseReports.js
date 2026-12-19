@@ -12,7 +12,10 @@ import {
 
 export function parseReports(reports) {
   return reports.map((report) => {
-    const projectName = report.projectInfo?.name;
+    const projectName =
+      report.projectInfo?.name ||
+      report.sourceFile?.replace(/\.json$/, "") ||
+      "Unknown module";
     const deps = (report.dependencies || [])
       .filter((dep) => dep.vulnerabilities && dep.vulnerabilities.length > 0)
       .map((dep) => parseDependency(dep))
