@@ -1,6 +1,8 @@
 /**
- * Fetch all three vulnerability report JSON files.
+ * Fetch the vulnerability report JSON files.
  * Returns an array of parsed JSON objects.
+ * Reports that fail to load are skipped, so one
+ * missing or broken report does not break the dashboard.
  */
 export async function fetchReports() {
   const reports = [
@@ -46,8 +48,12 @@ export async function fetchReports() {
   ];
 
   const responses = await Promise.all(
-    reports.map((report) => fetch(`data/${report}`).then((r) => r.json())),
+    reports.map((report) =>
+      fetch(`data/${report}`)
+        .then((r) => (r.ok ? r.json() : null))
+        .catch(() => null),
+    ),
   );
 
-  return responses;
+  return responses.filter((report) => report !== null);
 }
