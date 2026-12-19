@@ -7,6 +7,38 @@
   padding: 0;
 }
 
+@media (max-width: 768px) {
+  #app {
+    padding: 1.5rem 1rem;
+  }
+
+  .dashboard-title {
+    font-size: 1.8rem;
+  }
+
+  .filter-bar {
+    gap: 0.25rem;
+    padding: 0.5rem;
+  }
+
+  .filter-btn {
+    font-size: 0.7rem;
+    padding: 0.25rem 0.6rem;
+  }
+
+  .cve-table {
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .cve-table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+
 body {
   font-family: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
   background: #f4f4f4;
@@ -69,10 +101,10 @@ body {
 .project-accordion-item {
   background: #ffffff;
   border: 1px solid #e0e0e0;
-  border-radius: 0;
+  border-radius: 6px;
   padding: 1rem;
+  transition: box-shadow 0.2s ease, transform 0.1s ease;
 }
-
 /* Remove default padding so the dependency table can take full width */
 .project-accordion-item::part(content) {
   padding: 0;
@@ -84,6 +116,16 @@ body {
   gap: 1rem;
   font-weight: 500;
   font-size: 0.9375rem;
+}
+
+.project-meta {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.project-meta--unknown {
+  color: #9ca3af;
+  font-style: italic;
 }
 
 .dep-table {
@@ -102,6 +144,105 @@ body {
   overflow-x: auto;
   background: #ffffff;
   border-top: 1px solid #e0e0e0;
+}
+
+.dep-table-wrapper {
+  overflow-x: auto;
+}
+
+.cve-table cds-table-header-row {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: #e0e0e0;
+}
+
+.cve-table cds-table-row:hover {
+  background: #f9fafb;
+}
+.filter-btn:focus {
+  outline: 2px solid #0f62fe;
+  outline-offset: 2px;
+}
+
+.loading {
+  text-align: center;
+  padding: 2rem;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.project-accordion-item:hover {
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+.filter-bar {
+  backdrop-filter: blur(6px);
+}
+
+.filter-btn {
+  padding: 0.35rem 1rem;
+  border-radius: 9999px;
+  border: 1.5px solid #d1d5db;
+  background: #f9fafb;
+  color: #374151;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-btn:hover {
+  background: #f3f4f6;
+  border-color: #9ca3af;
+}
+
+
+/* ===== Severity Summary Bar ===== */
+.summary-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.75rem 0 1rem;
+}
+
+.summary-pill {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.pill--critical {
+  background-color: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #fca5a5;
+}
+
+.pill--high {
+  background-color: #ffedd5;
+  color: #9a3412;
+  border: 1px solid #fdba74;
+}
+
+.pill--medium {
+  background-color: #fef9c3;
+  color: #854d0e;
+  border: 1px solid #fde047;
+}
+
+.pill--low {
+  background-color: #dcfce7;
+  color: #166534;
+  border: 1px solid #86efac;
+}
+
+.pill--total {
+  background-color: #f3f4f6;
+  color: #374151;
+  border: 1px solid #d1d5db;
 }
 
 /* ===== CVE Table ===== */
